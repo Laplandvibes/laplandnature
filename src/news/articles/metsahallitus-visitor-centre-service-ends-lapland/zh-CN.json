@@ -20,6 +20,16 @@
       ]
     },
     {
+      "t": "embed",
+      "id": "action-stay",
+      "title": "Siida和Naava仍对游客开放",
+      "text": "在伊纳里，萨米博物馆Siida整个冬季自行开放，周一至周六营业。比较伊纳里和Pyhätunturi的住宿。",
+      "items": [
+        "伊纳里住宿",
+        "Pyhätunturi住宿"
+      ]
+    },
+    {
       "t": "h2",
       "text": "并不是所有房子都要熄灯"
     },

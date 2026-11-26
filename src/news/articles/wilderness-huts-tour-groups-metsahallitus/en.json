@@ -23,6 +23,15 @@
       ]
     },
     {
+      "t": "embed",
+      "id": "action-activity",
+      "title": "Before you book, ask where you will sleep",
+      "text": "With Metsähallitus's permission a tour company may use an open wilderness hut as a rest stop, but its customers must spend the night elsewhere. Compare guided hikes in Lapland.",
+      "items": [
+        "Lapland hiking tours"
+      ]
+    },
+    {
       "t": "h2",
       "text": "Who the open huts are for"
     },

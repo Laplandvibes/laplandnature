@@ -20,6 +20,16 @@
       ]
     },
     {
+      "t": "embed",
+      "id": "action-stay",
+      "title": "Siida en Naava blijven open voor bezoekers",
+      "text": "In Inari houdt het Sami-museum Siida de eigen deuren de hele winter open, van maandag tot zaterdag. Vergelijk accommodaties in Inari en op Pyhätunturi.",
+      "items": [
+        "Overnachten in Inari",
+        "Overnachten op Pyhätunturi"
+      ]
+    },
+    {
       "t": "h2",
       "text": "Niet in alle huizen gaat het licht uit"
     },

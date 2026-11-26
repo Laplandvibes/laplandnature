@@ -24,6 +24,15 @@
       ]
     },
     {
+      "t": "embed",
+      "id": "action-stay",
+      "title": "Part of the park lies in Lapland",
+      "text": "Besides Pudasjärvi and Taivalkoski, Syöte National Park also lies in Posio, which belongs to Lapland. Compare places to stay in Posio.",
+      "items": [
+        "Stays in Posio"
+      ]
+    },
+    {
       "t": "h2",
       "text": "What they found"
     },

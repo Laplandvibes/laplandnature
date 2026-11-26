@@ -23,6 +23,15 @@
       ]
     },
     {
+      "t": "embed",
+      "id": "action-activity",
+      "title": "Kysy ennen varausta, missä nukutte",
+      "text": "Metsähallituksen luvalla yritys voi käyttää autiotupaa taukopaikkana, mutta asiakkaiden on yövyttävä muualla. Vertaa opastettuja patikkaretkiä Lapissa.",
+      "items": [
+        "Lapin patikkaretket"
+      ]
+    },
+    {
       "t": "h2",
       "text": "Kenelle autiotuvat on tarkoitettu"
     },

@@ -228,6 +228,11 @@
     },
     "facts-lyhyesti": {
       "kind": "facts"
+    },
+    "action-stay": {
+      "type": "action",
+      "kind": "stay",
+      "href": "https://go.laplandvibes.com/go/hotels?sid=news_snow_months_stay&ss=Lapland"
     }
   }
 }

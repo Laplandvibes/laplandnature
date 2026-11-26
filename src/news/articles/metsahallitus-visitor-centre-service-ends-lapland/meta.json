@@ -52,5 +52,13 @@
   "ogCard": {
     "line": "Lapland visitor centres: service ends",
     "focus": "50% 40%"
+  },
+  "embeds": {
+    "action-stay": {
+      "type": "action",
+      "kind": "stay",
+      "href": "https://go.laplandvibes.com/go/hotels?sid=news_visitor_centres_stay_inari&ss=Inari",
+      "secondaryHref": "https://go.laplandvibes.com/go/hotels?sid=news_visitor_centres_stay_pyha&ss=Pyh%C3%A4"
+    }
   }
 }

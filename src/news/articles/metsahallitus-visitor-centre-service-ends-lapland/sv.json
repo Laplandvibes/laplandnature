@@ -20,6 +20,16 @@
       ]
     },
     {
+      "t": "embed",
+      "id": "action-stay",
+      "title": "Siida och Naava håller öppet för besökare",
+      "text": "I Inari håller samemuseet Siida sina egna dörrar öppna hela vintern, från måndag till lördag. Jämför boenden i Inari och på Pyhätunturi.",
+      "items": [
+        "Boenden i Inari",
+        "Boenden på Pyhätunturi"
+      ]
+    },
+    {
       "t": "h2",
       "text": "Alla hus släcks inte"
     },

@@ -23,6 +23,15 @@
       ]
     },
     {
+      "t": "embed",
+      "id": "action-stay",
+      "title": "Ero näkyy tunturissa kulkiessa",
+      "text": "Siellä, missä porot ovat laiduntaneet, kukkia on auki vähemmän ja niillä käy vähemmän hyönteisiä. Vertaa majoituksia Kilpisjärvellä, koealueiden lähellä.",
+      "items": [
+        "Kilpisjärven majoitus"
+      ]
+    },
+    {
       "t": "p",
       "text": "Kukilla vierailevat hyönteiset laskettiin kahdella koealueella Kilpisjärven lähellä. Toinen on puurajan yläpuolella karulla tundralla, toinen ravinteikkaammalla niityllä tunturikoivuvyöhykkeessä."
     },

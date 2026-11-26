@@ -24,6 +24,15 @@
       ]
     },
     {
+      "t": "embed",
+      "id": "action-stay",
+      "title": "公园的一部分位于拉普兰",
+      "text": "除了Pudasjärvi和Taivalkoski，Syöte国家公园还延伸到隶属拉普兰的Posio。比较Posio的住宿。",
+      "items": [
+        "Posio住宿"
+      ]
+    },
+    {
       "t": "h2",
       "text": "找到了什么"
     },

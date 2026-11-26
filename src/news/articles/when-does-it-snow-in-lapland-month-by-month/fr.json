@@ -22,6 +22,15 @@
       ]
     },
     {
+      "t": "embed",
+      "id": "action-stay",
+      "title": "Choisir ses dates selon la neige",
+      "text": "Selon l'Institut météorologique finlandais, Noël est blanc en Laponie pratiquement chaque année. Comparez les hébergements dans toute la Laponie pour vos dates.",
+      "items": [
+        "Où dormir en Laponie"
+      ]
+    },
+    {
       "t": "h2",
       "text": "Quand arrive la première neige, lieu par lieu"
     },

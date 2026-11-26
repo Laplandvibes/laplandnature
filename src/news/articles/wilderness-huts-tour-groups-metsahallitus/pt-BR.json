@@ -23,6 +23,15 @@
       ]
     },
     {
+      "t": "embed",
+      "id": "action-activity",
+      "title": "Antes de reservar, pergunte onde vai dormir",
+      "text": "Com autorização da Metsähallitus, uma empresa pode usar um refúgio aberto como área de descanso, mas os clientes precisam passar a noite em outro lugar. Compare trilhas guiadas na Lapônia.",
+      "items": [
+        "Trilhas na Lapônia"
+      ]
+    },
+    {
       "t": "h2",
       "text": "Para quem são os refúgios abertos"
     },

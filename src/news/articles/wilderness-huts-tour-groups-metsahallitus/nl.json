@@ -23,6 +23,15 @@
       ]
     },
     {
+      "t": "embed",
+      "id": "action-activity",
+      "title": "Vraag voor het boeken waar u slaapt",
+      "text": "Met toestemming van Metsähallitus mag een bedrijf een open wildernishut als rustplaats gebruiken, maar de klanten moeten ergens anders overnachten. Vergelijk begeleide wandeltochten in Lapland.",
+      "items": [
+        "Wandelen in Lapland"
+      ]
+    },
+    {
       "t": "h2",
       "text": "Voor wie de open hutten bedoeld zijn"
     },

@@ -23,6 +23,15 @@
       ]
     },
     {
+      "t": "embed",
+      "id": "action-stay",
+      "title": "Skillnaden syns på fjället",
+      "text": "Där renarna har betat står färre blommor öppna, och på dem sitter färre insekter. Jämför boenden i Kilpisjärvi, nära försöksområdena.",
+      "items": [
+        "Boenden i Kilpisjärvi"
+      ]
+    },
+    {
       "t": "p",
       "text": "Blombesökarna räknades på två försöksområden nära Kilpisjärvi. Det ena ligger ovanför trädgränsen på karg tundra, det andra på en näringsrikare äng i fjällbjörkszonen."
     },

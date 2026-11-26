@@ -24,6 +24,15 @@
       ]
     },
     {
+      "t": "embed",
+      "id": "action-stay",
+      "title": "Una parte del parco è in Lapponia",
+      "text": "Oltre che a Pudasjärvi e Taivalkoski, il Parco nazionale di Syöte si trova anche a Posio, che appartiene alla Lapponia. Confronti gli alloggi a Posio.",
+      "items": [
+        "Alloggi a Posio"
+      ]
+    },
+    {
       "t": "h2",
       "text": "Che cosa è stato trovato"
     },

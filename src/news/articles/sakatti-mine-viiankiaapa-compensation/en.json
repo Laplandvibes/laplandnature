@@ -97,6 +97,15 @@
       "text": "On the mire you may see waders such as the greenshank and the wood sandpiper, and orchids such as the lady's slipper in flower. The trail has no winter maintenance and no rubbish bins, so take your rubbish with you."
     },
     {
+      "t": "embed",
+      "id": "action-stay",
+      "title": "Viiankiaapa as a day trip from Sodankylä",
+      "text": "The nature trail starts 25 kilometres from the centre of Sodankylä. Compare places to stay in Sodankylä.",
+      "items": [
+        "Stays in Sodankylä"
+      ]
+    },
+    {
       "t": "link",
       "text": "Mires and other protected nature in Lapland are covered in our conservation guide.",
       "label": "Nature conservation in Lapland",

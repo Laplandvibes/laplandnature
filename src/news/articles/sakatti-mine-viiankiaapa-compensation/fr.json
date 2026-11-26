@@ -97,6 +97,15 @@
       "text": "Sur la tourbière, vous pourrez voir des limicoles comme le chevalier aboyeur et le chevalier sylvain, et des orchidées en fleur comme le sabot de Vénus. Le sentier n'est pas entretenu en hiver et n'a pas de poubelles : remportez vos déchets."
     },
     {
+      "t": "embed",
+      "id": "action-stay",
+      "title": "Viiankiaapa en sortie à la journée depuis Sodankylä",
+      "text": "Le départ du sentier nature se trouve à 25 kilomètres du centre de Sodankylä. Comparez les hébergements à Sodankylä.",
+      "items": [
+        "Où dormir à Sodankylä"
+      ]
+    },
+    {
       "t": "link",
       "text": "Les tourbières et les autres milieux naturels protégés de Laponie sont présentés dans notre guide de la conservation.",
       "label": "La conservation de la nature en Laponie",

@@ -23,6 +23,15 @@
       ]
     },
     {
+      "t": "embed",
+      "id": "action-activity",
+      "title": "Prima di prenotare, chieda dove si dormirà",
+      "text": "Con il permesso di Metsähallitus un'azienda può usare un rifugio libero come punto di sosta, ma i clienti devono pernottare altrove. Confronti le escursioni guidate in Lapponia.",
+      "items": [
+        "Escursioni in Lapponia"
+      ]
+    },
+    {
       "t": "h2",
       "text": "A chi sono destinati i rifugi liberi"
     },

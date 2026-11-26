@@ -23,6 +23,15 @@
       ]
     },
     {
+      "t": "embed",
+      "id": "action-stay",
+      "title": "Den Unterschied sieht man im Fjell",
+      "text": "Wo Rentiere geweidet haben, stehen weniger Blüten offen, und auf ihnen sitzen weniger Insekten. Vergleichen Sie Unterkünfte in Kilpisjärvi, nahe den Versuchsflächen.",
+      "items": [
+        "Unterkünfte in Kilpisjärvi"
+      ]
+    },
+    {
       "t": "p",
       "text": "Die Blütenbesucher wurden auf zwei Versuchsflächen nahe Kilpisjärvi gezählt. Eine liegt oberhalb der Baumgrenze auf karger Tundra, die andere auf einer nährstoffreicheren Wiese im Fjellbirkengürtel."
     },

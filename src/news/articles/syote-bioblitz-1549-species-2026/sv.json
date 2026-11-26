@@ -24,6 +24,15 @@
       ]
     },
     {
+      "t": "embed",
+      "id": "action-stay",
+      "title": "En del av parken ligger i Lappland",
+      "text": "Syöte nationalpark ligger inte bara i Pudasjärvi och Taivalkoski utan också i Posio, som hör till Lappland. Jämför boenden i Posio.",
+      "items": [
+        "Boenden i Posio"
+      ]
+    },
+    {
       "t": "h2",
       "text": "Vad de hittade"
     },

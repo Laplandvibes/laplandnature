@@ -23,6 +23,15 @@
       ]
     },
     {
+      "t": "embed",
+      "id": "action-activity",
+      "title": "Fråga var du sover innan du bokar",
+      "text": "Med tillstånd från Metsähallitus får ett företag använda en ödestuga som rastplats, men kunderna måste övernatta någon annanstans. Jämför guidade vandringar i Lappland.",
+      "items": [
+        "Vandringar i Lappland"
+      ]
+    },
+    {
       "t": "h2",
       "text": "Vem ödestugorna är till för"
     },

@@ -23,6 +23,15 @@
       ]
     },
     {
+      "t": "embed",
+      "id": "action-stay",
+      "title": "La diferencia se ve al caminar por el monte",
+      "text": "Donde han pastado los renos hay menos flores abiertas y menos insectos sobre ellas. Compare alojamientos en Kilpisjärvi, cerca de las zonas del estudio.",
+      "items": [
+        "Alojarse en Kilpisjärvi"
+      ]
+    },
+    {
       "t": "p",
       "text": "Los visitantes de las flores se contaron en dos zonas experimentales cerca de Kilpisjärvi. Una está por encima del límite del arbolado, en tundra pobre; la otra, en un prado más fértil dentro de la zona de abedul de montaña."
     },

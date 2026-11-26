@@ -23,6 +23,15 @@
       ]
     },
     {
+      "t": "embed",
+      "id": "action-stay",
+      "title": "La différence se voit sur le fjell",
+      "text": "Là où les rennes ont pâturé, moins de fleurs sont ouvertes et moins d'insectes s'y posent. Comparez les hébergements à Kilpisjärvi, près des zones de l'étude.",
+      "items": [
+        "Où dormir à Kilpisjärvi"
+      ]
+    },
+    {
       "t": "p",
       "text": "Les visiteurs des fleurs ont été comptés sur deux zones expérimentales près de Kilpisjärvi. L'une se trouve au-dessus de la limite des arbres, sur une toundra pauvre ; l'autre, sur une prairie plus fertile dans la zone des bouleaux de montagne."
     },

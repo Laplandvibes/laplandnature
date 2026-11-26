@@ -22,6 +22,15 @@
       ]
     },
     {
+      "t": "embed",
+      "id": "action-stay",
+      "title": "Timing a trip for snow",
+      "text": "According to the Finnish Meteorological Institute, Christmas in Lapland is white practically every year. Compare places to stay across Lapland for your dates.",
+      "items": [
+        "Stays in Lapland"
+      ]
+    },
+    {
       "t": "h2",
       "text": "When the first snow comes, place by place"
     },

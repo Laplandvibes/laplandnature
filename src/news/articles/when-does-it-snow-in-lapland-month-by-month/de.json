@@ -22,6 +22,15 @@
       ]
     },
     {
+      "t": "embed",
+      "id": "action-stay",
+      "title": "Die Reise nach dem Schnee planen",
+      "text": "Laut dem Finnischen Meteorologischen Institut sind die Weihnachtstage in Lappland praktisch jedes Jahr weiß. Vergleichen Sie Unterkünfte in ganz Lappland für Ihre Reisedaten.",
+      "items": [
+        "Unterkünfte in Lappland"
+      ]
+    },
+    {
       "t": "h2",
       "text": "Wann der erste Schnee kommt, Ort für Ort"
     },

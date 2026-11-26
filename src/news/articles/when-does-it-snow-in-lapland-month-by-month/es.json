@@ -22,6 +22,15 @@
       ]
     },
     {
+      "t": "embed",
+      "id": "action-stay",
+      "title": "Elegir las fechas según la nieve",
+      "text": "Según el Instituto Meteorológico de Finlandia, la Navidad en Laponia es blanca prácticamente todos los años. Compare alojamientos en toda Laponia para sus fechas.",
+      "items": [
+        "Alojamiento en Laponia"
+      ]
+    },
+    {
       "t": "h2",
       "text": "Cuándo llega la primera nieve, lugar por lugar"
     },

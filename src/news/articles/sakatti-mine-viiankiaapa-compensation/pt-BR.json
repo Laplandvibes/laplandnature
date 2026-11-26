@@ -97,6 +97,15 @@
       "text": "Na turfeira, você pode ver aves limícolas, como o maçarico-de-perna-verde e o maçarico-de-bico-curto (Tringa glareola), e orquídeas em flor, como o sapatinho-de-dama (Cypripedium calceolus). A trilha não tem manutenção no inverno nem lixeiras, então leve seu lixo de volta."
     },
     {
+      "t": "embed",
+      "id": "action-stay",
+      "title": "Viiankiaapa num passeio de um dia saindo de Sodankylä",
+      "text": "A trilha de natureza começa a 25 quilômetros do centro de Sodankylä. Compare hospedagens em Sodankylä.",
+      "items": [
+        "Onde ficar em Sodankylä"
+      ]
+    },
+    {
       "t": "link",
       "text": "As turfeiras e o restante da natureza protegida da Lapônia estão no nosso guia de conservação.",
       "label": "Conservação da natureza na Lapônia",

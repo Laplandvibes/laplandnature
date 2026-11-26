@@ -22,6 +22,15 @@
       ]
     },
     {
+      "t": "embed",
+      "id": "action-stay",
+      "title": "Matkan ajoitus lumen mukaan",
+      "text": "Ilmatieteen laitoksen mukaan joulu on Lapissa valkea käytännössä joka vuosi. Vertaa majoituksia eri puolilta Lappia matkasi päiville.",
+      "items": [
+        "Lapin majoitukset"
+      ]
+    },
+    {
       "t": "h2",
       "text": "Milloin ensilumi tulee paikkakunnittain"
     },

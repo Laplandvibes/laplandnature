@@ -22,6 +22,15 @@
       ]
     },
     {
+      "t": "embed",
+      "id": "action-stay",
+      "title": "Planera resan efter snön",
+      "text": "Enligt Meteorologiska institutet är julen i Lappland vit praktiskt taget varje år. Jämför boenden i hela Lappland för dina resdatum.",
+      "items": [
+        "Boenden i Lappland"
+      ]
+    },
+    {
       "t": "h2",
       "text": "När den första snön kommer, ort för ort"
     },

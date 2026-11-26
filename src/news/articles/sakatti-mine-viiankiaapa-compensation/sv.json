@@ -97,6 +97,15 @@
       "text": "På myren kan du se vadare som gluttsnäppa och grönbena, och blommande orkidéer som guckusko. Stigen underhålls inte på vintern och har inga soptunnor, så ta med dig skräpet."
     },
     {
+      "t": "embed",
+      "id": "action-stay",
+      "title": "Viiankiaapa som dagsutflykt från Sodankylä",
+      "text": "Naturstigen börjar 25 kilometer från Sodankylä centrum. Jämför boenden i Sodankylä.",
+      "items": [
+        "Boenden i Sodankylä"
+      ]
+    },
+    {
       "t": "link",
       "text": "Myrar och annan skyddad natur i Lappland tar vi upp i vår guide om naturvård.",
       "label": "Naturvård i Lappland",

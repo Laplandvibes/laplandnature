@@ -23,6 +23,15 @@
       ]
     },
     {
+      "t": "embed",
+      "id": "action-activity",
+      "title": "Avant de réserver, demandez où vous dormirez",
+      "text": "Avec l'autorisation de Metsähallitus, une entreprise peut utiliser un refuge libre comme aire de pause, mais ses clients doivent passer la nuit ailleurs. Comparez les randonnées guidées en Laponie.",
+      "items": [
+        "Randonnées en Laponie"
+      ]
+    },
+    {
       "t": "h2",
       "text": "À qui sont destinés les refuges libres"
     },

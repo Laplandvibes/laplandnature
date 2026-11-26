@@ -22,6 +22,15 @@
       ]
     },
     {
+      "t": "embed",
+      "id": "action-stay",
+      "title": "Scegliere le date in base alla neve",
+      "text": "Secondo l'Istituto meteorologico finlandese, il Natale in Lapponia è bianco praticamente ogni anno. Confronti gli alloggi in tutta la Lapponia per le sue date.",
+      "items": [
+        "Alloggi in Lapponia"
+      ]
+    },
+    {
       "t": "h2",
       "text": "Quando arriva la prima neve, luogo per luogo"
     },

@@ -23,6 +23,15 @@
       ]
     },
     {
+      "t": "embed",
+      "id": "action-activity",
+      "title": "Fragen Sie vor der Buchung, wo Sie schlafen",
+      "text": "Mit Erlaubnis von Metsähallitus darf ein Reiseunternehmen eine offene Wildnishütte als Rastplatz nutzen, seine Kunden müssen aber anderswo übernachten. Vergleichen Sie geführte Wanderungen in ganz Lappland.",
+      "items": [
+        "Lappland-Wandertouren"
+      ]
+    },
+    {
       "t": "h2",
       "text": "Für wen die offenen Hütten gedacht sind"
     },

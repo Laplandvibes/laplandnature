@@ -20,6 +20,16 @@
       ]
     },
     {
+      "t": "embed",
+      "id": "action-stay",
+      "title": "Siida ja Naava ovat yhä auki",
+      "text": "Inarissa saamelaismuseo Siida pitää omat ovensa auki läpi talven maanantaista lauantaihin. Vertaa majoituksia Inarissa ja Pyhätunturilla.",
+      "items": [
+        "Inarin majoitukset",
+        "Pyhätunturin majoitukset"
+      ]
+    },
+    {
       "t": "h2",
       "text": "Kaikki talot eivät mene kiinni"
     },

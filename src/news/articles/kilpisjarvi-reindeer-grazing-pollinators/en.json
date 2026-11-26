@@ -23,6 +23,15 @@
       ]
     },
     {
+      "t": "embed",
+      "id": "action-stay",
+      "title": "The difference shows on a fell walk",
+      "text": "Where reindeer have grazed, a walker finds fewer flowers open and fewer insects on them. Compare places to stay in Kilpisjärvi, near the study sites.",
+      "items": [
+        "Stays in Kilpisjärvi"
+      ]
+    },
+    {
       "t": "p",
       "text": "The flower visitors were counted on two experimental areas near Kilpisjärvi. One lies above the treeline on barren tundra, the other on a more fertile meadow in the mountain birch zone."
     },

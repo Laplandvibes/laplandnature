@@ -23,6 +23,15 @@
       ]
     },
     {
+      "t": "embed",
+      "id": "action-stay",
+      "title": "La differenza si vede camminando sul fjell",
+      "text": "Dove le renne hanno pascolato ci sono meno fiori aperti e meno insetti sopra. Confronti gli alloggi a Kilpisjärvi, vicino alle aree dello studio.",
+      "items": [
+        "Alloggi a Kilpisjärvi"
+      ]
+    },
+    {
       "t": "p",
       "text": "I visitatori dei fiori sono stati contati in due aree sperimentali vicino a Kilpisjärvi. Una si trova sopra il limite degli alberi, su tundra povera; l'altra su un prato più fertile nella fascia delle betulle di montagna."
     },

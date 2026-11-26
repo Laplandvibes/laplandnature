@@ -97,6 +97,15 @@
       "text": "Suolla voi nähdä kahlaajia, kuten valkoviklon ja liron, ja kukkivia kämmeköitä, kuten neidonkengän. Reitillä ei ole talvikunnossapitoa eikä jäteastioita, joten vie roskat mennessäsi."
     },
     {
+      "t": "embed",
+      "id": "action-stay",
+      "title": "Päiväretki Viiankiaavalle",
+      "text": "Luontopolun lähtöpisteeseen on Sodankylän keskustasta 25 kilometriä. Vertaa Sodankylän majoituksia.",
+      "items": [
+        "Sodankylän majoitukset"
+      ]
+    },
+    {
       "t": "link",
       "text": "Lapin soista ja muusta suojellusta luonnosta kerromme luonnonsuojeluoppaassamme.",
       "label": "Luonnonsuojelu Lapissa",

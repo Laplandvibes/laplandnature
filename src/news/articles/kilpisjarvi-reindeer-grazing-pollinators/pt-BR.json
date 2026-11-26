@@ -23,6 +23,15 @@
       ]
     },
     {
+      "t": "embed",
+      "id": "action-stay",
+      "title": "A diferença aparece ao caminhar pela montanha",
+      "text": "Onde as renas pastaram há menos flores abertas e menos insetos sobre elas. Compare hospedagens em Kilpisjärvi, perto das áreas do estudo.",
+      "items": [
+        "Onde ficar em Kilpisjärvi"
+      ]
+    },
+    {
       "t": "p",
       "text": "Os visitantes das flores foram contados em duas áreas experimentais perto de Kilpisjärvi. Uma fica acima do limite das árvores, em tundra pobre; a outra, em um campo mais fértil dentro da faixa de bétulas de montanha."
     },

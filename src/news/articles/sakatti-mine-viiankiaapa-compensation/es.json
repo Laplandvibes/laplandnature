@@ -97,6 +97,15 @@
       "text": "En la turbera puede ver aves limícolas como el archibebe claro y el andarríos bastardo, y orquídeas en flor como el zapatito de dama (Cypripedium calceolus). El sendero no tiene mantenimiento en invierno ni papeleras, así que llévese la basura."
     },
     {
+      "t": "embed",
+      "id": "action-stay",
+      "title": "Viiankiaapa, una excursión de un día desde Sodankylä",
+      "text": "El sendero de naturaleza parte a 25 kilómetros del centro de Sodankylä. Compare alojamientos en Sodankylä.",
+      "items": [
+        "Alojarse en Sodankylä"
+      ]
+    },
+    {
       "t": "link",
       "text": "Las turberas y el resto de la naturaleza protegida de Laponia se tratan en nuestra guía de conservación.",
       "label": "Conservación de la naturaleza en Laponia",

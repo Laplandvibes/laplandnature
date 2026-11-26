@@ -97,6 +97,15 @@
       "text": "Sulla torbiera potrà vedere limicoli come la pantana e il piro piro boschereccio, e orchidee in fiore come la scarpetta di Venere. Il sentiero non ha cestini e in inverno non viene mantenuto, perciò riporti con sé i Suoi rifiuti."
     },
     {
+      "t": "embed",
+      "id": "action-stay",
+      "title": "Viiankiaapa in giornata da Sodankylä",
+      "text": "Il sentiero natura parte a 25 chilometri dal centro di Sodankylä. Confronti gli alloggi a Sodankylä.",
+      "items": [
+        "Alloggi a Sodankylä"
+      ]
+    },
+    {
       "t": "link",
       "text": "Le torbiere e le altre aree naturali protette della Lapponia sono descritte nella nostra guida alla conservazione.",
       "label": "La conservazione della natura in Lapponia",

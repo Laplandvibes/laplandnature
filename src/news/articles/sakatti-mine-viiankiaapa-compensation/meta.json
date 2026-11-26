@@ -91,6 +91,11 @@
           "protected": 27
         }
       ]
+    },
+    "action-stay": {
+      "type": "action",
+      "kind": "stay",
+      "href": "https://go.laplandvibes.com/go/hotels?sid=news_sakatti_viiankiaapa_stay&ss=Sodankyl%C3%A4"
     }
   },
   "ogCard": {

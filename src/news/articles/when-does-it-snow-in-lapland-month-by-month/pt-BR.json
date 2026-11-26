@@ -22,6 +22,15 @@
       ]
     },
     {
+      "t": "embed",
+      "id": "action-stay",
+      "title": "Escolher a data pela neve",
+      "text": "Segundo o Instituto Meteorológico da Finlândia, o Natal na Lapônia é branco praticamente todos os anos. Compare hospedagens em toda a Lapônia para as suas datas.",
+      "items": [
+        "Hospedagem na Lapônia"
+      ]
+    },
+    {
       "t": "h2",
       "text": "Quando chega a primeira neve, lugar por lugar"
     },

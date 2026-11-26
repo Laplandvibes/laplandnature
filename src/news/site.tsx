@@ -25,6 +25,7 @@ import type { NewsBlock, NewsMeta } from './types'
 import { renderFactsEmbed } from './factsEmbeds'
 import { FenceFigure } from './embeds'
 import './news.css'
+import { renderActionEmbed } from './actionEmbed'
 
 export const SITE = {
   name: 'LaplandNature',
@@ -101,6 +102,9 @@ export function useNewsHead(m: {
 }
 
 export function renderEmbed(block: Extract<NewsBlock, { t: 'embed' }>, meta: NewsMeta): ReactNode {
+  // Toimintanappi (actionEmbed.tsx, 26.11.2026) ensin: type 'action'.
+  const action = renderActionEmbed(block, meta)
+  if (action) return action
   const facts = renderFactsEmbed(block, meta)
   if (facts) return facts
   const cfg = meta.embeds?.[block.id]

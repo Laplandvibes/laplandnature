@@ -20,6 +20,16 @@
       ]
     },
     {
+      "t": "embed",
+      "id": "action-stay",
+      "title": "Siida e Naava seguem abertos ao público",
+      "text": "Em Inari, o Museu Sámi Siida mantém as próprias portas abertas durante todo o inverno, de segunda a sábado. Compare hospedagens em Inari e no Pyhätunturi.",
+      "items": [
+        "Hospedagem em Inari",
+        "Hospedagem no Pyhätunturi"
+      ]
+    },
+    {
       "t": "h2",
       "text": "Nem todas as casas apagam as luzes"
     },

@@ -24,6 +24,15 @@
       ]
     },
     {
+      "t": "embed",
+      "id": "action-stay",
+      "title": "Une partie du parc est en Laponie",
+      "text": "Outre Pudasjärvi et Taivalkoski, le parc national de Syöte s'étend aussi sur Posio, qui fait partie de la Laponie. Comparez les hébergements à Posio.",
+      "items": [
+        "Où dormir à Posio"
+      ]
+    },
+    {
       "t": "h2",
       "text": "Ce qu'ils ont trouvé"
     },

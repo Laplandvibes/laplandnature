@@ -22,6 +22,15 @@
       ]
     },
     {
+      "t": "embed",
+      "id": "action-stay",
+      "title": "Uw reis afstemmen op de sneeuw",
+      "text": "Volgens het Fins Meteorologisch Instituut is Kerstmis in Lapland vrijwel elk jaar wit. Vergelijk accommodaties in heel Lapland voor uw reisdata.",
+      "items": [
+        "Overnachten in Lapland"
+      ]
+    },
+    {
       "t": "h2",
       "text": "Wanneer de eerste sneeuw komt, plaats voor plaats"
     },

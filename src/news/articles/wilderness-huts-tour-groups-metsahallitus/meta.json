@@ -68,6 +68,11 @@
   "embeds": {
     "facts-lyhyesti": {
       "kind": "facts"
+    },
+    "action-activity": {
+      "type": "action",
+      "kind": "activity",
+      "href": "https://go.laplandvibes.com/go/activities/lapland-finland-l2652/hiking-tc71?sid=news_wilderness_huts_hiking"
     }
   }
 }

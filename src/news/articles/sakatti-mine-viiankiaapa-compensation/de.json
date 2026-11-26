@@ -97,6 +97,15 @@
       "text": "Auf dem Moor können Sie Watvögel wie den Grünschenkel und den Bruchwasserläufer beobachten, dazu blühende Orchideen wie den Gelben Frauenschuh. Der Weg wird im Winter nicht instand gehalten und hat keine Abfallbehälter, nehmen Sie Ihren Müll also wieder mit."
     },
     {
+      "t": "embed",
+      "id": "action-stay",
+      "title": "Das Viiankiaapa als Tagesausflug ab Sodankylä",
+      "text": "Der Naturpfad beginnt 25 Kilometer vom Ortszentrum Sodankyläs entfernt. Vergleichen Sie Unterkünfte in Sodankylä.",
+      "items": [
+        "Unterkünfte in Sodankylä"
+      ]
+    },
+    {
       "t": "link",
       "text": "Mehr über Moore und andere geschützte Natur in Lappland lesen Sie in unserem Überblick zum Naturschutz.",
       "label": "Naturschutz in Lappland",
