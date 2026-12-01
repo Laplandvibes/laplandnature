@@ -279,7 +279,7 @@ export default function GygPicks() {
             from about 1 100 px. Below xl the box is therefore given a fixed
             four-across width and the row scrolls sideways, with the next card
             peeking in at the edge; from xl the column is wide enough. */}
-        <div className={blocked ? '' : '-mx-4 px-4 sm:-mx-6 sm:px-6 overflow-x-auto overscroll-x-contain xl:mx-0 xl:px-0 xl:overflow-visible'}>
+        <div className={blocked ? '' : '-mx-4 px-4 sm:-mx-6 sm:px-6 overflow-x-auto overscroll-x-contain [mask-image:linear-gradient(to_right,#000_calc(100%_-_44px),transparent_100%)] xl:mx-0 xl:px-0 xl:overflow-visible xl:[mask-image:none]'}>
           <div
             ref={boxRef}
             key={`gyg-${lang}-${ids}`}
@@ -294,7 +294,7 @@ export default function GygPicks() {
         </div>
 
         {blocked && (
-        <div className="grid gap-4 sm:gap-5 sm:grid-cols-2 xl:grid-cols-4">
+        <div className={`grid gap-4 sm:gap-5 sm:grid-cols-2 ${rows.length === 3 ? 'lg:grid-cols-3 sm:max-lg:[&>*:last-child:nth-child(odd)]:col-span-2 sm:max-lg:[&>*:last-child:nth-child(odd)]:justify-self-center sm:max-lg:[&>*:last-child:nth-child(odd)]:w-[calc(50%_-_0.625rem)]' : 'xl:grid-cols-4'}`}>
         {rows.map((p) => {
           const Icon = tripIcon(p.path);
           return (
