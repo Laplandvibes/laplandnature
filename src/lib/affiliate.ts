@@ -219,3 +219,20 @@ function anchorHotelsSs(partner: string, destination: string): string {
   if (!isHotels) return destination;
   return /finland|suomi/i.test(destination) ? destination : `${destination.replace(/[\s,]+$/, "")}, Finland`;
 }
+
+// ─── Lomarengas cabins (Adtraction) ──────────────────────────────────────────
+// Facts on a cabin card are read live from the Worker's daily parse of the
+// Lomarengas product feed (`/_cabins?ids=`), never typed here. The click goes
+// through /go/lomarengas with the cabin page as `dest`, so it lands in the D1
+// click log with its placement tag. Lomarengas has a Finnish and an English
+// site; every other language gets the English page. Same helper as
+// laplandluxuryvillas-new/src/lib/affiliate.ts.
+export const CABINS_API = `${REDIRECT_BASE}/_cabins`
+
+export function lomarengasCabinUrl(slug: string, sid: string, lang: Lang = 'en'): string {
+  const dest =
+    lang === 'fi'
+      ? `https://www.lomarengas.fi/mokit/${slug}`
+      : `https://www.lomarengas.fi/en/cottages/${slug}`
+  return `${REDIRECT_BASE}/go/lomarengas?sid=${encodeURIComponent(sid)}&dest=${encodeURIComponent(dest)}`
+}

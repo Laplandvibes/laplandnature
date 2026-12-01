@@ -13,6 +13,7 @@ import HomeAdSlots, { MainPartnerBanner } from '../shared/HomeAdSlots'
 import { AD_SLOTS } from '../data/adSlots'
 import GygPicks from '../components/GygPicks';
 import FeaturedArticle from '../components/FeaturedArticle';
+import ParkGateCabins from '../components/ParkGateCabins';
 import { AppPromoHero } from '../components/AppPromo';
 import { seasonal } from '../lib/season'
 import { Pinorivi } from '../shared/Erotin';
@@ -327,6 +328,9 @@ export default function Home() {
           <p className="text-deep-night/70 text-base sm:text-lg max-w-2xl mx-auto max-lg:w-fit max-lg:text-left mb-8">
             {c.ctaBand.lead}
           </p>
+          {/* Kolme mökkiä kansallispuistojen porteilla (1.12.2026, Vesa: "Toteuta kaikki"): ilman niitä osio oli
+              pelkät kaksi nappia, ja yöportti myyntipinnat kaatoi sen joka yö 11.11. alkaen. */}
+          <ParkGateCabins sid="home_cta_base" />
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <AffiliateCTA
               partner="hotels"
