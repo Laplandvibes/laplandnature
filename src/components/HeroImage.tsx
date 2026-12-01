@@ -96,6 +96,13 @@ const RESPONSIVE_HEROES: Record<string, { avif: string; webp: string; avifDesk: 
     avifDesk: '/images/hero-freshwater-1920.avif 1920w, /images/hero-freshwater-2560.avif 2560w',
     webpDesk: '/images/hero-freshwater-1920.webp 1920w, /images/hero-freshwater-2560.webp 2560w',
   },
+  // Lappi ylhäältä: Viiankiaapa (1.12.2026). Maanmittauslaitoksen ortokuva 2026, rajaus 2,36:1.
+  'hero-viiankiaapa-ylhaalta': {
+    avif: '/images/hero-viiankiaapa-ylhaalta-800.avif 800w, /images/hero-viiankiaapa-ylhaalta-1200.avif 1200w',
+    webp: '/images/hero-viiankiaapa-ylhaalta-800.webp 800w, /images/hero-viiankiaapa-ylhaalta-1200.webp 1200w',
+    avifDesk: '/images/hero-viiankiaapa-ylhaalta-1920.avif 1920w, /images/hero-viiankiaapa-ylhaalta-2560.avif 2560w',
+    webpDesk: '/images/hero-viiankiaapa-ylhaalta-1920.webp 1920w, /images/hero-viiankiaapa-ylhaalta-2560.webp 2560w',
+  },
   'hero-hiking': {
     avif: '/images/hero-hiking-800.avif 800w, /images/hero-hiking-1200.avif 1200w',
     webp: '/images/hero-hiking-800.webp 800w, /images/hero-hiking-1200.webp 1200w',

@@ -14,6 +14,7 @@ const Seasons = lazy(() => import('./pages/Seasons'))
 const HikingTrails = lazy(() => import('./pages/HikingTrails'))
 const Conservation = lazy(() => import('./pages/Conservation'))
 const Freshwater = lazy(() => import('./pages/Freshwater'))
+const FromAboveViiankiaapa = lazy(() => import('./pages/FromAboveViiankiaapa'))
 const NewsIndex = lazy(() => import('./news/NewsIndex'))
 const NewsArticle = lazy(() => import('./news/NewsArticle'))
 const EditorialPolicy = lazy(() => import('./pages/EditorialPolicy'))
@@ -181,6 +182,7 @@ export default function App() {
               <Route key={`${prefix}/hiking-trails`} path={`${prefix}/hiking-trails`} element={<HikingTrails />} />,
               <Route key={`${prefix}/conservation`} path={`${prefix}/conservation`} element={<Conservation />} />,
               <Route key={`${prefix}/freshwater`} path={`${prefix}/freshwater`} element={<Freshwater />} />,
+              <Route key={`${prefix}/from-above/viiankiaapa`} path={`${prefix}/from-above/viiankiaapa`} element={<FromAboveViiankiaapa />} />,
               <Route key={`${prefix}/news`} path={`${prefix}/news`} element={<NewsIndex />} />,
               <Route key={`${prefix}/news/:slug`} path={`${prefix}/news/:slug`} element={<NewsArticle />} />,
               <Route key={`${prefix}/editorial-policy`} path={`${prefix}/editorial-policy`} element={<EditorialPolicy />} />,
