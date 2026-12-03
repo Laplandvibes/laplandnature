@@ -61,6 +61,26 @@
     "fallbackTitle": "Freshwater Lapland"
   },
   {
+    "path": "/from-above/viiankiaapa",
+    "locales": [
+      "en",
+      "fi"
+    ],
+    "fallbackTitle": "Viiankiaapa from above: an aapa mire in aerial photo, map and lidar",
+    "fallbackDescription": "Why does Viiankiaapa in Sodankylä look like a fingerprint from the air? Compare an aerial photo, a topographic map, lidar relief and a soil map of the same place.",
+    "fallbackTitleByLang": {
+      "fi": "Viiankiaapa ylhäältä: aapasuo ilmakuvassa, kartalla ja korkeusmallissa"
+    },
+    "fallbackDescriptionByLang": {
+      "fi": "Miksi Sodankylän Viiankiaapa näyttää ylhäältä sormenjäljeltä? Vertaa ilmakuvaa, peruskarttaa, korkeusmallia ja maaperäkarttaa samasta paikasta."
+    },
+    "ogImage": "/og/from-above-viiankiaapa.jpg",
+    "ogCard": {
+      "hero": "/images/hero-viiankiaapa-ylhaalta-2560.webp",
+      "line": "An aapa mire seen from above"
+    }
+  },
+  {
     "path": "/editorial-policy",
     "fallbackTitle": "Editorial Policy",
     "copyKey": "editorial"

@@ -172,6 +172,10 @@ export default function App() {
         <MainOrDiv>
           <Suspense fallback={<div className="min-h-screen" />}>
             <Routes>
+            {/* Lappi ylhäältä: vain suomi ja englanti (routes.json locales), muilla kielillä ei englanninkielistä sivua vieraan kielen osoitteessa. */}
+            {(['', '/fi'] as const).map((prefix) => (
+              <Route key={`${prefix}/from-above/viiankiaapa`} path={`${prefix}/from-above/viiankiaapa`} element={<FromAboveViiankiaapa />} />
+            ))}
             {(['', '/fi', '/de', '/ja', '/es', '/br', '/cn', '/kr', '/fr', '/it', '/nl', '/sv'] as const).flatMap((prefix) => [
               <Route key={`${prefix}/`} path={prefix === '' ? '/' : prefix} element={<Home />} />,
               <Route key={`${prefix}/northern-lights`} path={`${prefix}/northern-lights`} element={<NorthernLights />} />,
@@ -182,7 +186,6 @@ export default function App() {
               <Route key={`${prefix}/hiking-trails`} path={`${prefix}/hiking-trails`} element={<HikingTrails />} />,
               <Route key={`${prefix}/conservation`} path={`${prefix}/conservation`} element={<Conservation />} />,
               <Route key={`${prefix}/freshwater`} path={`${prefix}/freshwater`} element={<Freshwater />} />,
-              <Route key={`${prefix}/from-above/viiankiaapa`} path={`${prefix}/from-above/viiankiaapa`} element={<FromAboveViiankiaapa />} />,
               <Route key={`${prefix}/news`} path={`${prefix}/news`} element={<NewsIndex />} />,
               <Route key={`${prefix}/news/:slug`} path={`${prefix}/news/:slug`} element={<NewsArticle />} />,
               <Route key={`${prefix}/editorial-policy`} path={`${prefix}/editorial-policy`} element={<EditorialPolicy />} />,
