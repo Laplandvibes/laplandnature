@@ -4,7 +4,7 @@ import SEO from '../components/SEO'
 import HeroImage from '../components/HeroImage'
 import PhotoCredit from '../components/PhotoCredit'
 import HubLink from '../components/HubLink'
-import { useLang, useLocalePath } from '../i18n/useLang'
+import { useLang, useLocalePath, type Lang } from '../i18n/useLang'
 import { COPY } from '../locales/copy'
 import FaqLinks, { type FaqNavKey } from '../components/FaqLinks'
 
@@ -106,6 +106,12 @@ const CHAPTER_ALTS: Record<string, [string, string, string, string]> = {
   ]
 }
 
+/** Lappi ylhäältä -juttu on vain fi + en (muut kielet kysyntämittauksen jälkeen), joten linkki näkyy vain niillä. */
+const FROM_ABOVE_LINK: Partial<Record<Lang, string>> = {
+  fi: 'Katso aapasuo ylhäältä: Viiankiaapa',
+  en: 'See an aapa mire from above: Viiankiaapa',
+}
+
 export default function Freshwater() {
   const lang = useLang()
   const c = COPY[lang].freshwater
@@ -201,6 +207,15 @@ export default function Freshwater() {
                     </div>
                     <p className="text-deep-night/75 text-sm leading-relaxed mb-3">{ch.data.body1}</p>
                     <p className="text-deep-night/75 text-sm leading-relaxed">{ch.data.body2}</p>
+                    {ch.key === 'mires' && FROM_ABOVE_LINK[lang] && (
+                      <Link
+                        to={to('/from-above/viiankiaapa')}
+                        data-umami-event="ylhaalta_vesistot"
+                        className="mt-4 inline-flex min-h-11 items-center gap-1 text-sm font-semibold text-emerald-800 underline underline-offset-4 hover:text-deep-night"
+                      >
+                        {FROM_ABOVE_LINK[lang]} →
+                      </Link>
+                    )}
                   </div>
                 </article>
               )
