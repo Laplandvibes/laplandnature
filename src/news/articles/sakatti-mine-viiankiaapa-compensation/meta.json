@@ -1,6 +1,7 @@
 {
   "slug": "sakatti-mine-viiankiaapa-compensation",
   "date": "2026-10-05",
+  "updated": "2026-12-03",
   "hero": {
     "src": "/images/news/viiankiaapa-duckboards-1600.webp",
     "srcSmall": "/images/news/viiankiaapa-duckboards-800.webp",
@@ -66,6 +67,13 @@
       "lang": "fi",
       "url": "https://julkaisut.metsa.fi/wp-content/uploads/sites/2/2023/02/viiankiaapafin.pdf",
       "read": "2026-10-05"
+    },
+    {
+      "publisher": "Anglo American",
+      "title": "Tietoa Sakatista: esiintymä Viiankiaavan Natura 2000 -alueen länsireunalla",
+      "lang": "fi",
+      "url": "https://finland.angloamerican.com/fi-fi/tietoa-sakatista",
+      "read": "2026-12-03"
     }
   ],
   "embeds": {
