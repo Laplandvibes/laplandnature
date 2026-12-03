@@ -1477,5 +1477,92 @@
         "samaKuinKesa": true
       }
     }
+  },
+  "from-above-viiankiaapa": {
+    "route": "/from-above/viiankiaapa",
+    "line": "An aapa mire seen from above",
+    "kaudet": {
+      "summer": {
+        "hero": "/images/hero-viiankiaapa-ylhaalta-2560.webp",
+        "bytes": 183402,
+        "sha256": "9e626b7968472af45ed636e6d436c9b3e4a59d903e9a8499bfaf8820de063ab5",
+        "heroSha": "db0a14fd20cbc0ee",
+        "bandH": 168,
+        "photoPct": 73.3,
+        "ink": 19939,
+        "inkBox": [
+          355,
+          28,
+          844,
+          132
+        ],
+        "sanamerkki": "virallinen",
+        "safe": true,
+        "palkki": "yla",
+        "xVapaa": true,
+        "accentP10": 5.06,
+        "accentMed": 5.06,
+        "whiteP10": 17.08,
+        "whiteMed": 17.08,
+        "mean": 64.4,
+        "centerSq": 67.3,
+        "photoRegion": 73.5,
+        "photoRegionRef": 73.5,
+        "overlayPixels": 0,
+        "maxDiff": 0,
+        "fit": {
+          "size": 74,
+          "lines": 1,
+          "ts": 30,
+          "tagW": 425,
+          "fits": true,
+          "bandH": 168
+        },
+        "contrastOk": true,
+        "zeroOverlay": true,
+        "errors": []
+      },
+      "winter": {
+        "hero": "/images/hero-viiankiaapa-ylhaalta-2560.webp",
+        "bytes": 183402,
+        "sha256": "9e626b7968472af45ed636e6d436c9b3e4a59d903e9a8499bfaf8820de063ab5",
+        "heroSha": "db0a14fd20cbc0ee",
+        "bandH": 168,
+        "photoPct": 73.3,
+        "ink": 19939,
+        "inkBox": [
+          355,
+          28,
+          844,
+          132
+        ],
+        "sanamerkki": "virallinen",
+        "safe": true,
+        "palkki": "yla",
+        "xVapaa": true,
+        "accentP10": 5.06,
+        "accentMed": 5.06,
+        "whiteP10": 17.08,
+        "whiteMed": 17.08,
+        "mean": 64.4,
+        "centerSq": 67.3,
+        "photoRegion": 73.5,
+        "photoRegionRef": 73.5,
+        "overlayPixels": 0,
+        "maxDiff": 0,
+        "fit": {
+          "size": 74,
+          "lines": 1,
+          "ts": 30,
+          "tagW": 425,
+          "fits": true,
+          "bandH": 168
+        },
+        "contrastOk": true,
+        "zeroOverlay": true,
+        "errors": [],
+        "samaKuinKesa": true
+      }
+    }
   }
 }
