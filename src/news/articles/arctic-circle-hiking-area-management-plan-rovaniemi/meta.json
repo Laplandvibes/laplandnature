@@ -72,5 +72,12 @@
   "ogCard": {
     "line": "Rovaniemi hiking area gets a new plan",
     "focus": "50% 50%"
+  },
+  "embeds": {
+    "action-stay": {
+      "type": "action",
+      "kind": "stay",
+      "href": "https://go.laplandvibes.com/go/hotels?sid=news_arctic_circle_hiking_stay&ss=Rovaniemi"
+    }
   }
 }

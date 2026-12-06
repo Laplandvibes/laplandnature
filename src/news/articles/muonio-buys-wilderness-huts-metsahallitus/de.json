@@ -11,6 +11,15 @@
       "text": "Die Naturdienste von Metsähallitus und die Gemeinde Muonio haben vereinbart, dass mehrere Bauwerke für Wanderer im Gebiet von Muonio am 1. Januar 2027 in das Eigentum und die Pflege der Gemeinde übergehen. Beide Seiten gaben die Vereinbarung am 26. November 2026 bekannt. Muonio kauft die offenen Wildnishütten an Vuontisjärvi, Kuusikonmaa und Tammikämppä, die Kota an Vuontisjärvi, den Laavu-Unterstand in Siepinvaara und den Laavu-Unterstand am Tunturijärvi bei Olos sowie die Bauwerke ihrer Rastplätze, darunter Feuerstellen, Toiletten und Holzschuppen. Verkauft werden die Bauwerke in dem Zustand, in dem sie sich zum Zeitpunkt des Verkaufs befinden, und ein separater Vertrag mit Metsähallitus über das Nutzungsrecht an den Grundstücken sorgt dafür, dass sie an ihrem Standort bleiben können."
     },
     {
+      "t": "embed",
+      "id": "action-stay",
+      "title": "Offene Wildnishütten sind nicht reservierbar",
+      "text": "Eine offene Wildnishütte kann bei Ihrer Ankunft schon voll sein. Vergleichen Sie Unterkünfte in Muonio.",
+      "items": [
+        "Unterkünfte in Muonio"
+      ]
+    },
+    {
       "t": "p",
       "text": "Zwei weitere Standorte gehen nicht durch Verkauf, sondern über einen Nutzungsrechtsvertrag an die Gemeinde. In Pahtavaara umfasst das Paket die offene Wildnishütte, den Brennholzunterstand, die Trockentoilette und die Feuerstelle. In Juuvanrova sind es die Hütte, die Trockentoilette, der Holzschuppen, die Feuerstelle und ein Lager für die Instandhaltung."
     },

@@ -93,5 +93,12 @@
   "ogCard": {
     "line": "Muonio takes over its wilderness huts",
     "focus": "60% 60%"
+  },
+  "embeds": {
+    "action-stay": {
+      "type": "action",
+      "kind": "stay",
+      "href": "https://go.laplandvibes.com/go/hotels?sid=news_muonio_huts_stay&ss=Muonio"
+    }
   }
 }
