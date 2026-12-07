@@ -26,10 +26,10 @@
     {
       "t": "embed",
       "id": "action-stay",
-      "title": "Osa puistosta on Lapin puolella",
-      "text": "Syötteen kansallispuisto on Pudasjärven ja Taivalkosken lisäksi myös Lapin maakuntaan kuuluvassa Posiossa. Vertaa Posion majoituksia.",
+      "title": "Yöksi Syötteelle",
+      "text": "Pudasjärven Syötteellä on kaksi tunturikeskusta, Iso-Syöte ja Pikku-Syöte. Vertaa Syötteen majoituksia.",
       "items": [
-        "Posion majoitukset"
+        "Syötteen majoitukset"
       ]
     },
     {
