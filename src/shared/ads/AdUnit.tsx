@@ -353,11 +353,13 @@ export default function AdUnit({
               <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
             </a>
           )}
+          {/* Vaalean kortin pieni versaalirivi /66 (oli /45 = 2,8–2,9:1 valkoisella, mitattu kirjainmaskilla
+              hubin vaaleilta sivuilta 6.12.2026: "Varusteet Haltilta", "Bear Kuusamo"); /66 = 5,7:1. */}
           <span
             className="uppercase"
             style={{
               fontSize: '11px', letterSpacing: '0.12em',
-              color: dark ? 'rgba(249,250,251,0.60)' : 'rgba(16,24,40,0.45)',
+              color: dark ? 'rgba(249,250,251,0.60)' : 'rgba(16,24,40,0.66)',
             }}
           >
             {c.poweredBy}
