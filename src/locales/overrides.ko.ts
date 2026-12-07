@@ -5,6 +5,21 @@ type DeepPartial<T> = T extends object
   : T
 
 export const KO_OVERRIDES: DeepPartial<SectionCopy> = {
+  heroParks: {
+    title: '국립공원, 어디로?',
+    lead: '라플란드 국립공원 다섯 곳의 지금 날씨: 기온, 적설, 오늘 밤 오로라 가능성.',
+    listLabel: '라플란드 국립공원',
+    names: ['우르호 케코넨', '팔라스-윌래스툰투리', '렘멘요키', '리시툰투리', '퓌해-루오스토'],
+    alts: ['겨울의 우르호 케코넨 국립공원', '겨울의 팔라스-윌래스툰투리 국립공원', '겨울의 렘멘요키 국립공원', '겨울의 리시툰투리 국립공원', '겨울의 퓌해-루오스토 국립공원'],
+    stayCta: '{kyla} 숙소',
+    priceAt: '요금 및 예약 가능 여부: {partner}',
+    others: '다른 관문 마을의 숙소',
+    read: '핀란드 기상연구소 및 NOAA, {d} 기준',
+    photo: '사진',
+    disclosure: '제휴 링크로 예약하시면 저희가 소정의 수수료를 받습니다. 추가 비용은 없습니다.',
+    noWeather: '현재 이 공원의 날씨 정보가 없습니다.',
+    villages: { 'Saariselkä': '사리셀카', 'Ivalo': '이발로', 'Äkäslompolo': '애캐슬롬폴로', 'Hetta': '헤타', 'Muonio': '무오니오', 'Inari': '이나리', 'Posio': '포시오', 'Pyhä': '퓌해', 'Luosto': '루오스토', 'Njurgulahti': '뉴르굴라흐티' },
+  },
   nav: {
     nationalParks: '국립공원',
     hiking: '하이킹',

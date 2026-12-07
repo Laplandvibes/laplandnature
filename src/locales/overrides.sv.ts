@@ -5,6 +5,20 @@ type DeepPartial<T> = T extends object
   : T
 
 export const SV_OVERRIDES: DeepPartial<SectionCopy> = {
+  heroParks: {
+    title: 'Vilken\u00A0nationalpark?',
+    lead: 'Fem nationalparker i Lappland och vädret där nu: kyla, snö och chansen till norrsken i natt.',
+    listLabel: 'Nationalparker i Lappland',
+    names: ['Urho Kekkonen', 'Pallas-Yllästunturi', 'Lemmenjoki', 'Riisitunturi', 'Pyhä-Luosto'],
+    alts: ['Urho Kekkonens nationalpark på vintern', 'Pallas-Yllästunturis nationalpark på vintern', 'Lemmenjoki nationalpark på vintern', 'Riisitunturis nationalpark på vintern', 'Pyhä-Luostos nationalpark på vintern'],
+    stayCta: 'Boende i {kyla}',
+    priceAt: 'Priser och lediga rum: {partner}',
+    others: 'Boende i de andra ingångsbyarna',
+    read: 'Finlands meteorologiska institut och NOAA, hämtat kl. {d}',
+    photo: 'Foto',
+    disclosure: 'Partnerlänk: vi får en liten provision om du bokar. Det kostar dig inget extra.',
+    noWeather: 'Inga väderuppgifter för parken just nu.',
+  },
   nav: {
     nationalParks: 'Nationalparker',
     hiking: 'Vandring',

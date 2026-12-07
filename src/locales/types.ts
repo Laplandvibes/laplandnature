@@ -51,6 +51,32 @@ export type SectionCopy = {
     legend: { park: string; aurora: string; trail: string; wildlife: string }
     pins: { name: string; note: string }[]
   }
+  /**
+   * Etusivun aloitus "Mihin kansallispuistoon?" (components/heroPuistot, 7.12.2026). Valinnainen: kieli ilman omaa lohkoa
+   * saa englannin. Sää-, lumi- ja revontulisanat tulevat hubista (heroPuistot/hubisanat.ts), puistojen nimet ja porttikylät
+   * nationalParks-lohkosta.
+   */
+  heroParks?: {
+    title: string
+    lead: string
+    listLabel: string
+    /** Lyhyet nimet listaan, /national-parks-järjestyksessä (UKK, Pallas-Yllästunturi, Lemmenjoki, Riisitunturi, Pyhä-Luosto). */
+    names: string[]
+    /** Kortin kuvan alt, sama järjestys. */
+    alts: string[]
+    /** Varausnappi; {kyla} = porttikylä (suomessa paikallissijassa). */
+    stayCta: string
+    /** Missä hinta on; {partner} = Sembo tai Trip.com. */
+    priceAt: string
+    others: string
+    /** {d} = lukuaika. */
+    read: string
+    photo: string
+    disclosure: string
+    noWeather: string
+    /** Porttikylien nimet tällä kielellä, jos ne kirjoitetaan muuten kuin suomeksi (ja, ko); avain = suomenkielinen nimi. */
+    villages?: Record<string, string>
+  }
   home: {
     metaTitle: string
     metaDescription: string

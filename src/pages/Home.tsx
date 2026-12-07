@@ -3,7 +3,8 @@ import { Link } from 'react-router-dom'
 import { ArrowRight } from 'lucide-react'
 import SEO from '../components/SEO'
 import AffiliateCTA from '../components/AffiliateCTA'
-import HeroImage from '../components/HeroImage'
+import HeroPuistot from '../components/heroPuistot/HeroPuistot'
+import { TALVIKUVAT } from '../components/heroPuistot/kuvat'
 import PhotoCredit, { PhotoCreditsList } from '../components/PhotoCredit'
 import LaplandMap from '../components/LaplandMap'
 import Newsletter from '../components/Newsletter'
@@ -127,32 +128,10 @@ export default function Home() {
         jsonLd={HOME_JSONLD}
       />
 
-      <HeroImage
-        image={homeHero()}
-        size="xl"
-        priority
-        alt={c.hero.alt}
-        eyebrow={c.hero.eyebrow}
-        title={c.hero.title}
-        subtitle={c.hero.subtitle}
-        description={c.hero.description}
-      >
-        <div className="flex flex-col sm:flex-row items-center justify-center gap-3">
-          <Link
-            to={to('/northern-lights/')}
-            className="inline-flex items-center gap-2 bg-[#DB2777] hover:bg-[#BE185D] text-white font-semibold px-7 py-3.5 rounded-full transition-colors"
-          >
-            {c.hero.primaryCta}
-            <ArrowRight className="w-4 h-4" />
-          </Link>
-          <Link
-            to={to('/national-parks')}
-            className="inline-flex items-center gap-2 text-snow/95 hover:text-snow bg-deep-night/30 hover:bg-deep-night/40 border border-snow/30 hover:border-snow/60 backdrop-blur-sm px-7 py-3.5 rounded-full transition-colors"
-          >
-            {c.hero.secondaryCta}
-          </Link>
-        </div>
-      </HeroImage>
+      {/* Aloitus "Mihin kansallispuistoon?" (7.12.2026, hoteldealsin, weddingsin ja dealsin malli): kuva puhtaana, otsikko
+          lukijan kysymys, sivuston viisi kansallispuistoa ja niiden keli nyt, kortissa yksi varausnappi porttikylän
+          majoitukseen. Vanha h1 "Lapin erämaat" on pienenä yläotsikkona saman h1:n sisällä. */}
+      <HeroPuistot />
 
       {/* Pääkumppanipaikka heron alla vain kun se on oikeasti myyty (Vesa 25.9.2026:
           "mainos voisi hero-osion alta poistua kunnes siinä on aito mainos"). Tyhjänä
@@ -366,7 +345,7 @@ export default function Home() {
         <AppPromoHero />
       </div>
 
-      <PhotoCreditsList srcs={[`/images/${homeHero()}`, ...cardImages.map((f) => `/images/${f}`)]} />
+      <PhotoCreditsList srcs={[`/images/${homeHero()}`, ...new Set(Object.values(TALVIKUVAT).flatMap((k) => (k ? [k.src] : []))), ...cardImages.map((f) => `/images/${f}`)]} />
 
       <Newsletter />
     </>

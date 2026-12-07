@@ -5,6 +5,20 @@ type DeepPartial<T> = T extends object
   : T
 
 export const IT_OVERRIDES: DeepPartial<SectionCopy> = {
+  heroParks: {
+    title: 'Quale parco nazionale\u00A0scegliere?',
+    lead: 'Cinque parchi nazionali della Lapponia e il meteo attuale: gelo, neve e probabilità di aurora stanotte.',
+    listLabel: 'Parchi nazionali della Lapponia',
+    names: ['Urho Kekkonen', 'Pallas-Yllästunturi', 'Lemmenjoki', 'Riisitunturi', 'Pyhä-Luosto'],
+    alts: ['Parco nazionale di Urho Kekkonen in inverno', 'Parco nazionale di Pallas-Yllästunturi in inverno', 'Parco nazionale di Lemmenjoki in inverno', 'Parco nazionale di Riisitunturi in inverno', 'Parco nazionale di Pyhä-Luosto in inverno'],
+    stayCta: 'Alloggi a {kyla}',
+    priceAt: 'Prezzi e disponibilità: {partner}',
+    others: 'Alloggi negli altri villaggi di accesso',
+    read: 'Istituto meteorologico finlandese e NOAA, dati aggiornati alle {d}',
+    photo: 'Foto',
+    disclosure: 'Link di affiliazione: se prenoti, riceviamo una piccola commissione. Il prezzo non cambia.',
+    noWeather: 'Meteo del parco non disponibile al momento.',
+  },
   nav: {
     nationalParks: 'Parchi nazionali',
     hiking: 'Trekking',

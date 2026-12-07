@@ -5,6 +5,20 @@ type DeepPartial<T> = T extends object
   : T
 
 export const ZHCN_OVERRIDES: DeepPartial<SectionCopy> = {
+  heroParks: {
+    title: '去哪个国家公园？',
+    lead: '拉普兰五座国家公园此刻的状况：气温、积雪，以及今晚看到极光的可能性。',
+    listLabel: '拉普兰的国家公园',
+    names: ['Urho Kekkonen', 'Pallas-Yllästunturi', 'Lemmenjoki', 'Riisitunturi', 'Pyhä-Luosto'],
+    alts: ['冬季的 Urho Kekkonen 国家公园', '冬季的 Pallas-Yllästunturi 国家公园', '冬季的 Lemmenjoki 国家公园', '冬季的 Riisitunturi 国家公园', '冬季的 Pyhä-Luosto 国家公园'],
+    stayCta: '{kyla} 的住宿',
+    priceAt: '价格与空房：{partner}',
+    others: '其他门户村镇的住宿',
+    read: '芬兰气象研究所和 NOAA，读取于 {d}',
+    photo: '照片',
+    disclosure: '这是联盟营销链接，您预订后我们会获得少量佣金。您无需支付额外费用。',
+    noWeather: '暂时无法获取该公园的天气。',
+  },
   nav: {
     nationalParks: '国家公园',
     hiking: '徒步路线',
