@@ -45,7 +45,8 @@ interface PuistoNyt {
 interface ApiVastaus { aika: string; puistot: Partial<Record<PuistoAvain, PuistoNyt>> }
 
 const CJK = /[぀-ヿ㐀-鿿가-힯＀-￯]/;
-const NBSP = ' ';
+/** No-break space as a code point: a pasted U+00A0 literal had turned into a plain space here, so units and arrows broke onto their own line. */
+const NBSP = String.fromCharCode(0xa0);
 /** The answer is cached 30 min at the edge; older than this is not "now". */
 const MAX_AGE = 3 * 3_600_000;
 /** Snow station this close counts as the village's own. */

@@ -6,7 +6,7 @@ type DeepPartial<T> = T extends object
 
 export const FR_OVERRIDES: DeepPartial<SectionCopy> = {
   heroParks: {
-    title: 'Quel parc national choisir\u00A0?',
+    title: 'Quel parc\u00A0national choisir\u00A0?',
     lead: 'Cinq parcs nationaux de Laponie et la météo du moment\u00A0: froid, neige et chances d\'aurore cette nuit.',
     listLabel: 'Parcs nationaux de Laponie',
     names: ['Urho Kekkonen', 'Pallas-Yllästunturi', 'Lemmenjoki', 'Riisitunturi', 'Pyhä-Luosto'],
