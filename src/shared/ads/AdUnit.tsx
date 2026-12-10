@@ -92,8 +92,79 @@ export interface AdSpec {
    *  lomarengas.fi:stä 1.11.2026). Käytetään vain jos se ylittää 4,5:1 täyttöä vasten. */
   accentInk?: string
   icon: LucideIcon
+  /** Mainostajan oma kaista kortin yläreunassa (BrandBand): mainostajan herosävy, virallinen logo ja otsikko
+   *  brändin omalla korostusvärillä, kuten mainostajan omalla sivulla. Kun kaista on, kortti ei piirrä
+   *  ikonia, yläreunan viivaa eikä väripilveä: kaista on brändi. */
+  band?: AdBand
   /** Languages present here decide where the ad shows; missing lang + no `en` → renders nothing. */
   copy: Partial<Record<AdLang, AdCopy>>
+}
+
+/** Mainostajan oma kaista (Vesa 10.12.2026, laplandchristmasin DiscoverCars-mainoksesta: "eihän tämä discovers
+ *  mainos sisällä yhtään heidän väriä? eikö tämä pitänyt olla yhtenäinen komponentti?"). Sama kaista piirtyy
+ *  AdUnitissa ja sivustojen omissa tilannekohtaisissa mainoksissa (BrandBand), joten mainostaja näyttää samalta
+ *  joka sivulla, vaikka mainoksen sisältö tulee sivun aiheesta. */
+export interface AdBand {
+  /** Mainostajan oma herosävy, mitattu mainostajan sivulta. */
+  bg: string
+  /** Virallinen logo TUMMALLE pinnalle (valkoinen teksti), polku sivuston public/-kansiossa. */
+  logo: string
+  logoWidth: number
+  logoHeight: number
+  /** Otsikon väri kaistalla: mainostajan oma korostusväri (vähintään 4,5:1 kaistaa vasten). */
+  headline: string
+}
+
+/** Mainostajan kaista: logo ja mainosmerkintä ylärivillä, yläotsikko ja otsikko alla. Tyylit ovat inline-arvoja
+ *  samasta syystä kuin muualla tässä tiedostossa: Tailwind ei luotettavasti lue shared/-kansiota sivustoilta. */
+export function BrandBand({
+  band, brand, eyebrow, headline, adLabel, as: H = 'h3',
+}: {
+  band: AdBand
+  brand: string
+  eyebrow?: ReactNode
+  headline: ReactNode
+  adLabel: string
+  as?: 'h2' | 'h3' | 'p'
+}) {
+  return (
+    <div className="px-6 sm:px-8" style={{ background: band.bg, paddingTop: '1.25rem', paddingBottom: '1.5rem' }}>
+      <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '0.75rem' }}>
+        <img
+          src={band.logo}
+          alt={brand}
+          width={band.logoWidth}
+          height={band.logoHeight}
+          loading="lazy"
+          decoding="async"
+          style={{ height: '30px', width: 'auto', maxWidth: '60%', display: 'block' }}
+        />
+        <span
+          style={{
+            fontSize: '10px', fontWeight: 600, letterSpacing: '0.16em', textTransform: 'uppercase', lineHeight: 1.6,
+            color: 'rgba(255,255,255,0.88)', border: '1px solid rgba(255,255,255,0.40)', borderRadius: '999px', padding: '1px 10px',
+            flexShrink: 0,
+          }}
+        >
+          {adLabel}
+        </span>
+      </div>
+      {eyebrow ? (
+        <p style={{ marginTop: '1.1rem', fontSize: '11px', fontWeight: 600, letterSpacing: '0.14em', textTransform: 'uppercase', color: 'rgba(255,255,255,0.78)' }}>
+          {eyebrow}
+        </p>
+      ) : null}
+      <H
+        style={{
+          marginTop: eyebrow ? '0.4rem' : '1rem', marginBottom: 0, color: band.headline,
+          fontFamily: "var(--font-body, 'DM Sans'), system-ui, sans-serif", fontWeight: 700, letterSpacing: 'normal', textTransform: 'none',
+          fontSize: 'clamp(1.3rem, 1.05rem + 1vw, 1.75rem)', lineHeight: 1.22, maxWidth: '42rem', textWrap: 'balance',
+        }}
+      >
+        {headline}
+      </H>
+    </div>
+  )
 }
 
 /* ── Musteen luettavuus tummalla kortilla ─────────────────────────────────
@@ -158,6 +229,8 @@ export interface AdUnitProps {
   logoSrc?: string
   /** Override the spec's photo path (image files live per-site under public/). */
   imageSrc?: string
+  /** Kuvan alt-teksti, kun sivusto antaa oman kuvansa (imageSrc): kuvaa sivuston kuvaa, ei mainostajaa. Tyhjä = koristekuva. */
+  imageAlt?: string
   /** Internal href to OUR editorial page about this advertiser. When set (and the
    *  locale copy has `readMore`), a secondary text link renders next to the CTA so
    *  the reader can go deeper on our own site instead of bouncing straight out. */
@@ -176,6 +249,7 @@ export default function AdUnit({
   disclosure,
   logoSrc,
   imageSrc,
+  imageAlt,
   articleHref,
   onArticleClick,
   className = '',
@@ -199,28 +273,30 @@ export default function AdUnit({
   const logo = logoSrc ?? (dark && spec.logoDark ? spec.logoDark : spec.logo)
   const adLabel = AD_LABEL[lang] ?? AD_LABEL.en
   const photo = imageSrc ?? spec.image
+  const band = spec.band
 
   return (
     <section
       className={`relative overflow-hidden rounded-2xl ${
         dark ? 'border border-white/10 bg-white/[0.03]' : 'bg-white shadow-[0_18px_50px_-30px_rgba(15,23,42,0.35)]'
       } ${className}`}
-      style={{ borderTop: `3px solid ${spec.accent}` }}
+      style={band ? undefined : { borderTop: `3px solid ${spec.accent}` }}
       aria-label={c.headline}
     >
+      {band ? <BrandBand band={band} brand={spec.brand} eyebrow={c.eyebrow} headline={c.headline} adLabel={adLabel} /> : null}
       {/* Soft advertiser-accent wash, top-right, ties the card to their brand.
           🔴 Sizing/offsets are INLINE, not Tailwind: this file lives in shared/ and
           Tailwind does not reliably scan it from every consuming site (verified
           2026-07-25 — classes used only here, e.g. `-top-24`, never reached the
           built CSS on nature/activities/hub), which left the blob unsized. */}
-      <div
+      {!band && <div
         aria-hidden="true"
         className="pointer-events-none absolute rounded-full"
         style={{
           top: '-6rem', right: '-6rem', height: '16rem', width: '16rem',
           background: `radial-gradient(closest-side, ${spec.accent}${dark ? '2E' : '1F'}, transparent)`,
         }}
-      />
+      />}
 
       {/* Photo rail — a real image next to the copy, so a paid placement looks like
           an ad worth its price rather than a text box (Vesa 2026-07-25). Stacks
@@ -231,7 +307,7 @@ export default function AdUnit({
           <div className="relative h-52 sm:h-64 md:h-auto md:min-h-[19rem] overflow-hidden">
             <img
               src={photo}
-              alt={c.imageAlt ?? spec.brand}
+              alt={imageAlt ?? c.imageAlt ?? spec.brand}
               loading="lazy"
               decoding="async"
               className="absolute inset-0 h-full w-full object-cover"
@@ -244,7 +320,7 @@ export default function AdUnit({
           room above it. With the default p-6 / sm:p-8 a wrapped last line ran into the
           label: "Nouto Welcome Pickupsin kautta" (fi, 375 px) and "Autovermietung über
           EconomyBookings" (de, 390 px) touched or went under MAINOS / ANZEIGE. */}
-      <div className="relative p-6 sm:p-8" style={{ paddingBottom: '3rem' }}>
+      <div className="relative p-6 sm:p-8" style={band ? undefined : { paddingBottom: '3rem' }}>
         {/* Header: icon badge + eyebrow left, BIG real partner logo right.
             🔴 MOBILE (Vesa 2026-07-26: "logo näkyy vain puoliksi"): side by side,
             a wide wordmark (`shrink-0`) plus a long uppercase eyebrow with
@@ -256,6 +332,7 @@ export default function AdUnit({
             (col-reverse = logo first, full prominence), and the left block gets
             `min-w-0` so the eyebrow wraps instead of forcing overflow. From sm up
             the original two-column header is unchanged. */}
+        {!band && <>
         <div className="mb-4 flex flex-col-reverse items-start gap-3 xl:flex-row xl:items-start xl:justify-between xl:gap-4">
           <div className="flex min-w-0 items-center gap-3">
             <span
@@ -305,6 +382,7 @@ export default function AdUnit({
         >
           {c.headline}
         </h3>
+        </>}
         <p
           className="text-sm sm:text-base leading-relaxed max-w-2xl"
           style={{ color: dark ? 'rgba(249,250,251,0.80)' : 'rgba(16,24,40,0.75)' }}
@@ -370,8 +448,8 @@ export default function AdUnit({
       </div>
       </div>
 
-      {/* Ad label — bottom-right corner (Vesa 2026-07-06). */}
-      <span
+      {/* Ad label — bottom-right corner (Vesa 2026-07-06). Kaistallisessa kortissa merkintä on kaistan oikeassa yläkulmassa. */}
+      {!band && <span
         className="absolute bottom-3.5 right-4 z-10 inline-flex items-center rounded-full px-2.5 py-0.5 text-[10px] font-semibold uppercase tracking-[0.16em]"
         style={{
           background: `${ink}${dark ? '2E' : '14'}`,
@@ -379,7 +457,7 @@ export default function AdUnit({
         }}
       >
         {adLabel}
-      </span>
+      </span>}
     </section>
   )
 }
