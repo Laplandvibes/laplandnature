@@ -1,6 +1,6 @@
 {
   "title": "A Metsähallitus encerra atendimento em quatro centros da Lapônia",
-  "seoTitle": "Lapônia: centros de natureza sem Metsähallitus",
+  "seoTitle": "Lapônia. Centros de natureza sem Metsähallitus",
   "description": "A Metsähallitus encerrou o próprio atendimento em Kellokas, Hetta, Siida e Naava em 11 de novembro de 2026. O que continua aberto e onde obter licenças.",
   "dek": "Nem todos os prédios fecham. O Kellokas, em Äkäslompolo, foi vendido por 730.000 euros, e no Pyhätunturi o restaurante e a exposição seguem abertos.",
   "heroAlt": "Um balcão de atendimento de centro de natureza com uma placa da Metsähallitus na parede acima, um expositor de folhetos, telas sobre o balcão e cadeiras vazias em volta de uma mesa baixa.",
@@ -8,15 +8,15 @@
   "body": [
     {
       "t": "p",
-      "text": "A Metsähallitus fechou o próprio atendimento em quatro lugares da Lapônia em 11 de novembro de 2026: o centro de natureza Kellokas, em Äkäslompolo; o centro de natureza da Lapônia das montanhas, em Hetta; o ponto de serviço de Inari, dentro do Siida; e o centro de natureza Naava, em Pyhätunturi. Quem entra agora para caminhar não encontra mais ninguém atrás do balcão para orientar sobre trilhas, licenças ou condições."
+      "text": "A Metsähallitus fechou o próprio atendimento em quatro lugares da Lapônia em 11 de novembro de 2026, o centro de natureza Kellokas, em Äkäslompolo; o centro de natureza da Lapônia das montanhas, em Hetta; o ponto de serviço de Inari, dentro do Siida; e o centro de natureza Naava, em Pyhätunturi. Quem entra agora para caminhar não encontra mais ninguém atrás do balcão para orientar sobre trilhas, licenças ou condições."
     },
     {
       "t": "ul",
       "items": [
-        "Kellokas, Äkäslompolo: o prédio foi vendido e os novos proprietários assumem a operação em fevereiro de 2027.",
-        "Centro de natureza da Lapônia das montanhas, Hetta: o atendimento prestado pela Metsähallitus terminou.",
-        "Ponto de serviço de Inari: o Museu Sámi Siida continua no mesmo prédio.",
-        "Naava, Pyhätunturi: o restaurante segue aberto e a exposição ainda pode ser vista."
+        "Kellokas, Äkäslompolo, o prédio foi vendido e os novos proprietários assumem a operação em fevereiro de 2027.",
+        "Centro de natureza da Lapônia das montanhas, Hetta, o atendimento prestado pela Metsähallitus terminou.",
+        "Ponto de serviço de Inari, o Museu Sámi Siida continua no mesmo prédio.",
+        "Naava, Pyhätunturi, o restaurante segue aberto e a exposição ainda pode ser vista."
       ]
     },
     {

@@ -1,22 +1,22 @@
 {
   "title": "Metsähallitus停止拉普兰四处游客中心的窗口服务",
-  "seoTitle": "拉普兰游客中心：Metsähallitus窗口服务终止",
+  "seoTitle": "拉普兰游客中心，Metsähallitus窗口服务终止",
   "description": "Metsähallitus于2026年11月11日终止了在Kellokas、Hetta、Siida和Naava的自有窗口服务。哪些还开着，许可在哪里买。",
   "dek": "并非所有房子都会关门。Äkäslompolo的Kellokas已以730,000欧元售出，Pyhätunturi的餐厅和展览仍然开放。",
-  "heroAlt": "自然中心的服务柜台：上方墙上挂着Metsähallitus的标牌，旁边是宣传册架，柜台上放着屏幕，矮桌周围是空着的椅子。",
+  "heroAlt": "自然中心的服务柜台，上方墙上挂着Metsähallitus的标牌，旁边是宣传册架，柜台上放着屏幕，矮桌周围是空着的椅子。",
   "heroCaption": "2026年10月，Metsähallitus在伊纳里Siida内的服务点。它在那里的自有客户服务已于11月11日终止。",
   "body": [
     {
       "t": "p",
-      "text": "Metsähallitus于2026年11月11日在拉普兰四个地点终止了自有客户服务：Äkäslompolo的Kellokas游客中心、Hetta的Fell Lapland游客中心、Siida内的伊纳里服务点，以及Pyhätunturi的Naava游客中心。如今走进去的徒步者，在柜台后面已经找不到可以就路线、许可或路况提供建议的工作人员。"
+      "text": "Metsähallitus于2026年11月11日在拉普兰四个地点终止了自有客户服务，Äkäslompolo的Kellokas游客中心、Hetta的Fell Lapland游客中心、Siida内的伊纳里服务点，以及Pyhätunturi的Naava游客中心。如今走进去的徒步者，在柜台后面已经找不到可以就路线、许可或路况提供建议的工作人员。"
     },
     {
       "t": "ul",
       "items": [
-        "Kellokas，Äkäslompolo：建筑已经售出，新主人将在2027年2月接手运营。",
-        "Fell Lapland游客中心，Hetta：Metsähallitus提供的客户服务已经结束。",
-        "伊纳里服务点：萨米博物馆Siida继续在同一栋建筑里运营。",
-        "Naava，Pyhätunturi：餐厅继续开放，展览仍然可以参观。"
+        "Kellokas，Äkäslompolo，建筑已经售出，新主人将在2027年2月接手运营。",
+        "Fell Lapland游客中心，Hetta，Metsähallitus提供的客户服务已经结束。",
+        "伊纳里服务点，萨米博物馆Siida继续在同一栋建筑里运营。",
+        "Naava，Pyhätunturi，餐厅继续开放，展览仍然可以参观。"
       ]
     },
     {
@@ -63,7 +63,7 @@
     },
     {
       "t": "p",
-      "text": "10月和11月举行的裁员谈判结束了10人的雇佣关系，并改变了另外10人的核心雇佣条件。Metsähallitus预计这些决定每年可带来约一百万欧元的长期节省。Parks & Wildlife Finland必须在2030年前把成本削减约五百万欧元，现在商定的节省是其中的一部分。这些决定延续了2025年制定的方针：分阶段放弃游客中心网络，把客户服务的重心转向全国性的数字服务。"
+      "text": "10月和11月举行的裁员谈判结束了10人的雇佣关系，并改变了另外10人的核心雇佣条件。Metsähallitus预计这些决定每年可带来约一百万欧元的长期节省。Parks & Wildlife Finland必须在2030年前把成本削减约五百万欧元，现在商定的节省是其中的一部分。这些决定延续了2025年制定的方针，分阶段放弃游客中心网络，把客户服务的重心转向全国性的数字服务。"
     },
     {
       "t": "h2",

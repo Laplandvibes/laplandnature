@@ -3,7 +3,7 @@
   "seoTitle": "Valtion lampia vuokralle kalastukseen Lapissa",
   "description": "Metsähallitus julkaisi ensimmäisen kattavan listan vuokrattavista valtion kalavesistä. Lapissa kohteita on Posiolla, Rovaniemellä, Sallassa ja Kemijärvellä.",
   "dek": "Lista tuli verkkoon marraskuun alussa. Siinä on noin sata lampea ja järveä, ja jokaisesta näkyy koko, sijainti ja vuosihinta, joka alkaa 90 eurosta ilman arvonlisäveroa.",
-  "heroAlt": "Pieni järvi lehdettömien koivujen takana Rukan ja Posion välisen tien varressa: maassa on ensilumi ja vastarannalla kasvaa kuusimetsää.",
+  "heroAlt": "Pieni järvi lehdettömien koivujen takana Rukan ja Posion välisen tien varressa. Maassa on ensilumi ja vastarannalla kasvaa kuusimetsää.",
   "heroCaption": "Ruka–Posio-tien varrella lokakuussa 2026. Vuokralistan vedet ovat pieniä lampia syrjässä kylistä ja vilkkaimmista kalapaikoista.",
   "body": [
     {
@@ -28,7 +28,7 @@
     },
     {
       "t": "p",
-      "text": "Lapin maakunnassa listalla on seitsemän vettä: Kuuliolampi Kemijärvellä, Lemmonlampi, Närhilampi ja Pulkkalampi Posiolla, Ristilampi ja Salmilampi Rovaniemellä sekä Pilkkasiipilampi Sallassa. Niistä pienin, Salmilampi, on 1,5 hehtaaria ja maksaa 90 euroa vuodessa ilman arvonlisäveroa. Suurin, Ristilampi, on 20,1 hehtaaria ja maksaa 218 euroa."
+      "text": "Lapin maakunnassa listalla on seitsemän vettä. Kuuliolampi Kemijärvellä, Lemmonlampi, Närhilampi ja Pulkkalampi Posiolla, Ristilampi ja Salmilampi Rovaniemellä sekä Pilkkasiipilampi Sallassa. Niistä pienin, Salmilampi, on 1,5 hehtaaria ja maksaa 90 euroa vuodessa ilman arvonlisäveroa. Suurin, Ristilampi, on 20,1 hehtaaria ja maksaa 218 euroa."
     },
     {
       "t": "p",
@@ -66,7 +66,7 @@
     },
     {
       "t": "p",
-      "text": "Kalastusvuokrasopimuksia on voimassa 817 kappaletta, ja ne kattavat alle kaksi prosenttia Metsähallituksen hallinnoimista valtion vesialueista. Erätalouspäällikkö Olli Urpasen mukaan listan tarkoitus on avoimuus: lammesta kiinnostuneen ei tarvitse enää ottaa yhteyttä Metsähallitukseen saadakseen tietää, mitä vesiä voisi olla tarjolla."
+      "text": "Kalastusvuokrasopimuksia on voimassa 817 kappaletta, ja ne kattavat alle kaksi prosenttia Metsähallituksen hallinnoimista valtion vesialueista. Erätalouspäällikkö Olli Urpasen mukaan listan tarkoitus on avoimuus, lammesta kiinnostuneen ei tarvitse enää ottaa yhteyttä Metsähallitukseen saadakseen tietää, mitä vesiä voisi olla tarjolla."
     },
     {
       "t": "p",

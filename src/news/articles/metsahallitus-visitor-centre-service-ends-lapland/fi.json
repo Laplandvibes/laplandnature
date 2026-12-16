@@ -8,15 +8,15 @@
   "body": [
     {
       "t": "p",
-      "text": "Metsähallitus lopetti oman asiakaspalvelunsa neljässä Lapin kohteessa 11. marraskuuta 2026: luontokeskus Kellokkaassa Äkäslompolossa, Tunturi-Lapin luontokeskuksessa Hetassa, Inarin palvelupisteessä Siidassa ja luontokeskus Naavassa Pyhätunturilla. Ovesta sisään kävelevä retkeilijä ei enää tapaa tiskin takana ketään, joka neuvoisi reiteissä, luvissa tai kelissä."
+      "text": "Metsähallitus lopetti oman asiakaspalvelunsa neljässä Lapin kohteessa 11. marraskuuta 2026, luontokeskus Kellokkaassa Äkäslompolossa, Tunturi-Lapin luontokeskuksessa Hetassa, Inarin palvelupisteessä Siidassa ja luontokeskus Naavassa Pyhätunturilla. Ovesta sisään kävelevä retkeilijä ei enää tapaa tiskin takana ketään, joka neuvoisi reiteissä, luvissa tai kelissä."
     },
     {
       "t": "ul",
       "items": [
-        "Kellokas, Äkäslompolo: talo on myyty, ja uudet omistajat jatkavat sen pyörittämistä helmikuussa 2027.",
-        "Tunturi-Lapin luontokeskus, Hetta: Metsähallituksen tuottama asiakaspalvelu on päättynyt.",
-        "Inarin palvelupiste: saamelaismuseo Siida jatkaa samassa talossa.",
-        "Naava, Pyhätunturi: ravintola on yhä auki ja näyttelyä pääsee vielä katsomaan."
+        "Kellokas, Äkäslompolo, talo on myyty, ja uudet omistajat jatkavat sen pyörittämistä helmikuussa 2027.",
+        "Tunturi-Lapin luontokeskus, Hetta. Metsähallituksen tuottama asiakaspalvelu on päättynyt.",
+        "Inarin palvelupiste, saamelaismuseo Siida jatkaa samassa talossa.",
+        "Naava, Pyhätunturi, ravintola on yhä auki ja näyttelyä pääsee vielä katsomaan."
       ]
     },
     {
@@ -47,7 +47,7 @@
     },
     {
       "t": "p",
-      "text": "Metsähallitus on yhdistänyt kaksi asiakaspalvelutiimiään yhdeksi valtakunnalliseksi tiimiksi, joka vastaa digitaalisesta asiakaspalvelusta. Luontokeskusverkoston supistuminen on vähentänyt fyysiseen asiakaspalveluun ja näyttelyihin liittyvää työtä, ja samalla Luontoon.fi-palvelua on kehitetty: retkeilijät löytävät yhä enemmän tarvitsemansa tiedon itse verkosta."
+      "text": "Metsähallitus on yhdistänyt kaksi asiakaspalvelutiimiään yhdeksi valtakunnalliseksi tiimiksi, joka vastaa digitaalisesta asiakaspalvelusta. Luontokeskusverkoston supistuminen on vähentänyt fyysiseen asiakaspalveluun ja näyttelyihin liittyvää työtä, ja samalla Luontoon.fi-palvelua on kehitetty, retkeilijät löytävät yhä enemmän tarvitsemansa tiedon itse verkosta."
     },
     {
       "t": "p",

@@ -3,7 +3,7 @@
   "seoTitle": "Tornio River water level live at the river mouth",
   "description": "Haparanda has installed radar sensors along the Tornio River. The readings are online in real time and are meant to show flood risk early, especially in spring.",
   "dek": "Haparanda’s new map service shows nine measuring points from the river mouth up to Pajala. The four stations at the mouth have their own warning levels.",
-  "heroAlt": "The Tornio River in flood in May: water covers the bases of the birches on the bank, and a long road bridge crosses the river in the background.",
+  "heroAlt": "The Tornio River in flood in May. Water covers the bases of the birches on the bank, and a long road bridge crosses the river in the background.",
   "heroCaption": "Spring flood on the Tornio River in Tornio, May 2023.",
   "body": [
     {
@@ -20,7 +20,7 @@
     },
     {
       "t": "p",
-      "text": "The map has nine measuring points. Four of them are at the river mouth in Haparanda: Skyddsvallen, EU-parken, Strandcafé and Tjärhovet. The other five are further up the river system, for example in Övertorneå, Pello and Pajala, and two of them show the flow rate."
+      "text": "The map has nine measuring points. Four of them are at the river mouth in Haparanda. Skyddsvallen, EU-parken, Strandcafé and Tjärhovet. The other five are further up the river system, for example in Övertorneå, Pello and Pajala, and two of them show the flow rate."
     },
     {
       "t": "ul",

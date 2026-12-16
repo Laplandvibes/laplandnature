@@ -1,9 +1,9 @@
 {
-  "title": "Tornionjoki : le niveau de l’eau en direct à l’embouchure",
-  "seoTitle": "Tornionjoki : niveau de l'eau en direct à l'embouchure",
+  "title": "Tornionjoki. Le niveau de l’eau en direct à l’embouchure",
+  "seoTitle": "Tornionjoki. Niveau de l'eau en direct à l'embouchure",
   "description": "Haparanda a installé des capteurs radar sur la Tornionjoki. Les relevés sont en ligne en temps réel pour signaler tôt un risque de crue, surtout au printemps.",
   "dek": "Le nouveau service cartographique d'Haparanda affiche neuf points de mesure, de l'embouchure jusqu'à Pajala. Les quatre stations de l'embouchure ont leurs propres seuils d'alerte.",
-  "heroAlt": "La Tornionjoki en crue en mai : l'eau recouvre le pied des bouleaux de la rive, et à l'arrière-plan un long pont routier franchit la rivière.",
+  "heroAlt": "La Tornionjoki en crue en mai. L'eau recouvre le pied des bouleaux de la rive, et à l'arrière-plan un long pont routier franchit la rivière.",
   "heroCaption": "Crue de printemps de la Tornionjoki à Tornio, en mai 2023.",
   "body": [
     {
@@ -20,7 +20,7 @@
     },
     {
       "t": "p",
-      "text": "La carte compte neuf points de mesure. Quatre se trouvent à l'embouchure, à Haparanda : Skyddsvallen, EU-parken, Strandcafé et Tjärhovet. Les cinq autres sont situés plus en amont dans le bassin, par exemple à Övertorneå, Pello et Pajala, et deux d'entre eux indiquent le débit."
+      "text": "La carte compte neuf points de mesure. Quatre se trouvent à l'embouchure, à Haparanda. Skyddsvallen, EU-parken, Strandcafé et Tjärhovet. Les cinq autres sont situés plus en amont dans le bassin, par exemple à Övertorneå, Pello et Pajala, et deux d'entre eux indiquent le débit."
     },
     {
       "t": "ul",

@@ -1,6 +1,6 @@
 {
-  "title": "Viranomaiset: Sakatin kaivoksen korvaukset Viiankiaavalle eivät riitä",
-  "seoTitle": "Sakatin kaivos ja Viiankiaapa: korvaussuunnitelma ei riitä",
+  "title": "Viranomaiset. Sakatin kaivoksen korvaukset Viiankiaavalle eivät riitä",
+  "seoTitle": "Sakatin kaivos ja Viiankiaapa. Korvaussuunnitelma ei riitä",
   "description": "Metsähallitus sekä Lupa- ja valvontavirasto pitävät AA Sakatti Miningin suunnitelmaa suojellun Viiankiaavan haittojen korvaamiseksi riittämättömänä.",
   "dek": "Kaivos heikentäisi Sodankylän suolla 12 suojeltua luontotyyppiä ja lajia, pääosin pohjavettä alentamalla. Valtioneuvosto päättää, saako hanke edetä.",
   "heroAlt": "Pitkospuut kulkevat laajan, avoimen aapasuon poikki pilvisen kesätaivaan alla, taustalla kuusimetsän reuna.",
@@ -37,7 +37,7 @@
     {
       "t": "embed",
       "id": "mire",
-      "title": "Erinomaisessa tilassa oleva suo: kaivoksen vaikutuspiirissä ja korvaavilla alueilla",
+      "title": "Erinomaisessa tilassa oleva suo. Kaivoksen vaikutuspiirissä ja korvaavilla alueilla",
       "items": [
         "Aapasuo",
         "Letto",
@@ -54,7 +54,7 @@
     },
     {
       "t": "p",
-      "text": "Lupa- ja valvontavirasto päätyi samaan. Viraston ylitarkastajan Riikka Juutisen mukaan toimet riittävät mahdollisesti kolmelle suojeluperusteelle 12:sta: lähteille ja lähdesoille, vaihettumissoille ja rantasoille sekä lapinleinikille. Muiden osalta toimet eivät riitä, tai niiden riittävyyttä ei voi suunnitelman perusteella arvioida."
+      "text": "Lupa- ja valvontavirasto päätyi samaan. Viraston ylitarkastajan Riikka Juutisen mukaan toimet riittävät mahdollisesti kolmelle suojeluperusteelle 12:sta, lähteille ja lähdesoille, vaihettumissoille ja rantasoille sekä lapinleinikille. Muiden osalta toimet eivät riitä, tai niiden riittävyyttä ei voi suunnitelman perusteella arvioida."
     },
     {
       "t": "note",

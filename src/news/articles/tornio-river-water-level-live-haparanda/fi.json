@@ -3,7 +3,7 @@
   "seoTitle": "Tornionjoen vedenkorkeus reaaliajassa myös jokisuulla",
   "description": "Haaparannan kunta asensi Tornionjoen suulle tutka-antureita. Lukemat näkyvät netissä, ja niillä halutaan huomata tulvariski ajoissa erityisesti keväällä.",
   "dek": "Haaparannan uudessa karttapalvelussa on yhdeksän mittauspistettä jokisuulta Pajalaan. Neljällä jokisuun asemalla on omat varoitusrajat.",
-  "heroAlt": "Tornionjoki tulvillaan toukokuussa: vesi peittää rantakoivujen tyvet, ja taustalla joen ylittää pitkä maantiesilta.",
+  "heroAlt": "Tornionjoki tulvillaan toukokuussa. Vesi peittää rantakoivujen tyvet, ja taustalla joen ylittää pitkä maantiesilta.",
   "heroCaption": "Kevättulva Tornionjoessa Torniossa toukokuussa 2023.",
   "body": [
     {
@@ -20,7 +20,7 @@
     },
     {
       "t": "p",
-      "text": "Kartalla on yhdeksän mittauspistettä. Neljä niistä on jokisuulla Haaparannan kohdalla: Skyddsvallen, EU-parken, Strandcafé ja Tjärhovet. Loput viisi ovat ylempänä vesistössä, esimerkiksi Övertorneåssa, Pellossa ja Pajalassa, ja kahdesta niistä näkyy virtaama."
+      "text": "Kartalla on yhdeksän mittauspistettä. Neljä niistä on jokisuulla Haaparannan kohdalla. Skyddsvallen, EU-parken, Strandcafé ja Tjärhovet. Loput viisi ovat ylempänä vesistössä, esimerkiksi Övertorneåssa, Pellossa ja Pajalassa, ja kahdesta niistä näkyy virtaama."
     },
     {
       "t": "ul",

@@ -1,6 +1,6 @@
 {
   "title": "Les groupes de touristes ne peuvent pas accaparer les refuges libres",
-  "seoTitle": "Refuges libres finlandais : règles pour marcheurs et groupes",
+  "seoTitle": "Refuges libres finlandais. Règles pour marcheurs et groupes",
   "description": "Les refuges libres des parcs nationaux finlandais sont gratuits pour les randonneurs. Les voyagistes ne peuvent pas y loger de clients, rappelle Metsähallitus.",
   "dek": "Selon Metsähallitus, la surveillance doit être renforcée. En mars, son personnel a rencontré environ 70 groupes guidés sur des sites de randonnée fréquentés de Laponie et de Koillismaa, et la plupart des clients étaient des voyageurs internationaux.",
   "heroAlt": "Une cabane en rondins patinée par le temps, à la cheminée rouge, entre pins et bouleaux par une journée d'été ensoleillée, avec un second bâtiment en rondins à l'arrière-plan.",
@@ -41,7 +41,7 @@
     },
     {
       "t": "p",
-      "text": "Le code de bonne conduite des refuges de Metsähallitus en fixe les conditions : les refuges sont destinés aux randonneurs individuels, pour une nuit, et les groupes plus importants, ainsi que ceux qui restent plus d'une nuit, devraient utiliser une tente, un refuge sur réservation ou un refuge de location. Les premiers arrivés font de la place aux suivants, et la priorité va à ceux qui se déplacent à la force de leurs muscles."
+      "text": "Le code de bonne conduite des refuges de Metsähallitus en fixe les conditions, les refuges sont destinés aux randonneurs individuels, pour une nuit, et les groupes plus importants, ainsi que ceux qui restent plus d'une nuit, devraient utiliser une tente, un refuge sur réservation ou un refuge de location. Les premiers arrivés font de la place aux suivants, et la priorité va à ceux qui se déplacent à la force de leurs muscles."
     },
     {
       "t": "p",
@@ -50,7 +50,7 @@
     {
       "t": "ul",
       "items": [
-        "Emportez une tente : le refuge peut être plein, et il est recommandé de camper près des refuges et des aires de pause.",
+        "Emportez une tente, le refuge peut être plein, et il est recommandé de camper près des refuges et des aires de pause.",
         "S'il vous faut un lit garanti, optez pour un refuge sur réservation ou de location.",
         "N'utilisez votre propre réchaud qu'à l'extérieur, jamais à l'intérieur du refuge.",
         "Remportez vos déchets et inscrivez votre nom et votre prochaine destination dans le livre d'or."
@@ -78,7 +78,7 @@
     },
     {
       "t": "p",
-      "text": "En mars 2026, Metsähallitus a organisé 11 journées de contrôle sur des sites de randonnée fréquentés de Laponie et de Koillismaa : les parcs nationaux d'Oulanka, de Riisitunturi et de Pallas-Yllästunturi, Korouoma, la zone protégée de Valtavaara et Pyhävaara, et la zone de randonnée de Napapiiri, près de Rovaniemi."
+      "text": "En mars 2026, Metsähallitus a organisé 11 journées de contrôle sur des sites de randonnée fréquentés de Laponie et de Koillismaa, les parcs nationaux d'Oulanka, de Riisitunturi et de Pallas-Yllästunturi, Korouoma, la zone protégée de Valtavaara et Pyhävaara, et la zone de randonnée de Napapiiri, près de Rovaniemi."
     },
     {
       "t": "p",
@@ -94,7 +94,7 @@
     },
     {
       "t": "p",
-      "text": "Si une excursion guidée comprend une nuit en pleine nature, demandez où vous dormirez. Selon les règles de Metsähallitus, une entreprise ne peut pas utiliser un refuge libre pour héberger ses clients : la réponse devrait donc être une tente, un refuge sur réservation ou de location, ou un hébergement privé. Si vous randonnez en autonomie, emportez une tente même si vous prévoyez de dormir en refuge."
+      "text": "Si une excursion guidée comprend une nuit en pleine nature, demandez où vous dormirez. Selon les règles de Metsähallitus, une entreprise ne peut pas utiliser un refuge libre pour héberger ses clients, la réponse devrait donc être une tente, un refuge sur réservation ou de location, ou un hébergement privé. Si vous randonnez en autonomie, emportez une tente même si vous prévoyez de dormir en refuge."
     },
     {
       "t": "link",

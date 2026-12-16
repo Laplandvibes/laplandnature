@@ -1,6 +1,6 @@
 {
   "title": "Autiotupa ei ole turistiryhmän majapaikka",
-  "seoTitle": "Autiotupa: säännöt retkeilijöille ja matkailuryhmille",
+  "seoTitle": "Autiotupa. Säännöt retkeilijöille ja matkailuryhmille",
   "description": "Kansallispuistojen autiotuvat ovat maksuttomia omatoimiretkeilijöille. Matkailuyritys ei saa majoittaa niissä asiakkaitaan, muistuttaa Metsähallitus.",
   "dek": "Metsähallituksen mukaan valvontaa on tarve lisätä. Maaliskuussa sen henkilöstö tapasi Lapin ja Koillismaan suosituissa retkikohteissa noin 70 opastettua ryhmää, ja suurin osa asiakkaista oli kansainvälisiä matkailijoita.",
   "heroAlt": "Harmaantunut hirsitupa punaisine savupiippuineen mäntyjen ja koivujen keskellä aurinkoisena kesäpäivänä, taempana toinen hirsirakennus.",
@@ -41,7 +41,7 @@
     },
     {
       "t": "p",
-      "text": "Metsähallituksen tupaetiketti on selvä: autiotuvat on tarkoitettu yksittäisille retkeilijöille yhden yön majoitukseen, ja suuremmat ryhmät ja useamman yön viipyvät käyttävät telttaa tai varaus- ja vuokratupia. Aiemmin tullut tekee tilaa myöhemmin tulevalle, ja etusijalla ovat omin lihasvoimin kulkevat."
+      "text": "Metsähallituksen tupaetiketti on selvä, autiotuvat on tarkoitettu yksittäisille retkeilijöille yhden yön majoitukseen, ja suuremmat ryhmät ja useamman yön viipyvät käyttävät telttaa tai varaus- ja vuokratupia. Aiemmin tullut tekee tilaa myöhemmin tulevalle, ja etusijalla ovat omin lihasvoimin kulkevat."
     },
     {
       "t": "p",
@@ -50,7 +50,7 @@
     {
       "t": "ul",
       "items": [
-        "Ota teltta mukaan: tupa voi olla täynnä, ja telttailua suositellaan tupien ja taukopaikkojen läheisyydessä.",
+        "Ota teltta mukaan, tupa voi olla täynnä, ja telttailua suositellaan tupien ja taukopaikkojen läheisyydessä.",
         "Jos tarvitset varman petipaikan, varaa varaus- tai vuokratupa.",
         "Käytä omaa retkikeitintä vain ulkona, älä koskaan tuvassa.",
         "Vie roskat mennessäsi ja kirjoita vieraskirjaan nimesi ja seuraava retkikohteesi."
@@ -78,7 +78,7 @@
     },
     {
       "t": "p",
-      "text": "Maaliskuussa 2026 Metsähallitus järjesti 11 valvontapäivää Lapin ja Koillismaan suosituissa retkikohteissa: Oulangan, Riisitunturin ja Pallas-Yllästunturin kansallispuistoissa, Korouomalla, Valtavaaran ja Pyhävaaran suojelualueella sekä Napapiirin retkeilyalueella Rovaniemen lähellä."
+      "text": "Maaliskuussa 2026 Metsähallitus järjesti 11 valvontapäivää Lapin ja Koillismaan suosituissa retkikohteissa. Oulangan, Riisitunturin ja Pallas-Yllästunturin kansallispuistoissa, Korouomalla, Valtavaaran ja Pyhävaaran suojelualueella sekä Napapiirin retkeilyalueella Rovaniemen lähellä."
     },
     {
       "t": "p",
