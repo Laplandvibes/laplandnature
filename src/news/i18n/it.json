@@ -20,6 +20,8 @@
     "updated": "Aggiornato",
     "byline": "Redazione di LaplandNature",
     "sources": "Fonti",
+    "allSources": "Mostra tutte le fonti",
+    "fewerSources": "Mostra meno",
     "source": "Fonte",
     "read": "consultato",
     "photo": "Foto",
