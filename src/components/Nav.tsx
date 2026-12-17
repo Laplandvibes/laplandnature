@@ -40,7 +40,7 @@ export default function Nav() {
   const to = useLocalePath()
   // Espanja 1280–1439 px: standardinavissa (reunat 32 px, sanamerkki 30 px) linkit
   // ylittivät rivin 5 px:llä (mitattu 2.10.2026), joten sivutila 10 → 8 px vain es:lle.
-  const linkPad = lang === 'es' ? 'px-2 min-[90rem]:px-2.5' : 'px-2.5'
+  const linkPad = lang === 'es' ? 'px-1.5 min-[90rem]:px-2.5' : lang === 'nl' ? 'px-2 min-[90rem]:px-2.5' : 'px-2.5'
   const c = COPY[lang].nav
 
   const links = [
