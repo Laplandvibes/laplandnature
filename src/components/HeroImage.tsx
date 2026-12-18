@@ -332,7 +332,7 @@ export default function HeroImage({
           )}
         </h1>
         {description && (
-          <p className="text-snow/90 text-lg md:text-xl max-w-2xl xl:max-w-4xl mx-auto max-lg:w-fit max-lg:text-left font-body leading-relaxed drop-shadow-[0_2px_12px_rgba(0,0,0,0.9)] xl:text-2xl">
+          <p className="text-snow/90 text-lg md:text-xl max-w-2xl xl:max-w-4xl mx-auto max-lg:w-fit max-lg:text-left font-body leading-relaxed drop-shadow-[0_2px_12px_rgba(0,0,0,0.9)] xl:text-2xl rounded-3xl bg-[rgba(15,23,42,0.35)] shadow-[0_0_36px_20px_rgba(15,23,42,0.35)]">
             {description}
           </p>
         )}
