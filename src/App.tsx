@@ -1,4 +1,4 @@
-import { BrowserRouter, Routes, Route, useLocation } from 'react-router-dom'
+import { BrowserRouter, Routes, Route, useLocation, Navigate } from 'react-router-dom'
 import { AppPromoNudge } from './components/AppPromo'
 import { useEffect, useReducer, lazy, Suspense, type ReactNode } from 'react'
 import Nav from './components/Nav'
@@ -25,6 +25,7 @@ const NotFound = lazy(() => import('./pages/NotFound'))
 import { trackPageView, initScrollDepth, initOutboundTracking } from './lib/analytics'
 import LocaleAutoRedirect from './i18n/LocaleAutoRedirect'
 import { useHtmlLang, useLang, useLocalePath } from './i18n/useLang'
+import { LIMITED_PAGE_LOCALES } from './i18n/limitedPages'
 import { COPY, loadCopy } from './locales/copy'
 
 /**
@@ -176,6 +177,17 @@ export default function App() {
             {(['', '/fi'] as const).map((prefix) => (
               <Route key={`${prefix}/from-above/viiankiaapa`} path={`${prefix}/from-above/viiankiaapa`} element={<FromAboveViiankiaapa />} />
             ))}
+            {/* Vanhat kielilinkit muille kielille ohjataan sivun englanninkieliseen versioon. */}
+            {Object.entries(LIMITED_PAGE_LOCALES).flatMap(([path, allowed]) =>
+              [
+                ['/de', 'de'], ['/ja', 'ja'], ['/es', 'es'], ['/br', 'pt-BR'], ['/cn', 'zh-CN'],
+                ['/kr', 'ko'], ['/fr', 'fr'], ['/it', 'it'], ['/nl', 'nl'], ['/sv', 'sv'],
+              ]
+                .filter(([, code]) => !allowed.includes(code))
+                .map(([prefix]) => (
+                  <Route key={`${prefix}${path}`} path={`${prefix}${path}`} element={<Navigate to={`${path}/`} replace />} />
+                )),
+            )}
             {(['', '/fi', '/de', '/ja', '/es', '/br', '/cn', '/kr', '/fr', '/it', '/nl', '/sv'] as const).flatMap((prefix) => [
               <Route key={`${prefix}/`} path={prefix === '' ? '/' : prefix} element={<Home />} />,
               <Route key={`${prefix}/northern-lights`} path={`${prefix}/northern-lights`} element={<NorthernLights />} />,

@@ -1,6 +1,7 @@
 import { useLocation } from 'react-router-dom';
 import LanguageMenu, { type LanguageOption } from './LanguageMenu';
 import { useLang } from './useLang';
+import { limitedPageLocalesFor } from './limitedPages';
 
 /**
  * Sivustokohtainen kytkentä kanoniseen `LanguageMenu`-komponenttiin niillä
@@ -82,13 +83,17 @@ export default function LanguageSwitcher({
   const { pathname } = useLocation();
   const bare = bareOf(pathname);
 
+  const limited = limitedPageLocalesFor(bare);
   const items: LanguageOption[] = LANGS.map((l) => {
     const prefix = PREFIX_OF[l.code];
+    const pageHref = prefix ? (bare === '/' ? `/${prefix}` : `/${prefix}${bare}`) : bare;
+    // Sivulla, jota ei ole kaikilla kielillä, muut kielet vievät valitun kielen etusivulle.
+    const href = limited && !limited.includes(l.code) ? (prefix ? `/${prefix}` : '/') : pageHref;
     return {
       code: l.code,
       label: l.label,
       native: l.native,
-      href: prefix ? (bare === '/' ? `/${prefix}` : `/${prefix}${bare}`) : bare,
+      href,
       hrefLang: l.code,
     };
   });
