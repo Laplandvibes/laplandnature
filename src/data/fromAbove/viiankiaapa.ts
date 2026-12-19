@@ -191,7 +191,7 @@ const fi: FaContent = {
 const en: FaContent = {
   metaTitle: 'Viiankiaapa from above: an aapa mire in aerial photo, map and lidar',
   metaDescription:
-    "Why does Viiankiaapa in Sodankylä look like a fingerprint from the air? Compare an aerial photo, a topographic map, lidar relief and a soil map of the same place.",
+    "Why does Viiankiaapa in Sodankylä look like a fingerprint from above? Compare an aerial photo, topographic map, lidar relief and soil map of the same spot.",
   crumb: 'Viiankiaapa from above',
   kicker: 'Lapland from above',
   h1: 'Viiankiaapa from above: the mire that looks like a fingerprint',
