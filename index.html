@@ -72,6 +72,9 @@
             }
           }
           if (!target) return;
+          // /from-above/viiankiaapa exists only in en + fi; other locale prefixes would
+          // 404 there, so only Finnish may redirect.
+          if ((path === '/from-above/viiankiaapa' || path.indexOf('/from-above/viiankiaapa/') === 0) && target !== '/fi') return;
           var dest = path === '/' ? target : target + path;
           if (location.search) dest += location.search;
           if (location.hash) dest += location.hash;
