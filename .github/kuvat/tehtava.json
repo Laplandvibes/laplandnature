@@ -1,0 +1,32 @@
+[
+ {
+  "nimi": "nyt",
+  "osoite": "/fi/hiking-trails/",
+  "leveydet": [
+   390,
+   1280,
+   2560
+  ],
+  "css": "a[href*=\"go/scandinavianoutdoor\"]"
+ },
+ {
+  "nimi": "ennen",
+  "osoite": "https://laplandnature.com/fi/hiking-trails/?w=qa",
+  "leveydet": [
+   390,
+   1280,
+   2560
+  ],
+  "css": "a[href*=\"go/scandinavianoutdoor\"]"
+ },
+ {
+  "nimi": "en",
+  "osoite": "/",
+  "vainMittari": true,
+  "leveydet": [
+   390,
+   1280,
+   2560
+  ]
+ }
+]
