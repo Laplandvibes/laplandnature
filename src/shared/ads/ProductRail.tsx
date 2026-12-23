@@ -2,6 +2,7 @@ import { ArrowRight } from 'lucide-react'
 import type { LucideIcon } from 'lucide-react'
 import type { PartnerSnapshot } from './data/partnerTypes'
 import partnerBrand from './data/partnerBrand'
+import { saatavilla } from './data/loppuneet'
 
 // ─────────────────────────────────────────────────────────────────────────────
 // ProductRail — the reusable version of the Kalevala carousel, for any partner
@@ -181,6 +182,9 @@ export default function ProductRail({
   // A partner with no copy for this locale renders NOTHING rather than falling
   // back to a language the reader does not have — the same rule AdUnit follows.
   if (!c) return null
+  // Kaupasta loppunut ei näy, ja vajaa rivi jää kokonaan pois (sääntö 115).
+  const tuotteet = saatavilla(snapshot.route, snapshot.products)
+  if (!tuotteet.length) return null
 
   const dark = variant === 'dark'
   const brand = partnerBrand[partner.key]
@@ -313,7 +317,7 @@ export default function ProductRail({
               'linear-gradient(to right, transparent 0, #000 12px, #000 calc(100% - 40px), transparent 100%)',
           }}
         >
-          {snapshot.products.map((p) => {
+          {tuotteet.map((p) => {
             // The shop's own language for that one locale; the feed's title
             // everywhere else. Both come from the partner, neither is ours.
             const label =
