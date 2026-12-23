@@ -280,7 +280,7 @@ export const PTBR_OVERRIDES: DeepPartial<SectionCopy> = {
     differently: [
       'Os refúgios abertos são gratuitos e ocupados por ordem de chegada, e no auge do ruska lotam cedo. Os refúgios com reserva são reservados e pagos em eraluvat.fi: 20 € por cama por noite em 2026.',
       'Não há lixeiras na trilha. Leve um saco de lixo e traga tudo de volta; há pontos de coleta seletiva no centro de visitantes Fell Lapland, em Hetta, e no estacionamento de Pallastunturi.',
-      'Há água potável no centro de visitantes Fell Lapland e no início da trilha de Pallastunturi. A Metsähallitus recomenda ferver a água natural antes de bebê-la.',
+      'Há água potável no início da trilha de Pallastunturi, na ponta sul. Se você começar em Hetta, leve água antes de sair. A Metsähallitus recomenda ferver a água natural antes de bebê-la.',
       'Na maioria das zonas do parque, só é permitido acampar junto a refúgios, kotas e abrigos; na zona selvagem, você pode montar a barraca livremente.',
     ],
     preWalkCta: 'Hospedagens antes da caminhada em Hetta',

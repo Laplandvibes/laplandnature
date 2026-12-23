@@ -392,7 +392,7 @@ export const NL_OVERRIDES: DeepPartial<SectionCopy> = {
     differently: [
       'Open wildernishutten zijn gratis en werken op volgorde van aankomst; op het hoogtepunt van de ruska zitten ze vroeg vol. Reserveringshutten boekt en betaalt u via eraluvat.fi: € 20 per bed per nacht in 2026.',
       'Op het pad staan geen afvalbakken. Neem een afvalzak mee en neem alles weer mee terug; sorteerpunten zijn er bij het bezoekerscentrum Fell Lapland in Hetta en bij de parkeerplaats van Pallastunturi.',
-      'Drinkwater is verkrijgbaar bij het bezoekerscentrum Fell Lapland en bij het beginpunt in Pallastunturi. Metsähallitus raadt aan natuurlijk water te koken voordat u het drinkt.',
+      'Drinkwater is verkrijgbaar bij het beginpunt in Pallastunturi, aan het zuidelijke einde van de route. Begint u in Hetta, neem dan water mee voordat u vertrekt. Metsähallitus raadt aan natuurlijk water te koken voordat u het drinkt.',
       "In de meeste zones van het park mag u alleen kamperen bij hutten, kota's en schuilhutten; in de wildernissone mag u vrij een tent opzetten.",
     ],
     preWalkCta: 'Overnachtingen vóór de tocht in Hetta',

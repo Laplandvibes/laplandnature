@@ -245,7 +245,7 @@ export const SV_OVERRIDES: DeepPartial<SectionCopy> = {
     differently: [
       'Ödestugorna är gratis och först till kvarn, och vid ruska-toppen blir de fulla tidigt. Reserveringsstugor bokas och betalas på eraluvat.fi: 20 € per bädd och natt 2026.',
       'Det finns inga soptunnor längs leden. Ta med en soppåse och bär ut allt; sorteringsstationer finns vid Fjäll-Lapplands naturum i Hetta och på parkeringen vid Pallastunturi.',
-      'Dricksvatten finns vid Fjäll-Lapplands naturum och vid ledstarten vid Pallastunturi. Metsähallitus rekommenderar att du kokar vatten från naturen innan du dricker det.',
+      'Dricksvatten finns vid ledstarten vid Pallastunturi, i ledens södra ände. Om du börjar i Hetta, ta med vatten innan du ger dig av. Metsähallitus rekommenderar att du kokar vatten från naturen innan du dricker det.',
       'I de flesta zoner i parken får du tälta bara intill stugor, kåtor och vindskydd; i vildmarkszonen får du slå upp tältet fritt.',
     ],
     preWalkCta: 'Boende före vandringen i Hetta',

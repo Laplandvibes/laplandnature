@@ -395,7 +395,7 @@ const fi: SectionCopy = {
     differently: [
       'Autiotuvat ovat ilmaisia ja toimivat tulojärjestyksessä, ja ruskan aikaan ne täyttyvät aikaisin. Varaustuvat varataan ja maksetaan eraluvat.fi-palvelussa: vuonna 2026 hinta on 20 € vuoteelta yöltä.',
       'Reitillä ei ole jäteastioita. Ota roskapussi mukaan ja kanna kaikki pois. Lajittelupisteet ovat Hetan Tunturi-Lapin luontokeskuksessa ja Pallastunturin pysäköintialueella.',
-      'Juomavettä saa Tunturi-Lapin luontokeskuksesta ja Pallastunturin lähtöpaikalta. Metsähallitus suosittelee luonnonvesien keittämistä ennen juomista.',
+      'Juomavettä saa Pallastunturin lähtöportilta reitin eteläpäästä. Jos aloitat Hetasta, ota vettä mukaan ennen lähtöä. Metsähallitus suosittelee luonnonvesien keittämistä ennen juomista.',
       'Suurimmassa osassa puistoa saa leiriytyä vain tupien, kotien ja laavujen välittömässä läheisyydessä. Erämaavyöhykkeellä telttailu on vapaata.',
     ],
     preWalkCta: 'Majoitus Hetassa ennen vaellusta',

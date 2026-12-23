@@ -385,7 +385,7 @@ const de: SectionCopy = {
     differently: [
       'Offene Wildnishütten sind kostenlos und werden nach dem Prinzip „wer zuerst kommt“ belegt; auf dem Ruska-Höhepunkt sind sie früh voll. Reservierungshütten werden über eraluvat.fi gebucht und bezahlt: 20 € pro Bett und Nacht im Jahr 2026.',
       'Am Weg gibt es keine Mülleimer. Nehmen Sie einen Müllbeutel mit und tragen Sie alles wieder hinaus; Sammelstellen zur Mülltrennung gibt es im Besucherzentrum Fell Lapland in Hetta und am Parkplatz Pallastunturi.',
-      'Trinkwasser gibt es im Besucherzentrum Fell Lapland und am Ausgangspunkt Pallastunturi. Metsähallitus empfiehlt, Wasser aus der Natur vor dem Trinken abzukochen.',
+      'Trinkwasser gibt es am Eingangsgebäude Pallastunturi am südlichen Ende des Weges. Wenn Sie in Hetta starten, nehmen Sie vor dem Aufbruch Wasser mit. Metsähallitus empfiehlt, Wasser aus der Natur vor dem Trinken abzukochen.',
       'In den meisten Zonen des Parks dürfen Sie nur neben Hütten, Kotas und Laavu-Unterständen zelten; in der Wildniszone können Sie Ihr Zelt frei aufschlagen.',
     ],
     preWalkCta: 'Unterkünfte in Hetta vor der Wanderung',

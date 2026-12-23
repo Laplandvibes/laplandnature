@@ -245,7 +245,7 @@ export const ZHCN_OVERRIDES: DeepPartial<SectionCopy> = {
     differently: [
       '开放式荒野山屋免费，先到先得，ruska 高峰期很早就会住满。预订山屋需在 eraluvat.fi 预订并付费：2026 年每床每晚 20 欧元。',
       '步道沿线没有垃圾桶。带上垃圾袋，把所有东西都带出去；垃圾分类点位于 Hetta 的 Fell Lapland 游客中心和 Pallastunturi 停车场。',
-      '饮用水可在 Fell Lapland 游客中心和 Pallastunturi 步道起点获取。Metsähallitus 建议将天然水煮沸后再饮用。',
+      '饮用水可在步道南端的 Pallastunturi 步道起点获取。如果从 Hetta 出发，请在启程前备好水。Metsähallitus 建议将天然水煮沸后再饮用。',
       '在公园的大部分区域，只能在山屋、kota（圆锥形棚屋）和 laavu（单坡棚）旁露营；在荒野区则可以自由搭帐篷。',
     ],
     preWalkCta: 'Hetta 徒步前的住宿',

@@ -295,7 +295,7 @@ export const ES_OVERRIDES: DeepPartial<SectionCopy> = {
     differently: [
       'Los refugios abiertos son gratuitos y se ocupan por orden de llegada, y en el pico del ruska se llenan pronto. Los refugios de reserva se reservan y se pagan en eraluvat.fi: 20 € por cama y noche en 2026.',
       'En el sendero no hay papeleras. Lleve una bolsa de basura y sáquelo todo; hay puntos de reciclaje en el centro de visitantes Fell Lapland de Hetta y en el estacionamiento de Pallastunturi.',
-      'Hay agua potable en el centro de visitantes Fell Lapland y en el inicio del sendero de Pallastunturi. Metsähallitus recomienda hervir el agua natural antes de beberla.',
+      'Hay agua potable en el inicio del sendero de Pallastunturi, en el extremo sur. Si empieza en Hetta, lleve agua antes de salir. Metsähallitus recomienda hervir el agua natural antes de beberla.',
       'En la mayoría de las zonas del parque solo se puede acampar junto a refugios, kotas y cobertizos; en la zona silvestre puede montar la tienda de campaña libremente.',
     ],
     preWalkCta: 'Alojamientos antes de la caminata en Hetta',

@@ -245,7 +245,7 @@ export const FR_OVERRIDES: DeepPartial<SectionCopy> = {
     differently: [
       'Les refuges libres sont gratuits et attribués au premier arrivé, et au pic du ruska ils se remplissent tôt. Les refuges sur réservation se réservent et se paient sur eraluvat.fi : 20 € par lit et par nuit en 2026.',
       'Il n\'y a pas de poubelles sur le sentier. Emportez un sac à déchets et redescendez tout ; des points de tri se trouvent au centre des visiteurs Fell Lapland à Hetta et au parking de Pallastunturi.',
-      'De l\'eau potable est disponible au centre des visiteurs Fell Lapland et au départ de sentier de Pallastunturi. Metsähallitus recommande de faire bouillir l\'eau prélevée dans la nature avant de la boire.',
+      'De l\'eau potable est disponible au départ de sentier de Pallastunturi, à l\'extrémité sud. Si vous partez de Hetta, prenez de l\'eau avant de vous mettre en route. Metsähallitus recommande de faire bouillir l\'eau prélevée dans la nature avant de la boire.',
       'Dans la plupart des zones du parc, le camping n\'est autorisé qu\'à côté des refuges, des kotas et des abris ouverts ; dans la zone de nature sauvage, vous pouvez planter votre tente librement.'
     ],
     preWalkCta: 'Hébergements avant la marche à Hetta',

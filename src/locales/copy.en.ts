@@ -385,7 +385,7 @@ const en: SectionCopy = {
     differently: [
       'Open wilderness huts are free and first come, first served, and at ruska peak they fill early. Reservation huts are booked and paid at eraluvat.fi: €20 per bed per night in 2026.',
       'There are no bins on the trail. Carry a rubbish bag and take everything out; sorting points are at the Fell Lapland Visitor Centre in Hetta and the Pallastunturi car park.',
-      'Drinking water is available at the Fell Lapland Visitor Centre and the Pallastunturi trailhead. Metsähallitus recommends boiling natural water before drinking it.',
+      'Drinking water is available at Pallastunturi Gate, at the southern end of the trail. If you start from Hetta, take water with you before you set out. Metsähallitus recommends boiling natural water before drinking it.',
       'In most zones of the park you may camp only next to huts, kotas and lean-tos; in the wilderness zone you can pitch a tent freely.',
     ],
     preWalkCta: 'Pre-walk stays in Hetta',
