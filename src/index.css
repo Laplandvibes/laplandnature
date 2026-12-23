@@ -297,6 +297,11 @@ h1:lang(ko),h2:lang(ko){word-break:keep-all}
 @media (min-width: 1280px) and (max-width: 1719.98px) { .lv-wm.lv-wm { --lv-wm-k: calc(var(--lv-wm-s) * .62); } }
 /* LV-LOGO:loppu */
 
+/* LV-ALAOSA:alku  Alaosan liukuma alkaa yllä olevan osion väristä (Hero 23.12.2026: valkoinen raita kahden tumman osion välissä).
+   Sivun pohja on vaalea, joten liukuma nostetaan yllä olevan osion viimeisen 48 px:n päälle. Toimii tumman ja vaalean osion alla. */
+footer[data-fv] > div[aria-hidden]:first-child { position: relative; margin-top: -48px; pointer-events: none; }
+/* LV-ALAOSA:loppu */
+
 /* Evästelipun fontti (src/shared/evasteet). Haetaan vasta, kun lippu tulee näkyviin. */
 @font-face {
   font-family: 'Schibsted Grotesk';
