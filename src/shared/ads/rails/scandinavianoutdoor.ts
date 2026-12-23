@@ -24,7 +24,7 @@ const scandinavianoutdoor: RailPartner = {
     fi: {
       eyebrow: "Scandinavian Outdoor",
       headline: "Varusteet pohjoiseen talveen",
-      sub: "Ulkoilutakkeja, aluskerrastoja ja talvikenkiä Columbialta, Haltilta ja Raiskilta.",
+      sub: "Talvitakkeja, merinokerrastoja ja nastakenkiä Didriksonsilta, Devoldilta ja Haltilta.",
       from: 'alk.',
       ctaAll: "Katso koko valikoima",
       note: "Hinnat tarkistettu {date}. Ajantasainen hinta ja koot näkyvät Scandinavian Outdoorin sivulla.",
@@ -32,7 +32,7 @@ const scandinavianoutdoor: RailPartner = {
     en: {
       eyebrow: "Scandinavian Outdoor",
       headline: "Kit for a northern winter",
-      sub: "Jackets, base layers and winter boots from Columbia, Halti and Raiski.",
+      sub: "Winter coats, merino base layers and studded boots from Didriksons, Devold and Halti.",
       from: 'from',
       ctaAll: "See the full range",
       note: "Prices checked {date}. Current price and sizes are shown on Scandinavian Outdoor’s own page.",
