@@ -329,7 +329,7 @@ export default function ProductRail({
             const placement = `${sid}_${p.sku}`
             const href = linkFor(p.url, placement)
             return (
-              <li key={p.sku} className="w-[48vw] max-w-[11rem] shrink-0 snap-start sm:w-auto sm:max-w-none sm:grow sm:basis-[10.5rem]">
+              <li key={p.sku} className="w-[48vw] max-w-[11rem] shrink-0 snap-start sm:w-auto sm:min-w-0 sm:max-w-none sm:grow sm:basis-[10.5rem]">
                 <a
                   href={href}
                   target="_blank"
