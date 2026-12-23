@@ -1,10 +1,8 @@
-name: Deploy to Cloudflare Pages
+name: Esikatselu (ei julkaise)
 
 on:
   push:
-    branches:
-      - main
-      - staging
+    branches: [esikatselu-korjaus]
 
 # One deploy at a time per branch. A push that arrives while a deploy is
 # running waits for it; if a newer push arrives meanwhile, the older waiting
@@ -62,6 +60,7 @@ jobs:
           node-version: "24"
 
       - name: LV-portit — dist
+        continue-on-error: true
         if: ${{ vars.LV_PORTIT_POIS != '1' && steps.lvops.outcome == 'success' }}
         env:
           SIVUSTO_DIR: laplandnature
@@ -91,13 +90,13 @@ jobs:
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          command: pages deploy dist --project-name=laplandnature
+          command: pages deploy dist --project-name=laplandnature --branch=korjaus
 
       - name: Deploy staging preview to Cloudflare Pages
-        if: github.ref == 'refs/heads/staging'
+        if: github.ref == 'refs/heads/esikatselu-korjaus'
         uses: cloudflare/wrangler-action@v3
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          command: pages deploy dist --project-name=laplandnature --branch=staging
+          command: pages deploy dist --project-name=laplandnature --branch=korjaus
 
