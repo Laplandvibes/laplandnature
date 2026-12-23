@@ -2,6 +2,7 @@
 import { useEffect } from 'react'
 import { dedupeHeadLinks } from '../shared/seo/dedupeHeadLinks'
 import { useLang, type Lang } from '../i18n/useLang'
+import { limitedPageLocalesFor } from '../i18n/limitedPages'
 
 const SITE_URL = 'https://laplandnature.com'
 const DEFAULT_OG = 'https://laplandnature.com/images/hero-home.webp'
@@ -145,7 +146,9 @@ export default function SEO({
     // hreflang × 11 + x-default — short codes (en, fi, pt-BR, …) + trailing-slash
     // hrefs: must match the prerenderer (_prerender_routes.mjs) and sitemap.xml exactly.
     document.head.querySelectorAll('link[rel="alternate"][data-seo-hreflang]').forEach((el) => el.remove())
-    SUPPORTED.forEach((l) => {
+    // Vain osalla kielistä julkaistu sivu ilmoittaa vain omat kielensä (sama sääntö kuin kielivalikossa).
+    const kielet = limitedPageLocalesFor(canonicalPath)
+    SUPPORTED.filter((l) => !kielet || kielet.includes(l)).forEach((l) => {
       const link = document.createElement('link')
       link.setAttribute('rel', 'alternate')
       link.setAttribute('hreflang', l)
