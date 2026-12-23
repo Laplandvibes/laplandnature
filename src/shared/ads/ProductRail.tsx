@@ -308,8 +308,12 @@ export default function ProductRail({
             dark ? 'bg-white/[0.04] ring-1 ring-white/10' : 'bg-black/[0.02] ring-1 ring-black/[0.07]'
           }`}
         >
+        {/* Kun kortit mahtuvat ruutuun, ne täyttävät rivin leveyden (li: grow), joten vajaaseen riviin ei jää tyhjää
+            päätyä. Neljä mahtuu aina lg:stä ylöspäin: silloin ei häivytystä eikä vieritysvaraa oikealla. */}
         <ul
-          className="flex snap-x snap-mandatory gap-4 overflow-x-auto py-3 pl-3 pr-10 [scrollbar-width:thin]"
+          className={`flex snap-x snap-mandatory gap-4 overflow-x-auto py-3 pl-3 pr-10 [scrollbar-width:thin] ${
+            tuotteet.length <= 4 ? 'lg:pr-3 lg:![mask-image:none] lg:![-webkit-mask-image:none]' : ''
+          }`}
           style={{
             maskImage:
               'linear-gradient(to right, transparent 0, #000 12px, #000 calc(100% - 40px), transparent 100%)',
@@ -325,7 +329,7 @@ export default function ProductRail({
             const placement = `${sid}_${p.sku}`
             const href = linkFor(p.url, placement)
             return (
-              <li key={p.sku} className="w-[48vw] max-w-[11rem] shrink-0 snap-start sm:w-[11rem]">
+              <li key={p.sku} className="w-[48vw] max-w-[11rem] shrink-0 snap-start sm:w-auto sm:max-w-none sm:grow sm:basis-[10.5rem]">
                 <a
                   href={href}
                   target="_blank"
