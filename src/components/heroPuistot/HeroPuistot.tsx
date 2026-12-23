@@ -239,7 +239,7 @@ export default function HeroPuistot() {
   };
 
   const loading = !nyt && !failed;
-  const partner = SEMBO_LANGS.includes(lang) ? 'Sembo' : 'Trip.com';
+  const partner = lang === 'en' ? 'Sembo or Trip.com' : SEMBO_LANGS.includes(lang) ? 'Sembo' : 'Trip.com';
   /** The village as written in this language (ja, ko: their own script); Finnish puts it in the locative for the button. */
   const kylaNakyva = (k: Kyla) => t.villages?.[k.nimi] ?? k.nimi;
   const kylaNimi = (k: Kyla) => (lang === 'fi' ? k.fiMissa : kylaNakyva(k));
