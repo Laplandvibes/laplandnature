@@ -287,3 +287,11 @@ h1:lang(ko),h2:lang(ko){word-break:keep-all}
   .lv-navvasen .lv-wm-paikka { display: contents; }
 }
 /* LV-NAV-SANAMERKKI:loppu */
+
+/* Evästelipun fontti (src/shared/evasteet). Haetaan vasta, kun lippu tulee näkyviin. */
+@font-face {
+  font-family: 'Schibsted Grotesk';
+  font-weight: 400 900;
+  font-display: swap;
+  src: url('/kirje/schibsted-grotesk-latin.woff2') format('woff2');
+}

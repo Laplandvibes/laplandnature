@@ -3,7 +3,8 @@ import { AppPromoNudge } from './components/AppPromo'
 import { useEffect, useReducer, lazy, Suspense, type ReactNode } from 'react'
 import Nav from './components/Nav'
 import Footer from './components/Footer'
-import CookieBanner from './shared/CookieBanner'
+import Evastelippu from './shared/evasteet/Evastelippu';
+import { EVASTEET } from './evasteasetukset';
 import NewsletterPopup from './components/NewsletterPopup'
 const Home = lazy(() => import('./pages/Home'))
 const NorthernLights = lazy(() => import('./pages/NorthernLights'))
@@ -69,11 +70,6 @@ function LocaleSync() {
     document.documentElement.lang = lang
   }, [lang])
   return null
-}
-
-function LocalisedCookieBanner() {
-  const lang = useLang()
-  return <CookieBanner consentKey="laplandnature_cookie_consent" lang={lang} />
 }
 
 function FooterShell() {
@@ -212,7 +208,7 @@ export default function App() {
         <FooterShell />
       </div>
       </CopyGate>
-      <LocalisedCookieBanner />
+      <Evastelippu asetukset={EVASTEET} />
       <NewsletterPopup />
     <AppPromoNudge />
     </BrowserRouter>
