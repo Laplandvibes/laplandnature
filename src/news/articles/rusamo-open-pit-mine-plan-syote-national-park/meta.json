@@ -1,0 +1,86 @@
+{
+  "slug": "rusamo-open-pit-mine-plan-syote-national-park",
+  "date": "2026-12-24",
+  "hero": {
+    "src": "/images/news/kelot-ruka-posio-lokakuu-1600.webp",
+    "srcSmall": "/images/news/kelot-ruka-posio-lokakuu-800.webp",
+    "srcLarge": "/images/news/kelot-ruka-posio-lokakuu-2400.webp",
+    "avif": {
+      "small": "/images/news/kelot-ruka-posio-lokakuu-800.avif",
+      "src": "/images/news/kelot-ruka-posio-lokakuu-1600.avif",
+      "large": "/images/news/kelot-ruka-posio-lokakuu-2400.avif"
+    },
+    "width": 1600,
+    "height": 838,
+    "position": "50% 45%",
+    "credit": {
+      "author": "LaplandVibes",
+      "license": "© LaplandVibes",
+      "licenseUrl": "https://laplandnature.com/terms",
+      "sourceUrl": "https://laplandnature.com/news",
+      "sourceName": "LaplandVibes",
+      "assetId": "20261010_121834",
+      "taken": "2026-10-10",
+      "retrieved": "2026-12-24",
+      "own": true
+    }
+  },
+  "sources": [
+    {
+      "publisher": "Koillissanomat",
+      "title": "Intialainen yhtiö haluaa avolouhoksen Syötteen kansallispuiston kainaloon – myös suojelualueille",
+      "lang": "fi",
+      "url": "https://www.koillissanomat.fi/intialainen-yhtio-haluaa-avolouhoksen-syotteen-kan/13802825",
+      "date": "2026-12-20"
+    },
+    {
+      "publisher": "Yle",
+      "title": "Kunnanjohtaja Mirva Haataja sanoo suoraan, miksi haluaa kaivoksen eikä valtion suojelemaa metsää",
+      "lang": "fi",
+      "url": "https://yle.fi/a/74-20252871",
+      "date": "2026-10-24"
+    },
+    {
+      "publisher": "Koillissanomat",
+      "title": "Taivalkosken kaivoskaava valmistumassa ensi vuonna, myös ympäristövaikutuksia aletaan selvittää",
+      "lang": "fi",
+      "url": "https://www.koillissanomat.fi/taivalkosken-kaivoskaava-valmistumassa-ensi-vuonna/13536979",
+      "date": "2026-06-11"
+    },
+    {
+      "publisher": "Kaleva",
+      "title": "Taivalkosken kaivoshanke kiihdyttää luontokatoa – vihreä siirtymä on käynnistänyt ryntäyksen syrjäisten alueiden luonnonvaroihin",
+      "lang": "fi",
+      "url": "https://www.kaleva.fi/taivalkosken-kaivoshanke-kiihdyttaa-luontokatoa-vi/13753484",
+      "date": "2026-11-16"
+    },
+    {
+      "publisher": "Daily Northern",
+      "title": "Taivalkoski backs mine over old-forest protection",
+      "lang": "en",
+      "url": "https://www.dailynorthern.com/36217/taivalkoski-backs-mine-over-old-forest-protection/",
+      "date": "2026-10-24"
+    },
+    {
+      "publisher": "Luontoon.fi",
+      "title": "Syöte National Park",
+      "lang": "en",
+      "url": "https://www.luontoon.fi/en/destinations/syote-national-park",
+      "read": "2026-12-23"
+    }
+  ],
+  "ogCard": {
+    "line": "Mine planned next to Syöte park",
+    "focus": "50% 45%"
+  },
+  "embeds": {
+    "facts-rusamo": {
+      "kind": "facts"
+    },
+    "action-stay": {
+      "type": "action",
+      "kind": "stay",
+      "href": "https://go.laplandvibes.com/go/hotels?sid=news_rusamo_syote_stay&ss=Sy%C3%B6te"
+    }
+  }
+}

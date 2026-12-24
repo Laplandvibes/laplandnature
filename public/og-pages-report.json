@@ -1564,5 +1564,92 @@
         "samaKuinKesa": true
       }
     }
+  },
+  "news-rusamo-open-pit-mine-plan-syote-national-park": {
+    "route": "/news/rusamo-open-pit-mine-plan-syote-national-park",
+    "line": "Mine planned next to Syöte park",
+    "kaudet": {
+      "summer": {
+        "hero": "/images/news/kelot-ruka-posio-lokakuu-1600.webp",
+        "bytes": 135510,
+        "sha256": "662e0d21c03926aa30dd94f965f8080db7e2a80c1e66dcc8ada2fc438bffb44b",
+        "heroSha": "74974695cc94042b",
+        "bandH": 168,
+        "photoPct": 73.3,
+        "ink": 20343,
+        "inkBox": [
+          355,
+          28,
+          844,
+          132
+        ],
+        "sanamerkki": "virallinen",
+        "safe": true,
+        "palkki": "yla",
+        "xVapaa": true,
+        "accentP10": 5.06,
+        "accentMed": 5.06,
+        "whiteP10": 17.08,
+        "whiteMed": 17.08,
+        "mean": 111.9,
+        "centerSq": 119,
+        "photoRegion": 138.1,
+        "photoRegionRef": 138.1,
+        "overlayPixels": 0,
+        "maxDiff": 0,
+        "fit": {
+          "size": 74,
+          "lines": 1,
+          "ts": 30,
+          "tagW": 451,
+          "fits": true,
+          "bandH": 168
+        },
+        "contrastOk": true,
+        "zeroOverlay": true,
+        "errors": []
+      },
+      "winter": {
+        "hero": "/images/news/kelot-ruka-posio-lokakuu-1600.webp",
+        "bytes": 135510,
+        "sha256": "662e0d21c03926aa30dd94f965f8080db7e2a80c1e66dcc8ada2fc438bffb44b",
+        "heroSha": "74974695cc94042b",
+        "bandH": 168,
+        "photoPct": 73.3,
+        "ink": 20343,
+        "inkBox": [
+          355,
+          28,
+          844,
+          132
+        ],
+        "sanamerkki": "virallinen",
+        "safe": true,
+        "palkki": "yla",
+        "xVapaa": true,
+        "accentP10": 5.06,
+        "accentMed": 5.06,
+        "whiteP10": 17.08,
+        "whiteMed": 17.08,
+        "mean": 111.9,
+        "centerSq": 119,
+        "photoRegion": 138.1,
+        "photoRegionRef": 138.1,
+        "overlayPixels": 0,
+        "maxDiff": 0,
+        "fit": {
+          "size": 74,
+          "lines": 1,
+          "ts": 30,
+          "tagW": 451,
+          "fits": true,
+          "bandH": 168
+        },
+        "contrastOk": true,
+        "zeroOverlay": true,
+        "errors": [],
+        "samaKuinKesa": true
+      }
+    }
   }
 }

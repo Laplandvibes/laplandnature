@@ -1515,93 +1515,93 @@
       "description": "Metsähallitus aloitti Napapiirin retkeilyalueen hoidon ja matkailun suunnittelun marraskuussa 2026, ja alueen verkkokysely on auki vuoden loppuun."
     },
     "de": {
-      "title": "Wandergebiet Polarkreis: Planung startet bei Rovaniemi",
+      "title": "Wandergebiet Polarkreis. Planung startet bei Rovaniemi",
       "description": "Metsähallitus hat im November 2026 die Planung für Pflege und Tourismus im Wandergebiet Polarkreis begonnen, und eine Online-Umfrage läuft bis zum Jahresende."
     },
     "ja": {
-      "title": "北極圏ハイキングエリア：ロヴァニエミ近郊で計画開始",
+      "title": "北極圏ハイキングエリア、ロヴァニエミ近郊で計画開始",
       "description": "メッツァハッリトゥスは2026年11月、北極圏ハイキングエリアの管理と観光の計画づくりを始めました。だれでも答えられるアンケートは年末まで開いています。"
     },
     "es": {
-      "title": "Zona de senderismo del Círculo Polar: empieza el plan",
+      "title": "Zona de senderismo del Círculo Polar. Empieza el plan",
       "description": "Metsähallitus inició en noviembre de 2026 los planes de la zona de senderismo del Círculo Polar, y la encuesta en línea está abierta hasta fin de año."
     },
     "pt-BR": {
-      "title": "Área de trilhas do Círculo Polar: planejamento começa",
+      "title": "Área de trilhas do Círculo Polar. Planejamento começa",
       "description": "A Metsähallitus começou em novembro de 2026 os planos de manejo e turismo da área de trilhas do Círculo Polar; a consulta online fica aberta até o fim do ano."
     },
     "zh-CN": {
-      "title": "北极圈徒步区：罗瓦涅米近郊启动规划",
+      "title": "北极圈徒步区，罗瓦涅米近郊启动规划",
       "description": "Metsähallitus于2026年11月启动了北极圈徒步区的管理与旅游规划，面向区域使用者、当地居民和其他关心此事者的在线问卷开放至今年年底。"
     },
     "ko": {
-      "title": "북극권 하이킹 구역: 로바니에미 인근 계획 시작",
+      "title": "북극권 하이킹 구역, 로바니에미 인근 계획 시작",
       "description": "Metsähallitus가 2026년 11월 북극권 하이킹 구역의 관리·관광 계획을 시작했고, 온라인 설문은 연말까지 열려 있습니다."
     },
     "fr": {
-      "title": "Zone de randonnée du Cercle polaire : plan en préparation",
+      "title": "Zone de randonnée du Cercle polaire. Plan en préparation",
       "description": "Metsähallitus a lancé en novembre 2026 les plans de la zone de randonnée du Cercle polaire ; l'enquête en ligne est ouverte jusqu'à la fin de l'année."
     },
     "it": {
-      "title": "Area escursionistica del Circolo polare: al via i piani",
+      "title": "Area escursionistica del Circolo polare. Al via i piani",
       "description": "Metsähallitus ha avviato a novembre 2026 i piani di gestione e turismo dell'area escursionistica del Circolo polare; sondaggio aperto fino a fine anno."
     },
     "nl": {
-      "title": "Wandelgebied Poolcirkel: planning start bij Rovaniemi",
+      "title": "Wandelgebied Poolcirkel. Planning start bij Rovaniemi",
       "description": "Metsähallitus begon in november 2026 met de beheer- en toerismeplannen voor wandelgebied Poolcirkel, en een online enquête loopt tot het einde van het jaar."
     },
     "sv": {
-      "title": "Polcirkelns strövområde: planeringen startar nära Rovaniemi",
+      "title": "Polcirkelns strövområde. Planeringen startar nära Rovaniemi",
       "description": "Forststyrelsen inledde i november 2026 planeringen av skötsel och turism i Polcirkelns strövområde, och en webbenkät är öppen till årets slut."
     }
   },
   "/news/kilpisjarvi-reindeer-grazing-pollinators": {
     "en": {
-      "title": "Kilpisjärvi: reindeer grazing and arctic pollinators",
+      "title": "Kilpisjärvi. Reindeer grazing and arctic pollinators",
       "description": "A long-running Kilpisjärvi experiment found that reindeer grazing changes flower and insect relationships on the fells more than added nutrients do."
     },
     "fi": {
-      "title": "Kilpisjärvi: porolaidunnus ja tunturin pölyttäjät",
+      "title": "Kilpisjärvi. Porolaidunnus ja tunturin pölyttäjät",
       "description": "Kilpisjärven pitkäaikainen koe osoitti, että porojen laidunnus muokkaa tunturin kukkien ja hyönteisten suhteita voimakkaammin kuin ravinnelisäys."
     },
     "de": {
-      "title": "Kilpisjärvi: Rentierbeweidung und arktische Bestäuber",
-      "description": "Ein langjähriger Versuch bei Kilpisjärvi zeigt: Rentierbeweidung verändert das Verhältnis von Blüten und Insekten im Fjell stärker als zusätzliche Nährstoffe."
+      "title": "Kilpisjärvi. Rentierbeweidung und arktische Bestäuber",
+      "description": "Ein langjähriger Versuch bei Kilpisjärvi zeigt. Rentierbeweidung verändert das Verhältnis von Blüten und Insekten im Fjell stärker als zusätzliche Nährstoffe."
     },
     "ja": {
-      "title": "キルピスヤルヴィ：トナカイ放牧と北極の送粉者",
+      "title": "キルピスヤルヴィ、トナカイ放牧と北極の送粉者",
       "description": "キルピスヤルヴィの長期試験で、トナカイの放牧は養分の追加よりも強く、山地の花と昆虫の関係を変えていることが分かりました。効果はやせたツンドラで最も大きく、柵で守った草地に昆虫が最も多く集まりました。"
     },
     "es": {
-      "title": "Kilpisjärvi: pastoreo de renos y polinizadores",
+      "title": "Kilpisjärvi. Pastoreo de renos y polinizadores",
       "description": "Un experimento de larga duración en Kilpisjärvi muestra que el pastoreo de renos altera la relación entre flores e insectos más que añadir nutrientes."
     },
     "pt-BR": {
-      "title": "Kilpisjärvi: pastoreio de renas e polinizadores",
+      "title": "Kilpisjärvi. Pastoreio de renas e polinizadores",
       "description": "Um experimento de longa duração em Kilpisjärvi mostra que o pastoreio de renas muda a relação entre flores e insetos mais do que a adição de nutrientes."
     },
     "zh-CN": {
-      "title": "基尔皮斯耶尔维：驯鹿放牧与北极传粉者",
+      "title": "基尔皮斯耶尔维，驯鹿放牧与北极传粉者",
       "description": "基尔皮斯耶尔维的长期试验显示，驯鹿放牧对山地花与昆虫关系的影响比追加养分更强烈。效果在贫瘠苔原上最明显，用围栏挡住放牧的草地吸引到的昆虫最多。"
     },
     "ko": {
-      "title": "킬피스야르비: 순록 방목과 북극의 수분매개자",
+      "title": "킬피스야르비, 순록 방목과 북극의 수분매개자",
       "description": "킬피스야르비의 장기 실험에서 순록 방목이 양분 추가보다 산지의 꽃과 곤충 관계를 더 크게 바꾸는 것으로 나타났습니다. 효과는 척박한 툰드라에서 가장 컸고, 울타리로 막은 초지에 곤충이 가장 많이 모였습니다."
     },
     "fr": {
-      "title": "Kilpisjärvi : pâturage des rennes et pollinisateurs",
+      "title": "Kilpisjärvi. Pâturage des rennes et pollinisateurs",
       "description": "Une expérience de longue durée à Kilpisjärvi montre que le pâturage des rennes modifie la relation entre fleurs et insectes plus que l'apport de nutriments."
     },
     "it": {
-      "title": "Kilpisjärvi: pascolo delle renne e impollinatori",
+      "title": "Kilpisjärvi. Pascolo delle renne e impollinatori",
       "description": "Un esperimento di lunga durata a Kilpisjärvi mostra che il pascolo delle renne cambia il rapporto tra fiori e insetti più dell'aggiunta di nutrienti."
     },
     "nl": {
-      "title": "Kilpisjärvi: rendierbegrazing en bestuivers",
+      "title": "Kilpisjärvi. Rendierbegrazing en bestuivers",
       "description": "Een langlopend experiment bij Kilpisjärvi laat zien dat rendierbegrazing de band tussen bloemen en insecten sterker verandert dan extra voedingsstoffen."
     },
     "sv": {
-      "title": "Kilpisjärvi: renbete och fjällets pollinatörer",
+      "title": "Kilpisjärvi. Renbete och fjällets pollinatörer",
       "description": "Ett långvarigt försök vid Kilpisjärvi visar att renbete förändrar förhållandet mellan blommor och insekter på fjället mer än tillförda näringsämnen gör."
     }
   },
@@ -1611,97 +1611,97 @@
       "description": "A local river association and the company Hiilipörssi are blocking mire ditches and building wetlands so that less humus and fewer nutrients reach the river."
     },
     "fi": {
-      "title": "Kuusinkijoki: valuma-alueen soita ja peltoja ennallistetaan",
+      "title": "Kuusinkijoki. Valuma-alueen soita ja peltoja ennallistetaan",
       "description": "Kuusinkijoki kuntoon ry ja Hiilipörssi tukkivat suo-ojia ja rakentavat kosteikkoja, jotta jokeen valuisi vähemmän humusta ja ravinteita."
     },
     "de": {
-      "title": "Kuusinkijoki: Moore und Felder im Einzugsgebiet renaturiert",
+      "title": "Kuusinkijoki. Moore und Felder im Einzugsgebiet renaturiert",
       "description": "Ein lokaler Flussverein und die Firma Hiilipörssi verschließen Moorgräben und legen Feuchtgebiete an, damit weniger Humus und Nährstoffe in den Fluss gelangen."
     },
     "ja": {
-      "title": "クーシンキ川：流域の湿原と農地を再生",
+      "title": "クーシンキ川、流域の湿原と農地を再生",
       "description": "地元の河川団体と企業Hiilipörssiが、湿原の排水溝をふさぎ、湿地を造っています。川に流れ込む腐植質と栄養塩を減らすための取り組みです。"
     },
     "es": {
-      "title": "Río Kuusinkijoki: restauran turberas y campos de su cuenca",
+      "title": "Río Kuusinkijoki. Restauran turberas y campos de su cuenca",
       "description": "Una asociación local dedicada al río y la empresa Hiilipörssi bloquean zanjas en turberas y crean humedales para que al río lleguen menos humus y nutrientes."
     },
     "pt-BR": {
-      "title": "Kuusinkijoki: turfeiras e campos da bacia são restaurados",
+      "title": "Kuusinkijoki. Turfeiras e campos da bacia são restaurados",
       "description": "Uma associação local dedicada ao rio e a empresa Hiilipörssi bloqueiam valas em turfeiras e criam áreas úmidas para que menos húmus e nutrientes cheguem ao rio."
     },
     "zh-CN": {
-      "title": "库辛基河：修复流域内的沼泽与农田",
+      "title": "库辛基河，修复流域内的沼泽与农田",
       "description": "在库萨莫，当地一个河流协会与Hiilipörssi公司正在堵塞沼泽排水沟、建设湿地，以减少流入河中的腐殖质和营养物质。"
     },
     "ko": {
-      "title": "쿠싱키강: 유역의 습원과 농지 복원",
+      "title": "쿠싱키강, 유역의 습원과 농지 복원",
       "description": "지역 하천 단체와 기업 Hiilipörssi가 습원 배수로를 막고 습지를 조성하고 있습니다. 강으로 흘러드는 부식질과 영양염류를 줄이기 위한 작업입니다."
     },
     "fr": {
-      "title": "Kuusinkijoki : restauration des tourbières et des champs",
+      "title": "Kuusinkijoki. Restauration des tourbières et des champs",
       "description": "Une association locale et la société Hiilipörssi ferment des fossés de tourbières et créent des zones humides pour limiter l’apport d’humus et de nutriments."
     },
     "it": {
-      "title": "Kuusinkijoki: ripristino di torbiere e campi nel bacino",
+      "title": "Kuusinkijoki. Ripristino di torbiere e campi nel bacino",
       "description": "Un’associazione locale per il fiume e l’azienda Hiilipörssi chiudono i fossi delle torbiere e creano zone umide perché al fiume arrivino meno humus e nutrienti."
     },
     "nl": {
-      "title": "Kuusinkijoki: herstel van venen en akkers in stroomgebied",
+      "title": "Kuusinkijoki. Herstel van venen en akkers in stroomgebied",
       "description": "Een lokale riviervereniging en het bedrijf Hiilipörssi dichten veengreppels en leggen wetlands aan, zodat minder humus en voedingsstoffen de rivier bereiken."
     },
     "sv": {
-      "title": "Kuusinkijoki: avrinningsområdets myrar och åkrar restaureras",
+      "title": "Kuusinkijoki. Avrinningsområdets myrar och åkrar restaureras",
       "description": "En lokal älvförening och företaget Hiilipörssi lägger igen myrdiken och anlägger våtmarker så att mindre humus och färre näringsämnen når älven."
     }
   },
   "/news/levi-immeljarvi-weak-ice-police-warning": {
     "en": {
-      "title": "Levi ice warning: tourist groups on Immeljärvi",
+      "title": "Levi ice warning. Tourist groups on Immeljärvi",
       "description": "Lapland police had several reports of tourist groups on the new ice of Immeljärvi at Levi on 14 November 2026, and reindeer collisions across Lapland."
     },
     "fi": {
-      "title": "Levin Immeljärvi: turistiryhmiä heikolla jäällä",
+      "title": "Levin Immeljärvi. Turistiryhmiä heikolla jäällä",
       "description": "Lapin poliisille tuli vuorokaudessa useita ilmoituksia turistiryhmistä Levin Immeljärven jäällä 14.11.2026. Porokolareita sattui ympäri Lappia."
     },
     "de": {
-      "title": "Levi: Touristengruppen auf dem Eis des Immeljärvi",
+      "title": "Levi. Touristengruppen auf dem Eis des Immeljärvi",
       "description": "Lapplands Polizei erhielt am 14. November 2026 mehrere Meldungen über Touristengruppen auf dem Neueis des Immeljärvi bei Levi, dazu Rentierunfälle in Lappland."
     },
     "ja": {
-      "title": "レヴィの氷に注意：イメルヤルヴィに観光客",
+      "title": "レヴィの氷に注意、イメルヤルヴィに観光客",
       "description": "2026年11月14日、ラップランド警察にレヴィのイメルヤルヴィの新しい氷を歩く観光客グループの通報が相次ぎ、ラップランド各地でトナカイ衝突も起きました。"
     },
     "es": {
-      "title": "Levi, aviso de hielo: turistas en el Immeljärvi",
+      "title": "Levi, aviso de hielo. Turistas en el Immeljärvi",
       "description": "La policía de Laponia recibió el 14 de noviembre de 2026 varios avisos de grupos de turistas sobre el hielo nuevo del Immeljärvi, en Levi, y choques con renos."
     },
     "pt-BR": {
-      "title": "Levi, alerta de gelo: turistas no Immeljärvi",
+      "title": "Levi, alerta de gelo. Turistas no Immeljärvi",
       "description": "A polícia da Lapônia recebeu em 14 de novembro de 2026 vários registros de grupos de turistas no gelo novo do Immeljärvi, em Levi, e colisões com renas."
     },
     "zh-CN": {
-      "title": "莱维冰情警告：游客走上伊梅尔耶尔维",
+      "title": "莱维冰情警告，游客走上伊梅尔耶尔维",
       "description": "2026年11月14日，拉普兰警方在一天之内接到多起报警，称有游客团体走上莱维旁伊梅尔耶尔维湖刚结成的冰面，拉普兰各地同时发生多起驯鹿碰撞事故。"
     },
     "ko": {
-      "title": "레비 얼음 주의: 임멜야르비에 관광객 무리",
+      "title": "레비 얼음 주의, 임멜야르비에 관광객 무리",
       "description": "2026년 11월 14일 라플란드 경찰에 레비 임멜야르비의 갓 언 얼음을 걷는 관광객 무리 신고가 잇따랐고, 순록 충돌도 곳곳에서 났습니다."
     },
     "fr": {
-      "title": "Glace à Levi : des touristes sur l'Immeljärvi",
+      "title": "Glace à Levi. Des touristes sur l'Immeljärvi",
       "description": "Plusieurs groupes de touristes ont marché sur la glace neuve de l'Immeljärvi, à Levi, le 14 novembre 2026. La police signale des collisions avec des rennes."
     },
     "it": {
-      "title": "Levi, allarme ghiaccio: turisti sull'Immeljärvi",
+      "title": "Levi, allarme ghiaccio. Turisti sull'Immeljärvi",
       "description": "Il 14 novembre 2026 più gruppi di turisti sono saliti sul ghiaccio nuovo dell'Immeljärvi, a Levi. La polizia segnala anche incidenti con le renne in Lapponia."
     },
     "nl": {
-      "title": "Levi, ijswaarschuwing: toeristen op het Immeljärvi",
+      "title": "Levi, ijswaarschuwing. Toeristen op het Immeljärvi",
       "description": "Toeristengroepen liepen op 14 november 2026 het nieuwe ijs van het Immeljärvi bij Levi op. De politie in Lapland meldt ook aanrijdingen met rendieren."
     },
     "sv": {
-      "title": "Isvarning i Levi: turistgrupper på Immeljärvi",
+      "title": "Isvarning i Levi. Turistgrupper på Immeljärvi",
       "description": "Lapplands polis fick flera anmälningar om turistgrupper på nyisen på Immeljärvi i Levi den 14 november 2026, och om renkrockar runt om i Lappland."
     }
   },
@@ -1765,7 +1765,7 @@
       "description": "Metsähallituksen oma asiakaspalvelu päättyi Kellokkaassa, Hetassa, Siidassa ja Naavassa 11.11.2026. Mikä on yhä auki ja mistä luvat saa nyt."
     },
     "de": {
-      "title": "Lappland: Besucherzentren ohne Metsähallitus-Service",
+      "title": "Lappland. Besucherzentren ohne Metsähallitus-Service",
       "description": "Metsähallitus beendete seinen eigenen Kundendienst in Kellokas, Hetta, Siida und Naava am 11. November 2026. Was offen bleibt und wo es Genehmigungen gibt."
     },
     "ja": {
@@ -1773,15 +1773,15 @@
       "description": "メッツァハッリトゥスは2026年11月11日、Kellokas、ヘッタ、Siida、Naavaでの窓口業務を終了しました。開いている場所と、許可証の入手先。"
     },
     "es": {
-      "title": "Laponia: centros de naturaleza sin Metsähallitus",
+      "title": "Laponia. Centros de naturaleza sin Metsähallitus",
       "description": "Metsähallitus cerró su propia atención en Kellokas, Hetta, Siida y Naava el 11 de noviembre de 2026. Esto sigue abierto y así se consiguen los permisos."
     },
     "pt-BR": {
-      "title": "Lapônia: centros de natureza sem Metsähallitus",
+      "title": "Lapônia. Centros de natureza sem Metsähallitus",
       "description": "A Metsähallitus encerrou o próprio atendimento em Kellokas, Hetta, Siida e Naava em 11 de novembro de 2026. O que continua aberto e onde obter licenças."
     },
     "zh-CN": {
-      "title": "拉普兰游客中心：Metsähallitus窗口服务终止",
+      "title": "拉普兰游客中心，Metsähallitus窗口服务终止",
       "description": "Metsähallitus于2026年11月11日终止了在Kellokas、Hetta、Siida和Naava的自有窗口服务。哪些还开着，许可在哪里买。"
     },
     "ko": {
@@ -1789,15 +1789,15 @@
       "description": "Metsähallitus는 2026년 11월 11일 Kellokas, 헤타, Siida, Naava의 창구를 닫았습니다. 무엇이 남았을까요?"
     },
     "fr": {
-      "title": "Laponie : quatre centres nature sans accueil Metsähallitus",
+      "title": "Laponie. Quatre centres nature sans accueil Metsähallitus",
       "description": "Metsähallitus a mis fin à son propre accueil à Kellokas, Hetta, Siida et Naava le 11 novembre 2026. Ce qui reste ouvert et où obtenir les permis."
     },
     "it": {
-      "title": "Lapponia: centri natura senza sportello Metsähallitus",
+      "title": "Lapponia. Centri natura senza sportello Metsähallitus",
       "description": "Metsähallitus ha chiuso il proprio servizio a Kellokas, Hetta, Siida e Naava l'11 novembre 2026. Quello che resta aperto e dove ottenere i permessi."
     },
     "nl": {
-      "title": "Lapland: bezoekerscentra zonder Metsähallitus-balie",
+      "title": "Lapland. Bezoekerscentra zonder Metsähallitus-balie",
       "description": "Metsähallitus stopte op 11 november 2026 met de eigen klantenservice in Kellokas, Hetta, Siida en Naava. Wat nog open is en waar u nu vergunningen krijgt."
     },
     "sv": {
@@ -1855,103 +1855,153 @@
       "description": "Forststyrelsens Naturtjänster och Muonio kommun har kommit överens om att flera ödestugor och vindskydd övergår till kommunen i början av 2027."
     }
   },
+  "/news/rusamo-open-pit-mine-plan-syote-national-park": {
+    "en": {
+      "title": "Rusamo mine plan next to Syöte National Park",
+      "description": "An Indian company is exploring for copper, nickel and gold at Rusamo in Taivalkoski. Nothing is decided, and opening a mine would take at least 5–10 years."
+    },
+    "fi": {
+      "title": "Rusamon kaivoshanke Syötteen kansallispuiston vieressä",
+      "description": "Intialainen yhtiö etsii kuparia, nikkeliä ja kultaa Taivalkosken Rusamosta. Päätöstä kaivoksesta ei ole, ja sen avaaminen veisi vähintään 5–10 vuotta."
+    },
+    "de": {
+      "title": "Minenprojekt Rusamo neben dem Syöte-Nationalpark",
+      "description": "Ein indisches Unternehmen sucht in Rusamo in Taivalkoski nach Kupfer, Nickel und Gold. Entschieden ist nichts, eine Mine käme frühestens in 5–10 Jahren."
+    },
+    "ja": {
+      "title": "ルサモ鉱山計画、シュオテ国立公園の隣に",
+      "description": "インド企業がタイヴァルコスキのルサモで銅、ニッケル、金の探査を進めています。まだ何も決まっておらず、鉱山の開設には少なくとも5～10年かかります。"
+    },
+    "es": {
+      "title": "Proyecto minero de Rusamo junto al Parque nacional de Syöte",
+      "description": "Una empresa india busca cobre, níquel y oro en Rusamo, en Taivalkoski. No hay nada decidido, y abrir una mina llevaría al menos 5–10 años."
+    },
+    "pt-BR": {
+      "title": "Projeto de mina em Rusamo junto ao Parque Nacional de Syöte",
+      "description": "Uma empresa indiana procura cobre, níquel e ouro em Rusamo, em Taivalkoski. Nada foi decidido, e abrir uma mina levaria ao menos 5–10 anos."
+    },
+    "zh-CN": {
+      "title": "Syöte国家公园旁的Rusamo矿山计划",
+      "description": "一家印度公司正在Taivalkoski的Rusamo勘探铜、镍和金。目前还没有作出任何决定，而这座矿山要真正开工投产，至少还需要5–10年。"
+    },
+    "ko": {
+      "title": "쉬외테 국립공원 옆 루사모 광산 계획",
+      "description": "인도 기업이 타이발코스키의 루사모에서 구리와 니켈, 금을 탐사하고 있습니다. 결정된 것은 없고, 광산을 열려면 적어도 5–10년이 걸립니다."
+    },
+    "fr": {
+      "title": "Projet de mine de Rusamo près du parc national de Syöte",
+      "description": "Une société indienne prospecte le cuivre, le nickel et l’or à Rusamo, à Taivalkoski. Rien n’est décidé, et ouvrir une mine prendrait au moins 5–10 ans."
+    },
+    "it": {
+      "title": "Progetto minerario Rusamo vicino al Parco nazionale di Syöte",
+      "description": "Una società indiana cerca rame, nichel e oro a Rusamo, a Taivalkoski. Nulla è deciso e per aprire una miniera servirebbero almeno 5–10 anni."
+    },
+    "nl": {
+      "title": "Mijnplan Rusamo naast het nationale park Syöte",
+      "description": "Een Indiaas bedrijf zoekt koper, nikkel en goud in Rusamo in Taivalkoski. Er is niets besloten en een mijn openen zou minstens 5–10 jaar duren."
+    },
+    "sv": {
+      "title": "Gruvplanen i Rusamo intill Syöte nationalpark",
+      "description": "Ett indiskt bolag letar efter koppar, nickel och guld i Rusamo i Taivalkoski. Inget är beslutat, och det skulle ta minst 5–10 år att öppna en gruva."
+    }
+  },
   "/news/sakatti-mine-viiankiaapa-compensation": {
     "en": {
-      "title": "Sakatti mine and Viiankiaapa: compensation plan falls short",
+      "title": "Sakatti mine and Viiankiaapa. Compensation plan falls short",
       "description": "Metsähallitus and the Finnish Supervisory Agency (LVV) say AA Sakatti Mining's plan to compensate for harm to the protected Viiankiaapa mire is not enough."
     },
     "fi": {
-      "title": "Sakatin kaivos ja Viiankiaapa: korvaussuunnitelma ei riitä",
+      "title": "Sakatin kaivos ja Viiankiaapa. Korvaussuunnitelma ei riitä",
       "description": "Metsähallitus sekä Lupa- ja valvontavirasto pitävät AA Sakatti Miningin suunnitelmaa suojellun Viiankiaavan haittojen korvaamiseksi riittämättömänä."
     },
     "de": {
-      "title": "Sakatti-Mine und Viiankiaapa: Ausgleichsplan unzureichend",
+      "title": "Sakatti-Mine und Viiankiaapa. Ausgleichsplan unzureichend",
       "description": "Metsähallitus und die Genehmigungsbehörde LVV halten den Plan von AA Sakatti Mining zum Ausgleich der Schäden am geschützten Moor Viiankiaapa für unzureichend."
     },
     "ja": {
-      "title": "サカッティ鉱山とヴィーアンキアーパ湿原：代償措置計画は不十分",
+      "title": "サカッティ鉱山とヴィーアンキアーパ湿原、代償措置計画は不十分",
       "description": "メッツァハッリトゥスと許認可当局LVVは、保護されたヴィーアンキアーパ湿原への悪影響を埋め合わせるAA Sakatti Miningの計画は不十分だとしています。"
     },
     "es": {
-      "title": "Mina de Sakatti y Viiankiaapa: compensación insuficiente",
+      "title": "Mina de Sakatti y Viiankiaapa. Compensación insuficiente",
       "description": "Metsähallitus y la autoridad de permisos LVV ven insuficiente el plan de AA Sakatti Mining para compensar el daño a la turbera protegida de Viiankiaapa."
     },
     "pt-BR": {
-      "title": "Mina de Sakatti e Viiankiaapa: compensação insuficiente",
+      "title": "Mina de Sakatti e Viiankiaapa. Compensação insuficiente",
       "description": "Para a Metsähallitus e a autoridade de licenciamento LVV, não basta o plano da AA Sakatti Mining para compensar os danos à turfeira protegida de Viiankiaapa."
     },
     "zh-CN": {
-      "title": "萨卡蒂矿与维安基阿帕沼泽：补偿计划不足",
+      "title": "萨卡蒂矿与维安基阿帕沼泽，补偿计划不足",
       "description": "Metsähallitus和许可主管机构LVV认为，AA Sakatti Mining为弥补对受保护的维安基阿帕沼泽造成的损害而制定的计划并不充分。"
     },
     "ko": {
-      "title": "사카티 광산과 비안키아파: 습원 보상 계획 불충분",
+      "title": "사카티 광산과 비안키아파, 습원 보상 계획 불충분",
       "description": "Metsähallitus와 인허가 당국 LVV는 AA Sakatti Mining이 보호 습원 비안키아파에 끼칠 피해를 보상하려고 세운 계획이 충분하지 않다고 밝혔습니다."
     },
     "fr": {
-      "title": "Mine de Sakatti et Viiankiaapa : compensation insuffisante",
+      "title": "Mine de Sakatti et Viiankiaapa. Compensation insuffisante",
       "description": "Metsähallitus et l'autorité des permis LVV jugent insuffisant le plan d'AA Sakatti Mining pour compenser les atteintes à la tourbière protégée de Viiankiaapa."
     },
     "it": {
-      "title": "Miniera di Sakatti e Viiankiaapa: compensazione inadeguata",
+      "title": "Miniera di Sakatti e Viiankiaapa. Compensazione inadeguata",
       "description": "Metsähallitus e l'autorità LVV giudicano insufficiente il piano di AA Sakatti Mining per compensare i danni alla torbiera protetta di Viiankiaapa."
     },
     "nl": {
-      "title": "Sakatti-mijn en Viiankiaapa: compensatieplan schiet tekort",
+      "title": "Sakatti-mijn en Viiankiaapa. Compensatieplan schiet tekort",
       "description": "Metsähallitus en de vergunningsdienst LVV vinden het plan van AA Sakatti Mining om de schade aan het beschermde veen Viiankiaapa te compenseren onvoldoende."
     },
     "sv": {
-      "title": "Sakattigruvan och Viiankiaapa: kompensationen räcker inte",
+      "title": "Sakattigruvan och Viiankiaapa. Kompensationen räcker inte",
       "description": "Metsähallitus och tillståndsmyndigheten LVV anser att AA Sakatti Minings plan för att kompensera skadorna på den skyddade myren Viiankiaapa inte räcker."
     }
   },
   "/news/syote-bioblitz-1549-species-2026": {
     "en": {
-      "title": "Syöte National Park BioBlitz: 1,549 species in 24 hours",
+      "title": "Syöte National Park BioBlitz. 1,549 Species in 24 hours",
       "description": "About 50 experts searched Syöte National Park for 24 hours in August. More than half of the species they found had never been recorded in the area before."
     },
     "fi": {
-      "title": "Syötteen Bioblitz: 1 549 eliölajia vuorokaudessa",
+      "title": "Syötteen Bioblitz. 1 549 Eliölajia vuorokaudessa",
       "description": "Noin 50 asiantuntijaa etsi lajeja Syötteen kansallispuistosta vuorokauden ajan elokuussa. Yli puolta löydetyistä lajeista ei ollut aiemmin havaittu alueelta."
     },
     "de": {
-      "title": "BioBlitz im Syöte-Nationalpark: 1.549 Arten in 24 Stunden",
+      "title": "BioBlitz im Syöte-Nationalpark. 1.549 Arten in 24 Stunden",
       "description": "Rund 50 Fachleute suchten im August 24 Stunden lang im Syöte-Nationalpark nach Arten. Über die Hälfte der Funde war dort zuvor nie nachgewiesen worden."
     },
     "ja": {
-      "title": "シュオテ国立公園のBioBlitz：24時間で1549種",
+      "title": "シュオテ国立公園のBioBlitz、24時間で1549種",
       "description": "8月、約50人の専門家がシュオテ国立公園で24時間にわたって生物の種を調べました。見つかった種の半数以上は、この地域でそれまで一度も記録されたことのないものでした。"
     },
     "es": {
-      "title": "Parque nacional de Syöte: 1549 especies en 24 horas",
+      "title": "Parque nacional de Syöte. 1549 Especies en 24 horas",
       "description": "Unos 50 expertos buscaron especies en el Parque nacional de Syöte durante 24 horas en agosto. Más de la mitad nunca se habían registrado antes en la zona."
     },
     "pt-BR": {
-      "title": "Parque Nacional de Syöte: 1.549 espécies em 24 horas",
+      "title": "Parque Nacional de Syöte. 1.549 Espécies em 24 horas",
       "description": "Cerca de 50 especialistas procuraram espécies no Parque Nacional de Syöte por 24 horas em agosto. Mais da metade nunca tinha sido registrada na área."
     },
     "zh-CN": {
-      "title": "Syöte国家公园BioBlitz：24小时1549个物种",
+      "title": "Syöte国家公园BioBlitz，24小时1549个物种",
       "description": "8月，约50名专家在芬兰北部的Syöte国家公园连续24小时开展物种调查。在他们找到的所有物种中，有一半以上此前从未在该地区留下过任何记录。"
     },
     "ko": {
-      "title": "쉬외테 국립공원 BioBlitz: 24시간 동안 1549종",
+      "title": "쉬외테 국립공원 BioBlitz, 24시간 동안 1549종",
       "description": "8월에 전문가 약 50명이 24시간 동안 쉬외테 국립공원에서 생물종을 조사했습니다. 발견된 종의 절반 이상은 이 지역에서 한 번도 기록된 적이 없던 종입니다."
     },
     "fr": {
-      "title": "BioBlitz au parc national de Syöte : 1 549 espèces en 24 h",
+      "title": "BioBlitz au parc national de Syöte. 1 549 Espèces en 24 h",
       "description": "Environ 50 experts ont exploré le parc national de Syöte pendant 24 heures en août. Plus de la moitié des espèces relevées n'y avaient jamais été signalées."
     },
     "it": {
-      "title": "BioBlitz nel Parco nazionale di Syöte: 1.549 specie in 24 h",
+      "title": "BioBlitz nel Parco nazionale di Syöte. 1.549 Specie in 24 h",
       "description": "Circa 50 esperti hanno esplorato il Parco nazionale di Syöte per 24 ore ad agosto. Più della metà delle specie trovate non era mai stata segnalata nella zona."
     },
     "nl": {
-      "title": "BioBlitz in nationaal park Syöte: 1.549 soorten in 24 uur",
+      "title": "BioBlitz in nationaal park Syöte. 1.549 Soorten in 24 uur",
       "description": "Ongeveer 50 experts zochten in augustus 24 uur lang naar soorten in het nationale park Syöte. Ruim de helft van de vondsten was er nooit eerder waargenomen."
     },
     "sv": {
-      "title": "BioBlitz i Syöte nationalpark: 1 549 arter på 24 timmar",
+      "title": "BioBlitz i Syöte nationalpark. 1 549 Arter på 24 timmar",
       "description": "Omkring 50 experter letade efter arter i Syöte nationalpark i 24 timmar i augusti. Över hälften av arterna hade aldrig tidigare påträffats i området."
     }
   },
@@ -1965,7 +2015,7 @@
       "description": "Haaparannan kunta asensi Tornionjoen suulle tutka-antureita. Lukemat näkyvät netissä, ja niillä halutaan huomata tulvariski ajoissa erityisesti keväällä."
     },
     "de": {
-      "title": "Tornionjoki: Wasserstand an der Mündung live",
+      "title": "Tornionjoki. Wasserstand an der Mündung live",
       "description": "Haparanda hat am Tornionjoki Radarsensoren installiert. Die Messwerte sind in Echtzeit online und sollen Hochwassergefahr früh anzeigen, vor allem im Frühjahr."
     },
     "ja": {
@@ -1973,11 +2023,11 @@
       "description": "ハパランダ市がトルニオ川沿いにレーダーセンサーを設置しました。測定値はネット上にリアルタイムで公開され、特に春に洪水の危険を早めに知らせることを目的としています。"
     },
     "es": {
-      "title": "Tornionjoki: nivel del agua en directo en la desembocadura",
+      "title": "Tornionjoki. Nivel del agua en directo en la desembocadura",
       "description": "Haparanda instaló sensores de radar en el Tornionjoki. Las lecturas, en línea en tiempo real, buscan anticipar el riesgo de inundación, sobre todo en primavera."
     },
     "pt-BR": {
-      "title": "Rio Tornionjoki: nível da água ao vivo na foz",
+      "title": "Rio Tornionjoki. Nível da água ao vivo na foz",
       "description": "Haparanda instalou sensores de radar no rio Tornionjoki. As leituras ficam online em tempo real para mostrar cedo o risco de enchente, sobretudo na primavera."
     },
     "zh-CN": {
@@ -1989,33 +2039,33 @@
       "description": "하파란다시가 토르니오강을 따라 레이더 센서를 설치했습니다. 측정값은 인터넷에 실시간으로 공개되며, 특히 봄철에 홍수 위험을 미리 알아차리도록 돕기 위한 것입니다."
     },
     "fr": {
-      "title": "Tornionjoki : niveau de l'eau en direct à l'embouchure",
+      "title": "Tornionjoki. Niveau de l'eau en direct à l'embouchure",
       "description": "Haparanda a installé des capteurs radar sur la Tornionjoki. Les relevés sont en ligne en temps réel pour signaler tôt un risque de crue, surtout au printemps."
     },
     "it": {
-      "title": "Tornionjoki: livello dell'acqua in tempo reale alla foce",
+      "title": "Tornionjoki. Livello dell'acqua in tempo reale alla foce",
       "description": "Haparanda ha installato sensori radar sul Tornionjoki. I dati sono online in tempo reale per segnalare presto il rischio di piena, soprattutto in primavera."
     },
     "nl": {
-      "title": "Tornionjoki: waterstand bij de monding live",
+      "title": "Tornionjoki. Waterstand bij de monding live",
       "description": "Haparanda heeft radarsensoren langs de Tornionjoki geplaatst. De metingen staan live online en moeten overstromingsgevaar vroeg tonen, vooral in het voorjaar."
     },
     "sv": {
-      "title": "Torne älv: vattennivån vid mynningen i realtid",
+      "title": "Torne älv. Vattennivån vid mynningen i realtid",
       "description": "Haparanda kommun har satt upp radarsensorer längs Torne älv. Mätvärdena visas i realtid på nätet och ska varna tidigt för översvämningsrisk, särskilt på våren."
     }
   },
   "/news/when-does-it-snow-in-lapland-month-by-month": {
     "en": {
       "title": "When does it snow in Lapland? Snow month by month",
-      "description": "Snow in Lapland: the first snow cover typically comes in October, the snow is deepest in March and April, and it melts in May. Station figures for each month."
+      "description": "Snow in Lapland. The first snow cover typically comes in October, the snow is deepest in March and April, and it melts in May. Station figures for each month."
     },
     "fi": {
       "title": "Milloin Lapissa on lunta? Lumitilanne kuukausittain",
       "description": "Milloin Lappiin tulee lumi? Ensilumi tulee tyypillisesti lokakuussa, lunta on eniten maalis-huhtikuussa ja se sulaa toukokuussa. Luvut kuukausittain."
     },
     "de": {
-      "title": "Schnee in Lappland: wann und wie viel, Monat für Monat",
+      "title": "Schnee in Lappland. Wann und wie viel, Monat für Monat",
       "description": "Wann liegt Schnee in Lappland? Die erste Schneedecke kommt meist im Oktober, am meisten Schnee liegt im März und April, im Mai schmilzt er. Werte je Monat."
     },
     "ja": {
@@ -2023,85 +2073,85 @@
       "description": "フィンランドで雪が積もり始めるのは、ラップランドではふつう10月ごろ。積雪が最も深いのは3月から4月で、5月に解けます。観測所の数値を月ごとにまとめました。"
     },
     "es": {
-      "title": "Cuándo nieva en Laponia: la nieve mes a mes",
-      "description": "Nieve en Laponia: la primera capa de nieve llega por lo general en octubre, el espesor máximo se da en marzo y abril, y se derrite en mayo. Datos mes a mes."
+      "title": "Cuándo nieva en Laponia. La nieve mes a mes",
+      "description": "Nieve en Laponia. La primera capa de nieve llega por lo general en octubre, el espesor máximo se da en marzo y abril, y se derrite en mayo. Datos mes a mes."
     },
     "pt-BR": {
-      "title": "Neve na Lapônia: quando cai e quanta, mês a mês",
-      "description": "Neve na Lapônia: a primeira cobertura de neve costuma chegar em outubro, a neve é mais alta em março e abril e derrete em maio. Valores mês a mês."
+      "title": "Neve na Lapônia. Quando cai e quanta, mês a mês",
+      "description": "Neve na Lapônia. A primeira cobertura de neve costuma chegar em outubro, a neve é mais alta em março e abril e derrete em maio. Valores mês a mês."
     },
     "zh-CN": {
       "title": "芬兰拉普兰几月下雪？按月看积雪",
-      "description": "芬兰下雪的时间因地而异：拉普兰通常10月前后开始积雪，3月至4月积雪最深，5月融化。按月列出索丹屈莱和乌茨约基两个观测站每月中旬的积雪深度。"
+      "description": "芬兰下雪的时间因地而异，拉普兰通常10月前后开始积雪，3月至4月积雪最深，5月融化。按月列出索丹屈莱和乌茨约基两个观测站每月中旬的积雪深度。"
     },
     "ko": {
       "title": "핀란드 라플란드 눈 언제부터? 월별 정리",
       "description": "핀란드 라플란드는 보통 10월에 눈이 쌓이기 시작해 3월과 4월에 가장 깊고 5월에 녹습니다. 관측소 수치를 월별로 정리했습니다."
     },
     "fr": {
-      "title": "Neige en Laponie : quand et combien, mois par mois",
-      "description": "Neige en Laponie : le premier manteau neigeux arrive en général en octobre, l'épaisseur maximale en mars et avril, la fonte en mai. Chiffres mois par mois."
+      "title": "Neige en Laponie. Quand et combien, mois par mois",
+      "description": "Neige en Laponie. Le premier manteau neigeux arrive en général en octobre, l'épaisseur maximale en mars et avril, la fonte en mai. Chiffres mois par mois."
     },
     "it": {
-      "title": "Neve in Lapponia: quando e quanta, mese per mese",
-      "description": "Neve in Lapponia: il primo manto nevoso arriva di solito a ottobre, la neve è più alta a marzo e aprile e si scioglie a maggio. Valori mese per mese."
+      "title": "Neve in Lapponia. Quando e quanta, mese per mese",
+      "description": "Neve in Lapponia. Il primo manto nevoso arriva di solito a ottobre, la neve è più alta a marzo e aprile e si scioglie a maggio. Valori mese per mese."
     },
     "nl": {
-      "title": "Sneeuw in Lapland: wanneer en hoeveel, maand voor maand",
-      "description": "Sneeuw in Lapland: het eerste sneeuwdek komt meestal in oktober, de sneeuw ligt het hoogst in maart en april en smelt in mei. Cijfers per maand."
+      "title": "Sneeuw in Lapland. Wanneer en hoeveel, maand voor maand",
+      "description": "Sneeuw in Lapland. Het eerste sneeuwdek komt meestal in oktober, de sneeuw ligt het hoogst in maart en april en smelt in mei. Cijfers per maand."
     },
     "sv": {
-      "title": "Snö i finska Lappland: när och hur mycket per månad",
-      "description": "Snö i finska Lappland: det första snötäcket kommer vanligen i oktober, snön är djupast i mars och april och smälter i maj. Stationsvärden för varje månad."
+      "title": "Snö i finska Lappland. När och hur mycket per månad",
+      "description": "Snö i finska Lappland. Det första snötäcket kommer vanligen i oktober, snön är djupast i mars och april och smälter i maj. Stationsvärden för varje månad."
     }
   },
   "/news/wilderness-huts-tour-groups-metsahallitus": {
     "en": {
-      "title": "Open wilderness huts in Finland: rules for hikers and groups",
+      "title": "Open wilderness huts in Finland. Rules for hikers and groups",
       "description": "Open wilderness huts in Finland's national parks are free shelters for hikers. Tour companies may not lodge their customers in them, Metsähallitus says."
     },
     "fi": {
-      "title": "Autiotupa: säännöt retkeilijöille ja matkailuryhmille",
+      "title": "Autiotupa. Säännöt retkeilijöille ja matkailuryhmille",
       "description": "Kansallispuistojen autiotuvat ovat maksuttomia omatoimiretkeilijöille. Matkailuyritys ei saa majoittaa niissä asiakkaitaan, muistuttaa Metsähallitus."
     },
     "de": {
-      "title": "Wildnishütten in Finnland: Regeln für Wanderer und Gruppen",
+      "title": "Wildnishütten in Finnland. Regeln für Wanderer und Gruppen",
       "description": "Offene Wildnishütten in Finnlands Nationalparks sind für Wanderer kostenlos. Tourismusunternehmen dürfen dort keine Kunden unterbringen, so Metsähallitus."
     },
     "ja": {
-      "title": "フィンランドの無人小屋：ハイカーとツアー団体のルール",
+      "title": "フィンランドの無人小屋、ハイカーとツアー団体のルール",
       "description": "フィンランドの国立公園にある無人小屋は、ハイカーが無料で使える避難小屋です。ツアー会社が客をそこに泊めることはできないと、メッツァハッリトゥスは述べています。"
     },
     "es": {
-      "title": "Refugios abiertos en Finlandia: quién puede dormir en ellos",
+      "title": "Refugios abiertos en Finlandia. Quién puede dormir en ellos",
       "description": "Los refugios abiertos de los parques nacionales de Finlandia son gratis para senderistas, no para alojar a clientes de empresas turísticas, dice Metsähallitus."
     },
     "pt-BR": {
-      "title": "Refúgios abertos na Finlândia: quem pode dormir neles",
+      "title": "Refúgios abertos na Finlândia. Quem pode dormir neles",
       "description": "Os refúgios abertos dos parques nacionais finlandeses são gratuitos para caminhantes. Empresas de turismo não podem hospedar clientes ali, diz a Metsähallitus."
     },
     "zh-CN": {
-      "title": "芬兰开放式荒野山屋：徒步者与旅行团须知规则",
+      "title": "芬兰开放式荒野山屋，徒步者与旅行团须知规则",
       "description": "芬兰国家公园中的开放式荒野山屋是供徒步者免费使用的庇护所。Metsähallitus表示，旅游公司不得安排客人在这些山屋中过夜，并称需要加强监管。"
     },
     "ko": {
-      "title": "핀란드 자유 이용 황야 산장: 하이커와 단체가 지킬 규칙",
+      "title": "핀란드 자유 이용 황야 산장, 하이커와 단체가 지킬 규칙",
       "description": "핀란드 국립공원의 자유 이용 황야 산장은 하이커가 무료로 쉬고 묵는 곳입니다. Metsähallitus는 투어 업체가 이곳에 고객을 재워서는 안 된다고 밝혔습니다."
     },
     "fr": {
-      "title": "Refuges libres finlandais : règles pour marcheurs et groupes",
+      "title": "Refuges libres finlandais. Règles pour marcheurs et groupes",
       "description": "Les refuges libres des parcs nationaux finlandais sont gratuits pour les randonneurs. Les voyagistes ne peuvent pas y loger de clients, rappelle Metsähallitus."
     },
     "it": {
-      "title": "Rifugi liberi finlandesi: regole per escursionisti e gruppi",
+      "title": "Rifugi liberi finlandesi. Regole per escursionisti e gruppi",
       "description": "I rifugi liberi dei parchi nazionali finlandesi sono gratuiti per gli escursionisti. Chi organizza tour non può farvi dormire i clienti, ricorda Metsähallitus."
     },
     "nl": {
-      "title": "Wildernishut in Finland: regels voor wandelaars en groepen",
+      "title": "Wildernishut in Finland. Regels voor wandelaars en groepen",
       "description": "Open wildernishutten in Finse nationale parken zijn gratis onderdak voor wandelaars. Reisorganisaties mogen er geen klanten onderbrengen, zegt Metsähallitus."
     },
     "sv": {
-      "title": "Ödestugor i Finland: regler för vandrare och grupper",
+      "title": "Ödestugor i Finland. Regler för vandrare och grupper",
       "description": "Ödestugorna i Finlands nationalparker är gratis för vandrare. Turistföretag får inte inkvartera sina kunder i dem, säger Metsähallitus."
     }
   },
@@ -2131,7 +2181,7 @@
       "description": "Até 18 de novembro de 2026 as áreas de criação da Lapônia registraram 1163 renas mortas por lobos, e o lobo já causa mais prejuízo do que o glutão."
     },
     "zh-CN": {
-      "title": "拉普兰狼害：2026年杀死1163头驯鹿",
+      "title": "拉普兰狼害，2026年杀死1163头驯鹿",
       "description": "截至2026年11月18日，拉普兰各驯鹿放牧合作社共记录到1163头驯鹿被狼杀死。狼如今在驯鹿放牧区造成的损失已超过狼獾，成为危害最大的大型食肉动物。"
     },
     "ko": {
@@ -2140,10 +2190,10 @@
     },
     "fr": {
       "title": "Les loups ont tué 1163 rennes en Laponie en 2026",
-      "description": "Au 18 novembre 2026, les zones d'élevage de Laponie avaient enregistré 1163 rennes tués par des loups : le loup y fait désormais plus de dégâts que le glouton."
+      "description": "Au 18 novembre 2026, les zones d'élevage de Laponie avaient enregistré 1163 rennes tués par des loups. Le loup y fait désormais plus de dégâts que le glouton."
     },
     "it": {
-      "title": "Lupi: 1163 renne uccise in Lapponia nel 2026",
+      "title": "Lupi. 1163 Renne uccise in Lapponia nel 2026",
       "description": "Entro il 18 novembre 2026 le zone di allevamento della Lapponia avevano registrato 1163 renne uccise dai lupi, e il lupo ora causa più danni del ghiottone."
     },
     "nl": {
