@@ -1,0 +1,77 @@
+{
+  "title": "Syötteen kansallispuiston viereen halutaan avolouhos",
+  "seoTitle": "Rusamon kaivoshanke Syötteen kansallispuiston vieressä",
+  "description": "Intialainen yhtiö etsii kuparia, nikkeliä ja kultaa Taivalkosken Rusamosta. Päätöstä kaivoksesta ei ole, ja sen avaaminen veisi vähintään 5–10 vuotta.",
+  "dek": "Taivalkosken Rusamon kaivos toimisi noin 16 vuotta. Samalla alueella on suojeluun esitettyjä vanhoja metsiä, eikä kaivoksen avaamisesta ole päätetty.",
+  "heroAlt": "Suo, jolla on ohut lumi ja keltaista heinää ja josta nousee pystyyn kuolleita mäntyjä. Suon takana on tumma kuusimetsä pilvisen taivaan alla.",
+  "heroCaption": "Keloja suolla Rukan ja Posion välillä lokakuussa 2026. Rusamo on etelämpänä, Syötteen kansallispuiston reunalla.",
+  "body": [
+    {
+      "t": "p",
+      "text": "Taivalkosken Rusamoon, aivan Syötteen kansallispuiston viereen, suunnitellaan kaivosta. Malmia etsii intialainen Zawar Natural Resources suomalaisen tytäryhtiönsä Rusamo Oy:n kautta. Kaivos olisi avolouhos, ja siitä louhittaisiin kuparia, nikkeliä, kobolttia, platinaa, palladiumia ja kultaa."
+    },
+    {
+      "t": "embed",
+      "id": "facts-rusamo",
+      "title": "Rusamon hanke lyhyesti",
+      "items": [
+        "Vaihe: malminetsintä, päätöstä kaivoksesta ei ole",
+        "Paikka: Taivalkosken Rusamo, puolen tunnin ajomatka kunnan keskustasta",
+        "Malmia: noin 9 miljoonaa tonnia vuodessa yhtiön arvion mukaan",
+        "Toiminta-aika: noin 16 vuotta",
+        "Avaaminen: aikaisintaan 5–10 vuoden päästä"
+      ]
+    },
+    {
+      "t": "embed",
+      "id": "action-stay",
+      "title": "Syötteellä retkeillään kesällä ja hiihdetään talvella",
+      "text": "Vertaa majoituksia kansallispuiston lähellä.",
+      "items": [
+        "Syötteen majoitukset"
+      ]
+    },
+    {
+      "t": "h2",
+      "text": "Samalla alueella on vanhoja metsiä"
+    },
+    {
+      "t": "p",
+      "text": "Suomi on suojelemassa valtion mailla jäljellä olevat vanhat ja luonnontilaiset metsänsä. Metsähallitus löysi Rusamon alueelta kaksi kriteerit täyttävää metsää, kooltaan 61 ja 11 hehtaaria, ja aivan vierestä kaksi lisää. Se on esittänyt niiden suojelua maa- ja metsätalousministeriölle."
+    },
+    {
+      "t": "p",
+      "text": "Taivalkosken kunnanjohtajan Mirva Haatajan mukaan koko kaivoshanke kaatuu, jos esitys menee läpi. Yhtiö on eri mieltä. Rusamo Oy:n mukaan suojelu vaikuttaisi lähinnä siihen, missä voidaan louhia ja minne rakentaa teitä. Metsähallitus kertoo selvittävänsä vielä, miten suojelu ja muut tarpeet sopisivat yhteen."
+    },
+    {
+      "t": "h2",
+      "text": "Mikä alueella liikkuvia huolettaa"
+    },
+    {
+      "t": "p",
+      "text": "Retkeilijät ja mökkiläiset ovat huolissaan vanhoista metsistä, vesistöistä ja alueen muusta luonnosta. Arvostelijat muistuttavat, että Pärjänjoki toisi kaivoksen kuormituksen Syötteen matkailualueen halki. Rusamon vieressä näkyvät yhä 1980-luvulla suljetun Mustavaaran kaivoksen jäljet."
+    },
+    {
+      "t": "h2",
+      "text": "Miksi kunta haluaa kaivoksen"
+    },
+    {
+      "t": "p",
+      "text": "Taivalkoskella on noin 3 500 asukasta, ja kunta toivoo työpaikkoja. Se odottaa kaivoksen työllistävän rakennusvaiheessa suoraan jopa 2 000 ihmistä ja sen jälkeen 500–800. Kunta on jo aloittanut alueen kaavoituksen, vaikka yhtiö ei ole päättänyt kaivoksesta. Kaavan on määrä valmistua vuonna 2027."
+    },
+    {
+      "t": "h2",
+      "text": "Mitä seuraavaksi"
+    },
+    {
+      "t": "p",
+      "text": "Luontoselvitykset on aloitettu. Jos hanke etenee, siitä tehdään virallinen ympäristövaikutusten arviointi. Rusamo Oy sanoo itsekin, että kaivos voi tulla tai olla tulematta. Mitään ei ole päätetty, joten kansallispuiston kävijälle mikään ei toistaiseksi muutu."
+    },
+    {
+      "t": "link",
+      "text": "Lapin kansallispuistot ja kylät, joista käsin kuhunkin kannattaa lähteä, löydät kansallispuistosivultamme.",
+      "label": "Lapin kansallispuistot",
+      "href": "/national-parks"
+    }
+  ]
+}

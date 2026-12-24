@@ -1,0 +1,77 @@
+{
+  "title": "Progetto di miniera a cielo aperto accanto al Parco nazionale di Syöte",
+  "seoTitle": "Progetto minerario Rusamo vicino al Parco nazionale di Syöte",
+  "description": "Una società indiana cerca rame, nichel e oro a Rusamo, a Taivalkoski. Nulla è deciso e per aprire una miniera servirebbero almeno 5–10 anni.",
+  "dek": "La miniera di Rusamo, a Taivalkoski, resterebbe attiva circa 16 anni. Nella stessa area ci sono foreste antiche proposte per la tutela, e l’apertura della miniera non è stata decisa.",
+  "heroAlt": "Una torbiera con un sottile strato di neve ed erba gialla, da cui si ergono pini morti. Dietro, un bosco scuro di abeti rossi sotto un cielo nuvoloso.",
+  "heroCaption": "Una torbiera con pini morti tra Ruka e Posio nell’ottobre 2026. Rusamo si trova più a sud, ai margini del Parco nazionale di Syöte.",
+  "body": [
+    {
+      "t": "p",
+      "text": "A Rusamo, nel comune di Taivalkoski, proprio accanto al Parco nazionale di Syöte, si progetta una miniera. A cercare il minerale è la società indiana Zawar Natural Resources, tramite la controllata finlandese Rusamo Oy. Sarebbe una miniera a cielo aperto da cui estrarre rame, nichel, cobalto, platino, palladio e oro."
+    },
+    {
+      "t": "embed",
+      "id": "facts-rusamo",
+      "title": "Il progetto di Rusamo in breve",
+      "items": [
+        "Fase: ricerca mineraria, nessuna decisione sull’apertura della miniera",
+        "Luogo: Rusamo, a Taivalkoski, a mezz’ora d’auto dal centro del comune",
+        "Minerale: circa 9 milioni di tonnellate l’anno secondo la stima della società",
+        "Durata: circa 16 anni di attività",
+        "Apertura: non prima di 5–10 anni"
+      ]
+    },
+    {
+      "t": "embed",
+      "id": "action-stay",
+      "title": "A Syöte si cammina d’estate e si scia d’inverno",
+      "text": "Confronti gli alloggi vicino al parco nazionale.",
+      "items": [
+        "Alloggi a Syöte"
+      ]
+    },
+    {
+      "t": "h2",
+      "text": "Foreste antiche nella stessa area"
+    },
+    {
+      "t": "p",
+      "text": "La Finlandia sta tutelando le foreste antiche e naturali che restano sui terreni statali. Metsähallitus, che gestisce quei terreni, ha trovato nell’area di Rusamo due foreste che rispondono ai criteri, di 61 e 11 ettari, e altre due proprio accanto. Ne ha proposto la tutela al ministero dell’Agricoltura e delle Foreste."
+    },
+    {
+      "t": "p",
+      "text": "Mirva Haataja, direttrice comunale di Taivalkoski, afferma che l’intero progetto minerario salterà se la proposta sarà approvata. La società non è d’accordo. Per Rusamo Oy la tutela inciderebbe soprattutto su dove si può scavare e costruire strade. Metsähallitus fa sapere che sta ancora valutando come conciliare la tutela con le altre esigenze."
+    },
+    {
+      "t": "h2",
+      "text": "Che cosa preoccupa chi frequenta la zona"
+    },
+    {
+      "t": "p",
+      "text": "Escursionisti e proprietari di case per le vacanze temono per le foreste antiche, i corsi d’acqua e il resto della natura della zona. I critici ricordano che il fiume Pärjänjoki porterebbe il carico della miniera attraverso l’area turistica di Syöte. Proprio accanto a Rusamo si vedono ancora i segni della vecchia miniera di Mustavaara, chiusa negli anni 1980."
+    },
+    {
+      "t": "h2",
+      "text": "Perché il comune vuole la miniera"
+    },
+    {
+      "t": "p",
+      "text": "Taivalkoski ha circa 3.500 abitanti e spera in nuovi posti di lavoro. Il comune prevede che la miniera occupi direttamente fino a 2.000 persone durante la costruzione e 500–800 in seguito. Ha già avviato il piano urbanistico dell’area, anche se la società non ha deciso sulla miniera. Il piano dovrebbe essere pronto nel 2027."
+    },
+    {
+      "t": "h2",
+      "text": "Che cosa succede adesso"
+    },
+    {
+      "t": "p",
+      "text": "Sono iniziati i rilievi naturalistici. Se il progetto va avanti, servirà una valutazione ufficiale di impatto ambientale. La stessa Rusamo Oy dice che la miniera potrebbe farsi oppure no. Nulla è deciso, quindi per chi visita il parco nazionale per ora non cambia niente."
+    },
+    {
+      "t": "link",
+      "text": "I parchi nazionali della Lapponia, e i villaggi da cui partire per ciascuno, sono nella nostra pagina dedicata ai parchi nazionali.",
+      "label": "Parchi nazionali della Lapponia",
+      "href": "/national-parks"
+    }
+  ]
+}

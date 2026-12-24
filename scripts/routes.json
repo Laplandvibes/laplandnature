@@ -122,6 +122,22 @@
     }
   },
   {
+    "path": "/news/rusamo-open-pit-mine-plan-syote-national-park",
+    "fallbackTitle": "Rusamo mine plan next to Syöte National Park",
+    "fallbackDescription": "An Indian company is exploring for copper, nickel and gold at Rusamo in Taivalkoski. Nothing is decided, and opening a mine would take at least 5–10 years.",
+    "ogImage": "/og/news-rusamo-open-pit-mine-plan-syote-national-park.jpg",
+    "ogCard": {
+      "hero": "/images/news/kelot-ruka-posio-lokakuu-1600.webp",
+      "line": "Mine planned next to Syöte park",
+      "focus": "50% 45%"
+    },
+    "harvestRecord": {
+      "file": "node_modules/.cache/lv-news/rusamo-open-pit-mine-plan-syote-national-park/{lang}.json",
+      "key": "rusamo-open-pit-mine-plan-syote-national-park",
+      "mode": "jsonFile"
+    }
+  },
+  {
     "path": "/news/muonio-buys-wilderness-huts-metsahallitus",
     "fallbackTitle": "Muonio takes over Metsähallitus huts in January",
     "fallbackDescription": "Parks & Wildlife Finland and the municipality of Muonio agreed that several wilderness huts and lean-tos move to the municipality at the start of 2027.",
@@ -171,7 +187,7 @@
   },
   {
     "path": "/news/levi-immeljarvi-weak-ice-police-warning",
-    "fallbackTitle": "Levi ice warning: tourist groups on Immeljärvi",
+    "fallbackTitle": "Levi ice warning. Tourist groups on Immeljärvi",
     "fallbackDescription": "Lapland police had several reports of tourist groups on the new ice of Immeljärvi at Levi on 14 November 2026, and reindeer collisions across Lapland.",
     "ogImage": "/og/news-levi-immeljarvi-weak-ice-police-warning.jpg",
     "ogCard": {
@@ -204,7 +220,7 @@
   {
     "path": "/news/when-does-it-snow-in-lapland-month-by-month",
     "fallbackTitle": "When does it snow in Lapland? Snow month by month",
-    "fallbackDescription": "Snow in Lapland: the first snow cover typically comes in October, the snow is deepest in March and April, and it melts in May. Station figures for each month.",
+    "fallbackDescription": "Snow in Lapland. The first snow cover typically comes in October, the snow is deepest in March and April, and it melts in May. Station figures for each month.",
     "ogImage": "/og/news-when-does-it-snow-in-lapland-month-by-month.jpg",
     "ogCard": {
       "hero": "/images/news/lapland-crown-snow-january-1600.webp",
@@ -265,7 +281,7 @@
   },
   {
     "path": "/news/syote-bioblitz-1549-species-2026",
-    "fallbackTitle": "Syöte National Park BioBlitz: 1,549 species in 24 hours",
+    "fallbackTitle": "Syöte National Park BioBlitz. 1,549 Species in 24 hours",
     "fallbackDescription": "About 50 experts searched Syöte National Park for 24 hours in August. More than half of the species they found had never been recorded in the area before.",
     "harvestRecord": {
       "file": "node_modules/.cache/lv-news/syote-bioblitz-1549-species-2026/{lang}.json",
@@ -275,7 +291,7 @@
   },
   {
     "path": "/news/sakatti-mine-viiankiaapa-compensation",
-    "fallbackTitle": "Sakatti mine and Viiankiaapa: compensation plan falls short",
+    "fallbackTitle": "Sakatti mine and Viiankiaapa. Compensation plan falls short",
     "fallbackDescription": "Metsähallitus and the Finnish Supervisory Agency (LVV) say AA Sakatti Mining's plan to compensate for harm to the protected Viiankiaapa mire is not enough.",
     "ogImage": "/og/news-sakatti-mine-viiankiaapa-compensation.jpg",
     "ogCard": {
@@ -291,7 +307,7 @@
   },
   {
     "path": "/news/wilderness-huts-tour-groups-metsahallitus",
-    "fallbackTitle": "Open wilderness huts in Finland: rules for hikers and groups",
+    "fallbackTitle": "Open wilderness huts in Finland. Rules for hikers and groups",
     "fallbackDescription": "Open wilderness huts in Finland's national parks are free shelters for hikers. Tour companies may not lodge their customers in them, Metsähallitus says.",
     "ogImage": "/og/news-wilderness-huts-tour-groups-metsahallitus.jpg",
     "ogCard": {
@@ -307,7 +323,7 @@
   },
   {
     "path": "/news/kilpisjarvi-reindeer-grazing-pollinators",
-    "fallbackTitle": "Kilpisjärvi: reindeer grazing and arctic pollinators",
+    "fallbackTitle": "Kilpisjärvi. Reindeer grazing and arctic pollinators",
     "fallbackDescription": "A long-running Kilpisjärvi experiment found that reindeer grazing changes flower and insect relationships on the fells more than added nutrients do.",
     "ogImage": "/og/news-kilpisjarvi-reindeer-grazing-pollinators.jpg",
     "ogCard": {
