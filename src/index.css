@@ -309,3 +309,9 @@ footer[data-fv] > div[aria-hidden]:first-child { position: relative; margin-top:
   font-display: swap;
   src: url('/kirje/schibsted-grotesk-latin.woff2') format('woff2');
 }
+
+/* LV-KIRJE:alku  Uutiskirjekortin yläreuna: yllä oleva vaalea osio liukuu kortin siniseen #DCE9F7, ei kovaa rajaa (24.12.2026).
+   Kortti itse on yhteinen (src/shared/uutiskirje), eikä sitä muuteta täällä. */
+section.lvuk.lvuk.lvuk { margin-top: 64px; }
+.lvuk::before { content: ""; position: absolute; left: 0; right: 0; bottom: 100%; height: 64px; background: linear-gradient(180deg, rgb(220 233 247 / 0), #DCE9F7); pointer-events: none; }
+/* LV-KIRJE:loppu */
