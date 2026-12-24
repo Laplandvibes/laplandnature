@@ -1,0 +1,13 @@
+[
+ {
+  "nimi": "m-etusivu",
+  "osoite": "/fi/",
+  "leveydet": [
+   390,
+   1280
+  ],
+  "vainMittari": true,
+  "oma": true,
+  "saaOlla404": true
+ }
+]
