@@ -4,7 +4,8 @@
     "fallbackTitle": "Lapland Nature, Wildlife, National Parks and Aurora",
     "fallbackDescription": "Explore the nature of Finnish Lapland: aurora science, national parks, Arctic wildlife, hiking trails and the seasons of the far north.",
     "appendSiteName": false,
-    "copyKey": "home"
+    "copyKey": "home",
+    "ogImage": "/og/etusivu.jpg"
   },
   {
     "path": "/northern-lights",
@@ -46,19 +47,23 @@
   },
   {
     "path": "/seasons",
-    "fallbackTitle": "Seasons"
+    "fallbackTitle": "Seasons",
+    "ogImage": "/og/seasons.jpg"
   },
   {
     "path": "/hiking-trails",
-    "fallbackTitle": "Hiking Trails"
+    "fallbackTitle": "Hiking Trails",
+    "ogImage": "/og/hiking-trails.jpg"
   },
   {
     "path": "/conservation",
-    "fallbackTitle": "Conservation"
+    "fallbackTitle": "Conservation",
+    "ogImage": "/og/conservation.jpg"
   },
   {
     "path": "/freshwater",
-    "fallbackTitle": "Freshwater Lapland"
+    "fallbackTitle": "Freshwater Lapland",
+    "ogImage": "/og/freshwater.jpg"
   },
   {
     "path": "/from-above/viiankiaapa",
@@ -83,28 +88,32 @@
   {
     "path": "/editorial-policy",
     "fallbackTitle": "Editorial Policy",
-    "copyKey": "editorial"
+    "copyKey": "editorial",
+    "ogImage": "/og/editorial-policy.jpg"
   },
   {
     "path": "/privacy",
     "fallbackTitle": "Privacy",
     "harvestFiles": [
       "src/shared/Legal/PrivacyContent.tsx"
-    ]
+    ],
+    "ogImage": "/og/privacy.jpg"
   },
   {
     "path": "/terms",
     "fallbackTitle": "Terms",
     "harvestFiles": [
       "src/shared/Legal/TermsContent.tsx"
-    ]
+    ],
+    "ogImage": "/og/terms.jpg"
   },
   {
     "path": "/cookie-policy",
     "fallbackTitle": "Cookie policy",
     "harvestFiles": [
       "src/shared/Legal/CookieContent.tsx"
-    ]
+    ],
+    "ogImage": "/og/cookie-policy.jpg"
   },
   {
     "path": "/news",
@@ -287,7 +296,8 @@
       "file": "node_modules/.cache/lv-news/syote-bioblitz-1549-species-2026/{lang}.json",
       "key": "syote-bioblitz-1549-species-2026",
       "mode": "jsonFile"
-    }
+    },
+    "ogImage": "/og/news-syote-bioblitz-1549-species.jpg"
   },
   {
     "path": "/news/sakatti-mine-viiankiaapa-compensation",
