@@ -6,6 +6,7 @@ import AffiliateCTA from '../components/AffiliateCTA'
 import HeroImage from '../components/HeroImage'
 import { PhotoCreditsList } from '../components/PhotoCredit'
 import { useLang, useLocalePath } from '../i18n/useLang'
+import { talviAlt } from '../lib/talviAlt'
 import { COPY } from '../locales/copy'
 import { type FaqNavKey } from '../components/FaqLinks'
 
@@ -58,6 +59,7 @@ export default function NationalParks() {
 
       <HeroImage
         image="hero-national-parks.webp"
+        talvi={{ image: 'hero-national-parks-winter.webp', alt: talviAlt('nationalParks', lang) }}
         priority
         alt={c.hero.alt}
         title={c.hero.title}
@@ -119,7 +121,7 @@ export default function NationalParks() {
           </Loppu>
         </div>
       </section>
-      <PhotoCreditsList srcs={['/images/hero-national-parks.webp', ...PUISTOKUVAT.map((n) => KORTTIKUVAT[n])]} />
+      <PhotoCreditsList srcs={['/images/hero-national-parks.webp', '/images/hero-national-parks-winter.webp', ...PUISTOKUVAT.map((n) => KORTTIKUVAT[n])]} />
     </>
   )
 }

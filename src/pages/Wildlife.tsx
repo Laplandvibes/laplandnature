@@ -8,6 +8,7 @@ import AffiliateCTA from '../components/AffiliateCTA'
 import HeroImage from '../components/HeroImage'
 import { PhotoCreditsList } from '../components/PhotoCredit'
 import { useLang, useLocalePath } from '../i18n/useLang'
+import { talviAlt } from '../lib/talviAlt'
 import { COPY } from '../locales/copy'
 import { type FaqNavKey } from '../components/FaqLinks'
 import AdUnit from '../shared/ads/AdUnit'
@@ -90,6 +91,7 @@ export default function Wildlife() {
       {/* Poro seisoo kuvassa keskellä: teksti ylös, jotta eläin jää näkyviin sen alle. */}
       <HeroImage
         image="hero-wildlife.webp"
+        talvi={{ image: 'hero-wildlife-winter.webp', alt: talviAlt('wildlife', lang) }}
         priority
         objectPosition="center 35%"
         alt={c.hero.alt}
@@ -219,7 +221,7 @@ export default function Wildlife() {
         </div>
       </section>
 
-      <PhotoCreditsList srcs={['/images/hero-wildlife.webp', '/images/hero-bear-kuusamo.webp', '/images/bear-kuusamo-tree.webp', ...ELAINKUVAT.map((n) => KORTTIKUVAT[n])]} />
+      <PhotoCreditsList srcs={['/images/hero-wildlife.webp', '/images/hero-wildlife-winter.webp', '/images/hero-bear-kuusamo.webp', '/images/bear-kuusamo-tree.webp', ...ELAINKUVAT.map((n) => KORTTIKUVAT[n])]} />
     </>
   )
 }

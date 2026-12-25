@@ -11,11 +11,11 @@ import { ilmanNuolta } from './nt'
  * Yläkuva kuukauden mukaan: touko–elo Pallastunturi kesäkuussa, syyskuu ruskainen Paistunturin erämaa, loka–huhti talvikuva.
  * Tietokoneella ja puhelimella oma rajaus, jotta aihe näkyy kummassakin.
  */
-export function etusivunKuva(): { src: string; mobiili?: string; kohta?: string } {
+export function etusivunKuva(): { src: string; srcSet: string; srcSetAvif: string; kohta?: string } {
   const m = new Date().getMonth() + 1
-  if (m === 9) return { src: '/images/hero-home-autumn.webp' }
-  if (isSummerSeason()) return { src: '/images/hero-home.webp' }
-  return { src: '/images/hero-koti-talvi.webp', mobiili: '/images/hero-koti-talvi-m.webp' }
+  const nimi = m === 9 ? 'hero-home-autumn' : isSummerSeason() ? 'hero-home' : 'hero-home-winter'
+  const sarja = (paate: 'webp' | 'avif') => [800, 1200, 1920, 2560].map((w) => `/images/${nimi}-${w}.${paate} ${w}w`).join(', ')
+  return { src: `/images/${nimi}.webp`, srcSet: sarja('webp'), srcSetAvif: sarja('avif') }
 }
 
 const etumerkki = (n: number) => String(n).replace('-', '−')
@@ -42,8 +42,9 @@ export default function EtusivunYlaosa() {
     <section className="sk-hero sk-hero--iso nt-etu">
       <div className="sk-hero-kuva">
         <picture>
-          {kuva.mobiili && <source media="(max-width: 1023.98px)" srcSet={kuva.mobiili} />}
-          <img src={kuva.src} alt={c.hero.alt ?? ''} loading="eager" decoding="async" fetchPriority="high" width={2560} height={1440} style={kuva.kohta ? { objectPosition: kuva.kohta } : undefined} />
+          <source type="image/avif" srcSet={kuva.srcSetAvif} sizes="100vw" />
+          <source type="image/webp" srcSet={kuva.srcSet} sizes="100vw" />
+          <img src={kuva.src} srcSet={kuva.srcSet} sizes="100vw" alt={c.hero.alt ?? ''} loading="eager" decoding="async" fetchPriority="high" width={2560} height={1707} style={kuva.kohta ? { objectPosition: kuva.kohta } : undefined} />
         </picture>
       </div>
       <div className="ev-sisus">

@@ -9,6 +9,7 @@ import AffiliateCTA from '../components/AffiliateCTA'
 import HeroImage from '../components/HeroImage'
 import { PhotoCreditsList } from '../components/PhotoCredit'
 import { useLang, useLocalePath } from '../i18n/useLang'
+import { talviAlt } from '../lib/talviAlt'
 import { COPY } from '../locales/copy'
 import { trackAffiliateClick } from '../lib/analytics'
 import { type FaqNavKey } from '../components/FaqLinks'
@@ -72,6 +73,7 @@ export default function HikingTrails() {
 
       <HeroImage
         image="hero-hiking.webp"
+        talvi={{ image: 'hero-hiking-winter.webp', alt: talviAlt('hiking', lang) }}
         priority
         // Kiutaköngäs (26.9.2026): keep the forest along the top edge in the wide crop, so the
         // hero reads as a trail through the woods to the rapids, not a close-up of wet rock.
@@ -150,7 +152,7 @@ export default function HikingTrails() {
           </Loppu>
         </div>
       </section>
-      <PhotoCreditsList srcs={['/images/hero-hiking.webp', ...REITTIKUVAT.map((n) => KORTTIKUVAT[n])]} />
+      <PhotoCreditsList srcs={['/images/hero-hiking.webp', '/images/hero-hiking-winter.webp', ...REITTIKUVAT.map((n) => KORTTIKUVAT[n])]} />
     </>
   )
 }
