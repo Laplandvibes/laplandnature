@@ -1,0 +1,32 @@
+name: Esikatselun kuvat (ei julkaise)
+on:
+  push:
+    branches: [kuvat-ski-kielet2-20261225]
+concurrency:
+  group: kuvat-ski-kielet2-20261225
+  cancel-in-progress: true
+jobs:
+  kuvat:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    permissions:
+      contents: read
+    env:
+      URL: https://uusi-ilme.laplandskiresorts.pages.dev
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+      - run: timeout 100 sudo apt-get install -y -qq fonts-noto-cjk > /dev/null || echo "fonttia ei saatu"
+      - run: mkdir ../k && cp .github/kuvat/* ../k/ && cd ../k && npm init -y > /dev/null && npm i --no-audit --no-fund playwright-core@1.56 && cp sivut.json kuvat.json
+      - run: cd ../k && RINNAN=4 node kuvaa.mjs "$URL" kuvat > tulos-kuvaa.txt; tail -c 60000 tulos-kuvaa.txt
+      - run: mkdir "$GITHUB_WORKSPACE/ulos" && cd ../k && cp -r kuvat tulos-*.txt "$GITHUB_WORKSPACE/ulos/"
+        if: always()
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: kuvat
+          path: ulos
+          retention-days: 3
+          compression-level: 0

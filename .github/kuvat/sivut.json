@@ -1,0 +1,582 @@
+[
+ {
+  "nimi": "rikki-keskukset",
+  "osoite": "/fi/resorts/",
+  "leveydet": [
+   768
+  ],
+  "css": ".sk-tilastot{grid-template-columns:1fr 1fr 1fr 1.35fr !important}"
+ },
+ {
+  "nimi": "koti-de",
+  "osoite": "/de/",
+  "leveydet": [
+   360,
+   768,
+   1024
+  ]
+ },
+ {
+  "nimi": "matka-de",
+  "osoite": "/de/getting-there/",
+  "leveydet": [
+   360,
+   768,
+   1024
+  ]
+ },
+ {
+  "nimi": "levi-de",
+  "osoite": "/de/resort/levi/",
+  "leveydet": [
+   360,
+   768,
+   1024
+  ]
+ },
+ {
+  "nimi": "alku-de",
+  "osoite": "/de/beginners/",
+  "leveydet": [
+   360,
+   768,
+   1024
+  ]
+ },
+ {
+  "nimi": "koti-nl",
+  "osoite": "/nl/",
+  "leveydet": [
+   360,
+   768,
+   1024
+  ]
+ },
+ {
+  "nimi": "matka-nl",
+  "osoite": "/nl/getting-there/",
+  "leveydet": [
+   360,
+   768,
+   1024
+  ]
+ },
+ {
+  "nimi": "levi-nl",
+  "osoite": "/nl/resort/levi/",
+  "leveydet": [
+   360,
+   768,
+   1024
+  ]
+ },
+ {
+  "nimi": "alku-nl",
+  "osoite": "/nl/beginners/",
+  "leveydet": [
+   360,
+   768,
+   1024
+  ]
+ },
+ {
+  "nimi": "koti-sv",
+  "osoite": "/sv/",
+  "leveydet": [
+   360,
+   768,
+   1024
+  ]
+ },
+ {
+  "nimi": "matka-sv",
+  "osoite": "/sv/getting-there/",
+  "leveydet": [
+   360,
+   768,
+   1024
+  ]
+ },
+ {
+  "nimi": "levi-sv",
+  "osoite": "/sv/resort/levi/",
+  "leveydet": [
+   360,
+   768,
+   1024
+  ]
+ },
+ {
+  "nimi": "alku-sv",
+  "osoite": "/sv/beginners/",
+  "leveydet": [
+   360,
+   768,
+   1024
+  ]
+ },
+ {
+  "nimi": "koti-it",
+  "osoite": "/it/",
+  "leveydet": [
+   360,
+   768,
+   1024
+  ]
+ },
+ {
+  "nimi": "matka-it",
+  "osoite": "/it/getting-there/",
+  "leveydet": [
+   360,
+   768,
+   1024
+  ]
+ },
+ {
+  "nimi": "levi-it",
+  "osoite": "/it/resort/levi/",
+  "leveydet": [
+   360,
+   768,
+   1024
+  ]
+ },
+ {
+  "nimi": "alku-it",
+  "osoite": "/it/beginners/",
+  "leveydet": [
+   360,
+   768,
+   1024
+  ]
+ },
+ {
+  "nimi": "koti-es",
+  "osoite": "/es/",
+  "leveydet": [
+   360,
+   768,
+   1024
+  ]
+ },
+ {
+  "nimi": "matka-es",
+  "osoite": "/es/getting-there/",
+  "leveydet": [
+   360,
+   768,
+   1024
+  ]
+ },
+ {
+  "nimi": "levi-es",
+  "osoite": "/es/resort/levi/",
+  "leveydet": [
+   360,
+   768,
+   1024
+  ]
+ },
+ {
+  "nimi": "alku-es",
+  "osoite": "/es/beginners/",
+  "leveydet": [
+   360,
+   768,
+   1024
+  ]
+ },
+ {
+  "nimi": "koti-br",
+  "osoite": "/br/",
+  "leveydet": [
+   360,
+   768,
+   1024
+  ]
+ },
+ {
+  "nimi": "matka-br",
+  "osoite": "/br/getting-there/",
+  "leveydet": [
+   360,
+   768,
+   1024
+  ]
+ },
+ {
+  "nimi": "levi-br",
+  "osoite": "/br/resort/levi/",
+  "leveydet": [
+   360,
+   768,
+   1024
+  ]
+ },
+ {
+  "nimi": "alku-br",
+  "osoite": "/br/beginners/",
+  "leveydet": [
+   360,
+   768,
+   1024
+  ]
+ },
+ {
+  "nimi": "koti-fr",
+  "osoite": "/fr/",
+  "leveydet": [
+   360,
+   768,
+   1024
+  ]
+ },
+ {
+  "nimi": "matka-fr",
+  "osoite": "/fr/getting-there/",
+  "leveydet": [
+   360,
+   768,
+   1024
+  ]
+ },
+ {
+  "nimi": "levi-fr",
+  "osoite": "/fr/resort/levi/",
+  "leveydet": [
+   360,
+   768,
+   1024
+  ]
+ },
+ {
+  "nimi": "alku-fr",
+  "osoite": "/fr/beginners/",
+  "leveydet": [
+   360,
+   768,
+   1024
+  ]
+ },
+ {
+  "nimi": "koti-ja",
+  "osoite": "/ja/",
+  "leveydet": [
+   360,
+   768,
+   1024
+  ]
+ },
+ {
+  "nimi": "matka-ja",
+  "osoite": "/ja/getting-there/",
+  "leveydet": [
+   360,
+   768,
+   1024
+  ]
+ },
+ {
+  "nimi": "levi-ja",
+  "osoite": "/ja/resort/levi/",
+  "leveydet": [
+   360,
+   768,
+   1024
+  ]
+ },
+ {
+  "nimi": "alku-ja",
+  "osoite": "/ja/beginners/",
+  "leveydet": [
+   360,
+   768,
+   1024
+  ]
+ },
+ {
+  "nimi": "koti-cn",
+  "osoite": "/cn/",
+  "leveydet": [
+   360,
+   768,
+   1024
+  ]
+ },
+ {
+  "nimi": "matka-cn",
+  "osoite": "/cn/getting-there/",
+  "leveydet": [
+   360,
+   768,
+   1024
+  ]
+ },
+ {
+  "nimi": "levi-cn",
+  "osoite": "/cn/resort/levi/",
+  "leveydet": [
+   360,
+   768,
+   1024
+  ]
+ },
+ {
+  "nimi": "alku-cn",
+  "osoite": "/cn/beginners/",
+  "leveydet": [
+   360,
+   768,
+   1024
+  ]
+ },
+ {
+  "nimi": "koti-kr",
+  "osoite": "/kr/",
+  "leveydet": [
+   360,
+   768,
+   1024
+  ]
+ },
+ {
+  "nimi": "matka-kr",
+  "osoite": "/kr/getting-there/",
+  "leveydet": [
+   360,
+   768,
+   1024
+  ]
+ },
+ {
+  "nimi": "levi-kr",
+  "osoite": "/kr/resort/levi/",
+  "leveydet": [
+   360,
+   768,
+   1024
+  ]
+ },
+ {
+  "nimi": "alku-kr",
+  "osoite": "/kr/beginners/",
+  "leveydet": [
+   360,
+   768,
+   1024
+  ]
+ },
+ {
+  "nimi": "koti-en",
+  "osoite": "/",
+  "leveydet": [
+   360,
+   768,
+   1024
+  ]
+ },
+ {
+  "nimi": "matka-en",
+  "osoite": "/getting-there/",
+  "leveydet": [
+   360,
+   768,
+   1024
+  ]
+ },
+ {
+  "nimi": "levi-en",
+  "osoite": "/resort/levi/",
+  "leveydet": [
+   360,
+   768,
+   1024
+  ]
+ },
+ {
+  "nimi": "alku-en",
+  "osoite": "/beginners/",
+  "leveydet": [
+   360,
+   768,
+   1024
+  ]
+ },
+ {
+  "nimi": "kevo-de",
+  "osoite": "/de/extreme/kevo/",
+  "leveydet": [
+   360,
+   1024
+  ]
+ },
+ {
+  "nimi": "tietoa-de",
+  "osoite": "/de/about/",
+  "leveydet": [
+   360,
+   1024
+  ]
+ },
+ {
+  "nimi": "kevo-nl",
+  "osoite": "/nl/extreme/kevo/",
+  "leveydet": [
+   360,
+   1024
+  ]
+ },
+ {
+  "nimi": "tietoa-nl",
+  "osoite": "/nl/about/",
+  "leveydet": [
+   360,
+   1024
+  ]
+ },
+ {
+  "nimi": "kevo-sv",
+  "osoite": "/sv/extreme/kevo/",
+  "leveydet": [
+   360,
+   1024
+  ]
+ },
+ {
+  "nimi": "tietoa-sv",
+  "osoite": "/sv/about/",
+  "leveydet": [
+   360,
+   1024
+  ]
+ },
+ {
+  "nimi": "kevo-it",
+  "osoite": "/it/extreme/kevo/",
+  "leveydet": [
+   360,
+   1024
+  ]
+ },
+ {
+  "nimi": "tietoa-it",
+  "osoite": "/it/about/",
+  "leveydet": [
+   360,
+   1024
+  ]
+ },
+ {
+  "nimi": "kevo-es",
+  "osoite": "/es/extreme/kevo/",
+  "leveydet": [
+   360,
+   1024
+  ]
+ },
+ {
+  "nimi": "tietoa-es",
+  "osoite": "/es/about/",
+  "leveydet": [
+   360,
+   1024
+  ]
+ },
+ {
+  "nimi": "kevo-br",
+  "osoite": "/br/extreme/kevo/",
+  "leveydet": [
+   360,
+   1024
+  ]
+ },
+ {
+  "nimi": "tietoa-br",
+  "osoite": "/br/about/",
+  "leveydet": [
+   360,
+   1024
+  ]
+ },
+ {
+  "nimi": "kevo-fr",
+  "osoite": "/fr/extreme/kevo/",
+  "leveydet": [
+   360,
+   1024
+  ]
+ },
+ {
+  "nimi": "tietoa-fr",
+  "osoite": "/fr/about/",
+  "leveydet": [
+   360,
+   1024
+  ]
+ },
+ {
+  "nimi": "kevo-ja",
+  "osoite": "/ja/extreme/kevo/",
+  "leveydet": [
+   360,
+   1024
+  ]
+ },
+ {
+  "nimi": "tietoa-ja",
+  "osoite": "/ja/about/",
+  "leveydet": [
+   360,
+   1024
+  ]
+ },
+ {
+  "nimi": "kevo-cn",
+  "osoite": "/cn/extreme/kevo/",
+  "leveydet": [
+   360,
+   1024
+  ]
+ },
+ {
+  "nimi": "tietoa-cn",
+  "osoite": "/cn/about/",
+  "leveydet": [
+   360,
+   1024
+  ]
+ },
+ {
+  "nimi": "kevo-kr",
+  "osoite": "/kr/extreme/kevo/",
+  "leveydet": [
+   360,
+   1024
+  ]
+ },
+ {
+  "nimi": "tietoa-kr",
+  "osoite": "/kr/about/",
+  "leveydet": [
+   360,
+   1024
+  ]
+ },
+ {
+  "nimi": "kevo-en",
+  "osoite": "/extreme/kevo/",
+  "leveydet": [
+   360,
+   1024
+  ]
+ },
+ {
+  "nimi": "tietoa-en",
+  "osoite": "/about/",
+  "leveydet": [
+   360,
+   1024
+  ]
+ }
+]
