@@ -132,7 +132,7 @@ export default function NorthernLights() {
           <ol className="space-y-4">
             {c.tips.map((tip, i) => (
               <li key={i} className="flex gap-4 items-start">
-                <span className="flex-shrink-0 w-7 h-7 rounded-full bg-aurora-green text-snow flex items-center justify-center text-sm font-bold">
+                <span className="flex-shrink-0 w-7 h-7 rounded-full bg-aurora-green text-white flex items-center justify-center text-sm font-bold">
                   {i + 1}
                 </span>
                 <span className="text-deep-night/80 leading-relaxed pt-0.5">{tip}</span>
@@ -142,7 +142,7 @@ export default function NorthernLights() {
         </div>
       </section>
 
-      <section className="py-12 sm:py-16 px-4 sm:px-6 border-y border-deep-night/8 bg-gradient-to-br from-deep-night via-deep-night to-emerald-950 text-snow">
+      <section className="py-12 sm:py-16 px-4 sm:px-6 border-y border-[#B4C7DD] bg-gradient-to-br bg-white text-[#0F172A]">
         <div className="max-w-4xl mx-auto">
           <div className="flex items-center gap-2 text-aurora-green text-xs uppercase tracking-[0.25em] mb-3 justify-center lg:justify-start">
             <Moon className="w-4 h-4" />
@@ -151,7 +151,7 @@ export default function NorthernLights() {
           <h2 className="font-heading text-3xl sm:text-4xl md:text-5xl tracking-wider mb-4 leading-tight text-center lg:text-left">
             {c.oneNightH2}
           </h2>
-          <p className="text-snow/80 leading-relaxed mb-8 text-lg mx-auto w-fit lg:mx-0 lg:w-auto">
+          <p className="text-[#334155] leading-relaxed mb-8 text-lg mx-auto w-fit lg:mx-0 lg:w-auto">
             {c.oneNightLead}
           </p>
 
@@ -165,7 +165,7 @@ export default function NorthernLights() {
                   <p className={`font-heading text-lg tracking-wide mb-1 ${s.highlight ? 'text-vibe-pink' : ''}`}>
                     {s.title}
                   </p>
-                  <p className={`text-sm leading-relaxed ${s.highlight ? 'text-snow/85' : 'text-snow/75'}`}>
+                  <p className={`text-sm leading-relaxed ${s.highlight ? 'text-[#0F172A]/85' : 'text-[#334155]'}`}>
                     {s.body}
                   </p>
                 </div>
@@ -181,7 +181,7 @@ export default function NorthernLights() {
                   <div key={card.title}>
                     <Icon className="w-5 h-5 text-aurora-green mb-2" />
                     <p className="font-heading text-base tracking-wide mb-1">{card.title}</p>
-                    <Erotinrivi className="text-snow/70 leading-relaxed" osat={erotinOsat(card.body)} />
+                    <Erotinrivi className="text-[#0F172A]/70 leading-relaxed" osat={erotinOsat(card.body)} />
                   </div>
                 )
               })}
@@ -226,21 +226,21 @@ export default function NorthernLights() {
             partner="activities"
             sid="aurora_tour_cta"
             destination="lappi-suomi-l2652"
-            className="inline-flex items-center gap-2 bg-vibe-pink hover:bg-pink-600 text-snow font-semibold px-7 py-3.5 rounded-full transition-colors"
+            className="inline-flex items-center gap-2 bg-vibe-pink hover:bg-pink-600 text-white font-semibold px-7 py-3.5 rounded-full transition-colors"
           >
             {c.finalCta}
             <ArrowRight className="w-4 h-4" />
           </AffiliateCTA>
 
-          <div className="mt-12 pt-8 border-t border-deep-night/8">
+          <div className="mt-12 pt-8 border-t border-[#B4C7DD]">
             <div className="flex flex-col items-stretch gap-2 max-w-sm mx-auto text-sm sm:max-w-none sm:flex-row sm:flex-wrap sm:justify-center">
-              <Link to={to('/seasons')} className="px-4 py-2 rounded-full bg-aurora-green/10 text-aurora-green border border-aurora-green/25 hover:bg-aurora-green hover:text-snow transition-colors font-semibold">
+              <Link to={to('/seasons')} className="px-4 py-2 rounded-full bg-aurora-green/10 text-aurora-green border border-aurora-green/25 hover:bg-aurora-green hover:text-white transition-colors font-semibold">
                 {c.crossLinks.aurora}
               </Link>
-              <Link to={to('/national-parks')} className="px-4 py-2 rounded-full bg-aurora-green/10 text-aurora-green border border-aurora-green/25 hover:bg-aurora-green hover:text-snow transition-colors font-semibold">
+              <Link to={to('/national-parks')} className="px-4 py-2 rounded-full bg-aurora-green/10 text-aurora-green border border-aurora-green/25 hover:bg-aurora-green hover:text-white transition-colors font-semibold">
                 {c.crossLinks.parks}
               </Link>
-              <HubLink href="https://laplandstays.com" placement="aurora_stays" className="px-4 py-2 rounded-full bg-vibe-pink/10 text-vibe-pink border border-vibe-pink/25 hover:bg-vibe-pink hover:text-snow transition-colors font-semibold">
+              <HubLink href="https://laplandstays.com" placement="aurora_stays" className="px-4 py-2 rounded-full bg-vibe-pink/10 text-vibe-pink border border-vibe-pink/25 hover:bg-vibe-pink hover:text-white transition-colors font-semibold">
                 {c.crossLinks.igloos}
               </HubLink>
             </div>

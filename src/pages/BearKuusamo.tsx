@@ -130,7 +130,7 @@ export default function BearKuusamo() {
       </section>
 
       {/* A night in a hide + tree photo */}
-      <section className="py-12 sm:py-16 px-4 sm:px-6 border-y border-deep-night/8 bg-snow">
+      <section className="py-12 sm:py-16 px-4 sm:px-6 border-y border-[#B4C7DD] bg-snow">
         <div className="max-w-3xl mx-auto">
           <p className="text-aurora-green uppercase tracking-[0.25em] text-xs mb-3">{c.hideKicker}</p>
           <h2 className="font-heading text-3xl sm:text-4xl md:text-5xl text-deep-night tracking-wider mb-5">
@@ -213,7 +213,7 @@ export default function BearKuusamo() {
       </section>
 
       {/* Where it is */}
-      <section className="py-12 sm:py-16 px-4 sm:px-6 border-y border-deep-night/8 bg-snow">
+      <section className="py-12 sm:py-16 px-4 sm:px-6 border-y border-[#B4C7DD] bg-snow">
         <div className="max-w-3xl mx-auto">
           <div className="flex items-center gap-2 text-aurora-green text-xs uppercase tracking-[0.25em] mb-3">
             <MapPin className="w-4 h-4" />
@@ -240,14 +240,14 @@ export default function BearKuusamo() {
             <div className="flex flex-col items-stretch gap-2 max-w-sm text-sm text-center sm:max-w-none sm:flex-row sm:flex-wrap sm:text-left">
               <Link
                 to={to('/wildlife')}
-                className="px-4 py-2 rounded-full bg-aurora-green/10 text-aurora-green border border-aurora-green/25 hover:bg-aurora-green hover:text-snow transition-colors font-semibold"
+                className="px-4 py-2 rounded-full bg-aurora-green/10 text-aurora-green border border-aurora-green/25 hover:bg-aurora-green hover:text-white transition-colors font-semibold"
               >
                 {c.crossWildlife}
               </Link>
               <HubLink
                 href="https://laplandvibes.com"
                 placement="bear_kuusamo_hub"
-                className="px-4 py-2 rounded-full bg-vibe-pink/10 text-vibe-pink border border-vibe-pink/25 hover:bg-vibe-pink hover:text-snow transition-colors font-semibold"
+                className="px-4 py-2 rounded-full bg-vibe-pink/10 text-vibe-pink border border-vibe-pink/25 hover:bg-vibe-pink hover:text-white transition-colors font-semibold"
               >
                 {c.crossHub}
               </HubLink>
@@ -258,14 +258,14 @@ export default function BearKuusamo() {
       </section>
 
       {/* Final CTA + Bear Kuusamo logo (white) on dark */}
-      <section className="py-14 sm:py-20 px-4 sm:px-6 bg-gradient-to-br from-deep-night via-deep-night to-emerald-950 text-snow">
+      <section className="py-14 sm:py-20 px-4 sm:px-6 bg-gradient-to-br bg-white text-[#0F172A]">
         <div className="max-w-3xl mx-auto text-center">
           <a
             href={bearUrl('cta_book')}
             target="_blank"
             rel="noopener"
             onClick={() => trackPartnerClick('cta_book')}
-            className="inline-flex items-center justify-center gap-2 bg-vibe-pink hover:bg-pink-600 text-snow font-semibold px-7 py-3.5 rounded-full transition-colors"
+            className="inline-flex items-center justify-center gap-2 bg-vibe-pink hover:bg-pink-600 text-white font-semibold px-7 py-3.5 rounded-full transition-colors"
           >
             {c.ctaLabel}
             <ArrowRight className="w-4 h-4" />
@@ -288,7 +288,7 @@ export default function BearKuusamo() {
                 className="h-12 sm:h-14 w-auto mx-auto"
               />
             </a>
-            <p className="mt-5 text-snow/55 text-xs tracking-wide">{c.photosCredit}</p>
+            <p className="mt-5 text-[#0F172A]/55 text-xs tracking-wide">{c.photosCredit}</p>
           </div>
         </div>
       </section>

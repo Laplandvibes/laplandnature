@@ -120,7 +120,7 @@ export default function NationalParks() {
         </div>
       </section>
 
-      <section className="py-12 sm:py-16 px-4 sm:px-6 border-y border-deep-night/8 bg-snow">
+      <section className="py-12 sm:py-16 px-4 sm:px-6 border-y border-[#B4C7DD] bg-snow">
         <div className="max-w-4xl mx-auto">
           <div className="flex items-center gap-2 text-aurora-green text-xs uppercase tracking-[0.25em] mb-3 justify-center lg:justify-start">
             <Backpack className="w-4 h-4" />
@@ -161,7 +161,7 @@ export default function NationalParks() {
               partner="hotels"
               sid="parks_hetta_pre_walk"
               destination="Enontekiö, Finland"
-              className="inline-flex items-center justify-center gap-2 bg-vibe-pink hover:bg-pink-600 text-snow font-semibold px-6 py-3 rounded-full transition-colors"
+              className="inline-flex items-center justify-center gap-2 bg-vibe-pink hover:bg-pink-600 text-white font-semibold px-6 py-3 rounded-full transition-colors"
             >
               {c.preWalkCta}
               <ArrowRight className="w-4 h-4" />
@@ -212,16 +212,16 @@ export default function NationalParks() {
               <p className="text-deep-night/70 text-sm sm:text-base">{c.crossLead}</p>
             </div>
             <div className="flex flex-wrap gap-2">
-              <Link to={to('/hiking-trails')} className="text-sm font-semibold px-4 py-2 rounded-full bg-aurora-green/10 text-aurora-green border border-aurora-green/25 hover:bg-aurora-green hover:text-snow transition-colors">
+              <Link to={to('/hiking-trails')} className="text-sm font-semibold px-4 py-2 rounded-full bg-aurora-green/10 text-aurora-green border border-aurora-green/25 hover:bg-aurora-green hover:text-white transition-colors">
                 {c.crossLinks.trails}
               </Link>
-              <Link to={to('/wildlife')} className="text-sm font-semibold px-4 py-2 rounded-full bg-aurora-green/10 text-aurora-green border border-aurora-green/25 hover:bg-aurora-green hover:text-snow transition-colors">
+              <Link to={to('/wildlife')} className="text-sm font-semibold px-4 py-2 rounded-full bg-aurora-green/10 text-aurora-green border border-aurora-green/25 hover:bg-aurora-green hover:text-white transition-colors">
                 {c.crossLinks.wildlife}
               </Link>
-              <Link to={to('/seasons')} className="text-sm font-semibold px-4 py-2 rounded-full bg-aurora-green/10 text-aurora-green border border-aurora-green/25 hover:bg-aurora-green hover:text-snow transition-colors">
+              <Link to={to('/seasons')} className="text-sm font-semibold px-4 py-2 rounded-full bg-aurora-green/10 text-aurora-green border border-aurora-green/25 hover:bg-aurora-green hover:text-white transition-colors">
                 {c.crossLinks.season}
               </Link>
-              <HubLink href="https://laplandstays.com" placement="parks_stays" className="text-sm font-semibold px-4 py-2 rounded-full bg-vibe-pink/10 text-vibe-pink border border-vibe-pink/25 hover:bg-vibe-pink hover:text-snow transition-colors">
+              <HubLink href="https://laplandstays.com" placement="parks_stays" className="text-sm font-semibold px-4 py-2 rounded-full bg-vibe-pink/10 text-vibe-pink border border-vibe-pink/25 hover:bg-vibe-pink hover:text-white transition-colors">
                 {c.crossLinks.stays}
               </HubLink>
             </div>

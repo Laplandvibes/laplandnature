@@ -121,7 +121,7 @@ export default function Seasons() {
         </div>
       </section>
 
-      <section className="py-12 sm:py-16 px-4 sm:px-6 border-y border-deep-night/8 bg-snow">
+      <section className="py-12 sm:py-16 px-4 sm:px-6 border-y border-[#B4C7DD] bg-snow">
         <div className="max-w-4xl mx-auto">
           <div className="flex items-center gap-2 text-aurora-green text-xs uppercase tracking-[0.25em] mb-3 justify-center lg:justify-start">
             <Calendar className="w-4 h-4" />
@@ -189,7 +189,7 @@ export default function Seasons() {
               partner="hotels-seasonal"
               sid="seasons_book_seasonal"
               destination="Saariselkä, Finland"
-              className="inline-flex items-center justify-center gap-2 bg-vibe-pink hover:bg-pink-600 text-snow font-semibold px-6 py-3 rounded-full transition-colors"
+              className="inline-flex items-center justify-center gap-2 bg-vibe-pink hover:bg-pink-600 text-white font-semibold px-6 py-3 rounded-full transition-colors"
             >
               {c.seasonalBaseCta}
               <ArrowRight className="w-4 h-4" />
@@ -205,19 +205,19 @@ export default function Seasons() {
           </div>
 
           <div className="flex flex-wrap gap-2 text-sm">
-            <Link to={to('/northern-lights')} className="px-4 py-2 rounded-full bg-aurora-green/10 text-aurora-green border border-aurora-green/25 hover:bg-aurora-green hover:text-snow transition-colors font-semibold">
+            <Link to={to('/northern-lights')} className="px-4 py-2 rounded-full bg-aurora-green/10 text-aurora-green border border-aurora-green/25 hover:bg-aurora-green hover:text-white transition-colors font-semibold">
               {c.crossLinks.aurora}
             </Link>
-            <Link to={to('/hiking-trails')} className="px-4 py-2 rounded-full bg-aurora-green/10 text-aurora-green border border-aurora-green/25 hover:bg-aurora-green hover:text-snow transition-colors font-semibold">
+            <Link to={to('/hiking-trails')} className="px-4 py-2 rounded-full bg-aurora-green/10 text-aurora-green border border-aurora-green/25 hover:bg-aurora-green hover:text-white transition-colors font-semibold">
               {c.crossLinks.ruska}
             </Link>
-            <Link to={to('/wildlife')} className="px-4 py-2 rounded-full bg-aurora-green/10 text-aurora-green border border-aurora-green/25 hover:bg-aurora-green hover:text-snow transition-colors font-semibold">
+            <Link to={to('/wildlife')} className="px-4 py-2 rounded-full bg-aurora-green/10 text-aurora-green border border-aurora-green/25 hover:bg-aurora-green hover:text-white transition-colors font-semibold">
               {c.crossLinks.wildlife}
             </Link>
-            <HubLink href="https://laplandsnowmobile.com" placement="seasons_snowmobile" className="px-4 py-2 rounded-full bg-vibe-pink/10 text-vibe-pink border border-vibe-pink/25 hover:bg-vibe-pink hover:text-snow transition-colors font-semibold">
+            <HubLink href="https://laplandsnowmobile.com" placement="seasons_snowmobile" className="px-4 py-2 rounded-full bg-vibe-pink/10 text-vibe-pink border border-vibe-pink/25 hover:bg-vibe-pink hover:text-white transition-colors font-semibold">
               {c.crossLinks.snowmobile}
             </HubLink>
-            <HubLink href="https://laplandskiresorts.com" placement="seasons_skiresorts" className="px-4 py-2 rounded-full bg-vibe-pink/10 text-vibe-pink border border-vibe-pink/25 hover:bg-vibe-pink hover:text-snow transition-colors font-semibold">
+            <HubLink href="https://laplandskiresorts.com" placement="seasons_skiresorts" className="px-4 py-2 rounded-full bg-vibe-pink/10 text-vibe-pink border border-vibe-pink/25 hover:bg-vibe-pink hover:text-white transition-colors font-semibold">
               {c.crossLinks.xcski}
             </HubLink>
           </div>

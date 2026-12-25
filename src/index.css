@@ -78,18 +78,18 @@
   --color-night: #0F172A;
   --color-asphalt: #1F2937;
   --color-charcoal: #1F2937;
-  --color-snow: #F9FAFB;
-  --color-vibe-pink: #EC4899;
-  --color-pink: #EC4899;
+  --color-snow: #FFFFFF;
+  --color-vibe-pink: #DB2777;
+  --color-pink: #DB2777;
   --color-arctic-cyan: #06B6D4;
   --color-finland-blue: #002F6C;
-  --color-aurora-green: #10B981;
+  --color-aurora-green: #0E7490;
 
   /* Light-variant nature accents */
   --color-aurora: #10B981;
   --color-forest: #065F46;
   --color-moss: #4D7C0F;
-  --color-cream: #FAFAF8;
+  --color-cream: #F4F8FD;
   --color-mist: #E5E7EB;
 }
 
@@ -101,7 +101,7 @@
   body {
     font-family: var(--font-body);
     color: var(--color-deep-night);
-    background-color: var(--color-cream);
+    background-color: #F4F8FD;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
   }
@@ -315,3 +315,7 @@ footer[data-fv] > div[aria-hidden]:first-child { position: relative; margin-top:
 section.lvuk.lvuk.lvuk { margin-top: 64px; }
 .lvuk::before { content: ""; position: absolute; left: 0; right: 0; bottom: 100%; height: 64px; background: linear-gradient(180deg, rgb(220 233 247 / 0), #DCE9F7); pointer-events: none; }
 /* LV-KIRJE:loppu */
+
+/* Uusi ilme: yhteinen vaalea pohja ja otsikoiden tavutus */
+body { background-color: #F4F8FD; }
+h1, h2, h3, h4, h5, h6 { hyphens: manual; }

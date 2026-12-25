@@ -148,7 +148,7 @@ export default function Wildlife() {
         </div>
       </section>
 
-      <section className="py-12 sm:py-16 px-4 sm:px-6 border-y border-deep-night/8 bg-snow">
+      <section className="py-12 sm:py-16 px-4 sm:px-6 border-y border-[#B4C7DD] bg-snow">
         <div className="max-w-4xl mx-auto">
           <Erotinrivi pino className="text-aurora-green uppercase tracking-[0.25em] text-xs mb-3 text-center lg:text-left" osat={erotinOsat(c.bearKicker)} />
           <h2 className="font-heading text-3xl sm:text-4xl md:text-5xl text-deep-night tracking-wider mb-5 text-center lg:text-left">
@@ -166,7 +166,7 @@ export default function Wildlife() {
                 restore a GYG search on a bear CTA. */}
             <Link
               to={to('/bear-kuusamo/')}
-              className="inline-flex items-center justify-center gap-2 bg-vibe-pink hover:bg-pink-600 text-snow font-semibold px-6 py-3 rounded-full transition-colors"
+              className="inline-flex items-center justify-center gap-2 bg-vibe-pink hover:bg-pink-600 text-white font-semibold px-6 py-3 rounded-full transition-colors"
             >
               {c.browseHidesCta}
               <ArrowRight className="w-4 h-4" />
@@ -212,7 +212,7 @@ export default function Wildlife() {
         </div>
       </section>
 
-      <section className="py-12 sm:py-16 px-4 sm:px-6 bg-gradient-to-br from-deep-night via-deep-night to-emerald-950 text-snow">
+      <section className="py-12 sm:py-16 px-4 sm:px-6 bg-gradient-to-br bg-white text-[#0F172A]">
         <div className="max-w-4xl mx-auto">
           <div className="flex items-center gap-2 text-aurora-green text-xs uppercase tracking-[0.25em] mb-3 justify-center lg:justify-start">
             <Moon className="w-4 h-4" />
@@ -221,7 +221,7 @@ export default function Wildlife() {
           <h2 className="font-heading text-3xl sm:text-4xl md:text-5xl tracking-wider mb-4 leading-tight text-center lg:text-left">
             {c.bearNightH2}
           </h2>
-          <p className="text-snow/80 leading-relaxed mb-8 text-lg mx-auto w-fit lg:mx-0 lg:w-auto">{c.bearNightLead}</p>
+          <p className="text-[#334155] leading-relaxed mb-8 text-lg mx-auto w-fit lg:mx-0 lg:w-auto">{c.bearNightLead}</p>
 
           <ol className="space-y-5 mb-10">
             {c.bearNightSteps.map((s) => (
@@ -233,7 +233,7 @@ export default function Wildlife() {
                   <p className={`font-heading text-lg tracking-wide mb-1 ${s.highlight ? 'text-vibe-pink' : ''}`}>
                     {s.title}
                   </p>
-                  <p className={`text-sm leading-relaxed ${s.highlight ? 'text-snow/85' : 'text-snow/75'}`}>
+                  <p className={`text-sm leading-relaxed ${s.highlight ? 'text-[#0F172A]/85' : 'text-[#334155]'}`}>
                     {s.body}
                   </p>
                 </div>
@@ -249,7 +249,7 @@ export default function Wildlife() {
                   <div key={card.title}>
                     <Icon className="w-5 h-5 text-aurora-green mb-2" />
                     <p className="font-heading text-base tracking-wide mb-1">{card.title}</p>
-                    <p className="text-snow/70 leading-relaxed">{card.body}</p>
+                    <p className="text-[#0F172A]/70 leading-relaxed">{card.body}</p>
                   </div>
                 )
               })}
@@ -268,7 +268,7 @@ export default function Wildlife() {
             partner="activities"
             sid="wildlife_tour_cta"
             destination="lappi-suomi-l2652"
-            className="inline-flex items-center gap-2 bg-vibe-pink hover:bg-pink-600 text-snow font-semibold px-7 py-3.5 rounded-full transition-colors"
+            className="inline-flex items-center gap-2 bg-vibe-pink hover:bg-pink-600 text-white font-semibold px-7 py-3.5 rounded-full transition-colors"
           >
             {c.finalCta}
             <ArrowRight className="w-4 h-4" />
@@ -276,13 +276,13 @@ export default function Wildlife() {
 
           <div className="mt-10 pt-7 border-t border-deep-night/10">
             <div className="flex flex-col items-stretch gap-2 max-w-sm mx-auto text-sm sm:max-w-none sm:flex-row sm:flex-wrap sm:justify-center">
-              <Link to={to('/conservation')} className="px-4 py-2 rounded-full bg-aurora-green/10 text-aurora-green border border-aurora-green/25 hover:bg-aurora-green hover:text-snow transition-colors font-semibold">
+              <Link to={to('/conservation')} className="px-4 py-2 rounded-full bg-aurora-green/10 text-aurora-green border border-aurora-green/25 hover:bg-aurora-green hover:text-white transition-colors font-semibold">
                 {c.crossLinks.conservation}
               </Link>
-              <Link to={to('/national-parks')} className="px-4 py-2 rounded-full bg-aurora-green/10 text-aurora-green border border-aurora-green/25 hover:bg-aurora-green hover:text-snow transition-colors font-semibold">
+              <Link to={to('/national-parks')} className="px-4 py-2 rounded-full bg-aurora-green/10 text-aurora-green border border-aurora-green/25 hover:bg-aurora-green hover:text-white transition-colors font-semibold">
                 {c.crossLinks.parks}
               </Link>
-              <HubLink href="https://laplandhuskysafaris.com" placement="wildlife_husky" className="px-4 py-2 rounded-full bg-vibe-pink/10 text-vibe-pink border border-vibe-pink/25 hover:bg-vibe-pink hover:text-snow transition-colors font-semibold">
+              <HubLink href="https://laplandhuskysafaris.com" placement="wildlife_husky" className="px-4 py-2 rounded-full bg-vibe-pink/10 text-vibe-pink border border-vibe-pink/25 hover:bg-vibe-pink hover:text-white transition-colors font-semibold">
                 {c.crossLinks.husky}
               </HubLink>
             </div>

@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom'
 import { ArrowRight } from 'lucide-react'
 import SEO from '../components/SEO'
 import AffiliateCTA from '../components/AffiliateCTA'
-import HeroPuistot from '../components/heroPuistot/HeroPuistot'
+import HeroImage from '../components/HeroImage'
 import { TALVIKUVAT } from '../components/heroPuistot/kuvat'
 import PhotoCredit, { PhotoCreditsList } from '../components/PhotoCredit'
 import LaplandMap from '../components/LaplandMap'
@@ -131,7 +131,7 @@ export default function Home() {
       {/* Aloitus "Mihin kansallispuistoon?" (7.12.2026, hoteldealsin, weddingsin ja dealsin malli): kuva puhtaana, otsikko
           lukijan kysymys, sivuston viisi kansallispuistoa ja niiden keli nyt, kortissa yksi varausnappi porttikylän
           majoitukseen. Vanha h1 "Lapin erämaat" on pienenä yläotsikkona saman h1:n sisällä. */}
-      <HeroPuistot />
+      <HeroImage image={homeHero()} priority alt={c.hero.alt} eyebrow={c.hero.eyebrow} title={c.hero.title} subtitle={c.hero.subtitle} description={c.hero.description} />
 
       {/* Pääkumppanipaikka heron alla vain kun se on oikeasti myyty (Vesa 25.9.2026:
           "mainos voisi hero-osion alta poistua kunnes siinä on aito mainos"). Tyhjänä
@@ -188,14 +188,14 @@ export default function Home() {
                       height={800}
                     />
                   </picture>
-                  <span className={`absolute top-3 left-3 ${f.tagBg} text-snow text-[11px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-full shadow-md`}>
+                  <span className={`absolute top-3 left-3 ${f.tagBg} text-[#0F172A] text-[11px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-full shadow-md`}>
                     {f.tag}
                   </span>
                 </div>
                 <div className="p-6 flex flex-col flex-1">
                   <h3 className="font-heading text-2xl text-deep-night tracking-wide mb-3">{f.title}</h3>
                   <p className="text-deep-night/70 text-sm leading-relaxed mb-5 flex-1">{f.blurb}</p>
-                  <span className="block w-full text-center bg-finland-blue text-snow font-semibold text-sm px-5 py-3 rounded-lg group-hover:bg-vibe-pink transition-colors">
+                  <span className="block w-full text-center bg-finland-blue text-[#0F172A] font-semibold text-sm px-5 py-3 rounded-lg group-hover:bg-vibe-pink transition-colors">
                     {f.cta}
                   </span>
                 </div>
@@ -209,7 +209,7 @@ export default function Home() {
         className="relative overflow-hidden"
         style={{
           background:
-            'linear-gradient(180deg, #0F172A 0%, #07254e 18%, #002F6C 50%, #07254e 82%, #0F172A 100%)',
+            'linear-gradient(180deg, #F4F8FD 0%, #FFFFFF 50%, #F4F8FD 100%)',
         }}
       >
         <div
@@ -218,7 +218,7 @@ export default function Home() {
           style={{
             top: '80px',
             background:
-              'linear-gradient(90deg, transparent 0%, rgba(16,185,129,0.55) 25%, rgba(167,139,250,0.55) 50%, rgba(236,72,153,0.55) 75%, transparent 100%)',
+              'linear-gradient(90deg, transparent 0%, rgba(0,47,108,0.25) 25%, rgba(0,47,108,0.18) 50%, rgba(0,47,108,0.25) 75%, transparent 100%)',
           }}
         />
 
@@ -231,7 +231,7 @@ export default function Home() {
             <p className="text-aurora-green uppercase tracking-[0.3em] text-xs sm:text-sm font-semibold mb-5">
               <Pinorivi text={c.band.kicker} />
             </p>
-            <p className="font-heading text-3xl sm:text-4xl md:text-5xl text-snow tracking-wider leading-[1.12] max-lg:mx-auto max-lg:w-fit max-lg:text-left">
+            <p className="font-heading text-3xl sm:text-4xl md:text-5xl text-[#0F172A] tracking-wider leading-[1.12] max-lg:mx-auto max-lg:w-fit max-lg:text-left">
               {c.band.h}<span className="text-aurora-green">{c.band.hHighlight}</span>{c.band.hSuffix}
             </p>
           </div>
@@ -240,15 +240,15 @@ export default function Home() {
             {c.band.stats.map((s) => (
               <div
                 key={s.primary}
-                className="rounded-3xl bg-[#0B3A78] ring-1 ring-inset ring-white/10 px-3 sm:px-6 py-8 sm:py-12 text-center shadow-[0_28px_56px_-24px_rgba(2,8,23,0.85),0_2px_0_0_rgba(255,255,255,0.06)_inset]"
+                className="rounded-3xl bg-white border border-[#B4C7DD] px-3 sm:px-6 py-8 sm:py-12 text-center shadow-[0_28px_56px_-24px_rgba(2,8,23,0.85),0_2px_0_0_rgba(255,255,255,0.06)_inset]"
               >
-                <div className="font-heading text-5xl sm:text-7xl text-snow tracking-wider leading-none">
+                <div className="font-heading text-5xl sm:text-7xl text-[#0F172A] tracking-wider leading-none">
                   {s.value}
                 </div>
                 <div className="font-heading text-aurora-green text-base sm:text-xl tracking-wide mt-3 sm:mt-4 leading-tight">
                   {s.primary}
                 </div>
-                <div className="text-snow/75 text-xs sm:text-sm leading-relaxed mt-2 sm:mt-3 max-w-[24ch] mx-auto">
+                <div className="text-[#334155] text-xs sm:text-sm leading-relaxed mt-2 sm:mt-3 max-w-[24ch] mx-auto">
                   {s.body}
                 </div>
               </div>
@@ -262,7 +262,7 @@ export default function Home() {
           style={{
             bottom: '80px',
             background:
-              'linear-gradient(90deg, transparent 0%, rgba(236,72,153,0.45) 25%, rgba(16,185,129,0.45) 50%, rgba(167,139,250,0.45) 75%, transparent 100%)',
+              'linear-gradient(90deg, transparent 0%, rgba(0,47,108,0.2) 25%, rgba(0,47,108,0.15) 50%, rgba(0,47,108,0.2) 75%, transparent 100%)',
           }}
         />
       </section>
@@ -281,7 +281,7 @@ export default function Home() {
           muuten olisi enää linkkiä. */}
       <FeaturedArticle />
 
-      <section className="py-16 sm:py-20 px-4 sm:px-6 bg-snow border-y border-deep-night/8">
+      <section className="py-16 sm:py-20 px-4 sm:px-6 bg-snow border-y border-[#B4C7DD]">
         <div className="max-w-6xl mx-auto">
           <div className="text-center mb-10">
             <p className="text-aurora-green uppercase tracking-[0.25em] text-xs mb-3">{c.map.kicker}</p>
@@ -315,7 +315,7 @@ export default function Home() {
               partner="hotels"
               sid="home_cta_base"
               destination="Saariselkä, Finland"
-              className="inline-flex items-center justify-center gap-2 bg-vibe-pink hover:bg-pink-600 text-snow font-semibold px-7 py-3.5 rounded-full transition-colors"
+              className="inline-flex items-center justify-center gap-2 bg-vibe-pink hover:bg-pink-600 text-white font-semibold px-7 py-3.5 rounded-full transition-colors"
             >
               {c.ctaBand.primary}
               <ArrowRight className="w-4 h-4" />
@@ -324,7 +324,7 @@ export default function Home() {
               partner="activities"
               sid="home_cta_activity"
               destination="lappi-suomi-l2652"
-              className="inline-flex items-center justify-center gap-2 bg-aurora-green hover:bg-emerald-600 text-snow font-semibold px-7 py-3.5 rounded-full transition-colors"
+              className="inline-flex items-center justify-center gap-2 bg-aurora-green hover:bg-emerald-600 text-white font-semibold px-7 py-3.5 rounded-full transition-colors"
             >
               {c.ctaBand.secondary}
               <ArrowRight className="w-4 h-4" />

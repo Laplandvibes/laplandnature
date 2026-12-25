@@ -6,6 +6,7 @@ import Footer from './components/Footer'
 import Evastelippu from './shared/evasteet/Evastelippu';
 import { EVASTEET } from './evasteasetukset';
 import NewsletterPopup from './components/NewsletterPopup'
+import OsioonVieritys from './shared/OsioonVieritys'
 const Home = lazy(() => import('./pages/Home'))
 const NorthernLights = lazy(() => import('./pages/NorthernLights'))
 const NationalParks = lazy(() => import('./pages/NationalParks'))
@@ -159,13 +160,14 @@ export default function App() {
   return (
     <BrowserRouter>
       <ScrollToTop />
+      <OsioonVieritys />
       <AnalyticsBootstrap />
       <AffiliateLinkWarmup />
       <LocaleAutoRedirect />
       <LocaleSync />
       <CopyGate>
       <Nav />
-      <div className="min-h-screen flex flex-col bg-cream">
+      <div className="min-h-screen flex flex-col bg-[#F4F8FD]">
         <MainOrDiv>
           <Suspense fallback={<div className="min-h-screen" />}>
             <Routes>
