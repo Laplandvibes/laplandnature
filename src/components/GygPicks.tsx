@@ -123,8 +123,8 @@ const COPY = {
     "sv": "Bokningsbart i dag"
   },
   "ledeProduct": {
-    "en": "Hand-picked nature tours, bookable online through GetYourGuide.",
-    "fi": "Poimitut luontoretket, varattavissa verkossa GetYourGuiden kautta.",
+    "en": "Nature tours we picked, which you can book on GetYourGuide.",
+    "fi": "Valitsemiamme luontoretkiä, jotka voit varata GetYourGuidessa.",
     "de": "Ausgewählte Naturtouren, online über GetYourGuide buchbar.",
     "ja": "厳選したネイチャーツアー。GetYourGuide でオンライン予約できます。",
     "es": "Excursiones de naturaleza seleccionadas, reservables en línea con GetYourGuide.",
@@ -137,8 +137,8 @@ const COPY = {
     "sv": "Utvalda naturturer, bokas online via GetYourGuide."
   },
   "headingCategory": {
-    "en": "Browse and book on GetYourGuide",
-    "fi": "Selaa ja varaa GetYourGuidessa",
+    "en": "Nature tours you can book",
+    "fi": "Luontoretkiä varattavaksi",
     "de": "Auf GetYourGuide stöbern und buchen",
     "ja": "GetYourGuide で探して予約",
     "es": "Explore y reserve en GetYourGuide",
@@ -151,8 +151,8 @@ const COPY = {
     "sv": "Bläddra och boka på GetYourGuide"
   },
   "ledeCategory": {
-    "en": "A partner-maintained list, always current. We do not name a single tour here.",
-    "fi": "Kumppanin ylläpitämä lista, aina ajantasainen; emme nimeä yksittäistä retkeä.",
+    "en": "Our partner keeps this list up to date. We do not single out one tour here.",
+    "fi": "Kumppanimme pitää listan ajan tasalla. Emme nosta siitä yhtä retkeä.",
     "de": "Eine vom Partner gepflegte Liste, immer aktuell.",
     "ja": "パートナーが管理する最新のリストです。",
     "es": "Una lista mantenida por el socio, siempre actualizada.",

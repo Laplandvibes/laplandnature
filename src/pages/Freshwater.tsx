@@ -108,8 +108,8 @@ const CHAPTER_ALTS: Record<string, [string, string, string, string]> = {
 
 /** Lappi ylhäältä -juttu on vain fi + en (muut kielet kysyntämittauksen jälkeen), joten linkki näkyy vain niillä. */
 const FROM_ABOVE_LINK: Partial<Record<Lang, string>> = {
-  fi: 'Katso aapasuo ylhäältä: Viiankiaapa',
-  en: 'See an aapa mire from above: Viiankiaapa',
+  fi: 'Katso, miltä Viiankiaapa näyttää ylhäältä',
+  en: 'See Viiankiaapa from above',
 }
 
 export default function Freshwater() {
