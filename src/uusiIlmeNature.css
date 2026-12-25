@@ -113,11 +113,23 @@ body {
   display: none;
 }
 /* NationalParks: viisi puistokorttia keskilihassa, parillinen vajaa rivi keskellä. */
-.nt-puistot { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--ev-rako); }
-.nt-puistot > * { width: 100%; }
-@media (min-width: 640px) { .nt-puistot > * { width: calc(50% - var(--ev-rako) / 2); } }
-@media (min-width: 1024px) { .nt-puistot > * { width: calc(33.333% - var(--ev-rako) * 2 / 3); } }
-@media (min-width: 1440px) { .nt-puistot > * { width: calc(20% - var(--ev-rako) * 4 / 5); } }
+.nt-puistot { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--ev-rako); }
+.nt-puistot > * { width: auto; }
+@media (min-width: 640px) {
+  .nt-puistot { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .nt-puistot > * { grid-column: span 2; }
+  .nt-puistot > :last-child:nth-child(odd) { grid-column: 2 / span 2; }
+}
+@media (min-width: 1024px) {
+  .nt-puistot { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  .nt-puistot > * { grid-column: span 2; }
+  .nt-puistot > :nth-child(4):nth-last-child(2) { grid-column: 2 / span 2; }
+  .nt-puistot > :nth-child(5):last-child { grid-column: 4 / span 2; }
+}
+@media (min-width: 1440px) {
+  .nt-puistot { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+  .nt-puistot > * { grid-column: auto; }
+}
 
 /* Usein kysytyt: samat kortit kuin mallissa, kaksi palstaa tietokoneella. */
 .nt-sivu > section div[class*="space-y-3"]:has(> details) {

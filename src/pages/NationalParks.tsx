@@ -69,7 +69,7 @@ export default function NationalParks() {
       />
 
       <section className="pt-10 sm:pt-14 pb-12 sm:pb-16 px-4 sm:px-6">
-        <div className="max-w-6xl mx-auto grid md:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6 md:max-lg:[&>*:last-child:nth-child(odd)]:col-span-2 md:max-lg:[&>*:last-child:nth-child(odd)]:justify-self-center md:max-lg:[&>*:last-child:nth-child(odd)]:w-[calc(50%_-_0.75rem)]">
+        <div className="max-w-6xl mx-auto nt-puistot">
           {c.parks.map((park, i) => {
             const Icon = PARK_ICONS[i]
             return (
