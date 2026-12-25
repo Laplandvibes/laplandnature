@@ -1,0 +1,364 @@
+[
+ {
+  "nimi": "etusivu",
+  "osoite": "/fi/",
+  "leveydet": [
+   390,
+   768,
+   1280,
+   1920,
+   2560
+  ]
+ },
+ {
+  "nimi": "keskukset",
+  "osoite": "/fi/resorts/",
+  "leveydet": [
+   390,
+   768,
+   1280,
+   1920,
+   2560
+  ]
+ },
+ {
+  "nimi": "lappi",
+  "osoite": "/fi/lapland/",
+  "leveydet": [
+   390,
+   768,
+   1280,
+   1920,
+   2560
+  ]
+ },
+ {
+  "nimi": "etela",
+  "osoite": "/fi/southern-finland/",
+  "leveydet": [
+   390,
+   768,
+   1280,
+   1920,
+   2560
+  ]
+ },
+ {
+  "nimi": "offpiste",
+  "osoite": "/fi/extreme/",
+  "leveydet": [
+   390,
+   768,
+   1280,
+   1920,
+   2560
+  ]
+ },
+ {
+  "nimi": "offpiste-kohde",
+  "osoite": "/fi/extreme/pallas-yllastunturi/",
+  "leveydet": [
+   390,
+   768,
+   1280,
+   1920,
+   2560
+  ]
+ },
+ {
+  "nimi": "levi",
+  "osoite": "/fi/resort/levi/",
+  "leveydet": [
+   390,
+   768,
+   1280,
+   1920,
+   2560
+  ]
+ },
+ {
+  "nimi": "tahko",
+  "osoite": "/fi/resort/tahko/",
+  "leveydet": [
+   390,
+   768,
+   1280,
+   1920,
+   2560
+  ]
+ },
+ {
+  "nimi": "lumitilanne",
+  "osoite": "/fi/conditions/",
+  "leveydet": [
+   390,
+   768,
+   1280,
+   1920,
+   2560
+  ]
+ },
+ {
+  "nimi": "aloittelijat",
+  "osoite": "/fi/beginners/",
+  "leveydet": [
+   390,
+   768,
+   1280,
+   1920,
+   2560
+  ]
+ },
+ {
+  "nimi": "maastohiihto",
+  "osoite": "/fi/cross-country/",
+  "leveydet": [
+   390,
+   768,
+   1280,
+   1920,
+   2560
+  ]
+ },
+ {
+  "nimi": "majoitus",
+  "osoite": "/fi/accommodation/",
+  "leveydet": [
+   390,
+   768,
+   1280,
+   1920,
+   2560
+  ]
+ },
+ {
+  "nimi": "matka",
+  "osoite": "/fi/getting-there/",
+  "leveydet": [
+   390,
+   768,
+   1280,
+   1920,
+   2560
+  ]
+ },
+ {
+  "nimi": "tietoa",
+  "osoite": "/fi/about/",
+  "leveydet": [
+   390,
+   768,
+   1280,
+   1920,
+   2560
+  ]
+ },
+ {
+  "nimi": "uutiset",
+  "osoite": "/fi/news/",
+  "leveydet": [
+   390,
+   768,
+   1280,
+   1920,
+   2560
+  ]
+ },
+ {
+  "nimi": "uutinen",
+  "osoite": "/fi/news/x-games-ruka-2027/",
+  "leveydet": [
+   390,
+   768,
+   1280,
+   1920,
+   2560
+  ]
+ },
+ {
+  "nimi": "tietosuoja",
+  "osoite": "/fi/privacy-policy/",
+  "leveydet": [
+   390,
+   768,
+   1280,
+   1920,
+   2560
+  ]
+ },
+ {
+  "nimi": "etusivu-en",
+  "osoite": "/",
+  "leveydet": [
+   390,
+   768,
+   1280,
+   2560
+  ]
+ },
+ {
+  "nimi": "etusivu-de",
+  "osoite": "/de/",
+  "leveydet": [
+   390,
+   768,
+   1280,
+   2560
+  ]
+ },
+ {
+  "nimi": "etusivu-ja",
+  "osoite": "/ja/",
+  "leveydet": [
+   390,
+   768,
+   1280,
+   2560
+  ]
+ },
+ {
+  "nimi": "keskukset-ja",
+  "osoite": "/ja/resorts/",
+  "leveydet": [
+   390,
+   1280
+  ]
+ },
+ {
+  "nimi": "tahko-de",
+  "osoite": "/de/resort/tahko/",
+  "leveydet": [
+   390
+  ]
+ },
+ {
+  "nimi": "yllas-pt",
+  "osoite": "/br/resort/yllas/",
+  "leveydet": [
+   390,
+   1280
+  ]
+ },
+ {
+  "nimi": "olos",
+  "osoite": "/fi/resort/olos/",
+  "leveydet": [
+   1280
+  ]
+ },
+ {
+  "nimi": "pallas",
+  "osoite": "/fi/resort/pallas/",
+  "leveydet": [
+   1280
+  ]
+ },
+ {
+  "nimi": "404",
+  "osoite": "/fi/ei-ole/",
+  "leveydet": [
+   390,
+   1280
+  ]
+ },
+ {
+  "nimi": "evasteet",
+  "osoite": "/fi/",
+  "leveydet": [
+   390,
+   1280
+  ],
+  "evasteet": true,
+  "eka": true
+ },
+ {
+  "nimi": "retket",
+  "osoite": "/fi/",
+  "leveydet": [
+   390,
+   768,
+   1280,
+   2560
+  ],
+  "hyvaksy": true
+ },
+ {
+  "nimi": "rikki-keskukset",
+  "osoite": "/fi/resorts/",
+  "leveydet": [
+   768
+  ],
+  "css": ".sk-tilastot{grid-template-columns:1fr 1fr 1fr 1.35fr !important}"
+ },
+ {
+  "nimi": "rikki-matka",
+  "osoite": "/fi/getting-there/",
+  "leveydet": [
+   768
+  ],
+  "css": "html body .ev-kortit.ev-kortit--3 > .ev-kortti:last-child:nth-child(odd):not(:first-child) .ev-kortti-kuva{aspect-ratio:16/10 !important;min-height:300px !important}"
+ },
+ {
+  "nimi": "vertaa-etusivulta",
+  "osoite": "/fi/",
+  "leveydet": [
+   390,
+   1280
+  ],
+  "klikkaa": "Vertaa hintoja"
+ },
+ {
+  "nimi": "vertaa-keskussivulta",
+  "osoite": "/fi/resorts/",
+  "leveydet": [
+   390,
+   1280
+  ],
+  "klikkaa": "Vertaa hintoja"
+ },
+ {
+  "nimi": "pyha",
+  "osoite": "/fi/resort/pyha/",
+  "leveydet": [
+   390,
+   1280
+  ]
+ },
+ {
+  "nimi": "kevo",
+  "osoite": "/fi/extreme/kevo/",
+  "leveydet": [
+   390,
+   1280
+  ]
+ },
+ {
+  "nimi": "kevo-en",
+  "osoite": "/extreme/kevo/",
+  "leveydet": [
+   390
+  ]
+ },
+ {
+  "nimi": "sappee-de",
+  "osoite": "/de/resort/sappee/",
+  "leveydet": [
+   390
+  ]
+ },
+ {
+  "nimi": "etusivu-1680",
+  "osoite": "/fi/",
+  "leveydet": [
+   1680
+  ]
+ },
+ {
+  "nimi": "rikki-paalla",
+  "osoite": "/fi/resorts/",
+  "leveydet": [
+   390
+  ],
+  "css": "main h1{margin-bottom:-34px !important}"
+ }
+]
