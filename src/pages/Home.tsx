@@ -159,7 +159,7 @@ export default function Home() {
           </div>
 
           {/* Seitsemäs kortti jää riville yksin: flex-wrap keskittää sen, ruudukko jätti sen vasempaan reunaan. */}
-          <div className="flex flex-wrap justify-center gap-5 sm:gap-6">
+          <div className="nt-oppaat flex flex-wrap justify-center gap-5 sm:gap-6">
             {featured.map((f) => (
               <Link
                 key={f.href}

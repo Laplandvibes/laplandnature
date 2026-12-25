@@ -68,7 +68,7 @@ body {
   background: #DB2777;
 }
 .nt-sivu > section .text-center:not([class*="lg:text-left"]) h2[class*="text-3xl"]:not(.nt-kortin-otsikko)::after,
-.nt-sivu > section .text-center:not([class*="lg:text-left"]) h2[class*="text-4xl"]::after {
+.nt-sivu > section .text-center:not([class*="lg:text-left"]) h2[class*="text-4xl"]:not(.nt-kortin-otsikko)::after {
   left: 50%;
   transform: translateX(-50%);
 }
@@ -397,4 +397,18 @@ body {
 /* Gyg-korttien otsikkopalkki vaaleaksi */
 .nt-sivu .nw-cur {
   background: #DCE9F7;
+}
+
+/* Etusivun opaskortit puhelimella rivikortteina (SAANNOT 53): kuva vasemmalla, teksti oikealla. */
+@media (max-width: 639.98px) {
+  .nt-sivu > section { padding-top: 28px !important; padding-bottom: 28px !important; }
+  .nt-oppaat { display: grid !important; grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  .nt-oppaat > a { display: grid; grid-template-columns: 112px minmax(0, 1fr); align-items: stretch; border-radius: 18px; }
+  .nt-oppaat > a > div:first-child { aspect-ratio: auto !important; min-height: 134px; }
+  .nt-oppaat > a > div:first-child img { height: 100%; }
+  .nt-oppaat > a > div:last-child { padding: 12px 14px; gap: 4px; }
+  .nt-oppaat > a > div:last-child > span:last-child { display: none; }
+  .nt-oppaat h3 { font-size: 18px; line-height: 1.2; margin-bottom: 4px; }
+  .nt-oppaat p { font-size: 14px; line-height: 1.42; margin-bottom: 0; }
+  .nt-oppaat > a > div:last-child > span { margin-bottom: 4px; }
 }
