@@ -284,7 +284,7 @@ export const ES_OVERRIDES: DeepPartial<SectionCopy> = {
     stayNearby: 'Alojarse cerca',
     hettaKicker: 'Ficha de ruta · Hetta–Pallas',
     hettaH2: 'Hetta → Pallas, de refugio en refugio',
-    hettaLead: 'Según Metsähallitus, el sendero Hetta–Pallas mide unos 50 km. Se señalizó en 1934 y transcurre en su mayor parte por encima del límite del bosque, sobre los fjälls del Parque nacional de Pallas-Yllästunturi; por eso la mayoría tarda tres o cuatro días. Es una ruta de verano: recórrala cuando el suelo esté libre de nieve y, en invierno, quédese en las pistas de esquí más bajas. La caminata empieza con una travesía en barca por el lago Ounasjärvi desde Hetta.',
+    hettaLead: 'La ruta tiene unos 50 kilómetros y la mayoría la recorre en tres o cuatro días. Cruza los fells y es exigente. Hágala solo cuando la nieve se haya derretido. En invierno la ruta de verano no es segura, así que use la pista de esquí que pasa más abajo. No se salga de la ruta señalizada, porque está totalmente prohibido entrar en las zonas restringidas de Pahakuru, Hannukuru y Suaskuru.',
     days: [
       { day: 'Etapa 1', title: 'Hetta → Pyhäkero', body: 'Cruce el Ounasjärvi en barca desde Hetta: el cruce es un taxi acuático privado y de pago, así que resérvelo con antelación. Desde la otra orilla, el sendero sube por pinares secos hasta el refugio de Pyhäkero, al pie de los fjälls de Ounastunturi.', note: 'Pyhäkero: refugio abierto' },
       { day: 'Etapa 2', title: 'Pyhäkero → Sioskuru', body: 'Subida al fjäll abierto, donde el sendero se mantiene por encima de los árboles y las vistas se abren en todas direcciones. Con mala visibilidad, no se aleje de las señales del sendero.', note: 'Sioskuru: refugio abierto + refugio de reserva' },
@@ -295,8 +295,8 @@ export const ES_OVERRIDES: DeepPartial<SectionCopy> = {
     differently: [
       'Los refugios abiertos son gratuitos y se ocupan por orden de llegada, y en el pico del ruska se llenan pronto. Los refugios de reserva se reservan y se pagan en eraluvat.fi: 20 € por cama y noche en 2026.',
       'En el sendero no hay papeleras. Lleve una bolsa de basura y sáquelo todo; hay puntos de reciclaje en el centro de visitantes Fell Lapland de Hetta y en el estacionamiento de Pallastunturi.',
-      'Hay agua potable en el centro de visitantes Fell Lapland y en el inicio del sendero de Pallastunturi. Metsähallitus recomienda hervir el agua natural antes de beberla.',
-      'En la mayoría de las zonas del parque solo se puede acampar junto a refugios, kotas y cobertizos; en la zona silvestre puede montar la tienda de campaña libremente.',
+      'Llene la botella de agua ya en Hetta. En la ruta hay agua en los arroyos, pero hiérvala primero. En la entrada de Pallastunturi hay un punto de agua.',
+      'Acampe solo junto a cabañas, kotas y refugios abiertos. En la zona de naturaleza salvaje puede acampar también en otros sitios, tres noches como máximo. Solo se puede hacer fuego en un lugar señalizado, y nunca durante un aviso de incendio forestal.',
     ],
     preWalkCta: 'Alojamientos antes de la caminata en Hetta',
     postWalkCta: 'Alojamientos tras la caminata en Muonio',
@@ -346,7 +346,7 @@ export const ES_OVERRIDES: DeepPartial<SectionCopy> = {
       description: 'Osos pardos desde hides justo al sur de Laponia, renos en las carreteras y los fjälls, y las especies raras: el glotón, el zorro ártico y el búho nival. Estado de las especies según la Lista Roja de Finlandia (2019).',
     },
     animals: [
-      { name: 'Reno', description: 'Unos 200 000 renos semidomesticados pastan en la zona de pastoreo de renos de Finlandia, que abarca la mayor parte de Laponia y partes del norte de Ostrobotnia y de Kainuu. Cada animal tiene dueño. En el territorio sami del extremo norte, el pastoreo forma parte de la cultura sami. Se los encontrará en las carreteras.', status: 'Común' },
+      { name: 'Reno', description: 'En Finlandia hay unos 180.000 renos. Andan libres, pero todos tienen dueño. Conduzca despacio, porque a menudo hay renos en la carretera.', status: 'Común' },
       { name: 'Zorro ártico', description: 'Uno de los mamíferos más raros de Finlandia. El zorro ártico sobrevive en los entornos de fjäll más duros, y su pelaje se vuelve blanco en invierno para camuflarse en la nieve. En peligro crítico en Finlandia y en la población fenoscandia.', status: 'En peligro crítico' },
       { name: 'Oso pardo', description: 'Los osos pardos de Finlandia viven sobre todo en el este, a lo largo de la frontera rusa. Los hides de observación de osos están en torno a Kuusamo y Suomussalmi, justo al sur de Laponia, y abren de primavera a otoño.', status: 'Casi amenazado' },
       { name: 'Glotón', description: 'Uno de los depredadores más esquivos de los bosques y fjälls del norte. Inmensamente fuerte para su tamaño, recorre territorios enormes. En Finlandia hay unos pocos cientos de glotones (Luke), y rara vez se ven.', status: 'En peligro' },
@@ -407,7 +407,7 @@ export const ES_OVERRIDES: DeepPartial<SectionCopy> = {
         },
         {
           q: '¿Cuántos renos hay en Laponia? ¿Son salvajes?',
-          a: 'Unos 200 000 renos semidomesticados pastan en la zona de pastoreo de renos de Finlandia, que abarca la mayor parte de Laponia y partes del norte de Ostrobotnia y de Kainuu. No son salvajes: cada animal tiene dueño y una marca en la oreja, y el pastoreo se organiza en unas 54 cooperativas de pastoreo (paliskunnat), abiertas por igual a pastores sami y no sami. En el territorio sami del extremo norte, el pastoreo forma parte de la cultura sami. Los renos pastan en libertad, así que se los encontrará en las carreteras.',
+          a: 'En Finlandia hay unos 180.000 renos. No son salvajes, porque todos tienen dueño y una marca en la oreja. En verano los renos andan libres.',
         },
         {
           q: '¿Cuál es el animal más raro de Laponia?',
@@ -521,7 +521,7 @@ export const ES_OVERRIDES: DeepPartial<SectionCopy> = {
     differentlyH3: 'Antes de salir',
     differently: [
       'Los refugios y cobertizos se llenan en las semanas de más afluencia del verano, así que lleve tienda de campaña. Solo puede montarla junto a los refugios abiertos y en los puntos de fogata señalizados.',
-      'Solo se puede hacer fuego en los puntos de fogata señalizados, que tienen leña, hacha y sierra. Cuando hay aviso de incendio forestal, también ahí está prohibido el fuego abierto; los refugios para cocinar y los hogares con chimenea siguen en uso, y el hornillo de camping está siempre permitido.',
+      'Haga fuego solo en un lugar señalizado y use la leña que hay allí. Durante un aviso de incendio forestal, el fuego abierto está prohibido en todas partes. Entonces puede usar un hornillo de gas y las cocinas cubiertas que tengan chimenea. Los hornillos de ramas están prohibidos.',
       'El agua de los ríos es bastante limpia, pero hiérvala antes de beberla.',
       'Lleve a los perros con correa. Las mascotas no pueden entrar en los refugios abiertos, así que lleve tienda de campaña si camina con una.',
     ],
@@ -598,7 +598,7 @@ export const ES_OVERRIDES: DeepPartial<SectionCopy> = {
     responsibilityH2: 'Cuatro cosas que saber antes de ir',
     principles: [
       { title: 'Derecho de acceso a la naturaleza', body: 'El derecho de acceso a la naturaleza de Finlandia (jokaisenoikeudet) permite a cualquiera caminar, esquiar, bañarse, recoger bayas y hongos y acampar por poco tiempo en la mayoría de los terrenos, incluso privados, sin pedir permiso. Encender fuego no forma parte de él: necesita el permiso del propietario o un punto de fogata público. No deje rastro y manténgase alejado de viviendas y cultivos.' },
-      { title: 'Las normas sobre el fuego cambian con la estación', body: 'En los periodos secos se emite un aviso de incendio forestal. Mientras está vigente, se prohíbe hacer fuego al aire libre, incluso en los sencillos círculos de fuego señalizados; los hogares cubiertos con chimenea, como los de los refugios y algunos cobertizos, pueden seguir usándose. Consulte el aviso antes de dejar la carretera.' },
+      { title: 'Las normas sobre el fuego cambian con la estación', body: 'Haga fuego solo en una hoguera señalizada. Durante un aviso de incendio forestal, el fuego abierto está prohibido en todas partes, también en los lugares señalizados. Consulte el aviso el mismo día en la web del Instituto Meteorológico de Finlandia.' },
       { title: 'Llévese todo', body: 'Los refugios abiertos (autiotupa) funcionan a base de confianza: déjelos más limpios de lo que los encontró, corte algo de leña para el siguiente visitante y firme el libro de visitas. En la naturaleza no hay recogida de basura: sáquelo todo.' },
       { title: 'Los renos tienen prioridad', body: 'Unos 200 000 renos semidomesticados pastan en la zona de pastoreo, que abarca la mayor parte de Laponia. Tienen dueño; no son salvajes. Reduzca la velocidad en la carretera, déjeles espacio en los fjälls y cierre tras de sí las puertas de las cercas para renos.' },
     ],
@@ -622,7 +622,7 @@ export const ES_OVERRIDES: DeepPartial<SectionCopy> = {
         },
         {
           q: '¿Se puede hacer una fogata en Laponia?',
-          a: 'Solo en puntos de fogata públicos o con permiso del propietario, y no en círculos de fuego abiertos mientras esté vigente un aviso de incendio forestal. El Instituto Meteorológico Finlandés emite el aviso en los periodos secos; los hogares cubiertos con chimenea, como los de los refugios y algunos cobertizos, pueden seguir usándose. Consulte el aviso vigente antes de dejar la carretera y, si tiene dudas, use un hornillo de camping.',
+          a: 'Sí, en un lugar señalizado para hogueras. En otros sitios necesita permiso del dueño del terreno. Durante un aviso de incendio forestal, el fuego abierto está prohibido en todas partes. La estufa de una cabaña sí se puede usar también entonces.',
         },
         {
           q: '¿Quién gestiona los parques nacionales y la naturaleza de Laponia?',
@@ -692,8 +692,8 @@ export const ES_OVERRIDES: DeepPartial<SectionCopy> = {
       lead: "Cuando los lagos, los ríos, las turberas y los bosques están sanos, la pesca es buena, y cuando no, los peces son los primeros en desaparecer. Cuatro ejemplos de los ríos de Laponia muestran lo directamente que ambas cosas están unidas.",
       stories: [
         {
-          title: 'El Teno: cerrado para proteger al salmón',
-          body: 'El Teno (Tenojoki) fue uno de los grandes ríos de salmón atlántico del mundo. Sus poblaciones son ahora tan débiles que la pesca del salmón está prohibida en 2026 en virtud del protocolo del acuerdo de pesca del Teno entre Finlandia y Noruega, vigente hasta el 31 de diciembre de 2026. Existe un permiso para otras especies, pero al salmón se le deja en paz. Consulte las normas vigentes en tenonkalatalousalue.fi.',
+          title: 'Teno. Prohibida la pesca del salmón',
+          body: 'En verano de 2026 estaba prohibido pescar salmón en el Teno, porque la población es débil. En el cauce principal la prohibición rige desde 2021. El 25 de diciembre de 2026 no había decisión sobre las normas de 2027. No pesque salmón antes de leer las normas vigentes en tenonkalatalousalue.fi.',
         },
         {
           title: 'El Tornio: un río salvaje que se recupera',
@@ -737,8 +737,8 @@ export const ES_OVERRIDES: DeepPartial<SectionCopy> = {
           a: 'Una turbera funciona como el riñón de una cuenca: almacena el agua de deshielo y de lluvia, la libera lentamente en los periodos secos y filtra sedimentos y nutrientes antes de que lleguen a un río. Así, el agua río abajo se mantiene fría, clara y estable, justo lo que necesitan el salmón y la trucha para desovar. Drenar las turberas vuelve los ríos más cálidos y turbios y debilita la pesca.',
         },
         {
-          q: '¿Se puede pescar salmón en el Teno en 2026?',
-          a: 'No. La pesca del salmón atlántico en el Teno (Tenojoki) está prohibida en 2026 en virtud del protocolo del acuerdo de pesca del Teno entre Finlandia y Noruega, vigente hasta el 31 de diciembre de 2026, porque las poblaciones de salmón son demasiado débiles. Hay un permiso disponible para otras especies, pero al salmón hay que dejarlo en paz. Consulte siempre las normas vigentes en tenonkalatalousalue.fi antes de viajar.',
+          q: '¿Se puede pescar salmón en el Teno?',
+          a: 'En verano de 2026 estaba prohibido. El 25 de diciembre de 2026 no había decisión sobre las normas de 2027. Otros peces se pueden pescar con permiso. Lea las normas vigentes en tenonkalatalousalue.fi.',
         },
         {
           q: '¿Necesito un permiso para pescar en Laponia?',

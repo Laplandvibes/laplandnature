@@ -354,7 +354,7 @@ const en: SectionCopy = {
     stayNearby: 'Stay nearby',
     hettaKicker: 'Route card · Hetta–Pallas',
     hettaH2: 'Hetta → Pallas, hut by hut',
-    hettaLead: 'Metsähallitus gives the Hetta–Pallas trail as about 50 km. It was marked in 1934 and runs mostly above the treeline over the fells of Pallas-Yllästunturi National Park, which is why most people take three or four days. It is a summer route: walk it when the ground is free of snow, and in winter keep to the lower ski tracks. The walk begins with a boat crossing of Lake Ounasjärvi from Hetta.',
+    hettaLead: 'The trail is about 50 kilometres long, and most people walk it in three or four days. It crosses the fells and is demanding. Walk it only when the snow has melted. In winter the summer trail is not safe, so ski the track that runs lower down. Stay on the marked trail, because you may not enter the restricted areas of Pahakuru, Hannukuru and Suaskuru at all.',
     days: [
       {
         day: 'Leg 1',
@@ -385,8 +385,8 @@ const en: SectionCopy = {
     differently: [
       'Open wilderness huts are free and first come, first served, and at ruska peak they fill early. Reservation huts are booked and paid at eraluvat.fi: €20 per bed per night in 2026.',
       'There are no bins on the trail. Carry a rubbish bag and take everything out; sorting points are at the Fell Lapland Visitor Centre in Hetta and the Pallastunturi car park.',
-      'Drinking water is available at the Fell Lapland Visitor Centre and the Pallastunturi trailhead. Metsähallitus recommends boiling natural water before drinking it.',
-      'In most zones of the park you may camp only next to huts, kotas and lean-tos; in the wilderness zone you can pitch a tent freely.',
+      'Fill your water bottle in Hetta. On the trail you can take water from streams, but boil it first. There is a water point at the Pallastunturi gate.',
+      'Camp only next to huts, kotas and lean-tos. In the wilderness zone you may camp elsewhere too, for up to three nights. Light a fire only at marked sites, and never during a wildfire warning.',
     ],
     preWalkCta: 'Pre-walk stays in Hetta',
     postWalkCta: 'Post-walk stays in Muonio',
@@ -438,7 +438,7 @@ const en: SectionCopy = {
     animals: [
       {
         name: 'Reindeer',
-        description: "About 200,000 semi-domesticated reindeer graze in Finland's reindeer herding area, which covers most of Lapland and parts of northern Ostrobothnia and Kainuu. Every animal has an owner. In the Sámi homeland in the far north, herding is part of Sámi culture. You will meet them on the roads.",
+        description: "Finland has about 180,000 reindeer. They roam free, but each has an owner. Drive slowly, because reindeer are often on the road.",
         status: 'Common',
       },
       {
@@ -542,7 +542,7 @@ const en: SectionCopy = {
         },
         {
           q: 'How many reindeer are there in Lapland, and are they wild?',
-          a: "About 200,000 semi-domesticated reindeer graze in Finland's reindeer herding area, which covers most of Lapland and parts of northern Ostrobothnia and Kainuu. They are not wild: every animal has an owner and an earmark, and herding is organised in about 54 herding cooperatives (paliskunnat), open to Sámi and non-Sámi herders alike. In the Sámi homeland in the far north, herding is part of Sámi culture. Reindeer graze freely, so you will meet them on the roads.",
+          a: "Finland has about 180,000 reindeer. They are not wild, because each has an owner and an ear mark. In summer they roam free.",
         },
         {
           q: 'What is the rarest animal in Lapland?',
@@ -767,7 +767,7 @@ const en: SectionCopy = {
     differentlyH3: 'Before you set off',
     differently: [
       'The huts and lean-tos fill up in the busiest summer weeks, so bring a tent. You may pitch it only next to the open huts and at marked campfire sites.',
-      'Open fires are allowed only at marked campfire sites, which are stocked with firewood, an axe and a saw. During a forest-fire warning open fires are banned there too; cooking shelters and fireplaces with a chimney stay in use, and a camping stove is always allowed.',
+      'Light a fire only at a marked site and use the wood provided. During a wildfire warning open fires are banned everywhere. You may then use a gas stove and cooking shelters with a chimney. Twig stoves are banned.',
       'The river water is fairly clean, but boil it before drinking.',
       'Keep dogs on a lead. Pets are not allowed inside the open huts, so bring a tent if you hike with one.',
     ],
@@ -906,7 +906,7 @@ const en: SectionCopy = {
       },
       {
         title: 'Fire rules are seasonal',
-        body: 'In dry spells a forest-fire warning is issued. While it is in effect, open fires are banned, including at simple marked fire rings; covered fireplaces with a chimney, as in huts and some shelters, may still be used. Check the warning before you leave the road.',
+        body: "Light a fire only at a marked site. During a wildfire warning open fires are banned everywhere, marked sites included. Check the warning on the Finnish Meteorological Institute's website the same day.",
       },
       {
         title: 'Pack out everything',
@@ -938,7 +938,7 @@ const en: SectionCopy = {
         },
         {
           q: 'Can you light a campfire in Lapland?',
-          a: 'Only at public campfire sites or with the landowner\'s permission, and not at open fire rings while a forest-fire warning is in effect. The Finnish Meteorological Institute issues the warning during dry spells; covered fireplaces with a chimney, as in huts and some shelters, may still be used. Check the current warning before you leave the road, and use a camping stove if in doubt.',
+          a: "Yes, at a marked campfire site. Elsewhere you need the landowner's permission. During a wildfire warning open fires are banned everywhere. You may still use the stove in a hut.",
         },
         {
           q: 'Who manages Lapland\'s national parks and wilderness?',
@@ -996,8 +996,8 @@ const en: SectionCopy = {
       lead: "When lakes, rivers, mires and forests are in good shape, fishing is good too, and when they are not, the fish are the first to disappear. Four examples from Lapland's rivers show how directly these are connected.",
       stories: [
         {
-          title: 'The Teno: closed to protect the salmon',
-          body: "The Teno (Tenojoki) was one of the great Atlantic-salmon rivers in the world. Its stocks are now so weak that salmon fishing has been prohibited for 2026 under the Finland-Norway Teno fishing-agreement protocol, in force through 31 December 2026. A permit for other species exists, but the salmon are left alone. See current rules at tenonkalatalousalue.fi.",
+          title: 'Teno. No salmon fishing',
+          body: "Salmon fishing was banned on the Teno in summer 2026, because the stock is weak. The main river has been closed since 2021. There was no decision on the 2027 rules on 25 December 2026. Do not fish for salmon before you have read the current rules at tenonkalatalousalue.fi.",
         },
         {
           title: 'The Tornio: a wild river recovering',
@@ -1041,8 +1041,8 @@ const en: SectionCopy = {
           a: "A mire acts like the kidney of a watershed: it stores meltwater and rain, releases it slowly through dry spells, and filters out sediment and nutrients before they reach a river. That keeps the water downstream cold, clear and steady, which is exactly what spawning salmon and trout need. Draining mires makes rivers warmer and siltier and weakens the fishery.",
         },
         {
-          q: 'Can I fish for salmon on the Teno in 2026?',
-          a: "No. Atlantic-salmon fishing on the Teno (Tenojoki) is prohibited for 2026 under the Finland-Norway Teno fishing-agreement protocol, in force through 31 December 2026, because the salmon stocks are too weak. A permit for other species is available, but salmon must be left alone. Always check the current rules at tenonkalatalousalue.fi before travelling.",
+          q: 'Can I fish for salmon on the Teno?',
+          a: "It was banned in summer 2026. There was no decision on the 2027 rules on 25 December 2026. You may fish for other species with a permit. Read the current rules at tenonkalatalousalue.fi.",
         },
         {
           q: 'Do I need a permit to fish in Lapland?',

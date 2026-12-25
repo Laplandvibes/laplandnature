@@ -269,7 +269,7 @@ export const PTBR_OVERRIDES: DeepPartial<SectionCopy> = {
     stayNearby: 'Hospedar-se por perto',
     hettaKicker: 'Ficha da rota · Hetta–Pallas',
     hettaH2: 'Hetta → Pallas, de refúgio em refúgio',
-    hettaLead: 'Segundo a Metsähallitus, a trilha Hetta–Pallas tem cerca de 50 km. Ela foi sinalizada em 1934 e corre quase toda acima do limite das árvores, pelos fjälls do Parque Nacional de Pallas-Yllästunturi, por isso a maioria leva três ou quatro dias. É uma rota de verão: faça-a quando o chão estiver sem neve e, no inverno, fique nas pistas de esqui mais baixas. A caminhada começa com a travessia de barco do lago Ounasjärvi a partir de Hetta.',
+    hettaLead: 'A trilha tem cerca de 50 quilômetros, e a maioria das pessoas a percorre em três ou quatro dias. Ela passa pelos fells e é exigente. Faça a trilha só depois que a neve derreter. No inverno a trilha de verão não é segura, então use a pista de esqui que passa mais abaixo. Fique na trilha sinalizada, porque é totalmente proibido entrar nas áreas restritas de Pahakuru, Hannukuru e Suaskuru.',
     days: [
       { day: 'Etapa 1', title: 'Hetta → Pyhäkero', body: 'Atravesse o Ounasjärvi de barco a partir de Hetta: a travessia é feita por um barco-táxi particular e pago, então reserve com antecedência. Da outra margem, a trilha sobe por pinhais secos até o refúgio de Pyhäkero, ao pé dos fjälls de Ounastunturi.', note: 'Pyhäkero: refúgio aberto' },
       { day: 'Etapa 2', title: 'Pyhäkero → Sioskuru', body: 'Subida ao fjäll aberto, onde a trilha fica acima das árvores e a vista se abre em todas as direções. Com pouca visibilidade, mantenha-se perto das marcações da trilha.', note: 'Sioskuru: refúgio aberto + refúgio com reserva' },
@@ -280,8 +280,8 @@ export const PTBR_OVERRIDES: DeepPartial<SectionCopy> = {
     differently: [
       'Os refúgios abertos são gratuitos e ocupados por ordem de chegada, e no auge do ruska lotam cedo. Os refúgios com reserva são reservados e pagos em eraluvat.fi: 20 € por cama por noite em 2026.',
       'Não há lixeiras na trilha. Leve um saco de lixo e traga tudo de volta; há pontos de coleta seletiva no centro de visitantes Fell Lapland, em Hetta, e no estacionamento de Pallastunturi.',
-      'Há água potável no centro de visitantes Fell Lapland e no início da trilha de Pallastunturi. A Metsähallitus recomenda ferver a água natural antes de bebê-la.',
-      'Na maioria das zonas do parque, só é permitido acampar junto a refúgios, kotas e abrigos; na zona selvagem, você pode montar a barraca livremente.',
+      'Encha a garrafa de água já em Hetta. Na trilha há água nos riachos, mas ferva antes de beber. Na entrada de Pallastunturi há um ponto de água.',
+      'Acampe só ao lado de cabanas, kotas e abrigos. Na zona de natureza selvagem você pode acampar em outros lugares também, por no máximo três noites. Só é permitido fazer fogo em local sinalizado, e nunca durante um alerta de incêndio florestal.',
     ],
     preWalkCta: 'Hospedagens antes da caminhada em Hetta',
     postWalkCta: 'Hospedagens após a caminhada em Muonio',
@@ -316,7 +316,7 @@ export const PTBR_OVERRIDES: DeepPartial<SectionCopy> = {
       description: 'Ursos-pardos vistos de esconderijos logo ao sul da Lapônia, renas nas estradas e nos fjälls, e as espécies raras: o glutão, a raposa-do-ártico e a coruja-das-neves. Status das espécies segundo a Lista Vermelha da Finlândia (2019).',
     },
     animals: [
-      { name: 'Rena', description: 'Cerca de 200.000 renas semidomesticadas pastam na área de criação de renas da Finlândia, que abrange a maior parte da Lapônia e partes do norte da Ostrobótnia e de Kainuu. Cada animal tem dono. No território sámi, no extremo norte, a criação de renas faz parte da cultura sámi. Você vai encontrá-las nas estradas.', status: 'Comum' },
+      { name: 'Rena', description: 'Na Finlândia há cerca de 180.000 renas. Elas andam soltas, mas todas têm dono. Dirija devagar, porque muitas vezes há renas na estrada.', status: 'Comum' },
       { name: 'Raposa-do-ártico', description: 'Um dos mamíferos mais raros da Finlândia. A raposa-do-ártico sobrevive nos ambientes de fjäll mais duros, e seu pelo fica branco no inverno para se camuflar na neve. Em perigo crítico na Finlândia e na população fenoscandinava.', status: 'Em perigo crítico' },
       { name: 'Urso-pardo', description: 'Os ursos-pardos da Finlândia vivem sobretudo no leste, ao longo da fronteira com a Rússia. Os esconderijos de observação ficam em torno de Kuusamo e Suomussalmi, logo ao sul da Lapônia, e abrem da primavera ao outono.', status: 'Quase ameaçado' },
       { name: 'Glutão', description: 'Um dos predadores mais esquivos das florestas e fjälls do norte. Imensamente forte para o seu tamanho, percorre territórios enormes. A Finlândia tem algumas centenas de glutões (Luke), e eles raramente são vistos.', status: 'Em perigo' },
@@ -369,7 +369,7 @@ export const PTBR_OVERRIDES: DeepPartial<SectionCopy> = {
       items: [
         { q: 'Quando dá para ver ursos-pardos na Lapônia finlandesa?', a: 'A temporada de observação de ursos vai da primavera ao outono, e as datas exatas dependem do operador: alguns esconderijos de Suomussalmi funcionam do fim de abril a meados de agosto, a Bear Kuusamo de 1º de maio a 30 de setembro. Os esconderijos ficam em torno de Kuusamo e Suomussalmi, no leste da Finlândia, logo ao sul da Lapônia. O fim da primavera e o início do verão são a melhor época para ver mães com filhotes.' },
         { q: 'Qual a chance real de ver um urso de um esconderijo?', a: 'Os operadores relatam altas taxas de avistamento nos pernoites, mas esses números vêm dos próprios operadores; não existe estatística independente. O que ajuda: pernoitar em vez de ficar só ao anoitecer, e duas noites em vez de uma.' },
-        { q: 'Quantas renas há na Lapônia? Elas são selvagens?', a: 'Cerca de 200.000 renas semidomesticadas pastam na área de criação de renas da Finlândia, que abrange a maior parte da Lapônia e partes do norte da Ostrobótnia e de Kainuu. Elas não são selvagens: cada animal tem dono e uma marca na orelha, e a criação é organizada em cerca de 54 cooperativas de criadores (paliskunnat), abertas igualmente a criadores sámi e não sámi. No território sámi, no extremo norte, a criação de renas faz parte da cultura sámi. As renas pastam livremente, então você vai encontrá-las nas estradas.' },
+        { q: 'Quantas renas há na Lapônia? Elas são selvagens?', a: 'Na Finlândia há cerca de 180.000 renas. Elas não são selvagens, porque todas têm dono e uma marca na orelha. No verão as renas andam soltas.' },
         { q: 'Qual é o animal mais raro da Lapônia?', a: 'Duas espécies dividem a categoria de ameaça mais alta na Finlândia: a raposa-do-ártico e a coruja-das-neves estão ambas em perigo crítico no país. O glutão, em perigo, é o mais difícil de ver: percorre territórios enormes e raramente aparece.' },
         { q: 'Quanto custa um esconderijo de observação de ursos?', a: 'Os preços vão de cerca de 130 € por uma sessão ao anoitecer num esconderijo a várias centenas de euros por um pacote com pernoite, transporte, refeições e guia. Confira o preço atual com o operador e reserve com bastante antecedência os fins de semana de verão.' },
       ],
@@ -461,7 +461,7 @@ export const PTBR_OVERRIDES: DeepPartial<SectionCopy> = {
     differentlyH3: 'Antes de partir',
     differently: [
       'Os refúgios e abrigos lotam nas semanas mais movimentadas do verão, então leve barraca. Só é permitido montá-la ao lado dos refúgios abertos e nos pontos de fogueira sinalizados.',
-      'Fogueiras só são permitidas nos pontos de fogueira sinalizados, que têm lenha, machado e serrote. Durante um alerta de incêndio florestal, o fogo aberto é proibido também ali; os abrigos de cozinha e as lareiras com chaminé continuam liberados, e o fogareiro de camping é sempre permitido.',
+      'Faça fogo só em local sinalizado e use a lenha que está lá. Durante um alerta de incêndio florestal, fogo aberto é proibido em todo lugar. Nesse caso você pode usar um fogareiro a gás e os abrigos de cozinha com chaminé. Fogareiros a graveto são proibidos.',
       'A água dos rios é bastante limpa, mas ferva-a antes de beber.',
       'Mantenha os cães na guia. Animais de estimação não podem entrar nos refúgios abertos, então leve barraca se for caminhar com um.',
     ],
@@ -523,7 +523,7 @@ export const PTBR_OVERRIDES: DeepPartial<SectionCopy> = {
     responsibilityH2: 'Quatro coisas para saber antes de ir',
     principles: [
       { title: 'Direito de acesso à natureza', body: 'O direito de acesso à natureza da Finlândia (jokaisenoikeudet) permite a qualquer pessoa caminhar, esquiar, nadar, colher frutas silvestres e cogumelos e acampar por pouco tempo na maior parte das terras, mesmo privadas, sem pedir permissão. Acender fogo não faz parte dele: é preciso autorização do proprietário ou um local público de fogueira. Não deixe rastros e mantenha distância de casas e plantações.' },
-      { title: 'As regras do fogo mudam com a estação', body: 'Em períodos secos, é emitido um alerta de incêndio florestal. Enquanto ele vigora, o fogo a céu aberto é proibido, inclusive nos simples círculos de fogueira sinalizados; as lareiras cobertas com chaminé, como as dos refúgios e de alguns abrigos, ainda podem ser usadas. Confira o alerta antes de sair da estrada.' },
+      { title: 'As regras do fogo mudam com a estação', body: 'Faça fogo só em uma fogueira sinalizada. Durante um alerta de incêndio florestal, fogo aberto é proibido em todo lugar, inclusive nos locais sinalizados. Confira o alerta no mesmo dia no site do Instituto Meteorológico da Finlândia.' },
       { title: 'Leve tudo de volta', body: 'Os refúgios abertos (autiotupa) funcionam na base da confiança: deixe-os mais limpos do que encontrou, corte um pouco de lenha para o próximo visitante e assine o livro de visitas. Não há coleta de lixo na natureza selvagem: traga tudo de volta.' },
       { title: 'As renas têm prioridade', body: 'Cerca de 200.000 renas semidomesticadas pastam na área de criação, que abrange a maior parte da Lapônia. Elas têm dono, não são selvagens. Reduza a velocidade nas estradas, dê espaço a elas nos fjälls e feche atrás de você os portões das cercas de renas.' },
     ],
@@ -542,7 +542,7 @@ export const PTBR_OVERRIDES: DeepPartial<SectionCopy> = {
       h2: 'Conservação e viagem responsável, perguntas frequentes',
       items: [
         { q: 'O que é o direito de acesso à natureza na Finlândia?', a: 'O direito de acesso à natureza (jokamiehenoikeudet) permite a qualquer pessoa caminhar, esquiar, nadar, colher frutas silvestres e cogumelos e acampar por pouco tempo na maior parte das terras, inclusive florestas privadas, sem pedir permissão nem pagar taxa. Acender fogo não está incluído: sempre exige autorização do proprietário ou um local público de fogueira. A contrapartida é a responsabilidade: não deixe rastros, mantenha distância de casas e plantações e não perturbe a fauna.' },
-        { q: 'Pode-se fazer fogueira na Lapônia?', a: 'Só em locais públicos de fogueira ou com autorização do proprietário, e não em círculos de fogueira abertos enquanto houver alerta de incêndio florestal. O Instituto Meteorológico Finlandês emite o alerta em períodos secos; as lareiras cobertas com chaminé, como as dos refúgios e de alguns abrigos, ainda podem ser usadas. Confira o alerta vigente antes de sair da estrada e, na dúvida, use um fogareiro de camping.' },
+        { q: 'Pode-se fazer fogueira na Lapônia?', a: 'Sim, em um local de fogueira sinalizado. Em outros lugares você precisa da permissão do dono do terreno. Durante um alerta de incêndio florestal, fogo aberto é proibido em todo lugar. O fogão de uma cabana pode ser usado mesmo nesse caso.' },
         { q: 'Quem administra os parques nacionais e a natureza selvagem da Lapônia?', a: 'A Metsähallitus (Parques e Vida Selvagem da Finlândia), órgão estatal, administra cerca de 85% das áreas de fjäll da Lapônia e todos os parques nacionais, cuidando de trilhas, refúgios e centros de visitantes. A defesa da conservação cabe à Associação Finlandesa para a Conservação da Natureza (SLL) e à WWF Finlândia, enquanto o Parlamento Sámi tem autogoverno sobre a língua e a cultura sámi no território sámi. A criação de renas é conduzida pelas cooperativas de criadores, não pelo Parlamento Sámi.' },
         { q: 'As renas têm prioridade nas estradas da Lapônia?', a: 'Na prática, sim: reduza bem a velocidade. As cerca de 200.000 renas da área de criação têm dono, não são selvagens, e entram livremente nas estradas, sobretudo ao anoitecer. Se vir uma, espere outras por perto. Junto às cercas de renas (poroaita), feche sempre atrás de você qualquer portão que abrir.' },
         { q: 'Como viajar de forma responsável pela Lapônia?', a: 'Durma onde a economia local precisa (fazendas de renas de propriedade sámi, pousadas familiares e refúgios licenciados) e escolha operadores que fazem ursos, lobos e raposas-do-ártico valerem mais vivos do que mortos. Traga de volta todo o seu lixo, fique nas passarelas no frágil terreno de fjäll e siga as regras sazonais de fogo e de fauna.' },
@@ -602,8 +602,8 @@ export const PTBR_OVERRIDES: DeepPartial<SectionCopy> = {
       lead: "Quando lagos, rios, turfeiras e florestas estão saudáveis, a pesca é boa. Quando não estão, os peixes são os primeiros a desaparecer. Quatro exemplos dos rios da Lapônia mostram como as duas coisas estão ligadas.",
       stories: [
         {
-          title: 'O Teno: fechado para proteger o salmão',
-          body: 'O Teno (Tenojoki) foi um dos grandes rios de salmão-do-atlântico do mundo. Seus estoques estão agora tão fracos que a pesca de salmão está proibida em 2026 pelo protocolo do acordo de pesca do Teno entre a Finlândia e a Noruega, em vigor até 31 de dezembro de 2026. Existe licença para outras espécies, mas o salmão é deixado em paz. Consulte as regras vigentes em tenonkalatalousalue.fi.',
+          title: 'Teno. Pesca de salmão proibida',
+          body: 'No verão de 2026 era proibido pescar salmão no Teno, porque a população está fraca. No leito principal a proibição vale desde 2021. Em 25 de dezembro de 2026 não havia decisão sobre as regras de 2027. Não pesque salmão antes de ler as regras em vigor em tenonkalatalousalue.fi.',
         },
         {
           title: 'O Tornio: um rio selvagem em recuperação',
@@ -647,8 +647,8 @@ export const PTBR_OVERRIDES: DeepPartial<SectionCopy> = {
           a: 'Uma turfeira funciona como o rim de uma bacia hidrográfica: armazena a água do degelo e da chuva, libera-a devagar nos períodos secos e filtra sedimentos e nutrientes antes que cheguem a um rio. Isso mantém a água rio abaixo fria, limpa e estável, exatamente o que o salmão e a truta precisam para desovar. Drenar turfeiras deixa os rios mais quentes e lamacentos e enfraquece a pesca.',
         },
         {
-          q: 'Posso pescar salmão no Teno em 2026?',
-          a: 'Não. A pesca do salmão-do-atlântico no Teno (Tenojoki) está proibida em 2026 pelo protocolo do acordo de pesca do Teno entre a Finlândia e a Noruega, em vigor até 31 de dezembro de 2026, porque os estoques de salmão estão fracos demais. Há licença disponível para outras espécies, mas o salmão deve ser deixado em paz. Confira sempre as regras vigentes em tenonkalatalousalue.fi antes de viajar.',
+          q: 'Pode pescar salmão no Teno?',
+          a: 'No verão de 2026 era proibido. Em 25 de dezembro de 2026 não havia decisão sobre as regras de 2027. Outros peixes podem ser pescados com licença. Leia as regras em vigor em tenonkalatalousalue.fi.',
         },
         {
           q: 'Preciso de licença para pescar na Lapônia?',

@@ -364,7 +364,7 @@ const fi: SectionCopy = {
     stayNearby: 'Majoitus lähellä',
     hettaKicker: 'Reittikortti · Hetta–Pallas',
     hettaH2: 'Hetta → Pallas tupa tuvalta',
-    hettaLead: 'Metsähallituksen mukaan Hetta–Pallas-reitti on noin 50 km pitkä. Se merkittiin jo vuonna 1934, ja se kulkee suurimmaksi osaksi puurajan yläpuolella Pallas-Yllästunturin kansallispuiston tunturien yli, joten useimmat kävelevät sen kolmessa tai neljässä päivässä. Reitti on kesäreitti: sitä kuljetaan sulan maan aikaan, ja talvella kannattaa pysyä alempana kulkevilla laduilla. Vaellus alkaa Hetasta veneellä Ounasjärven yli.',
+    hettaLead: 'Reitti on noin 50 kilometriä pitkä, ja useimmat kävelevät sen kolmessa tai neljässä päivässä. Se kulkee tunturien yli ja on vaativa. Kulje sitä vain, kun lumi on sulanut. Talvella kesäreitti ei ole turvallinen, joten hiihdä alempana kulkevaa latua. Pysy merkityllä reitillä, sillä Pahakurun, Hannukurun ja Suaskurun rajoitusalueille ei saa mennä lainkaan.',
     days: [
       {
         day: 'Osuus 1',
@@ -395,8 +395,8 @@ const fi: SectionCopy = {
     differently: [
       'Autiotuvat ovat ilmaisia ja toimivat tulojärjestyksessä, ja ruskan aikaan ne täyttyvät aikaisin. Varaustuvat varataan ja maksetaan eraluvat.fi-palvelussa: vuonna 2026 hinta on 20 € vuoteelta yöltä.',
       'Reitillä ei ole jäteastioita. Ota roskapussi mukaan ja kanna kaikki pois. Lajittelupisteet ovat Hetan Tunturi-Lapin luontokeskuksessa ja Pallastunturin pysäköintialueella.',
-      'Juomavettä saa Tunturi-Lapin luontokeskuksesta ja Pallastunturin lähtöpaikalta. Metsähallitus suosittelee luonnonvesien keittämistä ennen juomista.',
-      'Suurimmassa osassa puistoa saa leiriytyä vain tupien, kotien ja laavujen välittömässä läheisyydessä. Erämaavyöhykkeellä telttailu on vapaata.',
+      'Täytä vesipullo jo Hetassa. Reitillä vettä saa puroista, mutta keitä se ensin. Pallastunturin portilla on vesipiste.',
+      'Leiriydy vain tupien, kotien ja laavujen viereen. Erämaavyöhykkeellä saat olla teltassa muuallakin, enintään kolme yötä. Tulen saa tehdä vain merkitylle paikalle, eikä lainkaan maastopalovaroituksen aikana.',
     ],
     preWalkCta: 'Majoitus Hetassa ennen vaellusta',
     postWalkCta: 'Majoitus Muoniossa vaelluksen jälkeen',
@@ -448,7 +448,7 @@ const fi: SectionCopy = {
     animals: [
       {
         name: 'Poro',
-        description: 'Noin 200 000 poroa laiduntaa Suomen poronhoitoalueella, joka kattaa suurimman osan Lapista sekä osia Pohjois-Pohjanmaasta ja Kainuusta. Jokaisella porolla on omistaja. Saamelaisten kotiseutualueella pohjoisimmassa Lapissa poronhoito on osa saamelaiskulttuuria. Poroja tulee vastaan teillä.',
+        description: 'Suomessa on noin 180 000 poroa. Ne kulkevat vapaana, mutta jokaisella on omistaja. Aja hitaasti, sillä poroja on usein tiellä.',
         status: 'Yleinen',
       },
       {
@@ -552,7 +552,7 @@ const fi: SectionCopy = {
         },
         {
           q: 'Kuinka monta poroa Lapissa on, ja ovatko ne villejä?',
-          a: 'Suomen poronhoitoalueella, joka kattaa suurimman osan Lapista sekä osia Pohjois-Pohjanmaasta ja Kainuusta, laiduntaa noin 200 000 poroa. Ne eivät ole villejä: jokaisella on omistaja ja korvamerkki. Poronhoito on järjestetty noin 54 paliskuntaan, joihin voi kuulua sekä saamelaisia että muita poronomistajia. Saamelaisten kotiseutualueella pohjoisimmassa Lapissa poronhoito on osa saamelaiskulttuuria. Porot laiduntavat vapaasti, joten niitä tulee vastaan teillä.',
+          a: 'Suomessa on noin 180 000 poroa. Ne eivät ole villejä, sillä jokaisella on omistaja ja merkki korvassa. Porot kulkevat kesällä vapaana.',
         },
         {
           q: 'Mikä on Lapin harvinaisin eläin?',
@@ -773,7 +773,7 @@ const fi: SectionCopy = {
     differentlyH3: 'Ennen lähtöä',
     differently: [
       'Tuvat ja laavut ovat vilkkaimpina kesäviikkoina välillä täynnä, joten ota teltta mukaan. Telttaa saa pitää vain autiotupien läheisyydessä ja merkityillä nuotiopaikoilla.',
-      'Avotulen saa tehdä vain merkityille nuotiopaikoille, joilla on valmiina polttopuut, kirves ja saha. Metsäpalovaroituksen aikana avotuli on kielletty niilläkin. Keittokatoksia ja muita hormillisia tulisijoja saa silloinkin käyttää, ja retkikeitin on aina sallittu.',
+      'Tee tuli vain merkitylle paikalle ja käytä siellä olevia puita. Maastopalovaroituksen aikana avotuli on kielletty kaikkialla. Silloin saat käyttää kaasukeitintä ja keittokatoksia, joissa on hormi. Risukeitin on kielletty.',
       'Jokivesi on melko puhdasta, mutta keitä se ennen juomista.',
       'Pidä koira kytkettynä. Lemmikkejä ei saa viedä autiotupiin, joten ota lemmikin kanssa teltta mukaan.',
     ],
@@ -912,7 +912,7 @@ const fi: SectionCopy = {
       },
       {
         title: 'Tulentekoa rajoitetaan kausittain',
-        body: 'Kuivina aikoina annetaan maastopalovaroitus. Sen aikana avotuli on kielletty, myös yksinkertaisilla merkityillä nuotiopaikoilla. Katettuja ja hormillisia tulisijoja, kuten tupien ja joidenkin laavujen tulisijoja, saa käyttää. Tarkista varoitus ennen kuin lähdet tieltä.',
+        body: 'Tee tuli vain merkitylle tulipaikalle. Maastopalovaroituksen aikana avotuli on kielletty kaikkialla, myös merkityillä paikoilla. Tarkista varoitus Ilmatieteen laitoksen sivulta samana päivänä.',
       },
       {
         title: 'Kanna kaikki pois',
@@ -944,7 +944,7 @@ const fi: SectionCopy = {
         },
         {
           q: 'Saako Lapissa tehdä nuotion?',
-          a: 'Vain yleisillä tulentekopaikoilla tai maanomistajan luvalla, eikä avonuotiopaikoilla silloin, kun maastopalovaroitus on voimassa. Ilmatieteen laitos antaa varoituksen kuivina aikoina. Katettuja, hormillisia tulisijoja, kuten tupien ja joidenkin laavujen tulisijoja, saa käyttää varoituksenkin aikana. Tarkista voimassa oleva varoitus ennen kuin lähdet tieltä, ja käytä retkikeitintä, jos olet epävarma.',
+          a: 'Saa, merkityllä tulipaikalla. Muualla tarvitset maanomistajan luvan. Maastopalovaroituksen aikana avotuli on kielletty kaikkialla. Tuvan takkaa saa silloinkin käyttää.',
         },
         {
           q: 'Kuka hoitaa Lapin kansallispuistoja ja erämaita?',
@@ -1003,7 +1003,7 @@ const fi: SectionCopy = {
       stories: [
         {
           title: 'Teno: lohenkalastus kielletty kantojen suojelemiseksi',
-          body: 'Teno oli yksi maailman suurista Atlantin lohijoista. Nyt sen lohikannat ovat niin heikkoja, että lohenkalastus on kielletty vuonna 2026 Suomen ja Norjan välisen Tenon kalastussopimuksen pöytäkirjan nojalla 31. joulukuuta 2026 asti. Muiden lajien kalastukseen saa luvan, mutta lohi jätetään rauhaan. Voimassa olevat säännöt: tenonkalatalousalue.fi.',
+          body: 'Lohta ei saanut kalastaa Tenolla kesällä 2026, koska kanta on heikko. Kielto on ollut pääuomassa vuodesta 2021. Vuoden 2027 säännöistä ei ollut päätöstä 25.12.2026. Älä kalasta lohta, ennen kuin olet lukenut voimassa olevat säännöt osoitteesta tenonkalatalousalue.fi.',
         },
         {
           title: 'Tornionjoki: toipuva villijoki',
@@ -1047,8 +1047,8 @@ const fi: SectionCopy = {
           a: 'Suo toimii valuma-alueen munuaisena: se varastoi sulamis- ja sadevedet, luovuttaa ne hitaasti kuivina aikoina ja suodattaa kiintoaineen ja ravinteet ennen kuin ne päätyvät jokeen. Alapuolinen vesi pysyy kylmänä, kirkkaana ja tasaisena, juuri sellaisena kuin kutevat lohet ja taimenet sitä tarvitsevat. Soiden ojitus tekee joista lämpimämpiä ja liettyneempiä ja heikentää kalakantoja.',
         },
         {
-          q: 'Voiko Tenolla kalastaa lohta vuonna 2026?',
-          a: 'Ei voi. Lohenkalastus Tenolla on kielletty vuonna 2026 Suomen ja Norjan välisen Tenon kalastussopimuksen pöytäkirjan nojalla 31. joulukuuta 2026 asti, koska lohikannat ovat liian heikkoja. Muiden lajien kalastukseen saa luvan, mutta lohi on jätettävä rauhaan. Tarkista voimassa olevat säännöt osoitteesta tenonkalatalousalue.fi ennen matkaa.',
+          q: 'Saako Tenolla kalastaa lohta?',
+          a: 'Kesällä 2026 ei saanut. Vuoden 2027 säännöistä ei ollut päätöstä 25.12.2026. Muita kaloja saa kalastaa luvalla. Lue voimassa olevat säännöt osoitteesta tenonkalatalousalue.fi.',
         },
         {
           q: 'Tarvitsenko luvan kalastaakseni Lapissa?',
