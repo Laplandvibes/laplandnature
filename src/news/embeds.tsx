@@ -97,3 +97,46 @@ export function FenceFigure({ config, block }: { config: Record<string, unknown>
     </figure>
   )
 }
+
+
+interface PhotoConfig {
+  type: 'photo'
+  src: string
+  srcSmall: string
+  srcLarge?: string
+  width: number
+  height: number
+  position?: string
+  credit: { author: string; license: string; licenseUrl: string; sourceUrl: string; sourceName: string }
+}
+
+/** Jutun sisäinen valokuva (esim. s15 ja s26). Kuvateksti ja alt tulevat kielitiedoston items-listasta:
+ *  items[0] = kuvateksti, items[1] = alt. Kuva ja lisenssikuitti ovat meta.jsonin embeds-lohkossa. */
+export function PhotoFigure({ config, block }: { config: Record<string, unknown>; block: Extract<NewsBlock, { t: 'embed' }> }) {
+  const cfg = config as unknown as PhotoConfig
+  const items = block.items ?? []
+  const caption = items[0] ?? ''
+  const alt = items[1] ?? caption
+  return (
+    <figure className="nw-photo">
+      <img
+        src={cfg.src}
+        srcSet={`${cfg.srcSmall} 800w, ${cfg.src} 1600w${cfg.srcLarge ? `, ${cfg.srcLarge} 2400w` : ''}`}
+        sizes="(max-width: 900px) 100vw, 760px"
+        width={cfg.width}
+        height={cfg.height}
+        alt={alt}
+        loading="lazy"
+        decoding="async"
+        style={cfg.position ? { objectPosition: cfg.position } : undefined}
+      />
+      <figcaption>
+        {caption && <span>{caption} </span>}
+        <span className="nw-photo-credit">
+          <a href={cfg.credit.sourceUrl} target="_blank" rel="noopener">{cfg.credit.author} / {cfg.credit.sourceName}</a>,{' '}
+          <a href={cfg.credit.licenseUrl} target="_blank" rel="noopener license">{cfg.credit.license}</a>
+        </span>
+      </figcaption>
+    </figure>
+  )
+}

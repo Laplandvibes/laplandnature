@@ -3,8 +3,8 @@
   "seoTitle": "Lobos na Lapônia. 1.163 renas mortas",
   "description": "Até 18 de novembro as áreas de criação da Lapônia registraram 1.163 renas mortas por lobos, e o lobo já causa mais prejuízo do que o glutão.",
   "dek": "Os lobos também levaram 53 cães na Finlândia nos doze meses até 23 de novembro, motivo suficiente para manter o cão na coleira em área de criação de renas.",
-  "heroAlt": "Uma turfeira aberta coberta de geada sob um céu azul profundo, em primeiro plano capim claro e vegetação rasteira, no horizonte uma fileira de bétulas e pinheiros cobertos de geada e uma linha elétrica atravessando a imagem, com um sol baixo e ardente na borda direita.",
-  "heroCaption": "Geada em uma turfeira aberta entre Inari e Kaamanen em outubro de 2026. As perdas de renas são registradas em todas as áreas de criação da Lapônia, não em um único lugar.",
+  "heroAlt": "Cerca de dez renas entre abetos cobertos de neve.",
+  "heroCaption": "Renas em uma floresta nevada em Inari.",
   "body": [
     {
       "t": "p",
@@ -21,6 +21,14 @@
     {
       "t": "h2",
       "text": "Os lobos não vivem aqui, apenas passam"
+    },
+    {
+      "t": "embed",
+      "id": "photo-s26",
+      "items": [
+        "Um lobo no inverno. Foto ilustrativa.",
+        "Um lobo na neve olha para a câmera, com uma pega-rabuda à frente."
+      ]
     },
     {
       "t": "p",

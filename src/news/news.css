@@ -375,3 +375,8 @@
 .nw .nw-act a:focus-visible{outline:3px solid #BAE6FD;outline-offset:3px}
 .nw .nw-act a.nw-act-btn > span:first-child{text-wrap:balance}
 @media(max-width:640px){.nw .nw-act{padding:20px 16px 18px;margin:24px 0 26px}.nw .nw-act a.nw-act-btn{width:100%;justify-content:center;padding:11px 16px}}
+
+.nw .nw-photo{margin:28px 0 24px}
+.nw .nw-photo img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:14px;background:#E7EEF7}
+.nw .nw-photo figcaption{margin-top:10px;font-size:14px;line-height:1.5;color:#334155}
+.nw .nw-photo-credit a{color:inherit;text-decoration:underline;text-underline-offset:2px}

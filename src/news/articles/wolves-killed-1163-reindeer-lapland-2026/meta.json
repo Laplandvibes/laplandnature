@@ -2,27 +2,20 @@
   "slug": "wolves-killed-1163-reindeer-lapland-2026",
   "date": "2026-11-23",
   "hero": {
-    "src": "/images/news/inari-kaamanen-frosted-mire-october-1600.webp",
-    "srcSmall": "/images/news/inari-kaamanen-frosted-mire-october-800.webp",
-    "srcLarge": "/images/news/inari-kaamanen-frosted-mire-october-2400.webp",
-    "avif": {
-      "small": "/images/news/inari-kaamanen-frosted-mire-october-800.avif",
-      "src": "/images/news/inari-kaamanen-frosted-mire-october-1600.avif",
-      "large": "/images/news/inari-kaamanen-frosted-mire-october-2400.avif"
-    },
+    "src": "/images/news/reindeer-snow-forest-inari-1600.webp",
+    "srcSmall": "/images/news/reindeer-snow-forest-inari-800.webp",
+    "srcLarge": "/images/news/reindeer-snow-forest-inari-2400.webp",
     "width": 1600,
-    "height": 901,
-    "position": "50% 50%",
+    "height": 1067,
+    "position": "50% 55%",
     "credit": {
-      "author": "LaplandVibes",
-      "license": "© LaplandVibes",
-      "licenseUrl": "https://laplandnature.com/terms",
-      "sourceUrl": "https://laplandnature.com/news/wolves-killed-1163-reindeer-lapland-2026",
-      "sourceName": "LaplandVibes",
-      "assetId": "20261013_095413.jpg",
-      "place": "Inari",
-      "taken": "2026-10-13",
-      "retrieved": "2026-11-23"
+      "author": "Francesco Ungaro",
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "sourceUrl": "https://www.pexels.com/photo/herd-of-animals-on-snow-covered-ground-3986669/",
+      "assetId": "Pexels 3986669",
+      "sourceName": "Pexels",
+      "retrieved": "2026-12-23"
     }
   },
   "sources": [
@@ -72,5 +65,24 @@
   "ogCard": {
     "line": "Wolf passes wolverine in Lapland",
     "focus": "50% 50%"
+  },
+  "embeds": {
+    "photo-s26": {
+      "type": "photo",
+      "src": "/images/news/wolf-winter-1600.webp",
+      "srcSmall": "/images/news/wolf-winter-800.webp",
+      "width": 1600,
+      "height": 1067,
+      "position": "50% 50%",
+      "credit": {
+        "author": "Susanne Jutzeler",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "sourceUrl": "https://www.pexels.com/photo/close-up-of-a-wolf-in-snowy-winter-landscape-30890411/",
+        "assetId": "Pexels 30890411",
+        "sourceName": "Pexels",
+        "retrieved": "2026-12-23"
+      }
+    }
   }
 }

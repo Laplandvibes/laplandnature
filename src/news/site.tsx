@@ -23,7 +23,7 @@ import { useLang, useLocalePath } from '../i18n/useLang'
 import { COPY } from '../locales/copy'
 import type { NewsBlock, NewsMeta } from './types'
 import { renderFactsEmbed } from './factsEmbeds'
-import { FenceFigure } from './embeds'
+import { FenceFigure, PhotoFigure } from './embeds'
 import './news.css'
 import { renderActionEmbed } from './actionEmbed'
 
@@ -110,6 +110,7 @@ export function renderEmbed(block: Extract<NewsBlock, { t: 'embed' }>, meta: New
   const cfg = meta.embeds?.[block.id]
   if (!cfg) return null
   if (cfg.type === 'fence') return <FenceFigure config={cfg} block={block} />
+  if (cfg.type === 'photo') return <PhotoFigure config={cfg} block={block} />
   return null
 }
 

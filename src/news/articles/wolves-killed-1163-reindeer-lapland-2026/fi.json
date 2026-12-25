@@ -3,8 +3,8 @@
   "seoTitle": "Susivahingot Lapissa. Sudet tappoivat 1 163 poroa",
   "description": "Lapin paliskunnista on kirjattu 18. marraskuuta mennessä 1 163 suden tappamaa poroa, ja susi tekee nyt poronhoitoalueella enemmän vahinkoa kuin ahma.",
   "dek": "Sudet veivät Suomessa myös 53 koiraa viimeksi kuluneen vuoden aikana, ja se on riittävä syy pitää koira kytkettynä poronhoitoalueella.",
-  "heroAlt": "Avoin kuurainen aapasuo syvänsinisen taivaan alla, etualalla vaalea heinikko ja matala varvikko, horisontissa kuurainen koivu- ja mäntyrivi, maisemassa sähkölinja ja oikeassa reunassa matalalla paistava aurinko.",
-  "heroCaption": "Kuuraa avosuolla Inarin ja Kaamasen välillä lokakuussa 2026. Porovahinkoja kirjataan eri puolilta Lapin paliskuntia, ei yhdestä paikasta.",
+  "heroAlt": "Kymmenkunta poroa seisoo lumisten kuusten keskellä.",
+  "heroCaption": "Poroja lumisessa metsässä Inarissa.",
   "body": [
     {
       "t": "p",
@@ -21,6 +21,14 @@
     {
       "t": "h2",
       "text": "Sudet eivät asu täällä vaan kulkevat läpi"
+    },
+    {
+      "t": "embed",
+      "id": "photo-s26",
+      "items": [
+        "Susi talvella. Kuvituskuva.",
+        "Susi seisoo lumessa ja katsoo kameraan, edessä on harakka."
+      ]
     },
     {
       "t": "p",

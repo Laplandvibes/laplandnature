@@ -2,27 +2,20 @@
   "slug": "levi-immeljarvi-weak-ice-police-warning",
   "date": "2026-11-15",
   "hero": {
-    "src": "/images/news/levi-first-snow-forest-path-october-1600.webp",
-    "srcSmall": "/images/news/levi-first-snow-forest-path-october-800.webp",
-    "srcLarge": "/images/news/levi-first-snow-forest-path-october-2400.webp",
-    "avif": {
-      "small": "/images/news/levi-first-snow-forest-path-october-800.avif",
-      "src": "/images/news/levi-first-snow-forest-path-october-1600.avif",
-      "large": "/images/news/levi-first-snow-forest-path-october-2400.avif"
-    },
+    "src": "/images/news/lake-ice-cracks-1600.webp",
+    "srcSmall": "/images/news/lake-ice-cracks-800.webp",
+    "srcLarge": "/images/news/lake-ice-cracks-2400.webp",
     "width": 1600,
-    "height": 901,
+    "height": 1067,
     "position": "50% 50%",
     "credit": {
-      "author": "LaplandVibes",
-      "license": "© LaplandVibes",
-      "licenseUrl": "https://laplandnature.com/terms",
-      "sourceUrl": "https://laplandnature.com/news/levi-immeljarvi-weak-ice-police-warning",
-      "sourceName": "LaplandVibes",
-      "assetId": "20261014_183821.jpg",
-      "place": "Levi, Kittilä",
-      "taken": "2026-10-14",
-      "retrieved": "2026-11-15"
+      "author": "Julia Volk",
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "sourceUrl": "https://www.pexels.com/photo/ice-on-a-frozen-lake-7099647/",
+      "assetId": "Pexels 7099647",
+      "sourceName": "Pexels",
+      "retrieved": "2026-12-23"
     }
   },
   "sources": [

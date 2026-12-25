@@ -3,8 +3,8 @@
   "seoTitle": "Wolves in Lapland. Herders Lost 1,163 Reindeer",
   "description": "By 18 November Lapland's herding districts had recorded 1,163 reindeer killed by wolves, and the wolf now does more damage up here than the wolverine.",
   "dek": "Wolves also took 53 dogs in Finland in the twelve months to 23 November, which is reason enough to keep a dog on the leash in reindeer country.",
-  "heroAlt": "An open frost-covered mire under a deep blue sky, pale grass and low heath in the foreground, a line of frosted birches and pines on the horizon and a power line crossing the view, with a low sun burning at the right edge.",
-  "heroCaption": "Frost on an open mire between Inari and Kaamanen in October 2026. The reindeer losses are recorded across the herding districts of Lapland, not at any single place.",
+  "heroAlt": "About ten reindeer stand among snow-covered spruces.",
+  "heroCaption": "Reindeer in a snowy forest in Inari.",
   "body": [
     {
       "t": "p",
@@ -21,6 +21,14 @@
     {
       "t": "h2",
       "text": "The wolves do not live up here, they pass through"
+    },
+    {
+      "t": "embed",
+      "id": "photo-s26",
+      "items": [
+        "A wolf in winter. Illustrative photo.",
+        "A wolf stands in the snow facing the camera, with a magpie in front."
+      ]
     },
     {
       "t": "p",

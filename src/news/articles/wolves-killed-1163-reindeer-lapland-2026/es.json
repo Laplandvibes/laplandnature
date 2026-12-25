@@ -3,8 +3,8 @@
   "seoTitle": "Lobos en Laponia. 1163 renos muertos",
   "description": "Hasta el 18 de noviembre las zonas de pastoreo de Laponia habían registrado 1163 renos muertos por lobos, y el lobo causa ya más daños que el glotón.",
   "dek": "En Finlandia los lobos se llevaron también 53 perros en los doce meses hasta el 23 de noviembre, razón suficiente para llevar al perro atado en zona de pastoreo.",
-  "heroAlt": "Una turbera abierta cubierta de escarcha bajo un cielo azul intenso, en primer plano hierba clara y matorral bajo, en el horizonte una línea de abedules y pinos escarchados y un tendido eléctrico que cruza la imagen, con un sol bajo que arde en el borde derecho.",
-  "heroCaption": "Escarcha en una turbera abierta entre Inari y Kaamanen en octubre de 2026. Las pérdidas de renos se registran en las zonas de pastoreo de toda Laponia, no en un único lugar.",
+  "heroAlt": "Una decena de renos entre abetos cubiertos de nieve.",
+  "heroCaption": "Renos en un bosque nevado en Inari.",
   "body": [
     {
       "t": "p",
@@ -21,6 +21,14 @@
     {
       "t": "h2",
       "text": "Los lobos no viven aquí arriba. Solo pasan de largo"
+    },
+    {
+      "t": "embed",
+      "id": "photo-s26",
+      "items": [
+        "Un lobo en invierno. Foto ilustrativa.",
+        "Un lobo de pie en la nieve mira a la cámara, con una urraca delante."
+      ]
     },
     {
       "t": "p",

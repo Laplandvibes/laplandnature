@@ -3,8 +3,8 @@
   "seoTitle": "Loups en Laponie. 1 163 rennes tués",
   "description": "Au 18 novembre, les zones d'élevage de Laponie avaient enregistré 1 163 rennes tués par des loups. Le loup y fait désormais plus de dégâts que le glouton.",
   "dek": "Les loups ont aussi pris 53 chiens en Finlande au cours des douze mois précédant le 23 novembre, raison suffisante pour tenir votre chien en laisse dans les zones d'élevage.",
-  "heroAlt": "Une tourbière ouverte couverte de givre sous un ciel bleu profond, au premier plan des herbes pâles et une lande basse, à l'horizon une ligne de bouleaux et de pins givrés et une ligne électrique qui traverse l'image, avec un soleil bas et ardent au bord droit.",
-  "heroCaption": "Du givre sur une tourbière ouverte entre Inari et Kaamanen en octobre 2026. Les pertes de rennes sont enregistrées dans l'ensemble des zones d'élevage de Laponie, et non en un seul lieu.",
+  "heroAlt": "Une dizaine de rennes au milieu d’épicéas couverts de neige.",
+  "heroCaption": "Des rennes dans une forêt enneigée à Inari.",
   "body": [
     {
       "t": "p",
@@ -21,6 +21,14 @@
     {
       "t": "h2",
       "text": "Les loups ne vivent pas ici, ils ne font que passer"
+    },
+    {
+      "t": "embed",
+      "id": "photo-s26",
+      "items": [
+        "Un loup en hiver. Photo d’illustration.",
+        "Un loup debout dans la neige regarde l’objectif, une pie devant lui."
+      ]
     },
     {
       "t": "p",

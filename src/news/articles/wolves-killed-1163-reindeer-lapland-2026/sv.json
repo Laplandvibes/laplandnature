@@ -3,8 +3,8 @@
   "seoTitle": "Vargar i Lappland. 1 163 renar dödade",
   "description": "Fram till den 18 november hade Lapplands renbeteslag registrerat 1 163 renar som dödats av varg, och vargen gör nu mer skada i renskötselområdet än järven.",
   "dek": "Vargar tog också 53 hundar i Finland under de tolv månaderna fram till den 23 november, vilket är skäl nog att hålla hunden kopplad i renskötselområdet.",
-  "heroAlt": "En öppen frostklädd myr under djupblå himmel, blekt gräs och låg rished i förgrunden, en rad frostiga björkar och tallar vid horisonten och en kraftledning tvärs över bilden, med en lågt stående sol som glöder i högra kanten.",
-  "heroCaption": "Frost på en öppen myr mellan Inari och Kaamanen i oktober 2026. Renförlusterna registreras i renbeteslagen runt om i Lappland, inte på någon enskild plats.",
+  "heroAlt": "Ett tiotal renar står bland snötäckta granar.",
+  "heroCaption": "Renar i en snöig skog i Enare.",
   "body": [
     {
       "t": "p",
@@ -21,6 +21,14 @@
     {
       "t": "h2",
       "text": "Vargarna bor inte här uppe. De passerar igenom"
+    },
+    {
+      "t": "embed",
+      "id": "photo-s26",
+      "items": [
+        "En varg på vintern. Genrebild.",
+        "En varg står i snön och tittar mot kameran, med en skata framför."
+      ]
     },
     {
       "t": "p",

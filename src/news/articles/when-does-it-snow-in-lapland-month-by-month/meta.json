@@ -233,6 +233,24 @@
       "type": "action",
       "kind": "stay",
       "href": "https://go.laplandvibes.com/go/hotels?sid=news_snow_months_stay&ss=Lapland"
+    },
+    "photo-s15": {
+      "type": "photo",
+      "src": "/images/news/utsjoki-fells-october-1600.webp",
+      "srcSmall": "/images/news/utsjoki-fells-october-800.webp",
+      "width": 1600,
+      "height": 1067,
+      "position": "50% 50%",
+      "credit": {
+        "author": "LaplandVibes",
+        "license": "© LaplandVibes",
+        "licenseUrl": "https://laplandnature.com/terms",
+        "sourceUrl": "https://laplandnature.com/news/when-does-it-snow-in-lapland-month-by-month",
+        "assetId": "20261013_113830.jpg",
+        "sourceName": "LaplandVibes",
+        "taken": "2026-10-13",
+        "retrieved": "2026-12-23"
+      }
     }
   }
 }
