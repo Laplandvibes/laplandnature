@@ -1,0 +1,14 @@
+name: Lomakekoe (ei julkaise)
+on:
+  push:
+    branches: [koe-nature-lomakkeet]
+jobs:
+  koe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+      - run: cd ci && npm init -y > /dev/null && npm i --no-audit --no-fund playwright-core@1.56 && node lomakekoe.mjs
