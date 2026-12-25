@@ -73,6 +73,14 @@ body {
   transform: translateX(-50%);
 }
 
+/* Puhelimessa ja tabletissa keskitetyn otsikon viiva on otsikon keskellä, leveällä vasemmassa reunassa. */
+@media (max-width: 1023.98px) {
+  .nt-sivu > section :is(h2.text-center, .text-center h2):is([class*="text-3xl"], [class*="text-4xl"]):not(.nt-kortin-otsikko)::after {
+    left: 50%;
+    transform: translateX(-50%);
+  }
+}
+
 /* Pienet yläotsikot: ei versaalia eikä harvaa välistystä, sininen teksti. */
 .nt-sivu [class*="tracking-[0.25em]"],
 .nt-sivu [class*="tracking-[0.3em]"] {
@@ -213,6 +221,28 @@ body {
 .nt-sivu a[class*="bg-vibe-pink"] {
   box-shadow: 0 14px 26px -16px rgb(190 24 93 / 0.85);
 }
+
+/* Sivun lopun jatkolinkit: samat napit kuin osat.css:n ev-nappi--toinen ja ev-nappi--teko. */
+.nt-sivu a.rounded-full:is([class*="border-aurora-green/25"], [class*="border-vibe-pink/25"]) {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 20px;
+  border: 1.5px solid #002F6C;
+  background: #fff;
+  color: #002F6C;
+  font-size: 15.5px;
+  line-height: 1.25;
+  text-align: center;
+  box-shadow: none;
+}
+.nt-sivu a.rounded-full[class*="border-aurora-green/25"]:hover { background: #EAF2FB; color: #002F6C; }
+.nt-sivu a.rounded-full[class*="border-vibe-pink/25"] {
+  border-color: #DB2777;
+  background: #DB2777;
+  color: #fff;
+}
+.nt-sivu a.rounded-full[class*="border-vibe-pink/25"]:hover { border-color: #BE185D; background: #BE185D; color: #fff; }
 
 /* Taulukot ja listat */
 .nt-sivu ul.list-disc li::marker { color: #002F6C; }
