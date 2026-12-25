@@ -135,8 +135,9 @@ body {
   .nt-puistot > :nth-child(5):last-child { grid-column: 4 / span 2; }
 }
 @media (min-width: 1440px) {
+  /* Viisi korttia yhdellä rivillä. Valitsin on yhtä vahva kuin kapeamman rivin poikkeukset yllä. */
   .nt-puistot { grid-template-columns: repeat(5, minmax(0, 1fr)); }
-  .nt-puistot > * { grid-column: auto; }
+  .nt-puistot > :nth-child(n):nth-child(n) { grid-column: auto; }
 }
 
 /* Usein kysytyt: samat kortit kuin mallissa, kaksi palstaa tietokoneella. */
