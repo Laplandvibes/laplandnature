@@ -1,18 +1,21 @@
 # LaplandNature
 
-> Finnish Lapland's arctic wilderness: five national parks, the longest aurora season in Europe, the kaamos polar night, and hiking trails from 5 km to 81 km.
+> Lapland nature and wildlife: seven national parks, fells, lakes, old forests and aurora skies from late August to early April.
 
 ## Main pages
 
-- [Home](https://laplandnature.com/): Aurora, national parks and wildlife guide
-- [Northern Lights](https://laplandnature.com/northern-lights): Aurora science and viewing in Lapland
-- [National Parks](https://laplandnature.com/national-parks): The national parks of Finnish Lapland
-- [Wildlife](https://laplandnature.com/wildlife): Arctic wildlife of Lapland
-- [Bear Kuusamo](https://laplandnature.com/bear-kuusamo): Ethical bear watching in Finland
-- [Seasons](https://laplandnature.com/seasons): The seasons of the far north
-- [Hiking Trails](https://laplandnature.com/hiking-trails): Hiking trails in Finnish Lapland
-- [Conservation](https://laplandnature.com/conservation): Conservation in Lapland
-- [Freshwater](https://laplandnature.com/freshwater): Rivers and lakes of Lapland
+- [Home](https://laplandnature.com/fi/): Lapin luonto, eläimet, erämaat ja kansallispuistot
+- [Northern Lights](https://laplandnature.com/fi/northern-lights/): Where and when to see the northern lights in Lapland
+- [National Parks](https://laplandnature.com/fi/national-parks/): Five Lapland national parks, trails and gateway villages
+- [Wildlife](https://laplandnature.com/fi/wildlife/): Reindeer, bears, wolverine, arctic fox and other Lapland wildlife
+- [Bear Kuusamo](https://laplandnature.com/fi/bear-kuusamo/): Bear watching in Kuusamo on the edge of Lapland
+- [Seasons](https://laplandnature.com/fi/seasons/): Ruska, kaamos, midnight sun and late winter
+- [Hiking Trails](https://laplandnature.com/fi/hiking-trails/): Six hiking trails in Lapland and Kuusamo
+- [Conservation](https://laplandnature.com/fi/conservation/): Who manages Lapland's wilderness and how to travel responsibly
+- [Freshwater](https://laplandnature.com/fi/freshwater/): Lakes, rivers, mires, forests and fish
+- [Viiankiaapa from above](https://laplandnature.com/fi/from-above/viiankiaapa/): An aapa mire in aerial photo, map and elevation model
+- [News](https://laplandnature.com/fi/news/): Lapland nature news and research
+- [Editorial policy](https://laplandnature.com/fi/editorial-policy/): How LaplandNature researches and verifies its guides
 
 ## Languages
 

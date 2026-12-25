@@ -43,8 +43,8 @@ body {
 }
 
 /* Otsikot: sama muoto kuin muualla verkostossa, pinkki viiva perässä. */
-.nt-sivu > section h2[class*="text-3xl"],
-.nt-sivu > section h2[class*="text-4xl"] {
+.nt-sivu > section h2[class*="text-3xl"]:not(.nt-kortin-otsikko),
+.nt-sivu > section h2[class*="text-4xl"]:not(.nt-kortin-otsikko) {
   position: relative;
   padding-bottom: 16px;
   font-family: var(--font-body);
@@ -56,24 +56,21 @@ body {
   text-transform: none;
   text-wrap: balance;
 }
-.nt-sivu > section h2[class*="text-3xl"]::after,
-.nt-sivu > section h2[class*="text-4xl"]::after {
+.nt-sivu > section h2[class*="text-3xl"]:not(.nt-kortin-otsikko)::after,
+.nt-sivu > section h2[class*="text-4xl"]:not(.nt-kortin-otsikko)::after {
   content: "";
   position: absolute;
   bottom: 0;
-  left: 50%;
-  transform: translateX(-50%);
+  left: 0;
   width: 56px;
   height: 4px;
   border-radius: 4px;
   background: #DB2777;
 }
-@media (min-width: 1024px) {
-  .nt-sivu > section h2[class*="lg:text-left"]::after,
-  .nt-sivu > section h2[class*="lg:justify-start"]::after {
-    left: 0;
-    transform: none;
-  }
+.nt-sivu > section .text-center:not([class*="lg:text-left"]) h2[class*="text-3xl"]:not(.nt-kortin-otsikko)::after,
+.nt-sivu > section .text-center:not([class*="lg:text-left"]) h2[class*="text-4xl"]::after {
+  left: 50%;
+  transform: translateX(-50%);
 }
 
 /* Pienet yläotsikot: ei versaalia eikä harvaa välistystä, sininen teksti. */
@@ -111,9 +108,16 @@ body {
 }
 /* Vanhat viivakuvakkeet värillisessä laatikossa pois (SAANNOT 129). */
 .nt-sivu div.rounded-xl[class*="bg-aurora-green"],
-.nt-sivu div.rounded-xl[class*="bg-vibe-pink"] {
+.nt-sivu div.rounded-xl[class*="bg-vibe-pink"],
+.nt-sivu div.rounded-xl[class*="flex"][class*="items-center"][class*="justify-center"] {
   display: none;
 }
+/* NationalParks: viisi puistokorttia keskilihassa, parillinen vajaa rivi keskellä. */
+.nt-puistot { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--ev-rako); }
+.nt-puistot > * { width: 100%; }
+@media (min-width: 640px) { .nt-puistot > * { width: calc(50% - var(--ev-rako) / 2); } }
+@media (min-width: 1024px) { .nt-puistot > * { width: calc(33.333% - var(--ev-rako) * 2 / 3); } }
+@media (min-width: 1440px) { .nt-puistot > * { width: calc(20% - var(--ev-rako) * 4 / 5); } }
 
 /* Usein kysytyt: samat kortit kuin mallissa, kaksi palstaa tietokoneella. */
 .nt-sivu > section div[class*="space-y-3"]:has(> details) {

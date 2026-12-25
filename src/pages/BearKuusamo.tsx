@@ -279,7 +279,7 @@ export default function BearKuusamo() {
               rel="noopener"
               aria-label={c.logoAlt}
               onClick={() => trackPartnerClick('logo')}
-              className="inline-block opacity-90 hover:opacity-100 transition-opacity"
+              className="inline-flex items-center justify-center rounded-2xl bg-[#002F6C] px-6 py-4 opacity-95 hover:opacity-100 transition-opacity"
             >
               <img
                 src="/images/bear-kuusamo-logo-white.png"

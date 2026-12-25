@@ -75,7 +75,7 @@ export default function NationalParks() {
             return (
               <div
                 key={park.name}
-                className="w-full md:w-[calc(50%-0.75rem)] lg:w-[calc(33.333%-1rem)] xl:w-[calc(20%-1rem)] rounded-2xl border border-[#B4C7DD] bg-white overflow-hidden"
+                className="rounded-2xl border border-[#B4C7DD] bg-white overflow-hidden"
               >
                 <div className="h-2 bg-gradient-to-r from-aurora-green to-forest" />
                 <div className="p-6 flex flex-col h-full">

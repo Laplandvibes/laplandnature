@@ -61,7 +61,7 @@ export default function Nav() {
   return (
     <>
       <header className={`yp${scrolled ? ' yp--vieritetty' : ''} fixed top-0 inset-x-0 z-50`}>
-        <div className="lv-navrivi max-w-screen-2xl mx-auto px-4 sm:px-6 xl:px-8 flex items-center justify-between gap-4 h-16">
+        <div className="lv-navrivi ev-sisus flex items-center justify-between gap-4 h-16">
           <div className="lv-navvasen flex items-center gap-2 sm:gap-5 min-w-0">
             <EcosystemMenu lang={lang} currentDomain="laplandnature.com" variant="light" />
             <div className="lv-wm-paikka">

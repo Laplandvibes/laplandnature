@@ -108,7 +108,7 @@ export default function Seasons() {
                       <Icon className={`w-6 h-6 ${v.accent}`} />
                     </div>
                     <div>
-                      <h2 className="font-heading text-3xl text-deep-night tracking-wide">{season.name}</h2>
+                      <h2 className="font-heading text-2xl text-deep-night tracking-wide">{season.name}</h2>
                       <p className={`text-sm font-semibold ${v.accent}`}>{season.period}</p>
                     </div>
                   </div>

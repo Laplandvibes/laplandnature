@@ -71,7 +71,7 @@ export default function FeaturedArticle() {
               <Erotinrivi as="span" osat={erotinOsat(c.partnership)} />
             </span>
 
-            <h2 className="font-heading text-4xl leading-[1.05] tracking-wider text-deep-night">
+            <h2 className="nt-kortin-otsikko font-heading text-4xl leading-[1.05] tracking-wider text-deep-night">
               {c.hero.title} <span className="text-[#002F6C]">{c.hero.subtitle}</span>
             </h2>
 

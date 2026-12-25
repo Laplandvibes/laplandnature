@@ -186,11 +186,11 @@ export default function Home() {
                       height={800}
                     />
                   </picture>
-                  <span className={`absolute top-3 left-3 ${f.tagBg} text-[#002F6C] text-[11px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-full shadow-sm`}>
-                    {f.tag}
-                  </span>
                 </div>
                 <div className="p-6 flex flex-col flex-1">
+                  <span className={`mb-3 inline-flex w-fit ${f.tagBg} text-[#002F6C] text-xs font-bold uppercase tracking-wider px-2.5 py-1 rounded-full`}>
+                    {f.tag}
+                  </span>
                   <h3 className="font-heading text-2xl text-deep-night tracking-wide mb-3">{f.title}</h3>
                   <p className="text-deep-night/70 text-sm leading-relaxed mb-5 flex-1">{f.blurb}</p>
                   <span className="block w-full text-center bg-[#002F6C] text-white font-bold text-sm px-5 py-3 rounded-full group-hover:bg-vibe-pink transition-colors">
