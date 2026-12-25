@@ -1,0 +1,107 @@
+[
+ {
+  "name": "etusivu",
+  "before": "https://laplandnature.com/fi/",
+  "now": "https://uusi-ilme.laplandnature.pages.dev/fi/"
+ },
+ {
+  "name": "kansallispuistot",
+  "before": "https://laplandnature.com/fi/national-parks/",
+  "now": "https://uusi-ilme.laplandnature.pages.dev/fi/national-parks/"
+ },
+ {
+  "name": "vaellus",
+  "before": "https://laplandnature.com/fi/hiking-trails/",
+  "now": "https://uusi-ilme.laplandnature.pages.dev/fi/hiking-trails/"
+ },
+ {
+  "name": "elaimet",
+  "before": "https://laplandnature.com/fi/wildlife/",
+  "now": "https://uusi-ilme.laplandnature.pages.dev/fi/wildlife/"
+ },
+ {
+  "name": "revontulet",
+  "before": "https://laplandnature.com/fi/northern-lights/",
+  "now": "https://uusi-ilme.laplandnature.pages.dev/fi/northern-lights/"
+ },
+ {
+  "name": "vuodenajat",
+  "before": "https://laplandnature.com/fi/seasons/",
+  "now": "https://uusi-ilme.laplandnature.pages.dev/fi/seasons/"
+ },
+ {
+  "name": "luonnonsuojelu",
+  "before": "https://laplandnature.com/fi/conservation/",
+  "now": "https://uusi-ilme.laplandnature.pages.dev/fi/conservation/"
+ },
+ {
+  "name": "vesistot",
+  "before": "https://laplandnature.com/fi/freshwater/",
+  "now": "https://uusi-ilme.laplandnature.pages.dev/fi/freshwater/"
+ },
+ {
+  "name": "bear-kuusamo",
+  "before": "https://laplandnature.com/fi/bear-kuusamo/",
+  "now": "https://uusi-ilme.laplandnature.pages.dev/fi/bear-kuusamo/"
+ },
+ {
+  "name": "viiankiaapa",
+  "before": "https://laplandnature.com/fi/from-above/viiankiaapa/",
+  "now": "https://uusi-ilme.laplandnature.pages.dev/fi/from-above/viiankiaapa/"
+ },
+ {
+  "name": "uutiset",
+  "before": "https://laplandnature.com/fi/news/",
+  "now": "https://uusi-ilme.laplandnature.pages.dev/fi/news/"
+ },
+ {
+  "name": "uutinen",
+  "before": "https://laplandnature.com/fi/news/wolves-killed-1163-reindeer-lapland-2026/",
+  "now": "https://uusi-ilme.laplandnature.pages.dev/fi/news/wolves-killed-1163-reindeer-lapland-2026/"
+ },
+ {
+  "name": "uutinen-lumi",
+  "before": "https://laplandnature.com/fi/news/when-does-it-snow-in-lapland-month-by-month/",
+  "now": "https://uusi-ilme.laplandnature.pages.dev/fi/news/when-does-it-snow-in-lapland-month-by-month/"
+ },
+ {
+  "name": "toimituslinja",
+  "before": "https://laplandnature.com/fi/editorial-policy/",
+  "now": "https://uusi-ilme.laplandnature.pages.dev/fi/editorial-policy/"
+ },
+ {
+  "name": "tietosuoja",
+  "before": "https://laplandnature.com/fi/privacy/",
+  "now": "https://uusi-ilme.laplandnature.pages.dev/fi/privacy/"
+ },
+ {
+  "name": "kayttoehdot",
+  "before": "https://laplandnature.com/fi/terms/",
+  "now": "https://uusi-ilme.laplandnature.pages.dev/fi/terms/"
+ },
+ {
+  "name": "evasteet",
+  "before": "https://laplandnature.com/fi/cookie-policy/",
+  "now": "https://uusi-ilme.laplandnature.pages.dev/fi/cookie-policy/"
+ },
+ {
+  "name": "404",
+  "before": "https://laplandnature.com/fi/404",
+  "now": "https://uusi-ilme.laplandnature.pages.dev/fi/404"
+ },
+ {
+  "name": "etusivu-de",
+  "before": "https://laplandnature.com/de/",
+  "now": "https://uusi-ilme.laplandnature.pages.dev/de/"
+ },
+ {
+  "name": "etusivu-ja",
+  "before": "https://laplandnature.com/ja/",
+  "now": "https://uusi-ilme.laplandnature.pages.dev/ja/"
+ },
+ {
+  "name": "etusivu-zh",
+  "before": "https://laplandnature.com/cn/",
+  "now": "https://uusi-ilme.laplandnature.pages.dev/cn/"
+ }
+]

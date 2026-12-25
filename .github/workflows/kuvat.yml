@@ -1,0 +1,32 @@
+name: Pictures (does not publish)
+on:
+  push:
+    branches: [kuvat-nature-final]
+concurrency:
+  group: kuvat-nature-final
+  cancel-in-progress: true
+permissions:
+  contents: read
+jobs:
+  kuvat:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    strategy:
+      fail-fast: false
+      matrix:
+        leveys: [390, 1280, 1920, 2560]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+      - run: timeout 100 sudo apt-get install -y -qq fonts-noto-cjk > /dev/null || echo "no cjk font"
+      - run: mkdir ../k && cp ci/* ../k/ && cd ../k && npm init -y > /dev/null && npm i --no-audit --no-fund playwright-core@1.56
+      - run: cd ../k && node ennen-nyt.mjs plan.json ${{ matrix.leveys }} "$GITHUB_WORKSPACE/ulos"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: l${{ matrix.leveys }}
+          path: ulos
+          retention-days: 3
+          compression-level: 0
