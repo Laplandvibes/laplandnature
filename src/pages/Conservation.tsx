@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom'
 import { Shield, TreePine, Leaf, Users, ArrowRight, HelpCircle, Plus } from 'lucide-react'
 import SEO from '../components/SEO'
 import HeroImage from '../components/HeroImage'
+import { PhotoCreditsList } from '../components/PhotoCredit'
 import AffiliateCTA from '../components/AffiliateCTA'
 import HubLink from '../components/HubLink'
 import { useLang, useLocalePath } from '../i18n/useLang'
@@ -11,8 +12,8 @@ import { withReferral } from '../lib/referral'
 
 const ORG_VISUAL = [
   { accent: 'text-aurora-green', icon: Shield, url: 'https://www.metsa.fi/en/' },
-  { accent: 'text-emerald-700', icon: Leaf, url: 'https://www.sll.fi/en/' },
-  { accent: 'text-sky-700', icon: TreePine, url: 'https://wwf.fi/en/' },
+  { accent: 'text-[#002F6C]', icon: Leaf, url: 'https://www.sll.fi/en/' },
+  { accent: 'text-[#002F6C]', icon: TreePine, url: 'https://wwf.fi/en/' },
   { accent: 'text-vibe-pink', icon: Users, url: 'https://www.samediggi.fi/?lang=en' },
 ]
 
@@ -79,12 +80,12 @@ export default function Conservation() {
             <p className="text-deep-night/70 max-w-2xl mx-auto max-lg:w-fit max-lg:text-left">{c.orgsLead}</p>
           </div>
 
-          <div className="grid md:grid-cols-2 gap-5 sm:gap-6">
+          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-5 sm:gap-6">
             {c.orgs.map((o, i) => {
               const v = ORG_VISUAL[i]
               const Icon = v.icon
               return (
-                <article key={o.name} className="rounded-2xl border border-deep-night/10 bg-snow p-6 sm:p-7 hover:shadow-md hover:border-aurora-green/40 transition-all">
+                <article key={o.name} className="rounded-2xl border border-[#B4C7DD] bg-snow p-6 sm:p-7 hover:shadow-md hover:border-aurora-green/40 transition-all">
                   <div className="flex items-start gap-4 mb-4">
                     <div className="w-11 h-11 rounded-xl bg-aurora-green/10 flex items-center justify-center shrink-0">
                       <Icon className={`w-5 h-5 ${v.accent}`} />
@@ -117,7 +118,7 @@ export default function Conservation() {
       </section>
 
       <section className="pb-20 px-4 sm:px-6">
-        <div className="max-w-5xl mx-auto rounded-3xl border border-deep-night/10 bg-gradient-to-br from-emerald-50 via-snow to-cyan-50 p-8 sm:p-12">
+        <div className="max-w-5xl mx-auto rounded-3xl border border-[#B4C7DD] bg-gradient-to-br from-[#DCE9F7] via-white to-[#EAF2FB] p-8 sm:p-12">
           <div className="text-center mb-10">
             <p className="text-aurora-green uppercase tracking-[0.25em] text-xs mb-3">{c.responsibilityKicker}</p>
             <h2 className="font-heading text-3xl sm:text-4xl text-deep-night tracking-wider">
@@ -152,7 +153,7 @@ export default function Conservation() {
           </h2>
           <div className="space-y-3">
             {c.faq.items.map((item, faqIndex) => (
-              <details key={item.q} className="group rounded-2xl border border-deep-night/10 bg-snow p-5 sm:p-6 [&_summary::-webkit-details-marker]:hidden">
+              <details key={item.q} className="group rounded-2xl border border-[#B4C7DD] bg-snow p-5 sm:p-6 [&_summary::-webkit-details-marker]:hidden">
                 <summary className="flex items-start justify-between gap-4 cursor-pointer list-none font-heading text-lg sm:text-xl text-deep-night tracking-wide">
                   <span>{item.q}</span>
                   <Plus className="w-5 h-5 text-aurora-green shrink-0 mt-1 transition-transform group-open:rotate-45" />
@@ -187,7 +188,7 @@ export default function Conservation() {
               partner="activities"
               sid="conservation_local_tour"
               destination="lappi-suomi-l2652"
-              className="inline-flex items-center justify-center gap-2 border border-deep-night/15 hover:border-vibe-pink/50 text-deep-night px-6 py-3 rounded-full transition-colors"
+              className="inline-flex items-center justify-center gap-2 border border-[#002F6C] bg-white text-[#002F6C] px-6 py-3 rounded-full transition-colors"
             >
               {c.localTourCta}
             </AffiliateCTA>
@@ -209,6 +210,7 @@ export default function Conservation() {
           </div>
         </div>
       </section>
+      <PhotoCreditsList srcs={['/images/hero-conservation.webp']} />
     </>
   )
 }

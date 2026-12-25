@@ -105,8 +105,8 @@ const de: SectionCopy = {
     noWeather: 'Für diesen Park gerade keine Wetterdaten.',
   },
   home: {
-    metaTitle: 'Lapplands Natur: Wildnis & Nationalparks',
-    metaDescription: 'Finnisch-Lapplands arktische Wildnis: sieben Nationalparks, Nordlichter von Ende August bis Anfang April, die Polarnacht (Kaamos) und Wege bis 81 km.',
+    metaTitle: "Lapplands Natur, Nationalparks, Tiere und Wildnis",
+    metaDescription: "Finnisch-Lapplands arktische Wildnis. Sieben Nationalparks, Nordlichter von Ende August bis Anfang April, die Polarnacht (Kaamos) und Wege bis 81 km.",
     hero: {
       alt: 'Fjelllandschaft in Finnisch-Lappland',
       eyebrow: 'Nördlich des Polarkreises',
@@ -191,8 +191,8 @@ const de: SectionCopy = {
     },
   },
   northernLights: {
-    metaTitle: 'Nordlichter in Lappland: Wo und wann',
-    metaDescription: 'Wo Sie die Nordlichter in Finnisch-Lappland sehen: Inari, Utsjoki, Kilpisjärvi, Enontekiö. Die Saison dauert von Ende August bis Anfang April.',
+    metaTitle: "Polarlichter in Lappland. Wo und wann Sie sie sehen",
+    metaDescription: "Wo Sie die Nordlichter in Finnisch-Lappland sehen. Inari, Utsjoki, Kilpisjärvi, Enontekiö. Die Saison dauert von Ende August bis Anfang April.",
     hero: {
       alt: 'Nordlichter über den verschneiten Fjells bei Kilpisjärvi',
       eyebrow: 'Reiseführer',
@@ -309,8 +309,8 @@ const de: SectionCopy = {
     },
   },
   nationalParks: {
-    metaTitle: 'Lapplands Nationalparks: 5 Wildnisse',
-    metaDescription: 'Fünf der Nationalparks Finnisch-Lapplands: Urho Kekkonen, Pallas-Yllästunturi, Lemmenjoki, Riisitunturi und Pyhä-Luosto. Ausgangsorte und beste Reisezeit.',
+    metaTitle: "Nationalparks in Lappland. Wanderwege und beste Reisezeit",
+    metaDescription: "Fünf der Nationalparks Finnisch-Lapplands. Urho Kekkonen, Pallas-Yllästunturi, Lemmenjoki, Riisitunturi und Pyhä-Luosto. Ausgangsorte und beste Reisezeit.",
     hero: {
       alt: 'Bohlenweg über das Strangmoor Tunturiaapa unter den Fjells von Pyhä im September, Nationalpark Pyhä-Luosto',
       eyebrow: 'Reiseführer',
@@ -426,8 +426,8 @@ const de: SectionCopy = {
     },
   },
   wildlife: {
-    metaTitle: 'Lapplands Tierwelt: Rentier, Bär, Vielfraß',
-    metaDescription: 'Sechs arktische Arten Finnisch-Lapplands, vom Rentier im Rentierhaltungsgebiet bis zu den vom Aussterben bedrohten Polarfüchsen und Schnee-Eulen.',
+    metaTitle: "Tiere in Lappland. Rentier, Bär, Vielfraß und Polarfuchs",
+    metaDescription: "Sechs arktische Arten Finnisch-Lapplands, vom Rentier im Rentierhaltungsgebiet bis zu den vom Aussterben bedrohten Polarfüchsen und Schnee-Eulen.",
     hero: {
       alt: 'Rentiere an der Schulter des Saana oberhalb der Baumgrenze bei Kilpisjärvi',
       eyebrow: 'Reiseführer',
@@ -556,8 +556,8 @@ const de: SectionCopy = {
     },
   },
   bearKuusamo: {
-    metaTitle: 'Bear Kuusamo: ethische Bärenbeobachtung',
-    metaDescription: 'Bear Kuusamo betreibt die ältesten und nördlichsten Bärenverstecke in Ruka–Kuusamo. Echte Bärenbeobachtung am Rand Lapplands, 1. Mai bis 30. September.',
+    metaTitle: "Bären beobachten in Finnland. Bear Kuusamo nahe Lappland",
+    metaDescription: "Bear Kuusamo betreibt die ältesten und nördlichsten Bärenverstecke in Ruka–Kuusamo. Echte Bärenbeobachtung am Rand Lapplands, 1. Mai bis 30. September.",
     partnership: 'Bezahlte Partnerschaft · Bear Kuusamo',
     hero: {
       eyebrow: 'Bezahlte Partnerschaft · Bear Kuusamo',
@@ -608,8 +608,8 @@ const de: SectionCopy = {
     wildlifeCardCta: 'Zum Beitrag',
   },
   seasons: {
-    metaTitle: 'Lapplands vier Jahreszeiten: Ruska–Kaamos',
-    metaDescription: 'Jede Jahreszeit nördlich des Polarkreises ist eine andere Welt, Ruska-Herbstfarben, Polarnacht (Kaamos), Mitternachtssonne und Frühlingsschnee.',
+    metaTitle: "Jahreszeiten in Lappland. Herbst, Polarnacht, Mitternachtssonne",
+    metaDescription: "Jede Jahreszeit nördlich des Polarkreises ist eine andere Welt, Ruska-Herbstfarben, Polarnacht (Kaamos), Mitternachtssonne und Frühlingsschnee.",
     hero: {
       alt: 'Herbstfarben im Fjell Richtung Taivaskero und Pyhäkero bei Pallas',
       eyebrow: 'Reiseführer',
@@ -722,8 +722,8 @@ const de: SectionCopy = {
     },
   },
   hiking: {
-    metaTitle: 'Lapplands Wanderwege: Tagesrunden bis Karhunkierros (81 km)',
-    metaDescription: 'Sechs Wanderwege in Finnisch-Lappland und Umgebung: Hetta–Pallas (etwa 50 km), Karhunkierros (81 km), Halti (etwa 55 km einfach) und drei kürzere Routen.',
+    metaTitle: "Wandern in Lappland. Tagestouren und Karhunkierros",
+    metaDescription: "Sechs Wanderwege in Finnisch-Lappland und Umgebung. Hetta–Pallas (etwa 50 km), Karhunkierros (81 km), Halti (etwa 55 km einfach) und drei kürzere Routen.",
     hero: {
       alt: 'Die Stromschnelle Kiutaköngäs zwischen rötlichen Felswänden am Karhunkierros im Oulanka-Nationalpark',
       eyebrow: 'Reiseführer',
@@ -854,8 +854,8 @@ const de: SectionCopy = {
     },
   },
   conservation: {
-    metaTitle: 'Naturschutz in Finnisch-Lappland',
-    metaDescription: 'Metsähallitus verwaltet 85 % der Fjällgebiete Lapplands und alle seine Nationalparks.',
+    metaTitle: "Naturschutz in Finnisch-Lappland",
+    metaDescription: "Metsähallitus verwaltet 85 % der Fjällgebiete Lapplands und alle seine Nationalparks.",
     hero: {
       alt: 'Tote und lebende Kiefern im alten Wald des Kivitunturi in Savukoski',
       eyebrow: 'Reiseführer',
@@ -952,8 +952,8 @@ const de: SectionCopy = {
     },
   },
   freshwater: {
-    metaTitle: 'Lapplands Süßwasser: Seen, Flüsse & Moore',
-    metaDescription: 'Finnland hat rund 188.000 Seen (SYKE). Lappland birgt einige der saubersten, dazu das unregulierte Flusssystem Tornio-Muonio, Aapa-Moore und kühlende Wälder.',
+    metaTitle: "Seen und Flüsse in Lappland. Moore, Fische, klares Wasser",
+    metaDescription: "Finnland hat rund 188.000 Seen (SYKE). Lappland birgt einige der saubersten, dazu das unregulierte Flusssystem Tornio-Muonio, Aapa-Moore und kühlende Wälder.",
     hero: {
       eyebrow: 'Reiseführer',
       title: 'Seen und Flüsse',
@@ -1049,8 +1049,8 @@ const de: SectionCopy = {
     verifyLine: 'Unsere Quellen sind SYKE, ymparisto.fi, Metsähallitus, Luke und eraluvat.fi. Die Regeln ändern sich jedes Jahr, prüfen Sie sie also vor der Reise.',
   },
   editorial: {
-    metaTitle: 'Redaktionsrichtlinie',
-    metaDescription: 'Wie LaplandNature seine Lappland-Naturführer recherchiert, schreibt und prüft. Unabhängigkeitspolitik und Umgang mit Affiliate-Einnahmen.',
+    metaTitle: "Redaktionsrichtlinie",
+    metaDescription: "Wie LaplandNature seine Lappland-Naturführer recherchiert, schreibt und prüft. Unabhängigkeitspolitik und Umgang mit Affiliate-Einnahmen.",
     h1: 'Redaktionsrichtlinie',
     lastUpdated: 'Aktualisiert im Dezember 2026',
     sections: [

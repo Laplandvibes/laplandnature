@@ -1,6 +1,5 @@
 import { Link } from 'react-router-dom'
 import { ArrowRight } from 'lucide-react'
-import PhotoCredit from './PhotoCredit'
 import { useLang, useLocalePath } from '../i18n/useLang'
 import { COPY } from '../locales/copy'
 import { trackPartnerClick } from '../lib/analytics'
@@ -35,7 +34,7 @@ const READ_MORE: Record<string, string> = {
   sv: 'Läs artikeln',
 }
 
-const BEAR_GREEN = '#007E2E'
+const BEAR_GREEN = '#002F6C'
 const IMAGE = '/images/bear-kuusamo-tree.webp'
 
 export default function FeaturedArticle() {
@@ -49,7 +48,7 @@ export default function FeaturedArticle() {
         <Link
           to={to('/bear-kuusamo/')}
           onClick={() => trackPartnerClick('home_article_teaser')}
-          className="group grid overflow-hidden rounded-3xl bg-white ring-1 ring-deep-night/10 shadow-[0_24px_56px_-32px_rgba(15,23,42,0.5)] no-underline transition-[transform,box-shadow] duration-300 ease-out hover:-translate-y-1 hover:shadow-[0_32px_64px_-32px_rgba(15,23,42,0.6)] lg:grid-cols-[5fr_7fr]"
+          className="group grid overflow-hidden rounded-3xl border border-[#B4C7DD] bg-white shadow-[0_24px_56px_-32px_rgba(15,23,42,0.5)] no-underline transition-[transform,box-shadow] duration-300 ease-out hover:-translate-y-1 hover:shadow-[0_32px_64px_-32px_rgba(15,23,42,0.6)] lg:grid-cols-[5fr_7fr]"
         >
           <div className="relative aspect-[3/2] overflow-hidden lg:aspect-auto lg:min-h-[340px]">
             <img
@@ -61,7 +60,6 @@ export default function FeaturedArticle() {
               height={819}
               className="absolute inset-0 h-full w-full object-cover transition-transform duration-500 ease-out group-hover:scale-[1.03]"
             />
-            <PhotoCredit src={IMAGE} plain />
           </div>
 
           <div className="flex flex-col justify-center gap-5 p-6 sm:p-10">
@@ -74,14 +72,14 @@ export default function FeaturedArticle() {
             </span>
 
             <h2 className="font-heading text-4xl leading-[1.05] tracking-wider text-deep-night">
-              {c.hero.title} <span className="text-[#047857]">{c.hero.subtitle}</span>
+              {c.hero.title} <span className="text-[#002F6C]">{c.hero.subtitle}</span>
             </h2>
 
             <p className="text-base sm:text-lg leading-relaxed text-deep-night/75">
               {c.hero.description}
             </p>
 
-            <span className="inline-flex w-fit items-center gap-2 rounded-full bg-deep-night px-6 py-3 text-sm font-semibold text-snow transition-colors group-hover:bg-[#047857]">
+            <span className="inline-flex w-fit items-center gap-2 rounded-full bg-[#002F6C] px-6 py-3 text-sm font-semibold text-white transition-colors group-hover:bg-[#DB2777]">
               {READ_MORE[lang] ?? READ_MORE.en}
               <ArrowRight className="h-4 w-4 transition-transform duration-300 ease-out group-hover:translate-x-0.5" aria-hidden="true" />
             </span>

@@ -97,8 +97,8 @@ export const ZHCN_OVERRIDES: DeepPartial<SectionCopy> = {
     ],
   },
   home: {
-    metaTitle: '拉普兰自然：北极荒野、极光与国家公园',
-    metaDescription: '芬兰拉普兰的北极荒野：七座国家公园、八月下旬至四月初的极光季、kaamos 极夜，以及最长 81 公里的徒步步道。',
+    metaTitle: "芬兰拉普兰自然，野生动物、极光与国家公园",
+    metaDescription: "芬兰拉普兰的北极荒野。七座国家公园、八月下旬至四月初的极光季、kaamos 极夜，以及最长 81 公里的徒步步道。",
     hero: {
       alt: '芬兰拉普兰的山地风光',
       eyebrow: '北极圈以北',
@@ -148,8 +148,8 @@ export const ZHCN_OVERRIDES: DeepPartial<SectionCopy> = {
     },
   },
   northernLights: {
-    metaTitle: '拉普兰的极光：在哪里、何时观赏',
-    metaDescription: '在芬兰拉普兰哪里能看到北极光：伊纳里、Utsjoki、基尔皮斯耶尔维、Enontekiö。极光季从八月下旬持续到四月初。',
+    metaTitle: "芬兰极光，拉普兰的观赏地点与时间",
+    metaDescription: "在芬兰拉普兰哪里能看到北极光。伊纳里、乌茨约基、基尔皮斯耶尔维和埃农泰基厄。极光季从八月下旬持续到四月初。",
     hero: {
       alt: '基尔皮斯耶尔维雪山上空的北极光',
       eyebrow: '指南',
@@ -214,8 +214,8 @@ export const ZHCN_OVERRIDES: DeepPartial<SectionCopy> = {
     },
   },
   nationalParks: {
-    metaTitle: '拉普兰的国家公园：五片可徒步的荒野',
-    metaDescription: '芬兰拉普兰五座国家公园精选，Urho Kekkonen、Pallas-Yllästunturi、Lemmenjoki、Riisitunturi 与 Pyhä-Luosto。门户村庄、标志性特征与最佳到访时间。',
+    metaTitle: "拉普兰国家公园，步道与最佳季节",
+    metaDescription: "芬兰拉普兰五座国家公园精选，Urho Kekkonen、Pallas-Yllästunturi、Lemmenjoki、Riisitunturi 与 Pyhä-Luosto。门户村庄、标志性特征与最佳到访时间。",
     hero: {
       alt: '九月，Pyhä-Luosto 国家公园内 Pyhä 山脚下横穿 Tunturiaapa 条带沼泽的木栈道',
       eyebrow: '指南',
@@ -271,8 +271,8 @@ export const ZHCN_OVERRIDES: DeepPartial<SectionCopy> = {
     },
   },
   wildlife: {
-    metaTitle: '拉普兰的野生动物：驯鹿、熊、狼獾及更多',
-    metaDescription: '芬兰拉普兰的六种北极物种，从驯鹿放牧区的驯鹿，到极危的北极狐和雪鸮，并附芬兰红色名录中的受威胁等级。',
+    metaTitle: "拉普兰的动物，驯鹿、棕熊、狼獾与北极狐",
+    metaDescription: "芬兰拉普兰的六种北极物种，从驯鹿放牧区的驯鹿，到极危的北极狐和雪鸮，并附芬兰红色名录中的受威胁等级。",
     hero: {
       alt: 'Kilpisjärvi 的 Saana 山肩上、林线以上的驯鹿',
       eyebrow: '指南',
@@ -341,8 +341,8 @@ export const ZHCN_OVERRIDES: DeepPartial<SectionCopy> = {
     },
   },
   seasons: {
-    metaTitle: '拉普兰的四季：ruska、kaamos、午夜阳光、春雪',
-    metaDescription: '北极圈以北的每个季节都是另一个世界，ruska 的秋色、kaamos 极夜、午夜阳光，以及春雪的窗口。何时前来，会遇见什么。',
+    metaTitle: "拉普兰的四季，秋色、极夜与午夜阳光",
+    metaDescription: "北极圈以北的每个季节都是另一个世界，ruska 的秋色、kaamos 极夜、午夜阳光，以及春雪的窗口。何时前来，会遇见什么。",
     hero: {
       alt: 'Pallas 山地的秋色，远眺 Taivaskero 和 Pyhäkero',
       eyebrow: '指南',
@@ -405,8 +405,8 @@ export const ZHCN_OVERRIDES: DeepPartial<SectionCopy> = {
   },
   hiking: {
     difficulties: { easy: '简单', moderate: '中等', challenging: '有挑战', demanding: '高难度' },
-    metaTitle: '拉普兰徒步步道：从单日环线到 81 公里的 Karhunkierros',
-    metaDescription: '芬兰拉普兰及周边的六条徒步步道：Hetta–Pallas（约 50 公里）、Karhunkierros（81 公里）、Halti（单程约 55 公里），以及三条较短的路线。',
+    metaTitle: "拉普兰徒步，一日路线与长线步道",
+    metaDescription: "芬兰拉普兰及周边的六条徒步步道。Hetta–Pallas（约 50 公里）、Karhunkierros（81 公里）、Halti（单程约 55 公里），以及三条较短的路线。",
     hero: {
       alt: 'Oulanka 国家公园 Karhunkierros 步道旁，红褐色岩壁间的 Kiutaköngäs 急流',
       eyebrow: '指南',
@@ -465,8 +465,8 @@ export const ZHCN_OVERRIDES: DeepPartial<SectionCopy> = {
     },
   },
   conservation: {
-    metaTitle: '芬兰拉普兰的自然保护：谁在守护荒野',
-    metaDescription: 'Metsähallitus 管理拉普兰 85% 的山地区域和全部国家公园。此外还有 SLL、WWF 芬兰、萨米议会，以及自然享用权允许做什么。',
+    metaTitle: "芬兰拉普兰的自然保护，谁在守护荒野",
+    metaDescription: "Metsähallitus 管理拉普兰 85% 的山地区域和全部国家公园。此外还有 SLL、WWF 芬兰、萨米议会，以及自然享用权允许做什么。",
     hero: {
       alt: 'Savukoski 的 Kivitunturi 古老森林中枯死与存活的松树',
       eyebrow: '指南',
@@ -501,6 +501,7 @@ export const ZHCN_OVERRIDES: DeepPartial<SectionCopy> = {
       wildlife: '动物 →',
       parks: '国家公园 →',
       hub: '拉普兰旅行指南 →',
+      freshwater: "水域与鱼类 →",
     },
     faq: {
       eyebrow: '常见问题',
@@ -515,8 +516,8 @@ export const ZHCN_OVERRIDES: DeepPartial<SectionCopy> = {
     },
   },
   editorial: {
-    metaTitle: '编辑方针',
-    metaDescription: 'LaplandNature 如何研究、撰写并核实其拉普兰自然指南。独立性方针，以及我们如何处理联盟收入。LaplandNature 是 LaplandVibes 网络的一部分，由一个芬兰小团队运营。',
+    metaTitle: "编辑方针",
+    metaDescription: "LaplandNature 如何研究、撰写并核实其拉普兰自然指南。独立性方针，以及我们如何处理联盟收入。LaplandNature 是 LaplandVibes 网络的一部分，由一个芬兰小团队运营。",
     h1: '编辑方针',
     lastUpdated: '2026年12月更新',
     sections: [
@@ -527,8 +528,8 @@ export const ZHCN_OVERRIDES: DeepPartial<SectionCopy> = {
     ],
   },
   freshwater: {
-    metaTitle: '拉普兰的淡水：湖泊、河流、沼泽与鱼',
-    metaDescription: '芬兰约有 188,000 个湖泊与水塘（SYKE）。拉普兰拥有其中最洁净的一部分，还有未经调控的托尔尼奥-穆奥尼奥（Tornio-Muonio）水系、aapa 沼泽，以及让水保持清凉的森林。为什么洁净的水是这一地区最稀有的资产。',
+    metaTitle: "拉普兰的湖泊与河流，沼泽、鱼类与清澈水质",
+    metaDescription: "芬兰约有 188,000 个湖泊与水塘（SYKE）。拉普兰拥有其中最洁净的一部分，还有未经调控的托尔尼奥-穆奥尼奥（Tornio-Muonio）水系、aapa 沼泽，以及让水保持清凉的森林。",
     hero: {
       eyebrow: '指南',
       title: '拉普兰的',
@@ -617,8 +618,8 @@ export const ZHCN_OVERRIDES: DeepPartial<SectionCopy> = {
     metaDescription: 'LaplandNature.com 使用哪些 Cookie、为何使用，以及如何管理。来自 LaPeso Oy、符合 GDPR / ePrivacy 的 Cookie 披露。',
   },
   bearKuusamo: {
-    metaTitle: 'Bear Kuusamo：芬兰的生态观熊之旅',
-    metaDescription: 'Bear Kuusamo 经营着 Ruka–Kuusamo 地区历史最悠久、位置最靠北的观熊小屋。在芬兰、拉普兰边缘进行真正的观熊，5 月 1 日至 9 月 30 日。',
+    metaTitle: "芬兰观熊，Bear Kuusamo",
+    metaDescription: "Bear Kuusamo 经营着 Ruka–Kuusamo 地区历史最悠久、位置最靠北的观熊小屋。在芬兰、拉普兰边缘进行真正的观熊，5 月 1 日至 9 月 30 日。",
     partnership: '商业合作 · Bear Kuusamo',
     hero: {
       eyebrow: '商业合作 · Bear Kuusamo',

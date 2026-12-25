@@ -109,8 +109,8 @@ export const NL_OVERRIDES: DeepPartial<SectionCopy> = {
     ],
   },
   home: {
-    metaTitle: 'Natuur van Lapland: parken en noorderlicht',
-    metaDescription: 'De arctische wildernis van Fins Lapland: zeven nationale parken, noorderlicht van eind augustus tot begin april, de poolnacht kaamos en wandelpaden tot 81 km.',
+    metaTitle: "Natuur van Lapland, dieren, nationale parken en noorderlicht",
+    metaDescription: "De arctische wildernis van Fins Lapland. Zeven nationale parken, noorderlicht van eind augustus tot begin april, de poolnacht kaamos en wandelpaden tot 81 km.",
     hero: {
       alt: 'Fjelllandschap in Fins Lapland',
       eyebrow: 'Boven de poolcirkel',
@@ -195,8 +195,8 @@ export const NL_OVERRIDES: DeepPartial<SectionCopy> = {
     },
   },
   northernLights: {
-    metaTitle: 'Noorderlicht in Lapland: waar & wanneer',
-    metaDescription: 'Waar u het noorderlicht ziet in Fins Lapland: Inari, Utsjoki, Kilpisjärvi en Enontekiö. Het seizoen loopt van eind augustus tot begin april.',
+    metaTitle: "Noorderlicht in Lapland, Finland. Waar en wanneer",
+    metaDescription: "Waar u het noorderlicht ziet in Fins Lapland. Inari, Utsjoki, Kilpisjärvi en Enontekiö. Het seizoen loopt van eind augustus tot begin april.",
     hero: {
       alt: 'Noorderlicht boven de besneeuwde fjells bij Kilpisjärvi',
       eyebrow: 'Reisgids',
@@ -316,8 +316,8 @@ export const NL_OVERRIDES: DeepPartial<SectionCopy> = {
     },
   },
   nationalParks: {
-    metaTitle: 'Nationale parken van Lapland',
-    metaDescription: 'Vijf van de nationale parken van Fins Lapland, Urho Kekkonen, Pallas-Yllästunturi, Lemmenjoki, Riisitunturi en Pyhä-Luosto.',
+    metaTitle: "Nationale parken in Lapland. Routes en beste reistijd",
+    metaDescription: "Vijf van de nationale parken van Fins Lapland, Urho Kekkonen, Pallas-Yllästunturi, Lemmenjoki, Riisitunturi en Pyhä-Luosto.",
     hero: {
       alt: 'Vlonderpad over het hoogveen Tunturiaapa onder de fjells van Pyhä in september, nationaal park Pyhä-Luosto',
       eyebrow: 'Reisgids',
@@ -433,8 +433,8 @@ export const NL_OVERRIDES: DeepPartial<SectionCopy> = {
     },
   },
   wildlife: {
-    metaTitle: 'Wilde dieren in Lapland: rendieren, beren',
-    metaDescription: 'Zes arctische soorten van Fins Lapland, van rendieren tot de ernstig bedreigde poolvos en sneeuwuil, met hun status op de Finse Rode Lijst.',
+    metaTitle: "Dieren in Lapland. Rendieren, beren, veelvraat en poolvos",
+    metaDescription: "Zes arctische soorten van Fins Lapland, van rendieren tot de ernstig bedreigde poolvos en sneeuwuil, met hun status op de Finse Rode Lijst.",
     hero: {
       alt: 'Rendieren op de flank van de Saana, boven de boomgrens bij Kilpisjärvi',
       eyebrow: 'Reisgids',
@@ -569,8 +569,8 @@ export const NL_OVERRIDES: DeepPartial<SectionCopy> = {
     },
   },
   seasons: {
-    metaTitle: 'Vier seizoenen van Lapland',
-    metaDescription: 'Elk seizoen boven de poolcirkel is een andere wereld, de herfstkleuren van de ruska, de poolnacht kaamos, de middernachtzon en het lentesneeuwvenster.',
+    metaTitle: "Seizoenen in Lapland. Herfst, poolnacht en middernachtzon",
+    metaDescription: "Elk seizoen boven de poolcirkel is een andere wereld, de herfstkleuren van de ruska, de poolnacht kaamos, de middernachtzon en het lentesneeuwvenster.",
     hero: {
       alt: 'Herfstkleuren op de fjells richting Taivaskero en Pyhäkero bij Pallas',
       eyebrow: 'Reisgids',
@@ -684,8 +684,8 @@ export const NL_OVERRIDES: DeepPartial<SectionCopy> = {
   },
   hiking: {
     difficulties: { easy: 'Makkelijk', moderate: 'Gemiddeld', challenging: 'Uitdagend', demanding: 'Zwaar' },
-    metaTitle: 'Wandelpaden in Lapland: van dagrondjes tot de Karhunkierros van 81 km',
-    metaDescription: 'Zes wandelpaden in en rond Fins Lapland: Hetta–Pallas (ongeveer 50 km), Karhunkierros (81 km), Halti (ongeveer 55 km enkele reis) en drie kortere routes.',
+    metaTitle: "Wandelen in Lapland. Dagroutes en Karhunkierros",
+    metaDescription: "Zes wandelpaden in en rond Fins Lapland. Hetta–Pallas (ongeveer 50 km), Karhunkierros (81 km), Halti (ongeveer 55 km enkele reis) en drie kortere routes.",
     hero: {
       alt: 'De stroomversnelling Kiutaköngäs tussen roodachtige rotswanden langs de Karhunkierros in nationaal park Oulanka',
       eyebrow: 'Reisgids',
@@ -815,8 +815,8 @@ export const NL_OVERRIDES: DeepPartial<SectionCopy> = {
     },
   },
   conservation: {
-    metaTitle: 'Natuurbehoud in Fins Lapland',
-    metaDescription: 'Metsähallitus beheert 85 % van de fjällgebieden van Lapland en al zijn nationale parken.',
+    metaTitle: "Natuurbehoud in Fins Lapland",
+    metaDescription: "Metsähallitus beheert 85 % van de fjällgebieden van Lapland en al zijn nationale parken.",
     hero: {
       alt: 'Dode en levende dennen in het oude bos van de Kivitunturi in Savukoski',
       eyebrow: 'Reisgids',
@@ -883,6 +883,7 @@ export const NL_OVERRIDES: DeepPartial<SectionCopy> = {
       wildlife: 'Dieren →',
       parks: 'De nationale parken →',
       hub: 'Reisgids voor Lapland →',
+      freshwater: "Water en vis →",
     },
     faq: {
       eyebrow: 'Veelgestelde vragen',
@@ -912,8 +913,8 @@ export const NL_OVERRIDES: DeepPartial<SectionCopy> = {
     },
   },
   editorial: {
-    metaTitle: 'Redactioneel beleid',
-    metaDescription: 'Hoe LaplandNature zijn natuurgidsen over Lapland onderzoekt, schrijft en verifieert. Onafhankelijkheidsbeleid en omgang met affiliate-inkomsten.',
+    metaTitle: "Redactioneel beleid",
+    metaDescription: "Hoe LaplandNature zijn natuurgidsen over Lapland onderzoekt, schrijft en verifieert. Onafhankelijkheidsbeleid en omgang met affiliate-inkomsten.",
     h1: 'Redactioneel beleid',
     lastUpdated: 'Bijgewerkt in december 2026',
     sections: [
@@ -936,8 +937,8 @@ export const NL_OVERRIDES: DeepPartial<SectionCopy> = {
     ],
   },
   freshwater: {
-    metaTitle: 'Zoet water in Lapland: meren, rivieren, vis',
-    metaDescription: 'Finland telt ongeveer 188.000 meren (SYKE). Lapland herbergt enkele van de schoonste, plus het ongereguleerde Tornio-Muonio, aapa-venen en schaduwrijke bossen.',
+    metaTitle: "Meren en rivieren in Lapland. Venen, vis en schoon water",
+    metaDescription: "Finland telt ongeveer 188.000 meren (SYKE). Lapland herbergt enkele van de schoonste, plus het ongereguleerde Tornio-Muonio, aapa-venen en schaduwrijke bossen.",
     hero: {
       eyebrow: 'Reisgids',
       title: 'Meren en rivieren',
@@ -1053,8 +1054,8 @@ export const NL_OVERRIDES: DeepPartial<SectionCopy> = {
     metaDescription: 'Welke cookies LaplandNature.com gebruikt, waarom, en hoe u ze beheert. AVG / ePrivacy-conforme cookieverklaringen van LaPeso Oy.',
   },
   bearKuusamo: {
-    metaTitle: 'Bear Kuusamo: ethisch beren kijken',
-    metaDescription: 'Bear Kuusamo runt de oudste en noordelijkste berenhutten van Ruka–Kuusamo. Echt beren kijken aan de rand van Lapland, 1 mei tot 30 september.',
+    metaTitle: "Beren kijken in Finland. Bear Kuusamo bij Lapland",
+    metaDescription: "Bear Kuusamo runt de oudste en noordelijkste berenhutten van Ruka–Kuusamo. Echt beren kijken aan de rand van Lapland, 1 mei tot 30 september.",
     partnership: 'Commerciële samenwerking · Bear Kuusamo',
     hero: {
       eyebrow: 'Commerciële samenwerking · Bear Kuusamo',

@@ -7,6 +7,7 @@ import SEO from '../components/SEO'
 import AffiliateCTA from '../components/AffiliateCTA'
 import HubLink from '../components/HubLink'
 import HeroImage from '../components/HeroImage'
+import { PhotoCreditsList } from '../components/PhotoCredit'
 import { useLang, useLocalePath } from '../i18n/useLang'
 import { COPY } from '../locales/copy'
 import { trackAffiliateClick } from '../lib/analytics'
@@ -36,10 +37,10 @@ const TRAIL_HEADS = [
  * the old table knew only en/fi/de words, and sv, es, pt-BR and the rest fell back to grey).
  */
 function difficultyColor(d: string, labels: { easy: string; moderate: string; challenging: string; demanding: string }): string {
-  if (d === labels.easy) return 'bg-emerald-100 text-emerald-700'
-  if (d === labels.moderate) return 'bg-amber-100 text-amber-700'
-  if (d === labels.challenging) return 'bg-orange-100 text-orange-700'
-  if (d === labels.demanding) return 'bg-rose-100 text-rose-700'
+  if (d === labels.easy) return 'bg-[#DCE9F7] text-[#002F6C]'
+  if (d === labels.moderate) return 'bg-[#FCE7F3] text-[#9D174D]'
+  if (d === labels.challenging) return 'bg-[#FCE7F3] text-[#9D174D]'
+  if (d === labels.demanding) return 'bg-[#FCE7F3] text-[#9D174D]'
   return 'bg-deep-night/10 text-deep-night/70'
 }
 
@@ -112,7 +113,7 @@ export default function HikingTrails() {
 
           <div className="grid sm:grid-cols-2 gap-5 sm:gap-6 mb-8">
             {c.days.map((d) => (
-              <div key={d.day} className="rounded-2xl border border-deep-night/10 bg-snow p-6">
+              <div key={d.day} className="rounded-2xl border border-[#B4C7DD] bg-snow p-6">
                 <div className="flex items-center gap-2 text-vibe-pink text-xs font-bold uppercase tracking-wider mb-2">
                   <Sunrise className="w-3.5 h-3.5" /> {d.day}
                 </div>
@@ -123,9 +124,9 @@ export default function HikingTrails() {
             ))}
           </div>
 
-          <div className="rounded-2xl border border-deep-night/10 bg-gradient-to-br from-amber-50 via-snow to-emerald-50 p-6 sm:p-8 mb-6">
+          <div className="rounded-2xl border border-[#B4C7DD] bg-gradient-to-br from-[#EAF2FB] via-white to-[#FCE7F3] p-6 sm:p-8 mb-6">
             <div className="flex items-start gap-3">
-              <AlertTriangle className="w-5 h-5 text-amber-600 mt-0.5 shrink-0" />
+              <AlertTriangle className="w-5 h-5 text-[#BE185D] mt-0.5 shrink-0" />
               <div>
                 <h3 className="font-heading text-lg text-deep-night tracking-wide mb-2">{c.differentlyH3}</h3>
                 <ul className="text-deep-night/80 text-sm leading-relaxed space-y-1.5 list-disc pl-5">
@@ -149,7 +150,7 @@ export default function HikingTrails() {
               partner="activities"
               sid="trip_report_oulanka_guided"
               destination="kuusamo-l113322"
-              className="inline-flex items-center justify-center gap-2 border border-deep-night/15 hover:border-vibe-pink/50 text-deep-night px-6 py-3 rounded-full transition-colors"
+              className="inline-flex items-center justify-center gap-2 border border-[#002F6C] bg-white text-[#002F6C] px-6 py-3 rounded-full transition-colors"
             >
               {c.oulankaGuidedCta}
             </AffiliateCTA>
@@ -178,11 +179,11 @@ export default function HikingTrails() {
           <p className="text-deep-night/65 mb-8 mx-auto w-fit lg:mx-0 lg:w-auto">{c.listLead}</p>
         </div>
 
-        <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-5 sm:gap-6">
+        <div className="max-w-6xl mx-auto grid md:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6">
           {c.trails.map((trail, i) => (
             <article
               key={trail.name}
-              className="rounded-2xl border border-deep-night/10 bg-snow p-6 hover:border-aurora-green/40 hover:shadow-md transition-all"
+              className="rounded-2xl border border-[#B4C7DD] bg-snow p-6 hover:border-aurora-green/40 hover:shadow-md transition-all"
             >
               <div className="flex items-start justify-between gap-3 mb-3">
                 <h2 className="font-heading text-2xl text-deep-night tracking-wide">{trail.name}</h2>
@@ -233,7 +234,7 @@ export default function HikingTrails() {
           </h2>
           <div className="space-y-3">
             {c.faq.items.map((item, faqIndex) => (
-              <details key={item.q} className="group rounded-2xl border border-deep-night/10 bg-snow p-5 sm:p-6 [&_summary::-webkit-details-marker]:hidden">
+              <details key={item.q} className="group rounded-2xl border border-[#B4C7DD] bg-snow p-5 sm:p-6 [&_summary::-webkit-details-marker]:hidden">
                 <summary className="flex items-start justify-between gap-4 cursor-pointer list-none font-heading text-lg sm:text-xl text-deep-night tracking-wide">
                   <span>{item.q}</span>
                   <Plus className="w-5 h-5 text-aurora-green shrink-0 mt-1 transition-transform group-open:rotate-45" />
@@ -247,7 +248,7 @@ export default function HikingTrails() {
       </section>
 
       <section className="pb-20 px-4 sm:px-6">
-        <div className="max-w-5xl mx-auto rounded-3xl border border-deep-night/10 bg-snow p-8 sm:p-10">
+        <div className="max-w-5xl mx-auto rounded-3xl border border-[#B4C7DD] bg-snow p-8 sm:p-10">
           <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-6">
             <div>
               <h3 className="font-heading text-2xl sm:text-3xl text-deep-night tracking-wider mb-2">
@@ -272,6 +273,7 @@ export default function HikingTrails() {
           </div>
         </div>
       </section>
+      <PhotoCreditsList srcs={['/images/hero-hiking.webp']} />
     </>
   )
 }

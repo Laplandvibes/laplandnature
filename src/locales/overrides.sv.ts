@@ -97,8 +97,8 @@ export const SV_OVERRIDES: DeepPartial<SectionCopy> = {
     ],
   },
   home: {
-    metaTitle: 'Lapplands natur: norrsken, parker och djurliv',
-    metaDescription: 'Finska Lapplands arktiska vildmark: sju nationalparker, norrsken från slutet av augusti till början av april, polarnatten kaamos och leder upp till 81 km.',
+    metaTitle: "Lapplands natur, nationalparker, djur och norrsken",
+    metaDescription: "Finska Lapplands arktiska vildmark. Sju nationalparker, norrsken från slutet av augusti till början av april, polarnatten kaamos och leder upp till 81 km.",
     hero: {
       eyebrow: 'Norr om polcirkeln',
       title: 'Lapplands',
@@ -148,8 +148,8 @@ export const SV_OVERRIDES: DeepPartial<SectionCopy> = {
     },
   },
   northernLights: {
-    metaTitle: 'Norrsken i Lappland: var och när du ser det',
-    metaDescription: 'Var du ser norrsken i finska Lappland: Inari, Utsjoki, Kilpisjärvi, Enontekiö. Säsongen pågår från slutet av augusti till början av april.',
+    metaTitle: "Norrsken i Lappland. Var och när du ser det",
+    metaDescription: "Var du ser norrsken i finska Lappland. Inari, Utsjoki, Kilpisjärvi, Enontekiö. Säsongen pågår från slutet av augusti till början av april.",
     hero: {
       eyebrow: 'Guide',
       title: 'Norrsken',
@@ -214,8 +214,8 @@ export const SV_OVERRIDES: DeepPartial<SectionCopy> = {
     },
   },
   nationalParks: {
-    metaTitle: 'Lapplands nationalparker: 5 vildmarker att vandra',
-    metaDescription: 'Fem av finska Lapplands nationalparker: Urho Kekkonen, Pallas-Yllästunturi, Lemmenjoki, Riisitunturi och Pyhä-Luosto. Ingångsbyar och bästa tiden.',
+    metaTitle: "Nationalparker i finska Lappland. Leder, byar och bästa tid",
+    metaDescription: "Fem av finska Lapplands nationalparker. Urho Kekkonen, Pallas-Yllästunturi, Lemmenjoki, Riisitunturi och Pyhä-Luosto. Närmaste byar och bästa tiden.",
     hero: {
       eyebrow: 'Guide',
       title: 'Nationalparker',
@@ -271,8 +271,8 @@ export const SV_OVERRIDES: DeepPartial<SectionCopy> = {
     },
   },
   wildlife: {
-    metaTitle: 'Lapplands djurliv: renar, björnar, järv och räv',
-    metaDescription: 'Sex arktiska arter i finska Lappland, från renarna i renskötselområdet till den akut hotade fjällräven och fjällugglan, med status enligt Finlands rödlista.',
+    metaTitle: "Djur i Lappland. Renar, björnar, järv och fjällräv",
+    metaDescription: "Sex arktiska arter i finska Lappland, från renarna i renskötselområdet till den akut hotade fjällräven och fjällugglan, med status enligt Finlands rödlista.",
     hero: {
       eyebrow: 'Guide',
       title: 'Djur',
@@ -341,8 +341,8 @@ export const SV_OVERRIDES: DeepPartial<SectionCopy> = {
     },
   },
   seasons: {
-    metaTitle: 'Lapplands fyra årstider: ruska, kaamos och midnattssol',
-    metaDescription: 'Varje årstid norr om polcirkeln är en annan värld: ruska-höstfärger, kaamos-polarnatt, midnattssol och vårsnöfönstret. När du ska komma.',
+    metaTitle: "Årstider i Lappland. Höstfärger (ruska), polarnatt, midnattssol",
+    metaDescription: "Varje årstid norr om polcirkeln är en egen värld. Höstens ruska, polarnatten kaamos, midnattssolen och vårvinterns snö. När det passar bäst att komma.",
     hero: {
       eyebrow: 'Guide',
       title: 'Årstider',
@@ -405,8 +405,8 @@ export const SV_OVERRIDES: DeepPartial<SectionCopy> = {
   },
   hiking: {
     difficulties: { easy: 'Lätt', moderate: 'Medel', challenging: 'Krävande', demanding: 'Mycket krävande' },
-    metaTitle: 'Vandringsleder i Lappland: dagsslingor till 81 km Karhunkierros',
-    metaDescription: 'Sex vandringsleder i finska Lappland med omnejd: Hetta–Pallas (cirka 50 km), Karhunkierros (81 km), Halti (cirka 55 km enkel väg) och tre kortare leder.',
+    metaTitle: "Vandring i Lappland. Dagsleder och Karhunkierros",
+    metaDescription: "Sex vandringsleder i finska Lappland med omnejd. Hetta–Pallas (cirka 50 km), Karhunkierros (81 km), Halti (cirka 55 km enkel väg) och tre kortare leder.",
     hero: {
       eyebrow: 'Guide',
       title: 'Vandring',
@@ -465,8 +465,8 @@ export const SV_OVERRIDES: DeepPartial<SectionCopy> = {
     },
   },
   conservation: {
-    metaTitle: 'Naturvård i Lappland: vem som skyddar vildmarken',
-    metaDescription: 'Metsähallitus förvaltar 85 % av Lapplands fjällområden och alla dess nationalparker. Plus SLL, WWF Finland, Sametinget och vad allemansrätten tillåter.',
+    metaTitle: "Naturvård i Lappland. Vem som skyddar vildmarken",
+    metaDescription: "Metsähallitus förvaltar 85 % av Lapplands fjällområden och alla dess nationalparker. Plus SLL, WWF Finland, Sametinget och vad allemansrätten tillåter.",
     hero: {
       eyebrow: 'Guide',
       title: 'Naturvård',
@@ -516,8 +516,8 @@ export const SV_OVERRIDES: DeepPartial<SectionCopy> = {
     },
   },
   editorial: {
-    metaTitle: 'Redaktionell policy',
-    metaDescription: 'Hur LaplandNature researchar, skriver och verifierar sina naturguider om Lappland. Oberoendepolicy och hur vi hanterar affiliateintäkter.',
+    metaTitle: "Redaktionell policy",
+    metaDescription: "Hur LaplandNature researchar, skriver och verifierar sina naturguider om Lappland. Oberoendepolicy och hur vi hanterar affiliateintäkter.",
     h1: 'Redaktionell policy',
     lastUpdated: 'Uppdaterad i december 2026',
     sections: [
@@ -528,8 +528,8 @@ export const SV_OVERRIDES: DeepPartial<SectionCopy> = {
     ],
   },
   freshwater: {
-    metaTitle: 'Sötvatten i Lappland: sjöar, älvar, myrar och fisk',
-    metaDescription: 'Finland har ungefär 188 000 sjöar (SYKE). Lappland rymmer några av de renaste, plus det oreglerade Torne–Muonio-älvsystemet, aapamyrar och svala skogar.',
+    metaTitle: "Sjöar och älvar i finska Lappland. Myrar och fisk",
+    metaDescription: "Finland har ungefär 188 000 sjöar (SYKE). Lappland rymmer några av de renaste, plus det oreglerade Torne–Muonio-älvsystemet, aapamyrar och svala skogar.",
     hero: {
       eyebrow: 'Guide',
       title: 'Sjöar och älvar',
@@ -618,8 +618,8 @@ export const SV_OVERRIDES: DeepPartial<SectionCopy> = {
     metaDescription: 'Vilka cookies LaplandNature.com använder, varför, och hur du hanterar dem. GDPR / ePrivacy-förenliga cookieförklaringar från LaPeso Oy.',
   },
   bearKuusamo: {
-    metaTitle: 'Bear Kuusamo: etisk björnskådning i Finland',
-    metaDescription: 'Bear Kuusamo driver de äldsta och nordligaste björngömslena i Ruka–Kuusamo. Äkta björnskådning vid kanten av Lappland, 1 maj till 30 september.',
+    metaTitle: "Björnskådning i Finland. Bear Kuusamo nära Lappland",
+    metaDescription: "Bear Kuusamo driver de äldsta och nordligaste björngömslena i Ruka–Kuusamo. Äkta björnskådning vid kanten av Lappland, 1 maj till 30 september.",
     partnership: 'Kommersiellt samarbete · Bear Kuusamo',
     hero: {
       eyebrow: 'Kommersiellt samarbete · Bear Kuusamo',

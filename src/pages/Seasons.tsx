@@ -2,7 +2,7 @@ import { Link } from 'react-router-dom'
 import { Moon, Sun, Flower2, Leaf, ArrowRight, Calendar, Camera, AlertTriangle, HelpCircle, Plus } from 'lucide-react'
 import SEO from '../components/SEO'
 import HeroImage from '../components/HeroImage'
-import PhotoCredit from '../components/PhotoCredit'
+import { PhotoCreditsList } from '../components/PhotoCredit'
 import AffiliateCTA from '../components/AffiliateCTA'
 import HubLink from '../components/HubLink'
 import { useLang, useLocalePath } from '../i18n/useLang'
@@ -14,10 +14,10 @@ import FaqLinks, { type FaqNavKey } from '../components/FaqLinks'
 // the site was built — the most visual topic on the site was the only pillar
 // with no photography below the hero.
 const SEASON_VISUAL = [
-  { icon: Leaf, image: 'season-ruska', gradient: 'from-orange-500 to-red-600', bg: 'bg-orange-500/8', accent: 'text-orange-600' },
-  { icon: Moon, image: 'season-kaamos', gradient: 'from-indigo-600 to-purple-800', bg: 'bg-indigo-500/8', accent: 'text-indigo-600' },
-  { icon: Sun, image: 'season-midnight-sun', gradient: 'from-amber-400 to-yellow-500', bg: 'bg-amber-400/8', accent: 'text-amber-600' },
-  { icon: Flower2, image: 'season-spring', gradient: 'from-emerald-400 to-cyan-500', bg: 'bg-emerald-400/8', accent: 'text-emerald-600' },
+  { icon: Leaf, image: 'season-ruska', gradient: 'from-[#002F6C] to-[#002F6C]', bg: 'bg-[#DCE9F7]', accent: 'text-[#002F6C]' },
+  { icon: Moon, image: 'season-kaamos', gradient: 'from-[#002F6C] to-[#002F6C]', bg: 'bg-[#DCE9F7]', accent: 'text-[#002F6C]' },
+  { icon: Sun, image: 'season-midnight-sun', gradient: 'from-[#002F6C] to-[#002F6C]', bg: 'bg-[#DCE9F7]', accent: 'text-[#002F6C]' },
+  { icon: Flower2, image: 'season-spring', gradient: 'from-[#002F6C] to-[#002F6C]', bg: 'bg-[#DCE9F7]', accent: 'text-[#002F6C]' },
 ]
 
 const SEASONS_JSONLD = {
@@ -74,20 +74,19 @@ export default function Seasons() {
       />
 
       <section className="pt-10 sm:pt-14 pb-20 px-4 sm:px-6">
-        <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-6 sm:gap-8">
+        <div className="max-w-6xl mx-auto grid md:grid-cols-2 lg:grid-cols-4 gap-6">
           {c.seasons.map((season, i) => {
             const v = SEASON_VISUAL[i]
             const Icon = v.icon
             return (
               <article
                 key={season.name}
-                className="rounded-2xl border border-deep-night/10 bg-snow overflow-hidden hover:shadow-lg transition-shadow"
+                className="rounded-2xl border border-[#B4C7DD] bg-snow overflow-hidden hover:shadow-lg transition-shadow"
               >
                 {/* Decorative: the card's own h2 names the season, so a
                     translated alt would only repeat it (see the alt rule in
                     the image-audit notes). */}
-                <div className="relative aspect-[16/9] overflow-hidden bg-deep-night/5">
-                  <PhotoCredit src={`/images/${v.image}.webp`} />
+                <div className="relative aspect-[16/9] overflow-hidden bg-[#DCE9F7]">
                   <picture>
                     <source type="image/avif" srcSet={`/images/${v.image}.avif`} />
                     <img
@@ -134,7 +133,7 @@ export default function Seasons() {
 
           <div className="space-y-4 mb-8">
             {c.ruskaWeeks.map((w, i) => (
-              <div key={w.week} className="rounded-2xl border border-deep-night/10 bg-cream p-5 sm:p-6 flex flex-col sm:flex-row sm:items-start gap-4">
+              <div key={w.week} className="rounded-2xl border border-[#B4C7DD] bg-cream p-5 sm:p-6 flex flex-col sm:flex-row sm:items-start gap-4">
                 <div className="sm:w-44 shrink-0">
                   <div className="font-heading text-vibe-pink text-lg tracking-wider">{w.week}</div>
                   <div className="text-deep-night/55 text-sm">{w.region}</div>
@@ -155,9 +154,9 @@ export default function Seasons() {
             ))}
           </div>
 
-          <div className="rounded-2xl border border-deep-night/10 bg-gradient-to-br from-amber-50 via-snow to-emerald-50 p-6 sm:p-8 mb-6">
+          <div className="rounded-2xl border border-[#B4C7DD] bg-gradient-to-br from-[#EAF2FB] via-white to-[#FCE7F3] p-6 sm:p-8 mb-6">
             <div className="flex items-start gap-3">
-              <AlertTriangle className="w-5 h-5 text-amber-600 mt-0.5 shrink-0" />
+              <AlertTriangle className="w-5 h-5 text-[#BE185D] mt-0.5 shrink-0" />
               <div>
                 <h3 className="font-heading text-lg text-deep-night tracking-wide mb-2">{c.bookingH3}</h3>
                 <ul className="text-deep-night/80 text-sm leading-relaxed space-y-1.5 list-disc pl-5">
@@ -167,7 +166,7 @@ export default function Seasons() {
             </div>
           </div>
 
-          <div className="rounded-2xl border border-deep-night/10 bg-snow p-6 flex items-start gap-4">
+          <div className="rounded-2xl border border-[#B4C7DD] bg-snow p-6 flex items-start gap-4">
             <Camera className="w-5 h-5 text-aurora-green mt-0.5 shrink-0" />
             <div>
               <p className="font-heading text-base text-deep-night tracking-wide mb-2">{c.photoNoteTitle}</p>
@@ -178,7 +177,7 @@ export default function Seasons() {
       </section>
 
       <section className="pb-20 px-4 sm:px-6">
-        <div className="max-w-5xl mx-auto rounded-3xl border border-deep-night/10 bg-snow p-8 sm:p-10">
+        <div className="max-w-5xl mx-auto rounded-3xl border border-[#B4C7DD] bg-snow p-8 sm:p-10">
           <h3 className="font-heading text-2xl sm:text-3xl text-deep-night tracking-wider mb-3">
             {c.matchH3}
           </h3>
@@ -198,7 +197,7 @@ export default function Seasons() {
               partner="activities"
               sid="seasons_browse_activity"
               destination="lappi-suomi-l2652"
-              className="inline-flex items-center justify-center gap-2 border border-deep-night/15 hover:border-vibe-pink/50 text-deep-night px-6 py-3 rounded-full transition-colors"
+              className="inline-flex items-center justify-center gap-2 border border-[#002F6C] hover:border-vibe-pink/50 text-deep-night px-6 py-3 rounded-full transition-colors"
             >
               {c.seasonMatchedCta}
             </AffiliateCTA>
@@ -235,7 +234,7 @@ export default function Seasons() {
           </h2>
           <div className="space-y-3">
             {c.faq.items.map((item, faqIndex) => (
-              <details key={item.q} className="group rounded-2xl border border-deep-night/10 bg-snow p-5 sm:p-6 [&_summary::-webkit-details-marker]:hidden">
+              <details key={item.q} className="group rounded-2xl border border-[#B4C7DD] bg-snow p-5 sm:p-6 [&_summary::-webkit-details-marker]:hidden">
                 <summary className="flex items-start justify-between gap-4 cursor-pointer list-none font-heading text-lg sm:text-xl text-deep-night tracking-wide">
                   <span>{item.q}</span>
                   <Plus className="w-5 h-5 text-aurora-green shrink-0 mt-1 transition-transform group-open:rotate-45" />
@@ -247,6 +246,7 @@ export default function Seasons() {
           </div>
         </div>
       </section>
+      <PhotoCreditsList srcs={['/images/hero-seasons.webp', '/images/season-ruska.webp', '/images/season-kaamos.webp', '/images/season-midnight-sun.webp', '/images/season-spring.webp']} />
     </>
   )
 }

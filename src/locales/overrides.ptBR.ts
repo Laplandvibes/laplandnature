@@ -97,8 +97,8 @@ export const PTBR_OVERRIDES: DeepPartial<SectionCopy> = {
     ],
   },
   home: {
-    metaTitle: 'Natureza da Lapônia: parques e aurora',
-    metaDescription: 'A natureza ártica da Lapônia finlandesa: sete parques nacionais, auroras do fim de agosto ao início de abril, o kaamos e trilhas de até 81 km.',
+    metaTitle: "Natureza da Lapônia, animais, parques nacionais e aurora",
+    metaDescription: "A natureza ártica da Lapônia finlandesa. Sete parques nacionais, auroras do fim de agosto ao início de abril, o kaamos e trilhas de até 81 km.",
     hero: {
       alt: 'Paisagem de fjälls na Lapônia finlandesa',
       eyebrow: 'Acima do Círculo Polar Ártico',
@@ -183,8 +183,8 @@ export const PTBR_OVERRIDES: DeepPartial<SectionCopy> = {
     },
   },
   northernLights: {
-    metaTitle: 'Aurora boreal na Lapônia: onde e quando',
-    metaDescription: 'Onde ver a aurora boreal na Lapônia finlandesa: Inari, Utsjoki, Kilpisjärvi e Enontekiö. A temporada vai do fim de agosto ao início de abril.',
+    metaTitle: "Aurora boreal na Finlândia. Onde e quando ver na Lapônia",
+    metaDescription: "Onde ver a aurora boreal na Lapônia finlandesa. Inari, Utsjoki, Kilpisjärvi e Enontekiö. A temporada vai do fim de agosto ao início de abril.",
     hero: {
       alt: 'Aurora boreal sobre os fjälls nevados de Kilpisjärvi',
       eyebrow: 'Guia',
@@ -249,8 +249,8 @@ export const PTBR_OVERRIDES: DeepPartial<SectionCopy> = {
     },
   },
   nationalParks: {
-    metaTitle: 'Parques nacionais da Lapônia',
-    metaDescription: 'Cinco dos parques nacionais da Lapônia finlandesa, Urho Kekkonen, Pallas-Yllästunturi, Lemmenjoki, Riisitunturi e Pyhä-Luosto.',
+    metaTitle: "Parques nacionais da Lapônia. Trilhas e melhor época",
+    metaDescription: "Cinco dos parques nacionais da Lapônia finlandesa, Urho Kekkonen, Pallas-Yllästunturi, Lemmenjoki, Riisitunturi e Pyhä-Luosto.",
     hero: {
       alt: 'Passarela de tábuas sobre a turfeira Tunturiaapa, sob os fjälls de Pyhä, em setembro, Parque Nacional de Pyhä-Luosto',
       eyebrow: 'Guia',
@@ -306,8 +306,8 @@ export const PTBR_OVERRIDES: DeepPartial<SectionCopy> = {
     },
   },
   wildlife: {
-    metaTitle: 'Fauna da Lapônia: renas, ursos, glutões',
-    metaDescription: 'Seis espécies árticas da Lapônia finlandesa, das renas à raposa-do-ártico e à coruja-das-neves, em perigo crítico segundo a Lista Vermelha da Finlândia.',
+    metaTitle: "Animais da Lapônia. Renas, ursos, glutão e raposa-do-ártico",
+    metaDescription: "Seis espécies árticas da Lapônia finlandesa, das renas à raposa-do-ártico e à coruja-das-neves, em perigo crítico segundo a Lista Vermelha da Finlândia.",
     hero: {
       alt: 'Renas na encosta do Saana, acima do limite das árvores, em Kilpisjärvi',
       eyebrow: 'Guia',
@@ -376,8 +376,8 @@ export const PTBR_OVERRIDES: DeepPartial<SectionCopy> = {
     },
   },
   seasons: {
-    metaTitle: 'As quatro estações da Lapônia',
-    metaDescription: 'Cada estação acima do Círculo Polar Ártico é um mundo diferente, a cor de outono do ruska, a noite polar kaamos, o sol da meia-noite e a neve da primavera.',
+    metaTitle: "Estações da Lapônia. Outono, noite polar e sol da meia-noite",
+    metaDescription: "Cada estação acima do Círculo Polar Ártico é um mundo diferente, a cor de outono do ruska, a noite polar kaamos, o sol da meia-noite e a neve da primavera.",
     hero: {
       alt: 'Cores de outono nos fjälls rumo a Taivaskero e Pyhäkero, em Pallas',
       eyebrow: 'Guia',
@@ -440,8 +440,8 @@ export const PTBR_OVERRIDES: DeepPartial<SectionCopy> = {
   },
   hiking: {
     difficulties: { easy: 'Fácil', moderate: 'Moderada', challenging: 'Difícil', demanding: 'Exigente' },
-    metaTitle: 'Trilhas da Lapônia: de circuitos curtos ao Karhunkierros de 81 km',
-    metaDescription: 'Seis trilhas na Lapônia finlandesa e arredores: Hetta–Pallas (cerca de 50 km), Karhunkierros (81 km), Halti (cerca de 55 km só de ida) e três rotas mais curtas.',
+    metaTitle: "Trilhas na Lapônia. Percursos de um dia e Karhunkierros",
+    metaDescription: "Seis trilhas na Lapônia finlandesa e arredores. Hetta–Pallas (cerca de 50 km), Karhunkierros (81 km), Halti (cerca de 55 km só de ida) e três rotas mais curtas.",
     hero: {
       alt: 'As corredeiras de Kiutaköngäs entre paredões avermelhados na trilha Karhunkierros, no Parque Nacional de Oulanka',
       eyebrow: 'Guia',
@@ -500,8 +500,8 @@ export const PTBR_OVERRIDES: DeepPartial<SectionCopy> = {
     },
   },
   conservation: {
-    metaTitle: 'Conservação na Lapônia finlandesa',
-    metaDescription: 'A Metsähallitus administra 85% das áreas de fjäll da Lapônia e todos os seus parques nacionais.',
+    metaTitle: "Conservação da natureza na Lapônia finlandesa",
+    metaDescription: "A Metsähallitus administra 85% das áreas de fjäll da Lapônia e todos os seus parques nacionais.",
     hero: {
       alt: 'Pinheiros mortos e vivos na floresta antiga do Kivitunturi, em Savukoski',
       eyebrow: 'Guia',
@@ -536,6 +536,7 @@ export const PTBR_OVERRIDES: DeepPartial<SectionCopy> = {
       wildlife: 'Animais →',
       parks: 'Os parques nacionais →',
       hub: 'Guia de viagem da Lapônia →',
+      freshwater: "Lagos, rios e peixes →",
     },
     faq: {
       eyebrow: 'Perguntas frequentes',
@@ -550,8 +551,8 @@ export const PTBR_OVERRIDES: DeepPartial<SectionCopy> = {
     },
   },
   editorial: {
-    metaTitle: 'Política editorial',
-    metaDescription: 'Como a LaplandNature pesquisa, escreve e verifica seus guias de natureza da Lapônia. Política de independência e como lidamos com a receita de afiliação.',
+    metaTitle: "Política editorial",
+    metaDescription: "Como a LaplandNature pesquisa, escreve e verifica seus guias de natureza da Lapônia. Política de independência e como lidamos com a receita de afiliação.",
     h1: 'Política editorial',
     lastUpdated: 'Atualizado em dezembro de 2026',
     sections: [
@@ -562,8 +563,8 @@ export const PTBR_OVERRIDES: DeepPartial<SectionCopy> = {
     ],
   },
   freshwater: {
-    metaTitle: 'Água doce na Lapônia: lagos, rios, peixes',
-    metaDescription: 'A Finlândia tem cerca de 188.000 lagos (SYKE). A Lapônia abriga alguns dos mais limpos, com o rio Tornio-Muonio não regulado, turfeiras aapa e florestas frias.',
+    metaTitle: "Lagos e rios da Lapônia. Turfeiras, peixes e água limpa",
+    metaDescription: "A Finlândia tem cerca de 188.000 lagos (SYKE). A Lapônia abriga alguns dos mais limpos, com o rio Tornio-Muonio não regulado, turfeiras aapa e florestas frias.",
     hero: {
       eyebrow: 'Guia',
       title: 'Lagos e rios',
@@ -679,8 +680,8 @@ export const PTBR_OVERRIDES: DeepPartial<SectionCopy> = {
     metaDescription: 'Quais cookies a LaplandNature.com usa, por quê e como gerenciá-los. Divulgações de cookies em conformidade com GDPR / ePrivacy da LaPeso Oy.',
   },
   bearKuusamo: {
-    metaTitle: 'Bear Kuusamo: observação ética de ursos',
-    metaDescription: 'A Bear Kuusamo mantém os esconderijos de ursos mais antigos e ao norte de Ruka–Kuusamo. Observação real de ursos, de 1º de maio a 30 de setembro.',
+    metaTitle: "Observação de ursos na Finlândia. Bear Kuusamo",
+    metaDescription: "A Bear Kuusamo mantém os esconderijos de ursos mais antigos e ao norte de Ruka–Kuusamo. Observação real de ursos, de 1º de maio a 30 de setembro.",
     partnership: 'Parceria comercial · Bear Kuusamo',
     hero: {
       eyebrow: 'Parceria comercial · Bear Kuusamo',

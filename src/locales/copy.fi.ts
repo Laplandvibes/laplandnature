@@ -115,8 +115,8 @@ const fi: SectionCopy = {
     noWeather: 'Puiston säätä ei saatu juuri nyt.',
   },
   home: {
-    metaTitle: 'Lapin luonto: erämaat ja kansallispuistot',
-    metaDescription: 'Suomen Lapin erämaat: seitsemän kansallispuistoa, revontulet elokuun lopulta huhtikuun alkuun, kaamos ja vaellusreitit lyhyistä lenkeistä 81 kilometriin.',
+    metaTitle: "Lapin luonto, eläimet, erämaat ja kansallispuistot",
+    metaDescription: "Suomen Lapin erämaat. Seitsemän kansallispuistoa, revontulet elokuun lopulta huhtikuun alkuun, kaamos ja vaellusreitit lyhyistä lenkeistä 81 kilometriin.",
     hero: {
       alt: 'Lapin tunturimaisemaa',
       eyebrow: 'Napapiirin pohjoispuolella',
@@ -201,8 +201,8 @@ const fi: SectionCopy = {
     },
   },
   northernLights: {
-    metaTitle: 'Revontulet Lapissa: missä ja milloin ne näkee',
-    metaDescription: 'Missä revontulet näkyvät Suomen Lapissa: Inari, Utsjoki, Kilpisjärvi ja Enontekiö. Kausi kestää elokuun lopulta huhtikuun alkuun.',
+    metaTitle: "Revontulet Lapissa. Missä ja milloin ne näkee",
+    metaDescription: "Missä revontulet näkyvät Suomen Lapissa. Inari, Utsjoki, Kilpisjärvi ja Enontekiö. Kausi kestää elokuun lopulta huhtikuun alkuun.",
     hero: {
       alt: 'Revontulet Kilpisjärven lumisten tunturien yllä',
       eyebrow: 'Opas',
@@ -319,8 +319,8 @@ const fi: SectionCopy = {
     },
   },
   nationalParks: {
-    metaTitle: 'Lapin kansallispuistot: viisi erämaata',
-    metaDescription: 'Viisi Lapin kansallispuistoa: Urho Kekkonen, Pallas-Yllästunturi, Lemmenjoki, Riisitunturi ja Pyhä-Luosto. Porttikylät, reitit ja paras vierailuaika.',
+    metaTitle: "Lapin kansallispuistot. Reitit, porttikylät ja paras aika",
+    metaDescription: "Viisi Lapin kansallispuistoa. Urho Kekkonen, Pallas-Yllästunturi, Lemmenjoki, Riisitunturi ja Pyhä-Luosto. Porttikylät, reitit ja paras vierailuaika.",
     hero: {
       alt: 'Pitkospuut Tunturiaavan rimpisuon poikki Pyhätunturin alla syyskuussa, Pyhä-Luoston kansallispuisto',
       eyebrow: 'Opas',
@@ -436,8 +436,8 @@ const fi: SectionCopy = {
     },
   },
   wildlife: {
-    metaTitle: 'Lapin eläimistö: porot, karhut, ahma ja naali',
-    metaDescription: 'Kuusi Lapin eläinlajia poroista äärimmäisen uhanalaisiin naaliin ja tunturipöllöön. Uhanalaisuus Suomen Punaisen kirjan mukaan.',
+    metaTitle: "Lapin eläimet. Porot, karhut, ahma, naali ja tunturipöllö",
+    metaDescription: "Kuusi Lapin eläinlajia poroista äärimmäisen uhanalaisiin naaliin ja tunturipöllöön. Uhanalaisuus Suomen Punaisen kirjan mukaan.",
     hero: {
       alt: 'Poroja Saanan olalla puurajan yläpuolella Kilpisjärvellä',
       eyebrow: 'Opas',
@@ -566,8 +566,8 @@ const fi: SectionCopy = {
     },
   },
   bearKuusamo: {
-    metaTitle: 'Bear Kuusamo: eettistä karhunkatselua',
-    metaDescription: 'Bear Kuusamo pitää Ruka–Kuusamon alueen vanhimpia ja pohjoisimpia karhunkatselukojuja. Aitoa karhunkatselua Suomessa, aivan Lapin rajalla, 1.5.–30.9.',
+    metaTitle: "Karhunkatselu Kuusamossa. Bear Kuusamo Lapin rajalla",
+    metaDescription: "Bear Kuusamo pitää Ruka–Kuusamon alueen vanhimpia ja pohjoisimpia karhunkatselukojuja. Aitoa karhunkatselua Suomessa, aivan Lapin rajalla, 1.5.–30.9.",
     partnership: 'Kaupallinen yhteistyö · Bear Kuusamo',
     hero: {
       eyebrow: 'Kaupallinen yhteistyö · Bear Kuusamo',
@@ -618,8 +618,8 @@ const fi: SectionCopy = {
     wildlifeCardCta: 'Lue opas',
   },
   seasons: {
-    metaTitle: 'Lapin vuodenajat: ruska, kaamos ja yötön yö',
-    metaDescription: 'Napapiirin pohjoispuolella jokainen vuodenaika on oma maailmansa: ruska, kaamos, yötön yö ja kevättalven hanget. Milloin kannattaa tulla.',
+    metaTitle: "Lapin vuodenajat. Ruska, kaamos ja yötön yö",
+    metaDescription: "Napapiirin pohjoispuolella jokainen vuodenaika on oma maailmansa. Ruska, kaamos, yötön yö ja kevättalven hanget. Milloin kannattaa tulla.",
     hero: {
       alt: 'Ruskaa Pallaksen tuntureilla Taivaskeron ja Pyhäkeron suuntaan',
       eyebrow: 'Opas',
@@ -732,8 +732,8 @@ const fi: SectionCopy = {
     },
   },
   hiking: {
-    metaTitle: 'Lapin vaellusreitit: päivälenkeistä Karhunkierrokseen',
-    metaDescription: 'Kuusi vaellusreittiä Lapissa ja sen lähellä: Hetta–Pallas (noin 50 km), Karhunkierros (81 km), Halti (noin 55 km suuntaansa) ja kolme lyhyempää reittiä.',
+    metaTitle: "Lapin vaellusreitit. Päivälenkeistä Karhunkierrokseen",
+    metaDescription: "Kuusi vaellusreittiä Lapissa ja sen lähellä. Hetta–Pallas (noin 50 km), Karhunkierros (81 km), Halti (noin 55 km suuntaansa) ja kolme lyhyempää reittiä.",
     hero: {
       alt: 'Kiutaköngäs punertavien kallioiden välissä Karhunkierroksen varrella Oulangan kansallispuistossa',
       eyebrow: 'Opas',
@@ -864,8 +864,8 @@ const fi: SectionCopy = {
     },
   },
   conservation: {
-    metaTitle: 'Luonnonsuojelu Lapissa: kuka erämaita hoitaa',
-    metaDescription: 'Metsähallitus hoitaa 85 % Lapin tunturialueista ja kaikkia kansallispuistoja. Lisäksi SLL, WWF Suomi, Saamelaiskäräjät ja mitä jokaisenoikeudet sallivat.',
+    metaTitle: "Luonnonsuojelu Lapissa. Kuka erämaita hoitaa",
+    metaDescription: "Metsähallitus hoitaa 85 % Lapin tunturialueista ja kaikkia kansallispuistoja. Lisäksi SLL, WWF Suomi, Saamelaiskäräjät ja mitä jokaisenoikeudet sallivat.",
     hero: {
       alt: 'Kelo ja elävä mänty Kivitunturin vanhassa metsässä Savukoskella',
       eyebrow: 'Opas',
@@ -962,8 +962,8 @@ const fi: SectionCopy = {
     },
   },
   freshwater: {
-    metaTitle: 'Lapin vesistöt: järvet, joet, suot ja kalat',
-    metaDescription: 'Suomessa on noin 188 000 järveä ja lampea (SYKE), ja Lapin vedet ovat maan puhtaimpia. Lisäksi vapaana virtaava Tornion–Muonionjoki ja aapasuot.',
+    metaTitle: "Lapin vesistöt. Järvet, joet, suot ja kalat",
+    metaDescription: "Suomessa on noin 188 000 järveä ja lampea (SYKE), ja Lapin vedet ovat maan puhtaimpia. Lisäksi vapaana virtaava Tornion–Muonionjoki ja aapasuot.",
     hero: {
       eyebrow: 'Opas',
       title: 'Lapin',
@@ -1059,8 +1059,8 @@ const fi: SectionCopy = {
     verifyLine: 'Lähteinä ovat SYKE, ymparisto.fi, Metsähallitus, Luke ja eraluvat.fi. Säännöt muuttuvat vuosittain, joten tarkista ne ennen matkaa.',
   },
   editorial: {
-    metaTitle: 'Toimituslinja',
-    metaDescription: 'Miten LaplandNature tekee ja tarkistaa Lapin luonto-oppaansa, miten kumppanit merkitään ja miten affiliate-tuloja käsitellään.',
+    metaTitle: "Toimituslinja",
+    metaDescription: "Miten LaplandNature tekee ja tarkistaa Lapin luonto-oppaansa, miten kumppanit merkitään ja miten affiliate-tuloja käsitellään.",
     h1: 'Toimituslinja',
     lastUpdated: 'Päivitetty joulukuussa 2026',
     sections: [

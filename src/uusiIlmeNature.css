@@ -1,0 +1,396 @@
+/* LaplandNature, uusi ilme 25.12.2026.
+   Sivun rakenne on yhteinen (osat.css, 1472 px, valkoiset kortit, sininen ja pinkki).
+   Tämä tiedosto sovittaa sivuston vanhat sivupohjat samaan ilmeeseen ilman että sisältöä poistetaan. */
+
+body {
+  background: #F4F8FD;
+  color: #0F172A;
+  font-family: var(--font-body);
+  font-weight: 450;
+}
+
+.nt-sivu {
+  padding-top: 64px;
+  background: linear-gradient(180deg, #E7F0FA 0, #F4F8FD 480px, #F4F8FD 100%);
+  font-family: var(--font-body);
+}
+
+/* Kaikki sivun osiot samalla 1472 px leveydellä. Taustat liukuvat, ei kovia rajoja. */
+.nt-sivu > section {
+  padding: 38px var(--ev-reuna) !important;
+  background: transparent !important;
+  border: 0 !important;
+  font-family: var(--font-body);
+}
+@media (min-width: 1024px) {
+  .nt-sivu > section {
+    padding-top: 54px !important;
+    padding-bottom: 54px !important;
+  }
+}
+.nt-sivu > section:first-child {
+  padding-top: 14px !important;
+  padding-bottom: 0 !important;
+}
+.nt-sivu > section > div[class*="max-w-"],
+.nt-sivu > div[class*="max-w-"] {
+  width: min(100%, var(--ev-max)) !important;
+  max-width: var(--ev-max) !important;
+  margin-inline: auto;
+}
+.nt-sivu > div[class*="max-w-"] {
+  padding-inline: var(--ev-reuna);
+}
+
+/* Otsikot: sama muoto kuin muualla verkostossa, pinkki viiva perässä. */
+.nt-sivu > section h2[class*="text-3xl"],
+.nt-sivu > section h2[class*="text-4xl"] {
+  position: relative;
+  padding-bottom: 16px;
+  font-family: var(--font-body);
+  font-weight: 740;
+  font-size: clamp(30px, 22.5px + 1.95vw, 60px);
+  line-height: 1.06;
+  letter-spacing: -0.032em;
+  color: #0F172A;
+  text-transform: none;
+  text-wrap: balance;
+}
+.nt-sivu > section h2[class*="text-3xl"]::after,
+.nt-sivu > section h2[class*="text-4xl"]::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 56px;
+  height: 4px;
+  border-radius: 4px;
+  background: #DB2777;
+}
+@media (min-width: 1024px) {
+  .nt-sivu > section h2[class*="lg:text-left"]::after,
+  .nt-sivu > section h2[class*="lg:justify-start"]::after {
+    left: 0;
+    transform: none;
+  }
+}
+
+/* Pienet yläotsikot: ei versaalia eikä harvaa välistystä, sininen teksti. */
+.nt-sivu [class*="tracking-[0.25em]"],
+.nt-sivu [class*="tracking-[0.3em]"] {
+  font-family: var(--font-body);
+  font-size: 15px !important;
+  font-weight: 700 !important;
+  letter-spacing: 0 !important;
+  text-transform: none !important;
+  color: #002F6C !important;
+}
+
+/* Kortit ja paneelit: yksi pinta, reuna ja varjo. */
+.nt-sivu .rounded-2xl[class*="border"],
+.nt-sivu .rounded-3xl[class*="border"] {
+  border-color: #B4C7DD !important;
+  box-shadow: var(--ev-varjo);
+  background-color: #fff;
+}
+.nt-sivu .rounded-3xl[class*="border"] {
+  border-radius: 24px;
+}
+.nt-sivu .rounded-2xl[class*="border"] {
+  border-radius: 20px;
+}
+.nt-sivu .rounded-2xl[class*="border"]:hover,
+.nt-sivu article[class*="hover:shadow"]:hover {
+  border-color: #7F9CBF !important;
+  box-shadow: var(--ev-varjo-iso);
+}
+.nt-sivu .rounded-2xl[class*="border"] .rounded-2xl[class*="border"],
+.nt-sivu .rounded-3xl[class*="border"] .rounded-2xl[class*="border"] {
+  box-shadow: none;
+}
+/* Vanhat viivakuvakkeet värillisessä laatikossa pois (SAANNOT 129). */
+.nt-sivu div.rounded-xl[class*="bg-aurora-green"],
+.nt-sivu div.rounded-xl[class*="bg-vibe-pink"] {
+  display: none;
+}
+
+/* Usein kysytyt: samat kortit kuin mallissa, kaksi palstaa tietokoneella. */
+.nt-sivu > section div[class*="space-y-3"]:has(> details) {
+  display: grid;
+  gap: 12px;
+  align-items: start;
+}
+.nt-sivu > section div[class*="space-y-3"]:has(> details) > * + * {
+  margin-top: 0;
+}
+@media (min-width: 1024px) {
+  .nt-sivu > section div[class*="space-y-3"]:has(> details) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px 20px;
+  }
+  .nt-sivu > section div[class*="space-y-3"]:has(> details) > details:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+  }
+}
+.nt-sivu details.group {
+  padding: 0 !important;
+  overflow: hidden;
+  background: #fff;
+  border: 1px solid #B4C7DD;
+  border-radius: 18px;
+  box-shadow: var(--ev-varjo);
+}
+.nt-sivu details.group > summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  min-height: 64px;
+  padding: 14px 18px;
+  font-family: var(--font-body);
+  font-size: 17.5px;
+  font-weight: 700;
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+  color: #0F172A;
+}
+.nt-sivu details.group > summary svg {
+  width: 34px;
+  height: 34px;
+  padding: 8px;
+  margin-top: 0;
+  border-radius: 50%;
+  background: #DCE9F7;
+  color: #002F6C;
+}
+.nt-sivu details.group > p,
+.nt-sivu details.group > div,
+.nt-sivu details.group > ul {
+  margin: 0;
+  padding: 0 18px 18px;
+  font-size: 16.5px;
+  line-height: 1.6;
+  color: #0F172A;
+}
+@media (min-width: 640px) {
+  .nt-sivu details.group > summary { min-height: 74px; padding: 16px 24px; font-size: 18.5px; }
+  .nt-sivu details.group > p,
+  .nt-sivu details.group > div,
+  .nt-sivu details.group > ul { padding: 0 24px 22px; }
+}
+
+/* Linkit ja napit */
+.nt-sivu a {
+  text-underline-offset: 3px;
+}
+.nt-sivu a[class*="bg-vibe-pink"],
+.nt-sivu a[class*="bg-aurora-green"],
+.nt-sivu a[class*="bg-finland-blue"],
+.nt-sivu button[class*="bg-vibe-pink"],
+.nt-sivu button[class*="bg-aurora-green"] {
+  font-family: var(--font-body);
+  font-weight: 700;
+  min-height: 48px;
+  box-shadow: 0 14px 26px -16px rgb(0 47 108 / 0.55);
+}
+.nt-sivu a[class*="bg-vibe-pink"] {
+  box-shadow: 0 14px 26px -16px rgb(190 24 93 / 0.85);
+}
+
+/* Taulukot ja listat */
+.nt-sivu ul.list-disc li::marker { color: #002F6C; }
+.nt-sivu .prose p { color: #0F172A; }
+
+/* Lakisivut ja 404: valkoinen paneeli samalla leveydellä, ei tummaa pohjaa. */
+.nt-sivu .bg-deep-night {
+  min-height: 0 !important;
+  padding: 22px 0 !important;
+  background: transparent !important;
+  color: #0F172A !important;
+}
+.nt-sivu .bg-deep-night > div,
+.nt-sivu .bg-deep-night > main > div {
+  width: min(100% - 2 * var(--ev-reuna), var(--ev-max)) !important;
+  max-width: var(--ev-max) !important;
+  margin-inline: auto !important;
+  padding: 28px 20px 32px !important;
+  border: 1px solid #B4C7DD;
+  border-radius: 24px;
+  background: #fff;
+  box-shadow: var(--ev-varjo-iso);
+}
+@media (min-width: 640px) {
+  .nt-sivu .bg-deep-night > div,
+  .nt-sivu .bg-deep-night > main > div { padding: 36px 36px 40px !important; }
+}
+@media (min-width: 1024px) {
+  .nt-sivu .bg-deep-night > div,
+  .nt-sivu .bg-deep-night > main > div { padding: 44px 56px 48px !important; }
+}
+.nt-sivu .bg-deep-night :is(h1, h2, h3, h4, p, li, span, strong, div, td, th, dt, dd) {
+  color: #0F172A !important;
+}
+.nt-sivu .bg-deep-night a { color: #002F6C !important; }
+.nt-sivu .bg-deep-night h1 {
+  font-family: var(--font-body);
+  font-size: clamp(30px, 22px + 1.8vw, 52px) !important;
+  line-height: 1.08;
+  letter-spacing: -0.03em;
+  font-weight: 740 !important;
+}
+.nt-sivu .bg-deep-night h2 {
+  font-family: var(--font-body);
+  font-size: clamp(21px, 19px + 0.4vw, 26px) !important;
+  line-height: 1.2;
+  letter-spacing: -0.018em;
+  font-weight: 700 !important;
+}
+.nt-sivu .bg-deep-night :is(p, li) {
+  max-width: 86ch;
+  font-size: 16.5px;
+  line-height: 1.62;
+}
+.nt-sivu .bg-deep-night .rounded-xl {
+  background: #EAF2FB !important;
+  border-color: #B4C7DD !important;
+}
+
+/* Kuvien tekijät sivun lopussa */
+.nt-sivu > section.nt-kuvat {
+  padding-top: 12px !important;
+  padding-bottom: 20px !important;
+}
+.nt-sivu .sk-loppu { padding-block: 0; background: transparent; }
+.nt-sivu .sk-tekijat { border: 1px solid #B4C7DD; border-radius: 16px; background: #fff; }
+.nt-sivu .sk-tekijat summary { display: flex; align-items: center; justify-content: space-between; gap: 14px; min-height: 52px; padding: 10px 20px; list-style: none; cursor: pointer; font-size: 14.5px; font-weight: 700; color: #002F6C; }
+.nt-sivu .sk-tekijat summary::-webkit-details-marker { display: none; }
+.nt-sivu .sk-tekijat summary::after { content: "▾"; font-size: 14px; color: #334155; }
+.nt-sivu .sk-tekijat[open] summary::after { content: "▴"; }
+.nt-sivu .sk-tekijat ul { display: grid; gap: 6px 28px; padding: 4px 20px 18px; margin: 0; list-style: none; font-size: 13.5px; line-height: 1.45; color: #334155; }
+.nt-sivu .sk-tekijat a { color: #002F6C; text-decoration: underline; text-decoration-color: #9DB4D2; text-underline-offset: 3px; }
+@media (min-width: 768px) { .nt-sivu .sk-tekijat ul { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 1280px) { .nt-sivu .sk-tekijat ul { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+
+/* Valinnaiset hienosäädöt */
+.nt-sivu .nt-nappi-rivi {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+}
+.nt-sivu .nt-kortit-3 {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--ev-rako);
+}
+@media (min-width: 640px) { .nt-sivu .nt-kortit-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 1024px) { .nt-sivu .nt-kortit-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+
+/* Puhelin: pitkät sanat eivät leikkaudu. */
+.nt-sivu h1, .nt-sivu h2, .nt-sivu h3 { overflow-wrap: break-word; }
+.nt-sivu p, .nt-sivu li { text-wrap: pretty; }
+
+/* ── Uutisosio ja -jutut samaan ilmeeseen: ei tummaa tekstiä kuvan päälle ── */
+.nt-sivu .nw {
+  --ink: #0F172A;
+  --ink2: #334155;
+  --muted: #334155;
+  --line: #B4C7DD;
+  --cream: transparent;
+  --forest: #002F6C;
+  --link: #002F6C;
+  --lv-acc: #DB2777;
+  --lv-acc-ink: #002F6C;
+  --lv-tint: #EAF2FB;
+  --lv-tint-line: #B4C7DD;
+  background: transparent;
+  font-family: var(--font-body);
+}
+.nt-sivu .nw .wrap,
+.nt-sivu .nw-wrap {
+  width: min(100% - 2 * var(--ev-reuna), var(--ev-max));
+  max-width: none;
+  margin-inline: auto;
+  padding-inline: 0;
+}
+.nt-sivu .nw .nw-narrow { max-width: none; }
+.nt-sivu .nw .nw-teaser { padding: 42px 0 10px; }
+.nt-sivu .nw .nw-teaser .sechead .eyebrow { color: #002F6C; letter-spacing: 0; text-transform: none; font-size: 15px; }
+.nt-sivu .nw .nw-teaser .sechead h2 { font-family: var(--font-body); font-weight: 740; font-size: clamp(30px, 22.5px + 1.95vw, 60px); line-height: 1.06; letter-spacing: -0.032em; color: #0F172A; }
+.nt-sivu .nw .nw-teaser .sechead { text-align: left; }
+@media (max-width: 1023.98px) { .nt-sivu .nw .nw-teaser .sechead { text-align: left; } }
+.nt-sivu .nw .nw-card,
+.nt-sivu .nw .nw-card-wide { border: 1px solid #B4C7DD; border-radius: 20px; background: #fff; box-shadow: var(--ev-varjo); overflow: hidden; }
+.nt-sivu .nw .nw-art {
+  position: relative;
+  display: block;
+  min-height: 0;
+  padding: 20px 0 0;
+  background: transparent;
+  color: #0F172A;
+}
+.nt-sivu .nw .nw-art-media {
+  position: relative;
+  inset: auto;
+  width: min(100% - 2 * var(--ev-reuna), var(--ev-max));
+  max-width: none;
+  height: clamp(220px, 36svh, 430px);
+  margin: 0 auto;
+  border: 1px solid #B4C7DD;
+  border-radius: 26px;
+  overflow: hidden;
+  box-shadow: var(--ev-varjo);
+  background: #DCE9F7;
+}
+.nt-sivu .nw .nw-art-scrim { display: none !important; }
+.nt-sivu .nw .nw-art .wrap.nw-art-body {
+  width: min(100% - 2 * var(--ev-reuna), var(--ev-max));
+  max-width: none;
+  margin: 0 auto;
+  padding: 26px 0 12px;
+}
+.nt-sivu .nw .nw-art .nw-kicker { display: flex; flex-wrap: wrap; gap: 6px 10px; color: #002F6C; letter-spacing: 0; text-transform: none; font-size: 15px; font-weight: 700; }
+.nt-sivu .nw .nw-art .nw-kicker > span,
+.nt-sivu .nw .nw-art .nw-kicker > time { padding: 0; background: transparent; color: #002F6C; }
+.nt-sivu .nw .nw-art .crumbs { color: #334155; margin-bottom: 10px; }
+.nt-sivu .nw .nw-art .crumbs a { color: #002F6C; }
+.nt-sivu .nw .nw-art .nw-h1 {
+  max-width: none;
+  margin: 8px 0 0;
+  font-family: var(--font-body);
+  font-size: clamp(32px, 22px + 2.6vw, 58px);
+  font-weight: 760;
+  line-height: 1.05;
+  letter-spacing: -0.03em;
+  color: #0F172A;
+  text-shadow: none;
+}
+.nt-sivu .nw .nw-art .nw-dek { max-width: 76ch; margin-top: 14px; color: #0F172A; font-size: clamp(17px, 1.6vw, 20px); }
+.nt-sivu .nw .nw-sheet {
+  width: min(100% - 2 * var(--ev-reuna), var(--ev-max));
+  max-width: none;
+  margin: 14px auto 0;
+  padding: clamp(22px, 3vw, 42px);
+  border: 1px solid #B4C7DD;
+  border-radius: 24px;
+  background: #fff;
+  box-shadow: var(--ev-varjo);
+}
+.nt-sivu .nw .nw-sheet.nw-sheet-lift { margin-top: 14px; box-shadow: var(--ev-varjo); }
+.nt-sivu .nw .nw-prose > p,
+.nt-sivu .nw .nw-prose > ul { max-width: 84ch; }
+.nt-sivu .nw .nw-prose > h2 { font-family: var(--font-body); font-weight: 740; letter-spacing: -0.025em; }
+.nt-sivu .nw .nw-prose > h2::before { background: #DB2777; }
+.nt-sivu .nw .nw-prose > .nw-note { border-left-color: #DB2777; }
+.nt-sivu .nw .nw-sources a,
+.nt-sivu .nw .nw-inlink { color: #002F6C; border-bottom-color: #B4C7DD; }
+.nt-sivu .nw .nw-art-cap,
+.nt-sivu .nw .nw-art .nw-art-credit { color: #334155; }
+.nt-sivu .nw .nw-art .nw-art-credit { position: static; max-width: none; background: transparent; padding: 0; border-radius: 0; font-size: 14px; }
+.nt-sivu .nw .nw-art-art-credit a { color: #002F6C; }
+
+/* Gyg-korttien otsikkopalkki vaaleaksi */
+.nt-sivu .nw-cur {
+  background: #DCE9F7;
+}

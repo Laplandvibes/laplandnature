@@ -6,6 +6,7 @@ import Footer from './components/Footer'
 import Evastelippu from './shared/evasteet/Evastelippu';
 import { EVASTEET } from './evasteasetukset';
 import NewsletterPopup from './components/NewsletterPopup'
+import Newsletter from './components/Newsletter'
 import OsioonVieritys from './shared/OsioonVieritys'
 const Home = lazy(() => import('./pages/Home'))
 const NorthernLights = lazy(() => import('./pages/NorthernLights'))
@@ -50,7 +51,7 @@ import { COPY, loadCopy } from './locales/copy'
 function MainOrDiv({ children }: { children?: ReactNode }) {
   const { pathname } = useLocation();
   const Tag = /(^|\/)terms\/?$/.test(pathname) ? 'div' : 'main';
-  return <Tag className="flex-1 pt-16">{children}</Tag>;
+  return <Tag className="nt-sivu lv-light flex-1 pt-16">{children}</Tag>;
 }
 
 function CopyGate({ children }: { children: ReactNode }) {
@@ -207,6 +208,7 @@ export default function App() {
           </Routes>
           </Suspense>
         </MainOrDiv>
+        <Newsletter />
         <FooterShell />
       </div>
       </CopyGate>

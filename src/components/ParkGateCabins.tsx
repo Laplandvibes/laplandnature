@@ -208,7 +208,7 @@ export default function ParkGateCabins({ sid }: { sid: string }) {
                 <p className="text-xs font-semibold uppercase tracking-[0.14em] text-deep-night/65" translate="no">
                   {cab.place === cab.muni ? cab.place : `${cab.place}, ${cab.muni}`}
                 </p>
-                <p className="mt-1.5 inline-flex items-start gap-1.5 text-[13px] font-semibold leading-snug text-emerald-800">
+                <p className="mt-1.5 inline-flex items-start gap-1.5 text-[13px] font-semibold leading-snug text-[#002F6C]">
                   <TreePine className="mt-0.5 h-3.5 w-3.5 shrink-0" aria-hidden="true" />
                   {c.park[cab.park]}
                 </p>

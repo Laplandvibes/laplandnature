@@ -105,8 +105,8 @@ const en: SectionCopy = {
     noWeather: 'No weather for this park right now.',
   },
   home: {
-    metaTitle: 'Lapland Nature: Aurora, Parks & Wildlife Guide',
-    metaDescription: "Finnish Lapland's arctic wilderness: seven national parks, aurora skies from late August to early April, the kaamos polar night and hiking trails up to 81 km.",
+    metaTitle: "Lapland Nature, Wildlife, National Parks and Aurora",
+    metaDescription: "Finnish Lapland's arctic wilderness. Seven national parks, aurora skies from late August to early April, the kaamos polar night and hiking trails up to 81 km.",
     hero: {
       eyebrow: 'Above the Arctic Circle',
       title: 'Lapland nature',
@@ -191,8 +191,8 @@ const en: SectionCopy = {
     },
   },
   northernLights: {
-    metaTitle: 'Northern Lights in Lapland: Where & When to See Them',
-    metaDescription: 'Where to see the northern lights in Finnish Lapland: Inari, Utsjoki, Kilpisjärvi, Enontekiö. The season runs from late August to early April.',
+    metaTitle: "Northern Lights in Lapland, Finland. Where and When to See",
+    metaDescription: "Where to see the northern lights in Finnish Lapland. Inari, Utsjoki, Kilpisjärvi, Enontekiö. The season runs from late August to early April.",
     hero: {
       eyebrow: 'Guide',
       title: 'Northern lights',
@@ -309,8 +309,8 @@ const en: SectionCopy = {
     },
   },
   nationalParks: {
-    metaTitle: 'Lapland National Parks: 5 Wildernesses to Hike',
-    metaDescription: 'Five Finnish Lapland national parks: Urho Kekkonen, Pallas-Yllästunturi, Lemmenjoki, Riisitunturi, Pyhä-Luosto. Gateway villages and when to visit.',
+    metaTitle: "National Parks in Lapland, Finland. Trails and When to Go",
+    metaDescription: "Five Finnish Lapland national parks. Urho Kekkonen, Pallas-Yllästunturi, Lemmenjoki, Riisitunturi, Pyhä-Luosto. Gateway villages and when to visit.",
     hero: {
       eyebrow: 'Guide',
       title: 'National parks',
@@ -426,7 +426,7 @@ const en: SectionCopy = {
     },
   },
   wildlife: {
-    metaTitle: 'Lapland Wildlife: Reindeer, Bears, Wolverine & Fox',
+    metaTitle: "Lapland Animals and Wildlife. Reindeer, Bears, Wolverine",
     metaDescription: "Six arctic species of Finnish Lapland, from reindeer to the critically endangered arctic fox and snowy owl, with their status on Finland's Red List.",
     hero: {
       eyebrow: 'Guide',
@@ -556,8 +556,8 @@ const en: SectionCopy = {
     },
   },
   bearKuusamo: {
-    metaTitle: 'Bear Kuusamo: Ethical Bear Watching in Finland',
-    metaDescription: 'Bear Kuusamo runs the oldest and northernmost bear hides in the Ruka–Kuusamo region. Real bear watching on the edge of Lapland, 1 May to 30 September.',
+    metaTitle: "Bear Watching in Finland. Bear Kuusamo near Lapland",
+    metaDescription: "Bear Kuusamo runs the oldest and northernmost bear hides in the Ruka–Kuusamo region. Real bear watching on the edge of Lapland, 1 May to 30 September.",
     partnership: 'Commercial partnership · Bear Kuusamo',
     hero: {
       eyebrow: 'Commercial partnership · Bear Kuusamo',
@@ -608,8 +608,8 @@ const en: SectionCopy = {
     wildlifeCardCta: 'Read the guide',
   },
   seasons: {
-    metaTitle: "Lapland's Four Seasons: Ruska, Kaamos & Midnight Sun",
-    metaDescription: 'Each season above the Arctic Circle is a different world: ruska autumn colour, kaamos polar night, midnight sun and the spring snow window. When to come.',
+    metaTitle: "Lapland Seasons. Ruska, Kaamos and the Midnight Sun",
+    metaDescription: "Each season above the Arctic Circle is a different world. Ruska autumn colour, kaamos polar night, midnight sun and the spring snow window. When to come.",
     hero: {
       eyebrow: 'Guide',
       title: 'Lapland',
@@ -722,8 +722,8 @@ const en: SectionCopy = {
     },
   },
   hiking: {
-    metaTitle: 'Lapland Hiking Trails: Day Loops to the 81 km Karhunkierros',
-    metaDescription: 'Six hiking trails in and around Finnish Lapland: Hetta–Pallas (about 50 km), Karhunkierros (81 km), Halti (about 55 km one way) and three shorter routes.',
+    metaTitle: "Hiking in Lapland. Day Trails, Hetta–Pallas and Karhunkierros",
+    metaDescription: "Six hiking trails in and around Finnish Lapland. Hetta–Pallas (about 50 km), Karhunkierros (81 km), Halti (about 55 km one way) and three shorter routes.",
     hero: {
       eyebrow: 'Guide',
       title: 'Hiking',
@@ -858,7 +858,7 @@ const en: SectionCopy = {
     },
   },
   conservation: {
-    metaTitle: 'Conservation in Lapland: Who Protects the Wilderness',
+    metaTitle: "Conservation in Lapland. Who Protects the Wilderness",
     metaDescription: "Metsähallitus manages 85% of Lapland's fell areas and all of its national parks. Plus SLL, WWF Finland, the Sámi Parliament and what Everyman's Right allows.",
     hero: {
       eyebrow: 'Guide',
@@ -956,8 +956,8 @@ const en: SectionCopy = {
     },
   },
   freshwater: {
-    metaTitle: 'Freshwater Lapland: Lakes, Rivers, Mires & Fish',
-    metaDescription: 'Finland has roughly 188,000 lakes and ponds (SYKE). Lapland holds some of the cleanest, plus the unregulated Tornio-Muonio river, aapa mires and shady forests.',
+    metaTitle: "Lakes and Rivers of Lapland. Mires, Fish and Clean Water",
+    metaDescription: "Finland has roughly 188,000 lakes and ponds (SYKE). Lapland holds some of the cleanest, plus the unregulated Tornio-Muonio river, aapa mires and shady forests.",
     hero: {
       eyebrow: 'Guide',
       title: 'Lakes and rivers',
@@ -1053,8 +1053,8 @@ const en: SectionCopy = {
     verifyLine: 'Our sources are SYKE, ymparisto.fi, Metsähallitus, Luke and eraluvat.fi. Rules change every year, so check them before you travel.',
   },
   editorial: {
-    metaTitle: 'Editorial Policy',
-    metaDescription: 'How LaplandNature researches, writes and verifies its Lapland nature guides. Independence policy and how we handle affiliate income.',
+    metaTitle: "Editorial Policy",
+    metaDescription: "How LaplandNature researches, writes and verifies its Lapland nature guides. Independence policy and how we handle affiliate income.",
     h1: 'Editorial Policy',
     lastUpdated: 'Updated in December 2026',
     sections: [

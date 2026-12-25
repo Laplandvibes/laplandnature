@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom'
 import { ArrowRight, Sunset, Moon, MapPin } from 'lucide-react'
 import SEO from '../components/SEO'
 import HeroImage from '../components/HeroImage'
+import { PhotoCreditsList } from '../components/PhotoCredit'
 import HubLink from '../components/HubLink'
 import { useLang, useLocalePath } from '../i18n/useLang'
 import { COPY } from '../locales/copy'
@@ -10,7 +11,7 @@ import ShareBar, { ShareButton } from '../shared/ShareBar/ShareBar'
 
 // Bear Kuusamo brand green — used only as a restrained accent (partnership
 // label + indicator dot), never as body-text colour.
-const BEAR_GREEN = '#007E2E'
+const BEAR_GREEN = '#002F6C'
 
 // bearkuusamo.com has its own language versions at /fi/, /de/, /fr/, /es/,
 // /it/ and /nl/. Links from each locale of this page must land on the matching
@@ -143,7 +144,7 @@ export default function BearKuusamo() {
           </div>
 
           <figure className="mt-9">
-            <div className="rounded-2xl overflow-hidden border border-deep-night/10">
+            <div className="rounded-2xl overflow-hidden border border-[#B4C7DD]">
               <img
                 src="/images/bear-kuusamo-tree.webp"
                 alt={`${c.treeCaption} ${c.photoCredit}`}
@@ -157,7 +158,7 @@ export default function BearKuusamo() {
             {/* Kuvateksti on virke ja krediitti lähdeviite ⇒ leipätekstiä: 16 px, muste /80 ja /75.
                 /45 vaalealla oli 2,9:1 eli alle WCAG AA:n (§33, Vesa 20.9.2026). */}
             <figcaption className="mt-3 text-base text-deep-night/80 leading-relaxed">
-              {c.treeCaption} <span className="text-deep-night/75">{c.photoCredit}</span>
+              {c.treeCaption}
             </figcaption>
           </figure>
         </div>
@@ -177,7 +178,7 @@ export default function BearKuusamo() {
               return (
                 <article
                   key={w.title}
-                  className="rounded-2xl border border-deep-night/10 bg-snow p-6 sm:p-7 hover:border-aurora-green/40 hover:shadow-md transition-all"
+                  className="rounded-2xl border border-[#B4C7DD] bg-snow p-6 sm:p-7 hover:border-aurora-green/40 hover:shadow-md transition-all"
                 >
                   <div className="w-11 h-11 rounded-xl bg-aurora-green/10 flex items-center justify-center mb-4">
                     <Icon className="w-5 h-5 text-aurora-green" />
@@ -236,7 +237,7 @@ export default function BearKuusamo() {
             {c.whereAfter}
           </p>
 
-          <div className="mt-8 pt-6 border-t border-deep-night/10">
+          <div className="mt-8 pt-6 border-t border-[#B4C7DD]">
             <div className="flex flex-col items-stretch gap-2 max-w-sm text-sm text-center sm:max-w-none sm:flex-row sm:flex-wrap sm:text-left">
               <Link
                 to={to('/wildlife')}
@@ -271,7 +272,7 @@ export default function BearKuusamo() {
             <ArrowRight className="w-4 h-4" />
           </a>
 
-          <div className="mt-12 pt-10 border-t border-snow/12">
+          <div className="mt-12 pt-10 border-t border-[#B4C7DD]">
             <a
               href={bearUrl('logo')}
               target="_blank"
@@ -292,6 +293,7 @@ export default function BearKuusamo() {
           </div>
         </div>
       </section>
+      <PhotoCreditsList srcs={['/images/hero-bear-kuusamo.webp', '/images/bear-kuusamo-tree.webp']} />
     </>
   )
 }

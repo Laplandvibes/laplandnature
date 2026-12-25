@@ -4,7 +4,7 @@ import SEO from '../components/SEO'
 import AffiliateCTA from '../components/AffiliateCTA'
 import HubLink from '../components/HubLink'
 import HeroImage from '../components/HeroImage'
-import PhotoCredit, { PhotoCreditsList } from '../components/PhotoCredit'
+import { PhotoCreditsList } from '../components/PhotoCredit'
 import { useLang, useLocalePath } from '../i18n/useLang'
 import { COPY } from '../locales/copy'
 import FaqLinks, { type FaqNavKey } from '../components/FaqLinks'
@@ -31,12 +31,12 @@ const ANIMAL_LATIN = [
  * uhanalaisuus 2019 (Punainen kirja).
  */
 const STATUS_TONE = [
-  'bg-emerald-500/10 text-emerald-700', // poro: yleinen
-  'bg-rose-500/10 text-rose-700', // naali: CR
-  'bg-amber-500/10 text-amber-700', // karhu: NT
-  'bg-orange-500/10 text-orange-700', // ahma: EN
-  'bg-rose-500/10 text-rose-700', // tunturipöllö: CR (pesimälaji)
-  'bg-indigo-500/10 text-indigo-700', // laulujoutsen: kansallislintu
+  'bg-[#DCE9F7] text-[#002F6C]', // poro: yleinen
+  'bg-[#FCE7F3] text-[#9D174D]', // naali: CR
+  'bg-[#FCE7F3] text-[#9D174D]', // karhu: NT
+  'bg-[#FCE7F3] text-[#9D174D]', // ahma: EN
+  'bg-[#FCE7F3] text-[#9D174D]', // tunturipöllö: CR (pesimälaji)
+  'bg-[#DCE9F7] text-[#002F6C]', // laulujoutsen: kansallislintu
 ]
 
 const W_JSONLD = {
@@ -112,13 +112,13 @@ export default function Wildlife() {
       {/* Maksettu kumppanimainos näkyy KAIKILLA 12 kielellä (Vesa 2026-07-30):
           speksi kantaa nyt täydet käännökset, joten kieliporttia ei tarvita. */}
       {(
-        <section className="mt-8 sm:mt-10 mb-12 sm:mb-16 py-10 sm:py-12 px-4 sm:px-6 bg-deep-night">
+        <section className="mt-8 sm:mt-10 mb-12 sm:mb-16 py-10 sm:py-12 px-4 sm:px-6">
           <div className="max-w-6xl mx-auto">
             <AdUnit
               spec={bearKuusamoAd}
               sid="wildlife_hero_below"
               lang={lang}
-              variant="dark"
+              variant="light"
               imageSrc="/images/hero-bear-kuusamo.webp"
               articleHref={to('/bear-kuusamo/')}
               onArticleClick={(_k, sid) => trackPartnerClick(`ad_article:${sid}`)}
@@ -133,7 +133,7 @@ export default function Wildlife() {
           {c.animals.map((animal, i) => (
             <article
               key={animal.name}
-              className="rounded-2xl border border-deep-night/10 bg-snow p-6 hover:border-aurora-green/40 hover:shadow-md transition-all"
+              className="rounded-2xl border border-[#B4C7DD] bg-snow p-6 hover:border-aurora-green/40 hover:shadow-md transition-all"
             >
               <div className="flex items-start justify-between gap-3 mb-3">
                 <h2 className="font-heading text-2xl text-deep-night tracking-wide">{animal.name}</h2>
@@ -175,7 +175,7 @@ export default function Wildlife() {
               partner="hotels"
               sid="wildlife_kuusamo_base"
               destination="Kuusamo, Finland"
-              className="inline-flex items-center justify-center gap-2 border border-deep-night/15 hover:border-vibe-pink/50 text-deep-night px-6 py-3 rounded-full transition-colors"
+              className="inline-flex items-center justify-center gap-2 border border-[#002F6C] bg-white text-[#002F6C] px-6 py-3 rounded-full transition-colors"
             >
               {c.preNightCta}
             </AffiliateCTA>
@@ -184,10 +184,9 @@ export default function Wildlife() {
           {/* Partner feature: Bear Kuusamo (commercial partnership) */}
           <Link
             to={to('/bear-kuusamo/')}
-            className="mt-8 group flex flex-col sm:flex-row items-stretch rounded-2xl border border-deep-night/10 bg-cream overflow-hidden hover:border-aurora-green/40 hover:shadow-md transition-all"
+            className="mt-8 group flex flex-col sm:flex-row items-stretch rounded-2xl border border-[#B4C7DD] bg-cream overflow-hidden hover:border-aurora-green/40 hover:shadow-md transition-all"
           >
             <div className="relative sm:w-52 shrink-0 aspect-[16/10] sm:aspect-auto overflow-hidden">
-              <PhotoCredit src="/images/bear-kuusamo-tree.webp" plain />
               <img
                 src="/images/bear-kuusamo-tree.webp"
                 alt=""
@@ -200,7 +199,7 @@ export default function Wildlife() {
               />
             </div>
             <div className="p-6 flex-1">
-              <p className="text-xs font-semibold mb-2" style={{ color: '#007E2E' }}>{bk.wildlifeCardKicker}</p>
+              <p className="text-xs font-semibold mb-2" style={{ color: '#002F6C' }}>{bk.wildlifeCardKicker}</p>
               <h3 className="font-heading text-2xl text-deep-night tracking-wide mb-2 leading-tight">{bk.wildlifeCardTitle}</h3>
               <p className="text-deep-night/70 text-sm leading-relaxed mb-3">{bk.wildlifeCardBody}</p>
               <span className="inline-flex items-center gap-1.5 text-vibe-pink font-semibold text-sm">
@@ -241,7 +240,7 @@ export default function Wildlife() {
             ))}
           </ol>
 
-          <div className="rounded-2xl border border-snow/15 bg-snow/5 backdrop-blur-sm p-6 sm:p-8">
+          <div className="rounded-2xl border border-[#B4C7DD] bg-[#F4F8FD] backdrop-blur-sm p-6 sm:p-8">
             <div className="grid sm:grid-cols-3 gap-5 sm:gap-8 text-sm">
               {c.cards.map((card, i) => {
                 const Icon = i === 0 ? Camera : i === 1 ? AlertCircle : Moon
@@ -259,7 +258,7 @@ export default function Wildlife() {
       </section>
 
       <section className="pb-20 pt-12 sm:pt-16 px-4 sm:px-6">
-        <div className="max-w-3xl mx-auto text-center rounded-3xl border border-deep-night/10 bg-gradient-to-br from-amber-50 via-snow to-emerald-50 p-8 sm:p-12">
+        <div className="max-w-3xl mx-auto text-center rounded-3xl border border-[#B4C7DD] bg-gradient-to-br from-[#EAF2FB] via-white to-[#FCE7F3] p-8 sm:p-12">
           <h2 className="font-heading text-3xl sm:text-4xl text-deep-night tracking-wider mb-4">
             {c.finalH2}
           </h2>
@@ -274,7 +273,7 @@ export default function Wildlife() {
             <ArrowRight className="w-4 h-4" />
           </AffiliateCTA>
 
-          <div className="mt-10 pt-7 border-t border-deep-night/10">
+          <div className="mt-10 pt-7 border-t border-[#B4C7DD]">
             <div className="flex flex-col items-stretch gap-2 max-w-sm mx-auto text-sm sm:max-w-none sm:flex-row sm:flex-wrap sm:justify-center">
               <Link to={to('/conservation')} className="px-4 py-2 rounded-full bg-aurora-green/10 text-aurora-green border border-aurora-green/25 hover:bg-aurora-green hover:text-white transition-colors font-semibold">
                 {c.crossLinks.conservation}
@@ -301,7 +300,7 @@ export default function Wildlife() {
           </h2>
           <div className="space-y-3">
             {c.faq.items.map((item, faqIndex) => (
-              <details key={item.q} className="group rounded-2xl border border-deep-night/10 bg-snow p-5 sm:p-6 [&_summary::-webkit-details-marker]:hidden">
+              <details key={item.q} className="group rounded-2xl border border-[#B4C7DD] bg-snow p-5 sm:p-6 [&_summary::-webkit-details-marker]:hidden">
                 <summary className="flex items-start justify-between gap-4 cursor-pointer list-none font-heading text-lg sm:text-xl text-deep-night tracking-wide">
                   <span>{item.q}</span>
                   <Plus className="w-5 h-5 text-aurora-green shrink-0 mt-1 transition-transform group-open:rotate-45" />
@@ -314,7 +313,7 @@ export default function Wildlife() {
         </div>
       </section>
 
-      <PhotoCreditsList srcs={['/images/hero-wildlife.webp']} />
+      <PhotoCreditsList srcs={['/images/hero-wildlife.webp', '/images/hero-bear-kuusamo.webp', '/images/bear-kuusamo-tree.webp']} />
     </>
   )
 }

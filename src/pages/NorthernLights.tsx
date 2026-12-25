@@ -5,9 +5,9 @@ import { Link } from 'react-router-dom'
 import { MapPin, Calendar, Lightbulb, ArrowRight, Moon, Activity, Camera, HelpCircle, Plus } from 'lucide-react'
 import SEO from '../components/SEO'
 import AffiliateCTA from '../components/AffiliateCTA'
-import SemboUkCodeStrip from '../components/SemboUkCodeStrip'
 import HubLink from '../components/HubLink'
 import HeroImage from '../components/HeroImage'
+import { PhotoCreditsList } from '../components/PhotoCredit'
 import { useLang, useLocalePath } from '../i18n/useLang'
 import { COPY } from '../locales/copy'
 import FaqLinks, { type FaqNavKey } from '../components/FaqLinks'
@@ -97,11 +97,11 @@ export default function NorthernLights() {
           </h2>
           <p className="text-deep-night/65 max-w-2xl mb-10 mx-auto w-fit lg:mx-0 lg:w-auto">{c.spotsLead}</p>
 
-          <div className="grid sm:grid-cols-2 gap-5">
+          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
             {c.spots.map((spot, i) => (
               <div
                 key={spot.name}
-                className="rounded-2xl border border-deep-night/10 bg-snow p-6 hover:border-aurora-green/40 hover:shadow-md transition-all"
+                className="rounded-2xl border border-[#B4C7DD] bg-snow p-6 hover:border-aurora-green/40 hover:shadow-md transition-all"
               >
                 <h3 className="font-heading text-2xl text-deep-night tracking-wide mb-2">{spot.name}</h3>
                 <p className="text-deep-night/70 leading-relaxed mb-5">{spot.description}</p>
@@ -117,13 +117,11 @@ export default function NorthernLights() {
               </div>
             ))}
           </div>
-          {/* English "stay in" links above open sembo.co.uk: Sembo UK's code for November bookings. */}
-          <SemboUkCodeStrip lang={lang} surface="aurora_spot" className="mt-6 max-w-xl" />
         </div>
       </section>
 
       <section className="pb-16 sm:pb-20 px-4 sm:px-6">
-        <div className="max-w-4xl mx-auto rounded-3xl border border-deep-night/10 bg-gradient-to-br from-emerald-50 via-snow to-cyan-50 p-8 sm:p-10">
+        <div className="max-w-4xl mx-auto rounded-3xl border border-[#B4C7DD] bg-gradient-to-br from-[#DCE9F7] via-white to-[#EAF2FB] p-8 sm:p-10">
           <h2 className="font-heading text-3xl sm:text-4xl text-deep-night tracking-wider mb-6 flex items-center gap-3">
             <Lightbulb className="w-6 h-6 text-vibe-pink" />
             {c.tipsH2}
@@ -173,7 +171,7 @@ export default function NorthernLights() {
             ))}
           </ol>
 
-          <div className="rounded-2xl border border-snow/15 bg-snow/5 backdrop-blur-sm p-6 sm:p-8">
+          <div className="rounded-2xl border border-[#B4C7DD] bg-[#F4F8FD] backdrop-blur-sm p-6 sm:p-8">
             <div className="grid sm:grid-cols-3 gap-5 sm:gap-8 text-sm">
               {c.cards.map((card, i) => {
                 const Icon = i === 0 ? Activity : i === 1 ? Camera : Moon
@@ -201,7 +199,7 @@ export default function NorthernLights() {
           </h2>
           <div className="space-y-3">
             {c.faq.items.map((item, faqIndex) => (
-              <details key={item.q} className="group rounded-2xl border border-deep-night/10 bg-snow p-5 sm:p-6 [&_summary::-webkit-details-marker]:hidden">
+              <details key={item.q} className="group rounded-2xl border border-[#B4C7DD] bg-snow p-5 sm:p-6 [&_summary::-webkit-details-marker]:hidden">
                 <summary className="flex items-start justify-between gap-4 cursor-pointer list-none font-heading text-lg sm:text-xl text-deep-night tracking-wide">
                   <span>{item.q}</span>
                   <Plus className="w-5 h-5 text-aurora-green shrink-0 mt-1 transition-transform group-open:rotate-45" />
@@ -253,6 +251,7 @@ export default function NorthernLights() {
           <ProductRail partner={northoutdoorRail} snapshot={northoutdoorPicks} lang={lang as RailLang} sid="aurora_merino" variant="light" />
         </div>
       </section>
+      <PhotoCreditsList srcs={['/images/hero-northern-lights.webp']} />
     </>
   )
 }

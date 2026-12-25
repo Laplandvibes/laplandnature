@@ -4,6 +4,7 @@ import SEO from '../components/SEO'
 import AffiliateCTA from '../components/AffiliateCTA'
 import HubLink from '../components/HubLink'
 import HeroImage from '../components/HeroImage'
+import { PhotoCreditsList } from '../components/PhotoCredit'
 import { useLang, useLocalePath } from '../i18n/useLang'
 import { COPY } from '../locales/copy'
 import FaqLinks, { type FaqNavKey } from '../components/FaqLinks'
@@ -74,7 +75,7 @@ export default function NationalParks() {
             return (
               <div
                 key={park.name}
-                className="rounded-2xl border border-deep-night/10 bg-snow overflow-hidden hover:shadow-lg hover:border-aurora-green/40 transition-all"
+                className="w-full md:w-[calc(50%-0.75rem)] lg:w-[calc(33.333%-1rem)] xl:w-[calc(20%-1rem)] rounded-2xl border border-[#B4C7DD] bg-white overflow-hidden"
               >
                 <div className="h-2 bg-gradient-to-r from-aurora-green to-forest" />
                 <div className="p-6 flex flex-col h-full">
@@ -133,7 +134,7 @@ export default function NationalParks() {
 
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6 mb-8">
             {c.days.map((d) => (
-              <div key={d.day} className="rounded-2xl border border-deep-night/10 bg-cream p-6">
+              <div key={d.day} className="rounded-2xl border border-[#B4C7DD] bg-cream p-6">
                 <div className="flex items-center gap-2 text-vibe-pink text-xs font-bold uppercase tracking-wider mb-2">
                   <Sunrise className="w-3.5 h-3.5" /> {d.day}
                 </div>
@@ -144,9 +145,9 @@ export default function NationalParks() {
             ))}
           </div>
 
-          <div className="rounded-2xl border border-deep-night/10 bg-gradient-to-br from-amber-50 via-snow to-emerald-50 p-6 sm:p-8 mb-6">
+          <div className="rounded-2xl border border-[#B4C7DD] bg-gradient-to-br from-[#EAF2FB] via-white to-[#FCE7F3] p-6 sm:p-8 mb-6">
             <div className="flex items-start gap-3">
-              <AlertTriangle className="w-5 h-5 text-amber-600 mt-0.5 shrink-0" />
+              <AlertTriangle className="w-5 h-5 text-[#BE185D] mt-0.5 shrink-0" />
               <div>
                 <h3 className="font-heading text-lg text-deep-night tracking-wide mb-2">{c.differentlyH3}</h3>
                 <ul className="text-deep-night/80 text-sm leading-relaxed space-y-1.5 list-disc pl-5">
@@ -170,7 +171,7 @@ export default function NationalParks() {
               partner="hotels"
               sid="parks_pallas_post_walk"
               destination="Muonio, Finland"
-              className="inline-flex items-center justify-center gap-2 border border-deep-night/15 hover:border-vibe-pink/50 text-deep-night px-6 py-3 rounded-full transition-colors"
+              className="inline-flex items-center justify-center gap-2 border border-[#002F6C] bg-white text-[#002F6C] px-6 py-3 rounded-full transition-colors"
             >
               {c.postWalkCta}
             </AffiliateCTA>
@@ -189,7 +190,7 @@ export default function NationalParks() {
           </h2>
           <div className="space-y-3">
             {c.faq.items.map((item, faqIndex) => (
-              <details key={item.q} className="group rounded-2xl border border-deep-night/10 bg-snow p-5 sm:p-6 [&_summary::-webkit-details-marker]:hidden">
+              <details key={item.q} className="group rounded-2xl border border-[#B4C7DD] bg-snow p-5 sm:p-6 [&_summary::-webkit-details-marker]:hidden">
                 <summary className="flex items-start justify-between gap-4 cursor-pointer list-none font-heading text-lg sm:text-xl text-deep-night tracking-wide">
                   <span>{item.q}</span>
                   <Plus className="w-5 h-5 text-aurora-green shrink-0 mt-1 transition-transform group-open:rotate-45" />
@@ -203,7 +204,7 @@ export default function NationalParks() {
       </section>
 
       <section className="pb-20 pt-12 sm:pt-16 px-4 sm:px-6">
-        <div className="max-w-5xl mx-auto rounded-3xl border border-deep-night/10 bg-gradient-to-br from-emerald-50 via-snow to-cyan-50 p-8 sm:p-10">
+        <div className="max-w-5xl mx-auto rounded-3xl border border-[#B4C7DD] bg-gradient-to-br from-[#DCE9F7] via-white to-[#EAF2FB] p-8 sm:p-10">
           <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-6">
             <div>
               <h3 className="font-heading text-2xl sm:text-3xl text-deep-night tracking-wider mb-2">
@@ -228,6 +229,7 @@ export default function NationalParks() {
           </div>
         </div>
       </section>
+      <PhotoCreditsList srcs={['/images/hero-national-parks.webp']} />
     </>
   )
 }

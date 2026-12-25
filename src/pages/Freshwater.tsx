@@ -2,7 +2,7 @@ import { Link } from 'react-router-dom'
 import { Droplets, Waves, Sprout, TreePine, Fish, HelpCircle, Plus, ExternalLink } from 'lucide-react'
 import SEO from '../components/SEO'
 import HeroImage from '../components/HeroImage'
-import PhotoCredit from '../components/PhotoCredit'
+import { PhotoCreditsList } from '../components/PhotoCredit'
 import HubLink from '../components/HubLink'
 import { useLang, useLocalePath, type Lang } from '../i18n/useLang'
 import { sisterHref } from '../lib/sisterHref'
@@ -130,10 +130,10 @@ export default function Freshwater() {
 
   const alts = CHAPTER_ALTS[lang] ?? CHAPTER_ALTS.en
   const chapters = [
-    { key: 'lakes' as const, icon: Droplets, accent: 'text-sky-700', bg: 'bg-sky-500/10', data: c.lakes, alt: alts[0] },
+    { key: 'lakes' as const, icon: Droplets, accent: 'text-[#002F6C]', bg: 'bg-[#DCE9F7]', data: c.lakes, alt: alts[0] },
     { key: 'rivers' as const, icon: Waves, accent: 'text-aurora-green', bg: 'bg-aurora-green/10', data: c.rivers, alt: alts[1] },
-    { key: 'mires' as const, icon: Sprout, accent: 'text-emerald-700', bg: 'bg-emerald-500/10', data: c.mires, alt: alts[2] },
-    { key: 'forests' as const, icon: TreePine, accent: 'text-emerald-800', bg: 'bg-emerald-600/10', data: c.forests, alt: alts[3] },
+    { key: 'mires' as const, icon: Sprout, accent: 'text-[#002F6C]', bg: 'bg-[#DCE9F7]', data: c.mires, alt: alts[2] },
+    { key: 'forests' as const, icon: TreePine, accent: 'text-[#002F6C]', bg: 'bg-[#DCE9F7]', data: c.forests, alt: alts[3] },
   ]
 
   return (
@@ -177,13 +177,12 @@ export default function Freshwater() {
             </h2>
           </div>
 
-          <div className="grid md:grid-cols-2 gap-5 sm:gap-6">
+          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-5 sm:gap-6">
             {chapters.map((ch, i) => {
               const Icon = ch.icon
               return (
-                <article key={ch.key} className="rounded-2xl border border-deep-night/10 bg-snow overflow-hidden hover:shadow-md hover:border-aurora-green/40 transition-all flex flex-col">
+                <article key={ch.key} className="rounded-2xl border border-[#B4C7DD] bg-snow overflow-hidden hover:shadow-md hover:border-aurora-green/40 transition-all flex flex-col">
                   <div className="relative aspect-[16/10] overflow-hidden">
-                    <PhotoCredit src={`/images/freshwater-${ch.key}.webp`} />
                     <img
                       src={`/images/freshwater-${ch.key}.webp`}
                       alt={ch.alt}
@@ -212,7 +211,7 @@ export default function Freshwater() {
                       <Link
                         to={to('/from-above/viiankiaapa')}
                         data-umami-event="ylhaalta_vesistot"
-                        className="mt-4 inline-flex min-h-11 items-center gap-1 text-sm font-semibold text-emerald-800 underline underline-offset-4 hover:text-deep-night"
+                        className="mt-4 inline-flex min-h-11 items-center gap-1 text-sm font-semibold text-[#002F6C] underline underline-offset-4 hover:text-deep-night"
                       >
                         {FROM_ABOVE_LINK[lang]} →
                       </Link>
@@ -227,7 +226,7 @@ export default function Freshwater() {
 
       {/* Fish stocks — the system keeping score */}
       <section className="pb-20 px-4 sm:px-6">
-        <div className="max-w-5xl mx-auto rounded-3xl border border-deep-night/10 bg-gradient-to-br from-cyan-50 via-snow to-emerald-50 p-8 sm:p-12">
+        <div className="max-w-5xl mx-auto rounded-3xl border border-[#B4C7DD] bg-gradient-to-br from-[#DCE9F7] via-white to-[#EAF2FB] p-8 sm:p-12">
           <div className="text-center mb-10 max-w-2xl mx-auto">
             <div className="flex items-center justify-center gap-2 text-aurora-green text-xs uppercase tracking-[0.25em] mb-3">
               <Fish className="w-4 h-4" />
@@ -241,7 +240,7 @@ export default function Freshwater() {
 
           <div className="grid sm:grid-cols-2 gap-5 sm:gap-6 mb-8">
             {c.fish.stories.map((s, i) => (
-              <div key={s.title} className="rounded-2xl border border-deep-night/10 bg-snow/80 p-6">
+              <div key={s.title} className="rounded-2xl border border-[#B4C7DD] bg-white p-6">
                 <div className="flex items-start gap-3">
                   <span className="flex-shrink-0 w-8 h-8 rounded-full bg-aurora-green text-snow flex items-center justify-center text-sm font-bold mt-0.5">
                     {i + 1}
@@ -283,7 +282,7 @@ export default function Freshwater() {
           </h2>
           <div className="space-y-3">
             {c.faq.items.map((item, faqIndex) => (
-              <details key={item.q} className="group rounded-2xl border border-deep-night/10 bg-snow p-5 sm:p-6 [&_summary::-webkit-details-marker]:hidden">
+              <details key={item.q} className="group rounded-2xl border border-[#B4C7DD] bg-snow p-5 sm:p-6 [&_summary::-webkit-details-marker]:hidden">
                 <summary className="flex items-start justify-between gap-4 cursor-pointer list-none font-heading text-lg sm:text-xl text-deep-night tracking-wide">
                   <span>{item.q}</span>
                   <Plus className="w-5 h-5 text-aurora-green shrink-0 mt-1 transition-transform group-open:rotate-45" />
@@ -325,9 +324,10 @@ export default function Freshwater() {
             </HubLink>
           </div>
 
-          <p className="text-deep-night/50 text-xs leading-relaxed border-t border-deep-night/10 pt-6">{c.verifyLine}</p>
+          <p className="text-deep-night/50 text-xs leading-relaxed border-t border-[#B4C7DD] pt-6">{c.verifyLine}</p>
         </div>
       </section>
+      <PhotoCreditsList srcs={['/images/hero-freshwater.webp', '/images/freshwater-lakes.webp', '/images/freshwater-rivers.webp', '/images/freshwater-mires.webp', '/images/freshwater-forests.webp']} />
     </>
   )
 }

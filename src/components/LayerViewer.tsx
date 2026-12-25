@@ -71,8 +71,8 @@ export default function LayerViewer({
             onClick={() => setActive(i)}
             className={`min-h-11 rounded-full border px-3 py-2 text-sm font-semibold leading-tight transition-colors ${
               i === active
-                ? 'border-deep-night bg-deep-night text-snow'
-                : 'border-deep-night/20 bg-snow text-deep-night hover:border-deep-night/50'
+                ? 'border-[#002F6C] bg-[#002F6C] text-white'
+                : 'border-[#B4C7DD] bg-white text-[#0F172A] hover:border-[#002F6C]'
             }`}
           >
             {l.label}
@@ -123,10 +123,10 @@ export default function LayerViewer({
           </span>
         ))}
 
-        <span className="pointer-events-none absolute bottom-0 right-0 z-10 max-w-[85%] rounded-tl bg-black/55 px-1.5 py-[2px] text-right text-[9px] leading-tight text-white sm:text-[10px]">
-          {comparing ? <>{base.credit}<br />{top.credit}</> : base.credit}
-        </span>
       </div>
+      <figcaption className="mt-2 text-xs leading-relaxed text-[#334155]">
+        {comparing ? <>{base.credit}<br />{top.credit}</> : base.credit}
+      </figcaption>
 
       {comparing && (
         <div className="mt-3 flex items-center gap-3">
@@ -151,7 +151,7 @@ export default function LayerViewer({
         <ol className="mt-4 grid gap-2 sm:grid-cols-2">
           {markers.map((m) => (
             <li key={m.n} className="flex items-start gap-3 text-sm leading-relaxed text-deep-night/80">
-              <span aria-hidden="true" className="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-deep-night text-xs font-bold text-snow">{m.n}</span>
+              <span aria-hidden="true" className="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#002F6C] text-xs font-bold text-white">{m.n}</span>
               <span>{m.text}</span>
             </li>
           ))}

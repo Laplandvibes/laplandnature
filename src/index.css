@@ -81,14 +81,14 @@
   --color-snow: #FFFFFF;
   --color-vibe-pink: #DB2777;
   --color-pink: #DB2777;
-  --color-arctic-cyan: #06B6D4;
+  --color-arctic-cyan: #002F6C;
   --color-finland-blue: #002F6C;
-  --color-aurora-green: #0E7490;
+  --color-aurora-green: #002F6C;
 
   /* Light-variant nature accents */
-  --color-aurora: #10B981;
-  --color-forest: #065F46;
-  --color-moss: #4D7C0F;
+  --color-aurora: #002F6C;
+  --color-forest: #002F6C;
+  --color-moss: #002F6C;
   --color-cream: #F4F8FD;
   --color-mist: #E5E7EB;
 }

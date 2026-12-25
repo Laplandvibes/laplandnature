@@ -98,8 +98,8 @@ export const KO_OVERRIDES: DeepPartial<SectionCopy> = {
     ],
   },
   home: {
-    metaTitle: '라플란드의 자연: 북극 자연, 오로라, 국립공원',
-    metaDescription: '핀란드 라플란드의 북극 자연: 일곱 국립공원, 8월 말부터 4월 초까지 이어지는 오로라 시즌, 카모스(극야), 그리고 최장 81km의 하이킹 트레일.',
+    metaTitle: "핀란드 라플란드의 자연, 동물과 국립공원, 오로라",
+    metaDescription: "핀란드 라플란드의 북극 자연. 일곱 국립공원, 8월 말부터 4월 초까지 이어지는 오로라 시즌, 카모스(극야), 그리고 최장 81km의 하이킹 트레일.",
     hero: {
       alt: '핀란드 라플란드의 펠 풍경',
       eyebrow: '북극권 너머',
@@ -149,8 +149,8 @@ export const KO_OVERRIDES: DeepPartial<SectionCopy> = {
     },
   },
   northernLights: {
-    metaTitle: '라플란드의 오로라: 어디서, 언제 볼 수 있을까',
-    metaDescription: '핀란드 라플란드에서 오로라를 볼 수 있는 곳: 이나리, 우츠요키, 킬피스야르비, 에논테키외. 시즌은 8월 말부터 4월 초까지입니다.',
+    metaTitle: "핀란드 오로라, 라플란드에서 볼 장소와 시기",
+    metaDescription: "핀란드 라플란드에서 오로라를 볼 수 있는 곳. 이나리, 우츠요키, 킬피스야르비, 에논테키외. 시즌은 8월 말부터 4월 초까지입니다.",
     hero: {
       alt: '킬피스야르비의 눈 덮인 펠 위로 펼쳐진 오로라',
       eyebrow: '여행 안내',
@@ -215,8 +215,8 @@ export const KO_OVERRIDES: DeepPartial<SectionCopy> = {
     },
   },
   nationalParks: {
-    metaTitle: '라플란드 국립공원: 하이킹할 다섯 곳의 황야',
-    metaDescription: '핀란드 라플란드 국립공원 다섯 곳, 우르호 케코넨, 팔라스-윌래스툰투리, 렘멘요키, 리시툰투리, 퓌해-루오스토. 출입구 마을, 대표적 특징, 방문 시기를 안내합니다.',
+    metaTitle: "라플란드 국립공원, 트레일과 가기 좋은 때",
+    metaDescription: "핀란드 라플란드 국립공원 다섯 곳, 우르호 케코넨, 팔라스-윌래스툰투리, 렘멘요키, 리시툰투리, 퓌해-루오스토. 출입구 마을, 대표적 특징, 방문 시기를 안내합니다.",
     hero: {
       alt: '9월, 퓌해-루오스토 국립공원 퓌해 산 아래 툰투리아파 습지를 가로지르는 나무 길',
       eyebrow: '여행 안내',
@@ -272,8 +272,8 @@ export const KO_OVERRIDES: DeepPartial<SectionCopy> = {
     },
   },
   wildlife: {
-    metaTitle: '라플란드 야생동물: 순록, 곰, 울버린 외',
-    metaDescription: '핀란드 라플란드의 북극 동물 여섯 종. 순록 사육 지역의 순록부터 위급 멸종 위기종인 북극여우와 흰올빼미까지, 핀란드 적색목록의 등급과 함께 소개합니다.',
+    metaTitle: "라플란드 동물, 순록과 불곰과 울버린과 북극여우",
+    metaDescription: "핀란드 라플란드의 북극 동물 여섯 종. 순록 사육 지역의 순록부터 위급 멸종 위기종인 북극여우와 흰올빼미까지, 핀란드 적색목록의 등급과 함께 소개합니다.",
     hero: {
       alt: '킬피스야르비 사나 산 능선, 수목한계선 위를 걷는 순록들',
       eyebrow: '여행 안내',
@@ -342,8 +342,8 @@ export const KO_OVERRIDES: DeepPartial<SectionCopy> = {
     },
   },
   seasons: {
-    metaTitle: '라플란드의 네 계절: 루스카, 카모스, 백야, 봄눈',
-    metaDescription: '북극권 너머의 각 계절은 전혀 다른 세계입니다. 루스카의 가을 색, 카모스의 극야, 백야, 그리고 봄눈의 창. 언제 와야 하고 무엇을 기대할 수 있는지 안내합니다.',
+    metaTitle: "라플란드의 사계절, 단풍과 극야와 백야",
+    metaDescription: "북극권 너머의 각 계절은 전혀 다른 세계입니다. 루스카의 가을 색, 카모스의 극야, 백야, 그리고 봄눈의 창. 언제 와야 하고 무엇을 기대할 수 있는지 안내합니다.",
     hero: {
       alt: '팔라스에서 타이바스케로와 퓌해케로 쪽으로 물든 단풍',
       eyebrow: '여행 안내',
@@ -406,8 +406,8 @@ export const KO_OVERRIDES: DeepPartial<SectionCopy> = {
   },
   hiking: {
     difficulties: { easy: '쉬움', moderate: '보통', challenging: '어려움', demanding: '매우 어려움' },
-    metaTitle: '라플란드 하이킹 트레일: 당일 순환 코스부터 81km 카르훈키에로스까지',
-    metaDescription: '핀란드 라플란드와 그 주변의 하이킹 트레일 여섯 곳: 헤타–팔라스(약 50km), 카르훈키에로스(81km), 할티(편도 약 55km), 그리고 더 짧은 세 코스.',
+    metaTitle: "라플란드 하이킹, 당일 코스와 장거리 트레일",
+    metaDescription: "핀란드 라플란드와 그 주변의 하이킹 트레일 여섯 곳. 헤타–팔라스(약 50km), 카르훈키에로스(81km), 할티(편도 약 55km), 그리고 더 짧은 세 코스.",
     hero: {
       alt: '오울랑카 국립공원 카르훈키에로스 트레일, 붉은빛 암벽 사이를 흐르는 키우타쾽개스 급류',
       eyebrow: '여행 안내',
@@ -466,8 +466,8 @@ export const KO_OVERRIDES: DeepPartial<SectionCopy> = {
     },
   },
   conservation: {
-    metaTitle: '핀란드 라플란드의 자연 보호: 누가 황야를 지키는가',
-    metaDescription: 'Metsähallitus는 라플란드 펠 지역의 85%와 모든 국립공원을 관리합니다. 그리고 SLL, WWF 핀란드, 사미 의회, 자연향유권이 허용하는 것까지.',
+    metaTitle: "핀란드 라플란드의 자연 보호, 누가 황야를 지키는가",
+    metaDescription: "Metsähallitus는 라플란드 펠 지역의 85%와 모든 국립공원을 관리합니다. 그리고 SLL, WWF 핀란드, 사미 의회, 자연향유권이 허용하는 것까지.",
     hero: {
       alt: '사부코스키 키비툰투리의 오래된 숲에 선 죽은 소나무와 살아 있는 소나무',
       eyebrow: '여행 안내',
@@ -502,6 +502,7 @@ export const KO_OVERRIDES: DeepPartial<SectionCopy> = {
       wildlife: '동물 →',
       parks: '국립공원 →',
       hub: '라플란드 여행 안내 →',
+      freshwater: "호수와 강, 물고기 →",
     },
     faq: {
       eyebrow: '자주 묻는 질문',
@@ -516,8 +517,8 @@ export const KO_OVERRIDES: DeepPartial<SectionCopy> = {
     },
   },
   editorial: {
-    metaTitle: '편집 방침',
-    metaDescription: 'LaplandNature가 라플란드 자연 가이드를 어떻게 조사하고, 쓰고, 검증하는지. 독립성 정책과 제휴 수익 처리 방식을 안내합니다.',
+    metaTitle: "편집 방침",
+    metaDescription: "LaplandNature가 라플란드 자연 가이드를 어떻게 조사하고, 쓰고, 검증하는지. 독립성 정책과 제휴 수익 처리 방식을 안내합니다.",
     h1: '편집 방침',
     lastUpdated: '2026년 12월 업데이트',
     sections: [
@@ -528,8 +529,8 @@ export const KO_OVERRIDES: DeepPartial<SectionCopy> = {
     ],
   },
   freshwater: {
-    metaTitle: '라플란드의 담수: 호수, 강, 습원, 그리고 물고기',
-    metaDescription: '핀란드에는 약 188,000개의 호수와 못이 있습니다(SYKE). 라플란드는 그중 가장 맑은 축에 드는 물을 품고 있으며, 댐이 없는 토르니오-무오니오 수계, 아파 습원, 물을 차갑게 유지하는 숲도 함께 있습니다.',
+    metaTitle: "라플란드의 호수와 강, 습지와 물고기",
+    metaDescription: "핀란드에는 약 188,000개의 호수와 못이 있습니다(SYKE). 라플란드에는 그중 가장 맑은 축에 드는 물, 댐이 없는 토르니오-무오니오 수계, 아파 습원, 물을 차갑게 지켜 주는 숲이 있습니다.",
     hero: {
       eyebrow: '여행 안내',
       title: '라플란드의',
@@ -618,8 +619,8 @@ export const KO_OVERRIDES: DeepPartial<SectionCopy> = {
     metaDescription: 'LaplandNature.com이 사용하는 쿠키와 그 이유, 관리 방법. GDPR/ePrivacy를 준수하는 LaPeso Oy의 쿠키 공개입니다.',
   },
   bearKuusamo: {
-    metaTitle: 'Bear Kuusamo: 핀란드의 윤리적인 곰 관찰',
-    metaDescription: 'Bear Kuusamo는 루카·쿠사모 지역에서 가장 오래되고 가장 북쪽에 있는 곰 관찰 은신처를 운영합니다. 라플란드 바로 곁, 핀란드에서 진짜 곰 관찰을 5월 1일부터 9월 30일까지.',
+    metaTitle: "핀란드 곰 관찰, Bear Kuusamo",
+    metaDescription: "Bear Kuusamo는 루카·쿠사모 지역에서 가장 오래되고 가장 북쪽에 있는 곰 관찰 은신처를 운영합니다. 라플란드 바로 곁, 핀란드에서 진짜 곰 관찰을 5월 1일부터 9월 30일까지.",
     partnership: '유료 협찬 · Bear Kuusamo',
     hero: {
       eyebrow: '유료 협찬 · Bear Kuusamo',

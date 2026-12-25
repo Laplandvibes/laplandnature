@@ -223,11 +223,7 @@ const tripIcon = (path: string): LucideIcon =>
 
 /** Network placeholder gradient (CLAUDE.md) + faint contour rings. */
 const HEADER_BG: CSSProperties = {
-  backgroundImage: [
-    'repeating-radial-gradient(circle at 85% 115%, rgba(255,255,255,0.07) 0 1px, transparent 1px 15px)',
-    'radial-gradient(120% 90% at 0% 0%, rgba(16,185,129,0.28), transparent 60%)',
-    'linear-gradient(135deg, #0d2818 0%, #0F172A 55%, #1e1b4b 100%)',
-  ].join(','),
+  background: 'linear-gradient(135deg, #DCE9F7 0%, #EAF2FB 100%)',
 };
 
 export default function GygPicks() {
@@ -303,7 +299,7 @@ export default function GygPicks() {
             href={gygHref(p, lang)}
             target="_blank"
             rel="sponsored nofollow noopener"
-            className="group flex flex-row items-stretch overflow-hidden rounded-2xl border bg-white border-black/10 shadow-[0_18px_40px_-28px_rgba(15,23,42,0.55)] no-underline transition-[transform,box-shadow,border-color] duration-300 ease-out hover:-translate-y-1 hover:shadow-[0_28px_56px_-28px_rgba(15,23,42,0.6)] hover:border-[#BE185D]/40 sm:flex-col"
+            className="group flex flex-row items-stretch overflow-hidden rounded-2xl border border-[#B4C7DD] bg-white shadow-[0_18px_40px_-28px_rgba(15,23,42,0.55)] no-underline transition-[transform,box-shadow,border-color] duration-300 ease-out hover:-translate-y-1 hover:shadow-[0_28px_56px_-28px_rgba(15,23,42,0.6)] hover:border-[#BE185D]/40 sm:flex-col"
           >
             {/* Sign of the trip, not a picture of it (see ICON_RULES). On a phone a
                 square tile beside the text, from sm a header band with the place. */}
@@ -312,10 +308,10 @@ export default function GygPicks() {
               className="relative flex w-20 shrink-0 items-center justify-center sm:h-36 sm:w-auto sm:items-start sm:justify-between sm:p-5"
               style={HEADER_BG}
             >
-              <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-white/10 ring-1 ring-inset ring-white/20 text-[#6EE7B7] transition-transform duration-300 ease-out group-hover:scale-105">
+              <span className="hidden">
                 <Icon className="h-6 w-6" strokeWidth={1.75} />
               </span>
-              <span className="absolute bottom-3 left-5 hidden font-heading text-3xl leading-none tracking-wide text-snow sm:block">
+              <span className="absolute bottom-3 left-5 hidden font-heading text-3xl leading-none tracking-wide text-[#002F6C] sm:block">
                 {p.place}
               </span>
             </div>

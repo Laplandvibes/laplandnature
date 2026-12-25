@@ -5,9 +5,8 @@ import SEO from '../components/SEO'
 import AffiliateCTA from '../components/AffiliateCTA'
 import HeroImage from '../components/HeroImage'
 import { TALVIKUVAT } from '../components/heroPuistot/kuvat'
-import PhotoCredit, { PhotoCreditsList } from '../components/PhotoCredit'
+import { PhotoCreditsList } from '../components/PhotoCredit'
 import LaplandMap from '../components/LaplandMap'
-import Newsletter from '../components/Newsletter'
 import { useLang, useLocalePath } from '../i18n/useLang'
 import { COPY } from '../locales/copy'
 import HomeAdSlots, { MainPartnerBanner } from '../shared/HomeAdSlots'
@@ -49,13 +48,13 @@ const cardHrefs = [
 // 700-step hexes, not the 500s (23.9.2026): 11 px snow text on emerald-500 was
 // 2.43:1, amber-500 2.06:1, sky-500 about 2.8:1. These are 5.25 / 4.81 / 5.9:1.
 const cardTagBgs = [
-  'bg-[#047857]',
-  'bg-[#047857]',
-  'bg-[#047857]',
-  'bg-[#047857]',
-  'bg-[#047857]',
-  'bg-[#B45309]',
-  'bg-[#0369A1]',
+  'bg-[#DCE9F7]',
+  'bg-[#DCE9F7]',
+  'bg-[#DCE9F7]',
+  'bg-[#DCE9F7]',
+  'bg-[#DCE9F7]',
+  'bg-[#FCE7F3]',
+  'bg-[#DCE9F7]',
 ]
 
 
@@ -165,10 +164,9 @@ export default function Home() {
               <Link
                 key={f.href}
                 to={f.href}
-                className="w-full sm:w-[calc(50%-0.75rem)] lg:w-[calc(33.333%-1rem)] group rounded-2xl overflow-hidden border border-deep-night/10 bg-snow hover:shadow-xl hover:border-aurora-green/40 transition-all flex flex-col"
+                className="w-full sm:w-[calc(50%-0.75rem)] lg:w-[calc(33.333%-1rem)] group rounded-2xl overflow-hidden border border-[#B4C7DD] bg-snow hover:shadow-xl hover:border-aurora-green/40 transition-all flex flex-col"
               >
                 <div className="relative aspect-[16/10] overflow-hidden">
-                  <PhotoCredit src={`/images/${f.image}`} plain />
                   {/* AVIF siblings for these seven cards existed but nothing
                       pointed at them, so the WebP was always served.
                       26.9.2026: the build appends `?v=<hash>` to `f.image`, so a `.webp$`
@@ -188,14 +186,14 @@ export default function Home() {
                       height={800}
                     />
                   </picture>
-                  <span className={`absolute top-3 left-3 ${f.tagBg} text-[#0F172A] text-[11px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-full shadow-md`}>
+                  <span className={`absolute top-3 left-3 ${f.tagBg} text-[#002F6C] text-[11px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-full shadow-sm`}>
                     {f.tag}
                   </span>
                 </div>
                 <div className="p-6 flex flex-col flex-1">
                   <h3 className="font-heading text-2xl text-deep-night tracking-wide mb-3">{f.title}</h3>
                   <p className="text-deep-night/70 text-sm leading-relaxed mb-5 flex-1">{f.blurb}</p>
-                  <span className="block w-full text-center bg-finland-blue text-[#0F172A] font-semibold text-sm px-5 py-3 rounded-lg group-hover:bg-vibe-pink transition-colors">
+                  <span className="block w-full text-center bg-[#002F6C] text-white font-bold text-sm px-5 py-3 rounded-full group-hover:bg-vibe-pink transition-colors">
                     {f.cta}
                   </span>
                 </div>
@@ -240,7 +238,7 @@ export default function Home() {
             {c.band.stats.map((s) => (
               <div
                 key={s.primary}
-                className="rounded-3xl bg-white border border-[#B4C7DD] px-3 sm:px-6 py-8 sm:py-12 text-center shadow-[0_28px_56px_-24px_rgba(2,8,23,0.85),0_2px_0_0_rgba(255,255,255,0.06)_inset]"
+                className="rounded-3xl bg-white border border-[#B4C7DD] px-3 sm:px-6 py-8 sm:py-12 text-center shadow-[var(--ev-varjo)]"
               >
                 <div className="font-heading text-5xl sm:text-7xl text-[#0F172A] tracking-wider leading-none">
                   {s.value}
@@ -299,7 +297,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="py-16 sm:py-20 px-4 sm:px-6 bg-gradient-to-br from-emerald-50 via-cream to-cyan-50">
+      <section className="py-16 sm:py-20 px-4 sm:px-6 bg-gradient-to-br from-[#DCE9F7] via-[#F4F8FD] to-[#EAF2FB]">
         <div className="max-w-5xl mx-auto text-center">
           <h2 className="font-heading text-3xl sm:text-4xl text-deep-night tracking-wider mb-4">
             {c.ctaBand.h2}
@@ -324,7 +322,7 @@ export default function Home() {
               partner="activities"
               sid="home_cta_activity"
               destination="lappi-suomi-l2652"
-              className="inline-flex items-center justify-center gap-2 bg-aurora-green hover:bg-emerald-600 text-white font-semibold px-7 py-3.5 rounded-full transition-colors"
+              className="inline-flex items-center justify-center gap-2 bg-aurora-green hover:bg-[#00408F] text-white font-semibold px-7 py-3.5 rounded-full transition-colors"
             >
               {c.ctaBand.secondary}
               <ArrowRight className="w-4 h-4" />
@@ -340,14 +338,12 @@ export default function Home() {
         </Suspense>
       </div>
 
-      {/* Sovellusmainos sisällön jälkeen, uutiskirjeen yläpuolella (etusivun kärki -sääntö 18.9.2026). */}
+      {/* Sovellusmainos sisällön jälkeen. */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <AppPromoHero />
       </div>
 
-      <PhotoCreditsList srcs={[`/images/${homeHero()}`, ...new Set(Object.values(TALVIKUVAT).flatMap((k) => (k ? [k.src] : []))), ...cardImages.map((f) => `/images/${f}`)]} />
-
-      <Newsletter />
+      <PhotoCreditsList srcs={[`/images/${homeHero()}`, ...new Set(Object.values(TALVIKUVAT).flatMap((k) => (k ? [k.src] : []))), ...cardImages.map((f) => `/images/${f}`), '/images/bear-kuusamo-tree.webp']} />
     </>
   )
 }
