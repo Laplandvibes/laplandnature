@@ -1,0 +1,590 @@
+[
+ {
+  "nimi": "retket",
+  "osoite": "/fi/",
+  "leveydet": [
+   390
+  ],
+  "hyvaksy": true
+ },
+ {
+  "nimi": "rikki-matka",
+  "osoite": "/fi/getting-there/",
+  "leveydet": [
+   768
+  ],
+  "css": "html body .ev-kortit.ev-kortit--3 > .ev-kortti:last-child:nth-child(odd):not(:first-child) .ev-kortti-kuva{aspect-ratio:16/10 !important;min-height:300px !important}"
+ },
+ {
+  "nimi": "kesk-de",
+  "osoite": "/de/resorts/",
+  "leveydet": [
+   360,
+   768,
+   1024
+  ]
+ },
+ {
+  "nimi": "ladut-de",
+  "osoite": "/de/cross-country/",
+  "leveydet": [
+   360,
+   768,
+   1024
+  ]
+ },
+ {
+  "nimi": "lumi-de",
+  "osoite": "/de/conditions/",
+  "leveydet": [
+   360,
+   768,
+   1024
+  ]
+ },
+ {
+  "nimi": "maj-de",
+  "osoite": "/de/accommodation/",
+  "leveydet": [
+   360,
+   768,
+   1024
+  ]
+ },
+ {
+  "nimi": "kesk-nl",
+  "osoite": "/nl/resorts/",
+  "leveydet": [
+   360,
+   768,
+   1024
+  ]
+ },
+ {
+  "nimi": "ladut-nl",
+  "osoite": "/nl/cross-country/",
+  "leveydet": [
+   360,
+   768,
+   1024
+  ]
+ },
+ {
+  "nimi": "lumi-nl",
+  "osoite": "/nl/conditions/",
+  "leveydet": [
+   360,
+   768,
+   1024
+  ]
+ },
+ {
+  "nimi": "maj-nl",
+  "osoite": "/nl/accommodation/",
+  "leveydet": [
+   360,
+   768,
+   1024
+  ]
+ },
+ {
+  "nimi": "kesk-sv",
+  "osoite": "/sv/resorts/",
+  "leveydet": [
+   360,
+   768,
+   1024
+  ]
+ },
+ {
+  "nimi": "ladut-sv",
+  "osoite": "/sv/cross-country/",
+  "leveydet": [
+   360,
+   768,
+   1024
+  ]
+ },
+ {
+  "nimi": "lumi-sv",
+  "osoite": "/sv/conditions/",
+  "leveydet": [
+   360,
+   768,
+   1024
+  ]
+ },
+ {
+  "nimi": "maj-sv",
+  "osoite": "/sv/accommodation/",
+  "leveydet": [
+   360,
+   768,
+   1024
+  ]
+ },
+ {
+  "nimi": "kesk-it",
+  "osoite": "/it/resorts/",
+  "leveydet": [
+   360,
+   768,
+   1024
+  ]
+ },
+ {
+  "nimi": "ladut-it",
+  "osoite": "/it/cross-country/",
+  "leveydet": [
+   360,
+   768,
+   1024
+  ]
+ },
+ {
+  "nimi": "lumi-it",
+  "osoite": "/it/conditions/",
+  "leveydet": [
+   360,
+   768,
+   1024
+  ]
+ },
+ {
+  "nimi": "maj-it",
+  "osoite": "/it/accommodation/",
+  "leveydet": [
+   360,
+   768,
+   1024
+  ]
+ },
+ {
+  "nimi": "kesk-es",
+  "osoite": "/es/resorts/",
+  "leveydet": [
+   360,
+   768,
+   1024
+  ]
+ },
+ {
+  "nimi": "ladut-es",
+  "osoite": "/es/cross-country/",
+  "leveydet": [
+   360,
+   768,
+   1024
+  ]
+ },
+ {
+  "nimi": "lumi-es",
+  "osoite": "/es/conditions/",
+  "leveydet": [
+   360,
+   768,
+   1024
+  ]
+ },
+ {
+  "nimi": "maj-es",
+  "osoite": "/es/accommodation/",
+  "leveydet": [
+   360,
+   768,
+   1024
+  ]
+ },
+ {
+  "nimi": "kesk-br",
+  "osoite": "/br/resorts/",
+  "leveydet": [
+   360,
+   768,
+   1024
+  ]
+ },
+ {
+  "nimi": "ladut-br",
+  "osoite": "/br/cross-country/",
+  "leveydet": [
+   360,
+   768,
+   1024
+  ]
+ },
+ {
+  "nimi": "lumi-br",
+  "osoite": "/br/conditions/",
+  "leveydet": [
+   360,
+   768,
+   1024
+  ]
+ },
+ {
+  "nimi": "maj-br",
+  "osoite": "/br/accommodation/",
+  "leveydet": [
+   360,
+   768,
+   1024
+  ]
+ },
+ {
+  "nimi": "kesk-fr",
+  "osoite": "/fr/resorts/",
+  "leveydet": [
+   360,
+   768,
+   1024
+  ]
+ },
+ {
+  "nimi": "ladut-fr",
+  "osoite": "/fr/cross-country/",
+  "leveydet": [
+   360,
+   768,
+   1024
+  ]
+ },
+ {
+  "nimi": "lumi-fr",
+  "osoite": "/fr/conditions/",
+  "leveydet": [
+   360,
+   768,
+   1024
+  ]
+ },
+ {
+  "nimi": "maj-fr",
+  "osoite": "/fr/accommodation/",
+  "leveydet": [
+   360,
+   768,
+   1024
+  ]
+ },
+ {
+  "nimi": "kesk-ja",
+  "osoite": "/ja/resorts/",
+  "leveydet": [
+   360,
+   768,
+   1024
+  ]
+ },
+ {
+  "nimi": "ladut-ja",
+  "osoite": "/ja/cross-country/",
+  "leveydet": [
+   360,
+   768,
+   1024
+  ]
+ },
+ {
+  "nimi": "lumi-ja",
+  "osoite": "/ja/conditions/",
+  "leveydet": [
+   360,
+   768,
+   1024
+  ]
+ },
+ {
+  "nimi": "maj-ja",
+  "osoite": "/ja/accommodation/",
+  "leveydet": [
+   360,
+   768,
+   1024
+  ]
+ },
+ {
+  "nimi": "kesk-cn",
+  "osoite": "/cn/resorts/",
+  "leveydet": [
+   360,
+   768,
+   1024
+  ]
+ },
+ {
+  "nimi": "ladut-cn",
+  "osoite": "/cn/cross-country/",
+  "leveydet": [
+   360,
+   768,
+   1024
+  ]
+ },
+ {
+  "nimi": "lumi-cn",
+  "osoite": "/cn/conditions/",
+  "leveydet": [
+   360,
+   768,
+   1024
+  ]
+ },
+ {
+  "nimi": "maj-cn",
+  "osoite": "/cn/accommodation/",
+  "leveydet": [
+   360,
+   768,
+   1024
+  ]
+ },
+ {
+  "nimi": "kesk-kr",
+  "osoite": "/kr/resorts/",
+  "leveydet": [
+   360,
+   768,
+   1024
+  ]
+ },
+ {
+  "nimi": "ladut-kr",
+  "osoite": "/kr/cross-country/",
+  "leveydet": [
+   360,
+   768,
+   1024
+  ]
+ },
+ {
+  "nimi": "lumi-kr",
+  "osoite": "/kr/conditions/",
+  "leveydet": [
+   360,
+   768,
+   1024
+  ]
+ },
+ {
+  "nimi": "maj-kr",
+  "osoite": "/kr/accommodation/",
+  "leveydet": [
+   360,
+   768,
+   1024
+  ]
+ },
+ {
+  "nimi": "kesk-en",
+  "osoite": "/resorts/",
+  "leveydet": [
+   360,
+   768,
+   1024
+  ]
+ },
+ {
+  "nimi": "ladut-en",
+  "osoite": "/cross-country/",
+  "leveydet": [
+   360,
+   768,
+   1024
+  ]
+ },
+ {
+  "nimi": "lumi-en",
+  "osoite": "/conditions/",
+  "leveydet": [
+   360,
+   768,
+   1024
+  ]
+ },
+ {
+  "nimi": "maj-en",
+  "osoite": "/accommodation/",
+  "leveydet": [
+   360,
+   768,
+   1024
+  ]
+ },
+ {
+  "nimi": "pyha-de",
+  "osoite": "/de/resort/pyha/",
+  "leveydet": [
+   360,
+   1024
+  ]
+ },
+ {
+  "nimi": "etela-de",
+  "osoite": "/de/southern-finland/",
+  "leveydet": [
+   360,
+   1024
+  ]
+ },
+ {
+  "nimi": "pyha-nl",
+  "osoite": "/nl/resort/pyha/",
+  "leveydet": [
+   360,
+   1024
+  ]
+ },
+ {
+  "nimi": "etela-nl",
+  "osoite": "/nl/southern-finland/",
+  "leveydet": [
+   360,
+   1024
+  ]
+ },
+ {
+  "nimi": "pyha-sv",
+  "osoite": "/sv/resort/pyha/",
+  "leveydet": [
+   360,
+   1024
+  ]
+ },
+ {
+  "nimi": "etela-sv",
+  "osoite": "/sv/southern-finland/",
+  "leveydet": [
+   360,
+   1024
+  ]
+ },
+ {
+  "nimi": "pyha-it",
+  "osoite": "/it/resort/pyha/",
+  "leveydet": [
+   360,
+   1024
+  ]
+ },
+ {
+  "nimi": "etela-it",
+  "osoite": "/it/southern-finland/",
+  "leveydet": [
+   360,
+   1024
+  ]
+ },
+ {
+  "nimi": "pyha-es",
+  "osoite": "/es/resort/pyha/",
+  "leveydet": [
+   360,
+   1024
+  ]
+ },
+ {
+  "nimi": "etela-es",
+  "osoite": "/es/southern-finland/",
+  "leveydet": [
+   360,
+   1024
+  ]
+ },
+ {
+  "nimi": "pyha-br",
+  "osoite": "/br/resort/pyha/",
+  "leveydet": [
+   360,
+   1024
+  ]
+ },
+ {
+  "nimi": "etela-br",
+  "osoite": "/br/southern-finland/",
+  "leveydet": [
+   360,
+   1024
+  ]
+ },
+ {
+  "nimi": "pyha-fr",
+  "osoite": "/fr/resort/pyha/",
+  "leveydet": [
+   360,
+   1024
+  ]
+ },
+ {
+  "nimi": "etela-fr",
+  "osoite": "/fr/southern-finland/",
+  "leveydet": [
+   360,
+   1024
+  ]
+ },
+ {
+  "nimi": "pyha-ja",
+  "osoite": "/ja/resort/pyha/",
+  "leveydet": [
+   360,
+   1024
+  ]
+ },
+ {
+  "nimi": "etela-ja",
+  "osoite": "/ja/southern-finland/",
+  "leveydet": [
+   360,
+   1024
+  ]
+ },
+ {
+  "nimi": "pyha-cn",
+  "osoite": "/cn/resort/pyha/",
+  "leveydet": [
+   360,
+   1024
+  ]
+ },
+ {
+  "nimi": "etela-cn",
+  "osoite": "/cn/southern-finland/",
+  "leveydet": [
+   360,
+   1024
+  ]
+ },
+ {
+  "nimi": "pyha-kr",
+  "osoite": "/kr/resort/pyha/",
+  "leveydet": [
+   360,
+   1024
+  ]
+ },
+ {
+  "nimi": "etela-kr",
+  "osoite": "/kr/southern-finland/",
+  "leveydet": [
+   360,
+   1024
+  ]
+ },
+ {
+  "nimi": "pyha-en",
+  "osoite": "/resort/pyha/",
+  "leveydet": [
+   360,
+   1024
+  ]
+ },
+ {
+  "nimi": "etela-en",
+  "osoite": "/southern-finland/",
+  "leveydet": [
+   360,
+   1024
+  ]
+ }
+]
