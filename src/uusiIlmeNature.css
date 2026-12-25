@@ -307,6 +307,8 @@ body {
   padding-top: 12px !important;
   padding-bottom: 20px !important;
 }
+/* Osiolla on jo reunaväli, joten laatikko ulottuu samaan reunaan kuin muut kortit. */
+.nt-sivu > section.nt-kuvat > .ev-sisus { width: min(100%, var(--ev-max)); }
 .nt-sivu .sk-loppu { padding-block: 0; background: transparent; }
 .nt-sivu .sk-tekijat { border: 1px solid #B4C7DD; border-radius: 16px; background: #fff; }
 .nt-sivu .sk-tekijat summary { display: flex; align-items: center; justify-content: space-between; gap: 14px; min-height: 52px; padding: 10px 20px; list-style: none; cursor: pointer; font-size: 14.5px; font-weight: 700; color: #002F6C; }
