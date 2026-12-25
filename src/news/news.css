@@ -30,8 +30,8 @@
 .nw .wrap{max-width:1140px;margin:0 auto;padding:0 22px}
 .nw-wrap{max-width:1140px;margin:0 auto;padding:0 22px}
 .nw .nw-narrow{max-width:960px}
-.nw .serif{font-family:var(--font-heading),'Bebas Neue',sans-serif;font-weight:400;letter-spacing:.02em}
-.nw .eyebrow{font:600 12px var(--font-body),'DM Sans',system-ui,sans-serif;letter-spacing:.2em;text-transform:uppercase}
+.nw .serif{font-family:var(--font-heading),'Schibsted Grotesk',sans-serif;font-weight:400;letter-spacing:.02em}
+.nw .eyebrow{font:600 12px var(--font-body),'Schibsted Grotesk',system-ui,sans-serif;letter-spacing:.2em;text-transform:uppercase}
 .nw .crumbs{display:flex;flex-wrap:wrap;gap:4px 8px;font-size:13.5px;line-height:1.5;margin-bottom:14px}
 .nw .crumbs a{color:inherit;text-decoration:underline;text-underline-offset:2px}
 .nw .crumbs .sep{margin:0 6px;opacity:.6}
@@ -58,7 +58,7 @@
 .nw .nw-art .nw-dek{color:#EDF2F0;max-width:58ch}
 .nw .nw-art .crumbs{color:#D2DAE4}
 .nw .nw-art .crumbs a{color:#fff}
-.nw .nw-kicker{font:600 12px var(--font-body),'DM Sans',system-ui,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#6EE7B7;margin:0}
+.nw .nw-kicker{font:600 12px var(--font-body),'Schibsted Grotesk',system-ui,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#6EE7B7;margin:0}
 /* 5.10.2026 (heroteksti-portti): yläotsikko oli valokuvan päällä 1,3–4,3:1 (vaalea taivas, lumi, terminaalin valot).
    Osio ja päivä omille tummille pohjilleen: sama tumma kuin laplandworkissa, messinki- ja pinkkitekstilläkin ≥ 5:1
    kirkasta taivasta vasten. Kaksi erillistä pohjaa rivittyvät kokonaisina; yksi yhteinen pohja katkesi pitkillä
@@ -115,9 +115,9 @@
 
 /* ── Aitakuva (jutun oma grafiikka) ──────────────────────────────────────── */
 .nw .nw-fence{margin:28px 0 24px;padding:22px 20px 18px;background:#F4F7F3;border:1px solid var(--line);border-radius:16px}
-.nw .nw-fence-h{font:700 16px var(--font-body),'DM Sans',system-ui,sans-serif;color:var(--ink);margin:0 0 16px;line-height:1.35}
+.nw .nw-fence-h{font:700 16px var(--font-body),'Schibsted Grotesk',system-ui,sans-serif;color:var(--ink);margin:0 0 16px;line-height:1.35}
 .nw .nw-fence-row + .nw-fence-row{margin-top:20px;padding-top:20px;border-top:1px solid var(--line)}
-.nw .nw-fence-site{font:700 16px var(--font-body),'DM Sans',system-ui,sans-serif;color:var(--ink);margin:0 0 10px;line-height:1.4}
+.nw .nw-fence-site{font:700 16px var(--font-body),'Schibsted Grotesk',system-ui,sans-serif;color:var(--ink);margin:0 0 10px;line-height:1.4}
 .nw .nw-fence-pair{display:grid;gap:12px}
 .nw .nw-fence-label{font-size:16px;line-height:1.4;color:rgba(15,23,42,.85);margin:0 0 5px}
 .nw .nw-fence-track{display:flex;align-items:center;gap:10px;min-height:26px}
@@ -127,14 +127,14 @@
 /* Aidattu puoli merkitään MUODOLLA, ei toisella värillä: katkoviiva = aita. */
 .nw .nw-fence-in{border-left:3px dashed var(--forest);padding-left:12px}
 .nw .nw-fence--plain .nw-fence-in{border-left:0;padding-left:0}
-.nw .nw-fence-num{font:700 17px var(--font-body),'DM Sans',system-ui,sans-serif;color:var(--ink);font-variant-numeric:tabular-nums}
+.nw .nw-fence-num{font:700 17px var(--font-body),'Schibsted Grotesk',system-ui,sans-serif;color:var(--ink);font-variant-numeric:tabular-nums}
 .nw .nw-fence-cap{display:block;margin-top:16px;font-size:16px;line-height:1.55;color:rgba(15,23,42,.85)}
 .nw .nw-fence-unit{display:block;font-weight:700}
 .nw .nw-fence-note{display:block;margin-top:4px;color:var(--muted)}
 
 /* ── Lähteet ─────────────────────────────────────────────────────────────── */
 .nw .nw-sources{margin-top:34px;padding-top:22px;border-top:1px solid var(--line)}
-.nw .nw-sources-h{font:700 12.5px var(--font-body),'DM Sans',system-ui,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin:0}
+.nw .nw-sources-h{font:700 12.5px var(--font-body),'Schibsted Grotesk',system-ui,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin:0}
 .nw .nw-sources ol{margin:12px 0 0;padding-left:20px;display:grid;gap:12px;font-size:16px;line-height:1.5;color:var(--ink2)}
 .nw .nw-src-pub{font-weight:700;color:var(--ink)}
 .nw .nw-src-date{color:var(--muted)}
@@ -143,7 +143,7 @@
 
 /* Pitkä lähdeluettelo: kolme tärkeintä näkyvissä, loput napin takana (17.12.2026). */
 .nw .nw-src-more{margin-top:16px}
-.nw .nw-src-more summary{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border:1px solid var(--forest);border-radius:999px;color:var(--forest);font:600 14px var(--font-body),'DM Sans',system-ui,sans-serif;cursor:pointer;list-style:none}
+.nw .nw-src-more summary{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border:1px solid var(--forest);border-radius:999px;color:var(--forest);font:600 14px var(--font-body),'Schibsted Grotesk',system-ui,sans-serif;cursor:pointer;list-style:none}
 .nw .nw-src-more summary::-webkit-details-marker{display:none}
 .nw .nw-src-more summary::after{content:'▾';font-size:12px}
 .nw .nw-src-more[open] summary::after{content:'▴'}
@@ -165,7 +165,7 @@
 .nw .nw-card-img{display:block;aspect-ratio:16/9;background:#E7ECE6;overflow:hidden}
 .nw .nw-card-img img{width:100%;height:100%;object-fit:cover;display:block}
 .nw .nw-card-body{padding:22px 24px 24px;display:flex;flex-direction:column;flex:1}
-.nw .nw-card-meta{font:600 12px var(--font-body),'DM Sans',system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);line-height:1.5;margin:0}
+.nw .nw-card-meta{font:600 12px var(--font-body),'Schibsted Grotesk',system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);line-height:1.5;margin:0}
 .nw .nw-card-title{font-size:clamp(28px,2.5vw,34px);line-height:1.02;color:var(--ink);margin:10px 0 0;text-wrap:balance}
 .nw .nw-card-title a{color:inherit;text-decoration:none}
 .nw .nw-card-title a:hover{color:var(--link)}
@@ -193,7 +193,7 @@
 /* ── Osion etusivun "näin raportoimme" ───────────────────────────────────── */
 .nw .nw-about{padding:26px 0 56px}
 .nw .nw-about-in{max-width:800px;border-top:1px solid var(--line);padding-top:26px}
-.nw .nw-about-h{font:700 12.5px var(--font-body),'DM Sans',system-ui,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin:0}
+.nw .nw-about-h{font:700 12.5px var(--font-body),'Schibsted Grotesk',system-ui,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin:0}
 .nw .nw-about p{color:var(--ink2);font-size:16px;line-height:1.6;margin:8px 0 6px;max-width:66ch}
 
 /* ── Juttusivun "muita uutisia", etusivun nosto, sivulinkit ──────────────── */
@@ -241,11 +241,11 @@
 
 /* Tietokortti: "nimi: tieto" -rivit. Nimi värillä omalla rivillään, tieto alla. */
 .nw .nw-facts{background:#fff;border:1px solid var(--lv-tint-line);border-left:6px solid var(--lv-acc);border-radius:16px;padding:6px 16px;margin:6px 0 22px;box-shadow:0 14px 34px -26px rgba(15,23,42,.45)}
-.nw .nw-facts-title{font:700 17px/1.4 var(--font-body),"DM Sans",system-ui,sans-serif;color:#0F172A;margin:12px 0 2px}
+.nw .nw-facts-title{font:700 17px/1.4 var(--font-body),"Schibsted Grotesk",system-ui,sans-serif;color:#0F172A;margin:12px 0 2px}
 .nw .nw-facts-rows{margin:0}
 .nw .nw-fact{padding:12px 0;margin:0}
 .nw .nw-fact + .nw-fact{border-top:1px solid #E5EAF1}
-.nw .nw-fact dt{font:700 16px/1.35 var(--font-body),"DM Sans",system-ui,sans-serif;color:var(--lv-acc-ink);margin:0 0 3px}
+.nw .nw-fact dt{font:700 16px/1.35 var(--font-body),"Schibsted Grotesk",system-ui,sans-serif;color:var(--lv-acc-ink);margin:0 0 3px}
 .nw .nw-fact dd{margin:0;font-size:17px;line-height:1.55;color:#0F172A}
 .nw .nw-fact dt + dd::first-letter{text-transform:uppercase}
 .nw .nw-facts-note{font-size:16px;line-height:1.5;color:#334155;margin:4px 0 12px}
@@ -257,7 +257,7 @@
 }
 
 /* Pylväät: kaksi sarjaa rivin alla, sama asteikko joka rivillä. */
-.nw .nw-bars-legend{display:flex;flex-wrap:wrap;gap:6px 18px;font:700 16px/1.3 var(--font-body),"DM Sans",system-ui,sans-serif;color:#0F172A;margin:12px 0 2px}
+.nw .nw-bars-legend{display:flex;flex-wrap:wrap;gap:6px 18px;font:700 16px/1.3 var(--font-body),"Schibsted Grotesk",system-ui,sans-serif;color:#0F172A;margin:12px 0 2px}
 .nw .nw-key{display:inline-flex;align-items:center;gap:8px}
 .nw .nw-key::before{content:"";width:14px;height:14px;border-radius:4px;background:#0F4C81}
 .nw .nw-key-2::before{background:#5FB3D9}
@@ -265,7 +265,7 @@
 .nw .nw-bar{display:flex;align-items:center;gap:10px}
 .nw .nw-bar i{display:block;height:14px;border-radius:7px;background:#0F4C81;flex:none;max-width:calc(100% - 64px)}
 .nw .nw-bar-2 i{background:#5FB3D9}
-.nw .nw-bar span{font:700 16px/1 var(--font-body),"DM Sans",system-ui,sans-serif;color:#0F172A;white-space:nowrap;font-variant-numeric:tabular-nums}
+.nw .nw-bar span{font:700 16px/1 var(--font-body),"Schibsted Grotesk",system-ui,sans-serif;color:#0F172A;white-space:nowrap;font-variant-numeric:tabular-nums}
 
 /* Jakonapit puhelimella tasaisena ruudukkona (kuusi nappia = kolme riviä kahta), ei eripituisina riveinä. */
 @media(max-width:640px){
@@ -307,7 +307,7 @@
 .nw .nw-facts-rows{display:grid;gap:8px;margin:0}
 .nw .nw-fact{background:var(--lv-tile);border:1px solid var(--lv-soft-line);border-radius:12px;padding:12px 14px;margin:0;min-width:0}
 .nw .nw-fact + .nw-fact{border-top:1px solid var(--lv-soft-line)}
-.nw .nw-fact dt{font:700 16px/1.3 var(--font-body),"DM Sans",system-ui,sans-serif;color:var(--lv-acc-ink);margin:0 0 4px}
+.nw .nw-fact dt{font:700 16px/1.3 var(--font-body),"Schibsted Grotesk",system-ui,sans-serif;color:var(--lv-acc-ink);margin:0 0 4px}
 .nw .nw-fact dd{margin:0;font-size:17px;line-height:1.5;color:#0F172A;overflow-wrap:anywhere;hyphens:auto}
 .nw .nw-fact .nw-fact-head{font-weight:800;font-size:20px;line-height:1.25;color:#0F172A;font-variant-numeric:tabular-nums}
 .nw .nw-facts-tiles .nw-fact dd{font-weight:800;font-size:20px;line-height:1.28;font-variant-numeric:tabular-nums}
@@ -335,7 +335,7 @@
 .nw .nw-sheet section > ul[role="list"] a[href^="mailto"]{background:var(--lv-acc-ink)}
 .nw .nw-sheet section > ul[role="list"] button{background:#fff;color:#0F172A;border-color:rgba(15,23,42,.28)}
 @media(min-width:760px){.nw .nw-sheet section:has(> ul[role="list"]){padding:24px 26px 24px}}
-.nw{--lv-soft:#ECFDF5;--lv-soft-line:#BFE8D6;--lv-tile:#FFFFFF;--lv-share-bg:#EEF3FA;--lv-share-line:#C9D8EC;--lv-cap-font:var(--font-heading),"Bebas Neue",system-ui,sans-serif}
+.nw{--lv-soft:#ECFDF5;--lv-soft-line:#BFE8D6;--lv-tile:#FFFFFF;--lv-share-bg:#EEF3FA;--lv-share-line:#C9D8EC;--lv-cap-font:var(--font-heading),"Schibsted Grotesk",system-ui,sans-serif}
 
 /* Uutisjutun alku tabletilla ja puhelimella (19.11.2026, Vesa tabletilta: "näin paljon kaikkea paskaa ennen kuin juttu
    edes alkaa"): tekijä ja jakonappi samassa kohdassa, kuvateksti jutun loppuun, tabletilla johdanto jutun tekstin
@@ -360,17 +360,17 @@
    vähintään 44 px korkeita.
    ───────────────────────────────────────────────────────────────────────────── */
 .nw .nw-act{margin:28px 0 30px;padding:22px 22px 20px;border-radius:18px;background:#0F172A;border:1px solid rgba(255,255,255,.16);color:#fff}
-.nw .nw-act p.nw-act-eyebrow{margin:0 0 8px;font:600 13px/1.3 var(--font-body),'DM Sans',system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.66)}
-.nw .nw-act h3.nw-act-title{margin:0 0 8px;font-family:var(--font-heading),'Bebas Neue',sans-serif;font-weight:400;font-size:clamp(26px,3.4vw,30px);line-height:1.08;letter-spacing:.02em;color:#fff;text-wrap:balance}
-.nw .nw-act h3.nw-act-title:lang(ja),.nw .nw-act h3.nw-act-title:lang(zh),.nw .nw-act h3.nw-act-title:lang(ko){font-family:var(--font-body),'DM Sans',system-ui,sans-serif;font-weight:700;font-size:21px;line-height:1.4;letter-spacing:0}
+.nw .nw-act p.nw-act-eyebrow{margin:0 0 8px;font:600 13px/1.3 var(--font-body),'Schibsted Grotesk',system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.66)}
+.nw .nw-act h3.nw-act-title{margin:0 0 8px;font-family:var(--font-heading),'Schibsted Grotesk',sans-serif;font-weight:400;font-size:clamp(26px,3.4vw,30px);line-height:1.08;letter-spacing:.02em;color:#fff;text-wrap:balance}
+.nw .nw-act h3.nw-act-title:lang(ja),.nw .nw-act h3.nw-act-title:lang(zh),.nw .nw-act h3.nw-act-title:lang(ko){font-family:var(--font-body),'Schibsted Grotesk',system-ui,sans-serif;font-weight:700;font-size:21px;line-height:1.4;letter-spacing:0}
 .nw .nw-act p.nw-act-text{margin:0 0 16px;font-size:17px;line-height:1.6;color:rgba(255,255,255,.86);text-wrap:balance}
 .nw .nw-act p.nw-act-text:lang(ja),.nw .nw-act p.nw-act-text:lang(zh),.nw .nw-act p.nw-act-text:lang(ko){text-wrap:balance}
 .nw .nw-act :is(h3,p):lang(ko){word-break:keep-all}
 .nw .nw-act :is(h3,p):lang(ja){word-break:auto-phrase;line-break:strict}
 .nw .nw-act-row{display:flex;flex-wrap:wrap;align-items:center;gap:6px 22px}
-.nw .nw-act a.nw-act-btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:11px 20px;border-radius:999px;background:#DB2777;color:#fff;font:700 16px/1.3 var(--font-body),'DM Sans',system-ui,sans-serif;text-decoration:none;max-width:100%}
+.nw .nw-act a.nw-act-btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:11px 20px;border-radius:999px;background:#DB2777;color:#fff;font:700 16px/1.3 var(--font-body),'Schibsted Grotesk',system-ui,sans-serif;text-decoration:none;max-width:100%}
 .nw .nw-act a.nw-act-btn:hover{background:#BE185D;color:#fff}
-.nw .nw-act a.nw-act-sec{display:inline-flex;align-items:center;gap:6px;min-height:44px;font:600 16px/1.3 var(--font-body),'DM Sans',system-ui,sans-serif;color:#BAE6FD;text-decoration:underline;text-underline-offset:4px;max-width:100%}
+.nw .nw-act a.nw-act-sec{display:inline-flex;align-items:center;gap:6px;min-height:44px;font:600 16px/1.3 var(--font-body),'Schibsted Grotesk',system-ui,sans-serif;color:#BAE6FD;text-decoration:underline;text-underline-offset:4px;max-width:100%}
 .nw .nw-act a.nw-act-sec:hover{color:#fff}
 .nw .nw-act a:focus-visible{outline:3px solid #BAE6FD;outline-offset:3px}
 .nw .nw-act a.nw-act-btn > span:first-child{text-wrap:balance}

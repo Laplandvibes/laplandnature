@@ -322,7 +322,7 @@ export default function GygPicks() {
                 {p.place}
               </p>
 
-              {/* DM Sans, not the global Bebas h3: condensed capitals at 16-17 px
+              {/* Schibsted Grotesk, not the global Bebas h3: condensed capitals at 16-17 px
                   were the unreadable part of the old card. */}
               <h3 className="mt-1 sm:mt-0 sm:flex-1 font-body normal-case tracking-normal text-[16px] sm:text-[17px] font-bold leading-snug text-[#0F172A] [&:lang(ja)]:[word-break:auto-phrase] [&:lang(ko)]:[word-break:keep-all]">
                 {p.title}

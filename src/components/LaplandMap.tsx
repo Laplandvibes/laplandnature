@@ -114,7 +114,7 @@ function makeIcon(kind: PinKind, n: number, active: boolean) {
     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 42" width="${w}" height="${h}">
       <path d="M16 2 C8 2 2 8 2 16 c0 9 14 24 14 24 s14-15 14-24 C30 8 24 2 16 2 z" fill="${colour}" stroke="${active ? '#EC4899' : '#0F172A'}" stroke-width="${active ? 2.6 : 1.4}"/>
       <circle cx="16" cy="15.6" r="8.2" fill="#F9FAFB"/>
-      <text x="16" y="19.8" text-anchor="middle" font-family="'DM Sans', system-ui, sans-serif" font-size="11" font-weight="700" fill="#0F172A">${n}</text>
+      <text x="16" y="19.8" text-anchor="middle" font-family="'Schibsted Grotesk', system-ui, sans-serif" font-size="11" font-weight="700" fill="#0F172A">${n}</text>
     </svg>`
   return L.divIcon({
     className: 'lv-pin',
@@ -224,7 +224,7 @@ export default function LaplandMap() {
           return `
             <div style="padding-top:8px">
               <div style="font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:0.12em;color:${pinColor[kind]};margin-bottom:4px">${esc(pinLabel[kind])}</div>
-              <div style="font-family:'Bebas Neue',Impact,sans-serif;font-size:18px;letter-spacing:0.04em;color:#0F172A;margin-bottom:6px">${esc(text.name)}</div>
+              <div style="font-family:var(--font-heading),sans-serif;font-weight:700;font-size:18px;letter-spacing:-0.02em;color:#0F172A;margin-bottom:6px">${esc(text.name)}</div>
               <div style="font-size:13px;color:#374151;line-height:1.45;margin-bottom:8px">${esc(text.note)}</div>
               <a href="${esc(href)}" style="display:inline-block;font-size:12px;font-weight:600;color:#EC4899;text-decoration:none">${esc(map.openGuide)}</a>
             </div>`
@@ -232,7 +232,7 @@ export default function LaplandMap() {
         .join('<hr style="border:0;border-top:1px solid rgba(15,23,42,0.12);margin:10px 0 0" />')
 
       marker.bindPopup(
-        `<div style="min-width:210px;font-family:'DM Sans',system-ui,sans-serif">${rows}</div>`,
+        `<div style="min-width:210px;font-family:'Schibsted Grotesk',system-ui,sans-serif">${rows}</div>`,
       )
 
       // Name label for the place, shown only while this pin is hovered or
