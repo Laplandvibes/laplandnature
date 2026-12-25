@@ -31,7 +31,7 @@ export const ZHCN_OVERRIDES: DeepPartial<SectionCopy> = {
   newsletter: {
     eyebrow: '#LAPLANDVIBES 简讯',
     h2Line1: '来自北方荒野的来信，',
-    h2Line2: '只在真正有事可说时寄出。',
+    h2Line2: '只在有事可说时寄出。',
     lead: '拉普兰季节更替时，我们会发送邮件通讯，介绍秋色、初雪、北极光和春雪。',
     benefits: [
       { title: '极光季', body: '介绍黑暗季节何时开始，哪里的天空常常晴朗。当晚的预报请查看芬兰气象研究所网站。' },
@@ -78,8 +78,8 @@ export const ZHCN_OVERRIDES: DeepPartial<SectionCopy> = {
     resetView: '显示全部',
     legend: { park: '国家公园', aurora: '极光观赏', trail: '步道起点', wildlife: '野生动物' },
     pins: [
-      { name: '乌尔霍·凯科宁国家公园', note: '芬兰第二大公园 · 门户：萨里塞尔卡' },
-      { name: '帕拉斯-于莱斯通图里国家公园', note: 'Hetta–Pallas 步道，约 50 公里 · 门户：海塔、穆奥尼奥' },
+      { name: '乌尔霍·凯科宁国家公园', note: '芬兰第二大公园 · 门户：萨利色尔卡' },
+      { name: 'Pallas-Yllästunturi 国家公园', note: 'Hetta–Pallas 步道，约 50 公里 · 门户：赫塔、穆奥尼奥' },
       { name: '莱门约基国家公园', note: '芬兰最大的国家公园 · 淘金 · 伊纳里' },
       { name: '里西通图里国家公园', note: '云杉上的冠雪（tykky）· 门户：波西奥' },
       { name: '皮哈-卢奥斯托国家公园', note: '树龄可达约 400 年的树木 · 紫水晶矿' },
@@ -87,7 +87,7 @@ export const ZHCN_OVERRIDES: DeepPartial<SectionCopy> = {
       { name: '乌茨约基', note: '芬兰最北的市镇 · 约 52 天的 kaamos 极夜' },
       { name: '基尔皮斯耶尔维', note: '三国交界 · 约 75% 的黑暗夜晚可见极光（FMI）' },
       { name: '埃农泰基厄', note: '光污染地图上芬兰最暗的天空之一' },
-      { name: '海塔', note: '通往帕拉斯的路线从这里开始' },
+      { name: '赫塔', note: '通往帕拉斯的路线从这里开始' },
       { name: '鲁卡 / 奥兰卡', note: '81 公里 Karhunkierros · 吊桥与急流 · 库萨莫，拉普兰以南不远' },
       { name: '基尔皮斯耶尔维（哈尔蒂）', note: '单程约 55 公里至芬兰最高点哈尔蒂（1,324 米）' },
       { name: '皮哈', note: '芬兰最深的峡谷 Isokuru · 10 公里 Karhunjuomalampi 环线' },
@@ -151,7 +151,7 @@ export const ZHCN_OVERRIDES: DeepPartial<SectionCopy> = {
     metaTitle: "芬兰极光，拉普兰的观赏地点与时间",
     metaDescription: "在芬兰拉普兰哪里能看到北极光。伊纳里、乌茨约基、基尔皮斯耶尔维和埃农泰基厄。极光季从八月下旬持续到四月初。",
     hero: {
-      alt: '基尔皮斯耶尔维雪山上空的北极光',
+      alt: '基尔皮斯耶尔维积雪山丘上空的北极光',
       eyebrow: '指南',
       title: '芬兰极光，',
       subtitle: '拉普兰的观赏地点与时间',
@@ -238,7 +238,7 @@ export const ZHCN_OVERRIDES: DeepPartial<SectionCopy> = {
     days: [
       { day: '第 1 段', title: 'Hetta → Pyhäkero', body: '从赫塔乘船渡过Ounasjärvi湖。渡船由私人经营，请提前预订。上岸后，步道穿过森林，向上通往Pyhäkero小屋。', note: 'Pyhäkero。开放小屋' },
       { day: '第 2 段', title: 'Pyhäkero → Sioskuru', body: '路线向上进入开阔的山丘。有雾时请紧跟标记行走，有风暴时不要出发。', note: 'Sioskuru。开放小屋和预订小屋' },
-      { day: '第 3 段', title: 'Sioskuru → Hannukuru', body: '步道下到峡谷，再回到山丘上。Hannukuru位于路线中点，很多人在那里过夜。', note: 'Hannukuru。开放小屋和预订小屋' },
+      { day: '第 3 段', title: 'Sioskuru → Hannukuru', body: '步道下到峡谷，再回到山丘上。Hannukuru的小屋位于有标记的路线旁，可以在那里过夜。旁边的峡谷禁止进入。', note: 'Hannukuru。开放小屋和预订小屋' },
       { day: '第 4 段', title: 'Hannukuru → Nammalakuru → Pallas', body: '最后一段经过Nammalakuru前往帕拉斯。途中有海拔807米的Taivaskero。', note: 'Nammalakuru。开放小屋和预订小屋' },
     ],
     differentlyH3: '出发之前',
@@ -333,7 +333,7 @@ export const ZHCN_OVERRIDES: DeepPartial<SectionCopy> = {
       h2: '拉普兰观野生动物，常见问题',
       items: [
         { q: '在芬兰拉普兰什么时候能看到棕熊？', a: '从春天到秋天。隐蔽屋位于库萨莫和Suomussalmi，在拉普兰边界以南。Bear Kuusamo从5月1日开放到9月30日。其他地方的季节各不相同。' },
-        { q: '在隐蔽屋里真正看到熊的概率有多大？', a: '不能保证看到。经营者公布的是自己的数字，没有中立的统计。夜里的机会比傍晚大。' },
+        { q: '在隐蔽屋里看到熊的概率有多大？', a: '不能保证看到。经营者公布的是自己的数字，没有中立的统计。夜里的机会比傍晚大。' },
         { q: '拉普兰有多少头驯鹿，它们是野生的吗？', a: '芬兰约有18万头驯鹿。它们不是野生动物，每一头都有主人，耳朵上有标记。夏天驯鹿自由走动。' },
         { q: '拉普兰最稀有的动物是什么？', a: '北极狐和雪鸮在芬兰属于极危物种。狼獾也是受威胁物种。' },
         { q: '观熊隐蔽屋的费用是多少？', a: '价格取决于您在隐蔽屋待一个傍晚还是过夜。请在公司自己的网站上查看价格，并确认是否包含接送和餐食。' },
@@ -466,7 +466,7 @@ export const ZHCN_OVERRIDES: DeepPartial<SectionCopy> = {
   },
   conservation: {
     metaTitle: "芬兰拉普兰的自然保护，谁在守护荒野",
-    metaDescription: "谁在守护拉普兰的自然与国家公园。介绍芬兰林业局Metsähallitus、芬兰自然保护协会、WWF芬兰和萨米议会的职责，以及自然享用权允许做什么。",
+    metaDescription: "谁在守护拉普兰的自然，在保护区里可以做什么。介绍芬兰林业局Metsähallitus、芬兰自然保护协会、自然享用权和限制区。",
     hero: {
       alt: 'Savukoski 的 Kivitunturi 古老森林中枯死与存活的松树',
       eyebrow: '指南',

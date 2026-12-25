@@ -371,7 +371,7 @@ const en: SectionCopy = {
       {
         day: 'Leg 3',
         title: 'Sioskuru → Hannukuru',
-        body: 'The path drops into gorges and climbs back onto the fell. Hannukuru is halfway, and many people stay the night there.',
+        body: 'The path drops into gorges and climbs back onto the fell. The Hannukuru huts are on the marked trail, and you may stay the night in them. You may not enter the gorge next to them.',
         note: 'Hannukuru. Open hut and reservation hut',
       },
       {
@@ -859,7 +859,7 @@ const en: SectionCopy = {
   },
   conservation: {
     metaTitle: "Conservation in Lapland. Who Protects the Wilderness",
-    metaDescription: "Who looks after nature in Lapland. Metsähallitus, the Finnish Association for Nature Conservation, WWF, the Sámi Parliament and what everyone’s rights allow.",
+    metaDescription: "Who looks after nature in Lapland and what you may do in a protected area. Metsähallitus, the conservation association, everyone’s rights and restricted areas.",
     hero: {
       eyebrow: 'Guide',
       title: 'Conservation',

@@ -378,7 +378,7 @@ export const NL_OVERRIDES: DeepPartial<SectionCopy> = {
       {
         day: 'Etappe 3',
         title: 'Sioskuru → Hannukuru',
-        body: 'Het pad daalt af in kloven en klimt weer het fjäll op. Hannukuru ligt halverwege de route en velen overnachten daar.',
+        body: 'Het pad daalt af in kloven en klimt weer het fjäll op. De hutten van Hannukuru liggen aan de gemarkeerde route en u mag er overnachten. De kloof ernaast mag u niet in.',
         note: 'Hannukuru. Open hut en reserveringshut',
       },
       {
@@ -550,7 +550,7 @@ export const NL_OVERRIDES: DeepPartial<SectionCopy> = {
           a: 'Van het voorjaar tot de herfst. De kijkhutten staan in Kuusamo en Suomussalmi, ten zuiden van de grens van Lapland. Bear Kuusamo is open van 1 mei tot en met 30 september. Bij andere aanbieders verschilt het seizoen.',
         },
         {
-          q: 'Hoe groot is de kans dat ik echt een beer zie vanuit een hut?',
+          q: 'Hoe groot is de kans dat ik een beer zie vanuit een kijkhut?',
           a: 'Zeker is het niet. Aanbieders geven hun eigen cijfers en er is geen onafhankelijke statistiek. ’s Nachts is de kans groter dan ’s avonds.',
         },
         {
@@ -816,7 +816,7 @@ export const NL_OVERRIDES: DeepPartial<SectionCopy> = {
   },
   conservation: {
     metaTitle: "Natuurbehoud in Fins Lapland",
-    metaDescription: "Wie de natuur en de parken in Lapland beheert. Metsähallitus, natuurvereniging SLL, WWF Finland en het Sámi-parlement, en wat het allemansrecht toestaat.",
+    metaDescription: "Wie de natuur in Lapland beheert en wat u in beschermd gebied mag doen. Metsähallitus, natuurvereniging SLL, het allemansrecht en beperkingsgebieden.",
     hero: {
       alt: 'Dode en levende dennen in het oude bos van de Kivitunturi in Savukoski',
       eyebrow: 'Reisgids',

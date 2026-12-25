@@ -12,7 +12,7 @@ export const IT_OVERRIDES: DeepPartial<SectionCopy> = {
     names: ['Urho Kekkonen', 'Pallas-Yllästunturi', 'Lemmenjoki', 'Riisitunturi', 'Pyhä-Luosto'],
     alts: ['Parco nazionale di Urho Kekkonen in inverno', 'Parco nazionale di Pallas-Yllästunturi in inverno', 'Parco nazionale di Lemmenjoki in inverno', 'Parco nazionale di Riisitunturi in inverno', 'Parco nazionale di Pyhä-Luosto in inverno'],
     stayCta: 'Alloggi a {kyla}',
-    priceAt: 'Veda i prezzi e le camere libere ({partner})',
+    priceAt: 'Vedi i prezzi e le camere libere ({partner})',
     others: 'Alloggi negli altri villaggi di accesso',
     read: 'Istituto meteorologico finlandese e NOAA, dati aggiornati alle {d}',
     photo: 'Foto',
@@ -34,7 +34,7 @@ export const IT_OVERRIDES: DeepPartial<SectionCopy> = {
     h2Line2: 'solo quando c\'è qualcosa da dire.',
     lead: 'Inviamo una newsletter quando in Lapponia cambia la stagione. Parliamo dei colori d’autunno, della prima neve, dell’aurora boreale e della neve primaverile.',
     benefits: [
-      { title: 'La stagione dell\'aurora', body: 'Quando inizia la stagione buia e dove il cielo è spesso sereno. Controlli le previsioni della serata presso l’Istituto meteorologico finlandese.' },
+      { title: 'La stagione dell’aurora boreale', body: 'Quando inizia la stagione buia e dove il cielo è spesso sereno. Controlli le previsioni della serata presso l’Istituto meteorologico finlandese.' },
       { title: 'Sentieri e rifugi', body: 'Quando iniziano i colori d’autunno, quando si possono prenotare i rifugi e come tiene la neve in primavera.' },
       { title: 'Fauna', body: 'Quando aprono i capanni per gli orsi e quando le renne vengono radunate per la separazione.' },
       { title: 'Novità sul sito', body: 'Nuove guide e notizie sulla natura della Lapponia.' },
@@ -53,7 +53,7 @@ export const IT_OVERRIDES: DeepPartial<SectionCopy> = {
     h: 'La riceva dalla Lapponia.',
     lead: 'Parliamo di aurora boreale, di renne, del disgelo di laghi e fiumi e dello stato dei sentieri.',
     bullets: [
-      'Quando si apre la finestra dell\'aurora',
+      'Quando si apre la finestra dell’aurora boreale',
       'In quale parco nazionale andare adesso',
       'Calendario delle escursioni e quando prenotare',
     ],
@@ -76,7 +76,7 @@ export const IT_OVERRIDES: DeepPartial<SectionCopy> = {
     foot: 'La mappa è di OpenStreetMap. I luoghi li abbiamo scelti noi.',
     openGuide: 'Apri la guida →',
     resetView: 'Mostra tutti',
-    legend: { park: 'Parco nazionale', aurora: 'Osservazione dell\'aurora', trail: 'Partenza del sentiero', wildlife: 'Fauna' },
+    legend: { park: 'Parco nazionale', aurora: 'Osservazione dell’aurora boreale', trail: 'Partenza del sentiero', wildlife: 'Fauna' },
     pins: [
       { name: 'PN Urho Kekkonen', note: '2° parco più grande della Finlandia · accesso: Saariselkä' },
       { name: 'PN Pallas-Yllästunturi', note: 'Sentiero Hetta–Pallas, circa 50 km · accessi: Hetta, Muonio' },
@@ -85,7 +85,7 @@ export const IT_OVERRIDES: DeepPartial<SectionCopy> = {
       { name: 'PN Pyhä-Luosto', note: 'Alberi fino a circa 400 anni · miniera di ametista' },
       { name: 'Inari', note: 'Centro della cultura sami · poco inquinamento luminoso · orizzonte aperto sul lago' },
       { name: 'Utsjoki', note: 'Il comune più settentrionale della Finlandia · circa 52 giorni di kaamos' },
-      { name: 'Kilpisjärvi', note: 'Punto delle tre frontiere · aurora in circa il 75% delle notti buie (FMI)' },
+      { name: 'Kilpisjärvi', note: 'Punto delle tre frontiere · aurora boreale in circa il 75% delle notti buie (FMI)' },
       { name: 'Enontekiö', note: 'Tra i cieli più bui della Finlandia sulle mappe dell\'inquinamento luminoso' },
       { name: 'Hetta', note: 'Il sentiero per Pallas parte da qui' },
       { name: 'Ruka / Oulanka', note: 'Karhunkierros di 81 km · ponti sospesi e rapide · Kuusamo, appena a sud della Lapponia' },
@@ -105,8 +105,8 @@ export const IT_OVERRIDES: DeepPartial<SectionCopy> = {
       title: 'Natura',
       subtitle: 'della Lapponia',
       description: 'Sette parchi nazionali, fjäll, laghi e foreste antiche. Qui vede dove andare, quando e cosa dicono le regole.',
-      primaryCta: 'Scopra l’aurora boreale',
-      secondaryCta: 'Veda i parchi nazionali',
+      primaryCta: 'Scopri l’aurora boreale',
+      secondaryCta: 'Vedi i parchi nazionali',
     },
     band: {
       kicker: 'Natura della Lapponia',
@@ -117,7 +117,7 @@ export const IT_OVERRIDES: DeepPartial<SectionCopy> = {
         { value: '30%', primary: 'della Finlandia', body: 'è la regione della Lapponia, 100.367 km²' },
         { value: '7', primary: 'parchi nazionali', body: 'circa 6.900 km² nella regione della Lapponia' },
         { value: '70+', primary: 'giorni di sole di mezzanotte', body: 'Utsjoki, da metà maggio a fine luglio' },
-        { value: '75%', primary: 'delle notti serene', body: 'portano l\'aurora a Kilpisjärvi (FMI)' },
+        { value: '75%', primary: 'delle notti serene', body: 'portano l’aurora boreale a Kilpisjärvi (FMI)' },
       ],
     },
     featured: {
@@ -125,13 +125,13 @@ export const IT_OVERRIDES: DeepPartial<SectionCopy> = {
       h2: 'La natura della Lapponia, sette porte d\'ingresso',
       lead: 'Scelga ciò che Le interessa.',
       items: [
-        { tag: 'Aree protette', title: 'Parchi nazionali', blurb: 'Cinque parchi, i villaggi più vicini e il periodo migliore per andarci.', cta: 'Veda i parchi nazionali' },
-        { tag: 'Fauna', title: 'Avvistamento della fauna', blurb: 'Dove può vedere renne e orsi e quali animali sono rari.', cta: 'Scopra gli animali' },
-        { tag: 'Aurora', title: 'Aurora boreale', blurb: 'Quando e da dove si vede l’aurora boreale e cosa portare con sé.', cta: 'Scopra l’aurora boreale' },
-        { tag: 'Sentieri', title: 'Trekking', blurb: 'Sei sentieri, da una breve escursione in giornata fino all’Halti.', cta: 'Veda i sentieri' },
-        { tag: 'Regole', title: 'Conservazione', blurb: 'Cosa è permesso fare nella natura, dove si può accendere un fuoco e chi gestisce queste zone.', cta: 'Legga le regole' },
-        { tag: 'Quando venire', title: 'Sole di mezzanotte', blurb: 'Colori d’autunno, notte polare, neve primaverile e sole di mezzanotte.', cta: 'Veda le stagioni' },
-        { tag: 'Acqua', title: 'Acque dolci', blurb: 'Laghi, fiumi e torbiere, e le regole per la pesca.', cta: 'Scopra laghi e fiumi' },
+        { tag: 'Aree protette', title: 'Parchi nazionali', blurb: 'Cinque parchi, i villaggi più vicini e il periodo migliore per andarci.', cta: 'Vedi i parchi nazionali' },
+        { tag: 'Fauna', title: 'Avvistamento della fauna', blurb: 'Dove può vedere renne e orsi e quali animali sono rari.', cta: 'Scopri gli animali' },
+        { tag: 'Aurora boreale', title: 'Aurora boreale', blurb: 'Quando e da dove si vede l’aurora boreale e cosa portare con sé.', cta: 'Scopri l’aurora boreale' },
+        { tag: 'Sentieri', title: 'Trekking', blurb: 'Sei sentieri, da una breve escursione in giornata fino all’Halti.', cta: 'Vedi i sentieri' },
+        { tag: 'Regole', title: 'Conservazione', blurb: 'Cosa è permesso fare nella natura, dove si può accendere un fuoco e chi gestisce queste zone.', cta: 'Leggi le regole' },
+        { tag: 'Quando venire', title: 'Sole di mezzanotte', blurb: 'Colori d’autunno, notte polare, neve primaverile e sole di mezzanotte.', cta: 'Vedi le stagioni' },
+        { tag: 'Acqua', title: 'Acque dolci', blurb: 'Laghi, fiumi e torbiere, e le regole per la pesca.', cta: 'Scopri laghi e fiumi' },
       ],
     },
     map: {
@@ -143,8 +143,8 @@ export const IT_OVERRIDES: DeepPartial<SectionCopy> = {
     ctaBand: {
       h2: 'Pronto a pianificare il Suo viaggio nella natura?',
       lead: 'Scelga prima un parco e poi prenoti un alloggio nelle vicinanze. Con una guida può andare a osservare gli animali, setacciare l’oro o fare trekking.',
-      primary: 'Trovi un alloggio',
-      secondary: 'Veda le escursioni',
+      primary: 'Trova un alloggio',
+      secondary: 'Vedi le escursioni',
     },
   },
   northernLights: {
@@ -195,7 +195,7 @@ export const IT_OVERRIDES: DeepPartial<SectionCopy> = {
     ],
     finalH2: 'Vuole una guida che conosca le aperture del cielo?',
     finalLead: 'In inverno le escursioni partono da Rovaniemi, Saariselkä e Levi. La guida va in auto dove il cielo è sereno. L’aurora boreale non si può promettere.',
-    finalCta: 'Veda le escursioni per l’aurora boreale',
+    finalCta: 'Vedi le escursioni per l’aurora boreale',
     crossLinks: {
       aurora: 'Notte polare e stagione buia →',
       parks: 'Parchi nazionali →',
@@ -205,11 +205,11 @@ export const IT_OVERRIDES: DeepPartial<SectionCopy> = {
       eyebrow: 'Domande frequenti',
       h2: 'Aurora boreale in Lapponia, domande frequenti',
       items: [
-        { q: 'Quale indice Kp serve per vedere l\'aurora in Lapponia?', a: 'Nel nord della Lapponia basta spesso un Kp di 1 o 2, quando il cielo è sereno. A Rovaniemi di solito serve un Kp di 3. Un cielo sereno conta più di un numero alto.' },
+        { q: 'Quale indice Kp serve per vedere l’aurora boreale in Lapponia?', a: 'Nel nord della Lapponia basta spesso un Kp di 1 o 2, quando il cielo è sereno. A Rovaniemi di solito serve un Kp di 3. Un cielo sereno conta più di un numero alto.' },
         { q: 'In quale mese si vede meglio l\'aurora boreale in Lapponia?', a: 'Settembre e marzo sono buoni mesi. In quei periodi l’aurora boreale compare spesso e il tempo è più mite che in pieno inverno. A dicembre e gennaio le ore di buio sono di più, ma spesso è nuvoloso.' },
-        { q: 'Si può vedere l\'aurora da Rovaniemi?', a: 'Sì, quando il cielo è sereno. Vada lontano dalle luci della città, per esempio sulla riva di un lago. A Inari e a Utsjoki le probabilità sono migliori.' },
-        { q: 'A che ora della notte l\'aurora è più attiva?', a: 'Per lo più intorno a mezzanotte, un paio d’ore prima e dopo. Può comparire in qualsiasi momento quando è buio, quindi guardi fuori più di una volta.' },
-        { q: 'Serve prenotare un tour o si può vedere l\'aurora da soli?', a: 'Può vederla per conto Suo, se riesce a raggiungere un luogo buio. Una guida è utile in una serata nuvolosa, perché va in auto dove il cielo è sereno.' },
+        { q: 'Si può vedere l’aurora boreale da Rovaniemi?', a: 'Sì, quando il cielo è sereno. Vada lontano dalle luci della città, per esempio sulla riva di un lago. A Inari e a Utsjoki le probabilità sono migliori.' },
+        { q: 'A che ora della notte l’aurora boreale è più attiva?', a: 'Per lo più intorno a mezzanotte, un paio d’ore prima e dopo. Può comparire in qualsiasi momento quando è buio, quindi guardi fuori più di una volta.' },
+        { q: 'Serve prenotare un tour o si può vedere l’aurora boreale da soli?', a: 'Può vederla per conto Suo, se riesce a raggiungere un luogo buio. Una guida è utile in una serata nuvolosa, perché va in auto dove il cielo è sereno.' },
       ],
     },
   },
@@ -238,7 +238,7 @@ export const IT_OVERRIDES: DeepPartial<SectionCopy> = {
     days: [
       { day: 'Tappa 1', title: 'Hetta → Pyhäkero', body: 'Da Hetta si attraversa il lago Ounasjärvi in barca. Prenoti il passaggio in anticipo, perché è un servizio privato. Dalla riva il sentiero sale nel bosco fino al rifugio di Pyhäkero.', note: 'Pyhäkero. Rifugio libero' },
       { day: 'Tappa 2', title: 'Pyhäkero → Sioskuru', body: 'Il percorso sale sul fjäll aperto. Con la nebbia segua con attenzione i segnavia, e non parta durante una tempesta.', note: 'Sioskuru. Rifugio libero e rifugio su prenotazione' },
-      { day: 'Tappa 3', title: 'Sioskuru → Hannukuru', body: 'Il sentiero scende nelle gole e risale sul fjäll. Hannukuru è a metà percorso e molti pernottano lì.', note: 'Hannukuru. Rifugio libero e rifugio su prenotazione' },
+      { day: 'Tappa 3', title: 'Sioskuru → Hannukuru', body: 'Il sentiero scende nelle gole e risale sul fjäll. I rifugi di Hannukuru si trovano lungo il percorso segnalato e vi si può pernottare. È vietato entrare nella gola vicina.', note: 'Hannukuru. Rifugio libero e rifugio su prenotazione' },
       { day: 'Tappa 4', title: 'Hannukuru → Nammalakuru → Pallas', body: 'L’ultimo tratto passa da Nammalakuru e porta a Pallas. Lungo il percorso c’è il Taivaskero, alto 807 metri.', note: 'Nammalakuru. Rifugio libero e rifugio su prenotazione' }
     ],
     differentlyH3: 'Prima di partire',
@@ -303,7 +303,7 @@ export const IT_OVERRIDES: DeepPartial<SectionCopy> = {
       'Il capanno è una casetta di legno con finestre e aperture per la fotocamera. Dentro si parla solo sussurrando e il profumo è vietato. È vietato uscire dal capanno senza la guida. Nelle vicinanze viene lasciato del cibo perché gli orsi arrivino.',
       'Una serata nel capanno costa meno di una notte, che comprende pasti e trasporto. Veda il prezzo sul sito dell’azienda. Prenoti per tempo i fine settimana estivi.'
     ],
-    browseHidesCta: 'Veda le escursioni per gli orsi',
+    browseHidesCta: 'Vedi le escursioni per gli orsi',
     preNightCta: 'Alloggi a Kuusamo',
     bearNightKicker: 'Una notte nel capanno',
     bearNightH2: 'Cosa aspettarsi nel capanno',
@@ -322,7 +322,7 @@ export const IT_OVERRIDES: DeepPartial<SectionCopy> = {
     ],
     finalH2: 'Vuole alzare le probabilità di un vero incontro?',
     finalLead: 'Può visitare una fattoria di renne o andare nella natura con una guida.',
-    finalCta: 'Veda le escursioni per gli animali',
+    finalCta: 'Vedi le escursioni per gli animali',
     crossLinks: {
       conservation: 'Chi si prende cura della natura →',
       parks: 'Parchi nazionali →',
@@ -333,7 +333,7 @@ export const IT_OVERRIDES: DeepPartial<SectionCopy> = {
       h2: 'Avvistamento della fauna in Lapponia, domande frequenti',
       items: [
         { q: 'Quando si possono vedere gli orsi bruni nella Lapponia finlandese?', a: 'Dalla primavera all’autunno. I capanni si trovano a Kuusamo e Suomussalmi, a sud del confine della Lapponia. Bear Kuusamo è aperto dal 1° maggio al 30 settembre. Per gli altri la stagione varia.' },
-        { q: 'Quante probabilità ho di vedere davvero un orso da un capanno?', a: 'Non è mai certo. Le aziende forniscono i propri dati e non esistono statistiche indipendenti. Di notte le probabilità sono migliori che di sera.' },
+        { q: 'Quante probabilità ho di vedere un orso da un capanno?', a: 'Non è mai certo. Le aziende forniscono i propri dati e non esistono statistiche indipendenti. Di notte le probabilità sono migliori che di sera.' },
         { q: 'Quante renne ci sono in Lapponia e sono selvatiche?', a: 'In Finlandia ci sono circa 180.000 renne. Non sono selvatiche, perché ognuna ha un proprietario e un segno all’orecchio. In estate le renne si muovono libere.' },
         { q: 'Qual è l\'animale più raro della Lapponia?', a: 'In Finlandia la volpe artica e il gufo delle nevi sono in pericolo critico di estinzione. Anche il ghiottone è minacciato.' },
         { q: 'Quanto costa un capanno per l\'avvistamento degli orsi?', a: 'Il prezzo dipende da quanto resta nel capanno, una sera o una notte. Lo veda sul sito dell’azienda e controlli se il trasporto e i pasti sono compresi.' },
@@ -371,7 +371,7 @@ export const IT_OVERRIDES: DeepPartial<SectionCopy> = {
     ruskaWeek4Suffix: ' (vedi ',
     ruskaWeek4SuffixLink: 'il Karhunkierros tappa per tappa',
     ruskaWeek5Suffix: ' Vedi ',
-    ruskaWeek5SuffixLink: 'come si svolge una notte di aurora',
+    ruskaWeek5SuffixLink: 'come si svolge una notte di aurora boreale',
     bookingH3: 'Prima di prenotare',
     bookingItems: [
       'Prenoti per tempo l’alloggio per settembre. In quel periodo a Saariselkä, Hetta e Pallas c’è molta gente.',
@@ -382,8 +382,8 @@ export const IT_OVERRIDES: DeepPartial<SectionCopy> = {
     photoNoteBody: 'A settembre il sole è basso e la luce del pomeriggio è adatta alle foto. A metà mese il sole tramonta verso le 19.30. Torni indietro in tempo e porti una lampada frontale.',
     matchH3: 'Cosa vuole fare?',
     matchLead: 'Venga in autunno o in inverno per l’aurora boreale, in estate per gli orsi e a settembre per il trekking.',
-    seasonalBaseCta: 'Trovi un alloggio',
-    seasonMatchedCta: 'Veda le escursioni',
+    seasonalBaseCta: 'Trova un alloggio',
+    seasonMatchedCta: 'Vedi le escursioni',
     crossLinks: {
       aurora: 'Aurora boreale →',
       ruska: 'Trekking in autunno →',
@@ -466,7 +466,7 @@ export const IT_OVERRIDES: DeepPartial<SectionCopy> = {
   },
   conservation: {
     metaTitle: "Tutela della natura nella Lapponia finlandese",
-    metaDescription: "Chi cura la natura della Lapponia. Metsähallitus, l’associazione ambientale SLL, il WWF e il Parlamento sami, e cosa permette il diritto di accesso alla natura.",
+    metaDescription: "Chi cura la natura della Lapponia e cosa si può fare in un’area protetta. Metsähallitus, l’associazione SLL, il diritto di accesso e le zone con restrizioni.",
     hero: {
       alt: 'Pini morti e vivi nella vecchia foresta del Kivitunturi, a Savukoski',
       eyebrow: 'Guida',
@@ -489,7 +489,7 @@ export const IT_OVERRIDES: DeepPartial<SectionCopy> = {
       { title: 'Riporti indietro i rifiuti', body: 'Lungo i sentieri non ci sono cestini. Pulisca il rifugio libero prima di partire e porti dentro della legna per chi viene dopo.' },
       { title: 'Lasci spazio alle renne', body: 'Rallenti quando vede una renna vicino alla strada. Spesso ce n’è più di una. Non segua le renne sui fjäll, e chiuda il cancello se lo apre.' }
     ],
-    visitSite: 'Apra il sito',
+    visitSite: 'Apri il sito',
     responsibilityKicker: 'Regole',
     responsibilityH2: 'Quattro cose da sapere prima di partire',
     finalKicker: 'In viaggio',
@@ -573,7 +573,7 @@ export const IT_OVERRIDES: DeepPartial<SectionCopy> = {
         { title: 'Contributo per la gestione della pesca', body: 'Se ha tra i 18 e i 69 anni e pesca con un’esca artificiale, deve pagare il contributo per la gestione della pesca. È di 47 € all’anno, 16 € alla settimana o 6 € al giorno. La pesca con canna semplice e la pesca sul ghiaccio sono gratuite. Per le acque correnti serve spesso anche un permesso a parte.' },
       ],
       feeNote: 'Nel 2027 il contributo è lo stesso. La stagione e i limiti di cattura si decidono di nuovo ogni anno.',
-      pillarCta: 'Legga di più sulla pesca',
+      pillarCta: 'Leggi di più sulla pesca',
     },
     finalKicker: 'Sulla riva',
     finalH2: 'L\'acqua vale la pena di essere protetta',

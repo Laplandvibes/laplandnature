@@ -34,7 +34,7 @@ export const PTBR_OVERRIDES: DeepPartial<SectionCopy> = {
     h2Line2: 'quando há algo a contar.',
     lead: 'Enviamos um boletim quando a estação muda na Lapônia. Falamos das cores de outono, da primeira neve, da aurora boreal e da neve de primavera.',
     benefits: [
-      { title: 'A temporada de auroras', body: 'Quando começa a temporada escura e onde o céu costuma estar limpo. Confira a previsão da noite no site do Instituto Meteorológico da Finlândia.' },
+      { title: 'A temporada de aurora boreal', body: 'Quando começa a temporada escura e onde o céu costuma estar limpo. Confira a previsão da noite no site do Instituto Meteorológico da Finlândia.' },
       { title: 'Trilhas e refúgios', body: 'Quando começam as cores de outono, quando dá para reservar cabanas e como a neve de primavera aguenta o peso.' },
       { title: 'Fauna', body: 'Quando abrem os esconderijos de observação de ursos e quando as renas são reunidas para a separação.' },
       { title: 'Novidades no site', body: 'Novos guias e notícias sobre a natureza da Lapônia.' },
@@ -53,7 +53,7 @@ export const PTBR_OVERRIDES: DeepPartial<SectionCopy> = {
     h: 'Receba da Lapônia.',
     lead: 'Falamos da aurora boreal, das renas, do degelo e das condições das trilhas.',
     bullets: [
-      'Quando a janela da aurora abre',
+      'Quando a janela da aurora boreal abre',
       'Para qual parque nacional vale a pena ir agora',
       'Calendário das trilhas e quando reservar',
     ],
@@ -76,7 +76,7 @@ export const PTBR_OVERRIDES: DeepPartial<SectionCopy> = {
     foot: 'O mapa é do OpenStreetMap. Nós mesmos escolhemos os lugares.',
     openGuide: 'Abrir guia →',
     resetView: 'Mostrar tudo',
-    legend: { park: 'Parque nacional', aurora: 'Observação de aurora', trail: 'Início de trilha', wildlife: 'Fauna' },
+    legend: { park: 'Parque nacional', aurora: 'Observação de aurora boreal', trail: 'Início de trilha', wildlife: 'Fauna' },
     pins: [
       { name: 'PN Urho Kekkonen', note: '2.º maior parque da Finlândia · acesso: Saariselkä' },
       { name: 'PN Pallas-Yllästunturi', note: 'Trilha Hetta–Pallas, cerca de 50 km · acessos: Hetta, Muonio' },
@@ -85,7 +85,7 @@ export const PTBR_OVERRIDES: DeepPartial<SectionCopy> = {
       { name: 'PN Pyhä-Luosto', note: 'Árvores de até cerca de 400 anos · mina de ametista' },
       { name: 'Inari', note: 'Centro da cultura sámi · pouca poluição luminosa · horizonte aberto sobre o lago' },
       { name: 'Utsjoki', note: 'O município mais ao norte da Finlândia · cerca de 52 dias de kaamos' },
-      { name: 'Kilpisjärvi', note: 'Tríplice fronteira · aurora em cerca de 75% das noites escuras (FMI)' },
+      { name: 'Kilpisjärvi', note: 'Tríplice fronteira · aurora boreal em cerca de 75% das noites escuras (FMI)' },
       { name: 'Enontekiö', note: 'Entre os céus mais escuros da Finlândia nos mapas de poluição luminosa' },
       { name: 'Hetta', note: 'A trilha para Pallas começa aqui' },
       { name: 'Ruka / Oulanka', note: 'Karhunkierros de 81 km · pontes suspensas e corredeiras · Kuusamo, logo ao sul da Lapônia' },
@@ -117,7 +117,7 @@ export const PTBR_OVERRIDES: DeepPartial<SectionCopy> = {
         { value: '30%', primary: 'da Finlândia', body: 'é a região da Lapônia, 100.367 km²' },
         { value: '7', primary: 'parques nacionais', body: 'cerca de 6.900 km² na região da Lapônia' },
         { value: '70+', primary: 'dias de sol da meia-noite', body: 'Utsjoki, de meados de maio ao fim de julho' },
-        { value: '75%', primary: 'das noites limpas', body: 'têm aurora em Kilpisjärvi (FMI)' },
+        { value: '75%', primary: 'das noites limpas', body: 'têm aurora boreal em Kilpisjärvi (FMI)' },
       ],
     },
     featured: {
@@ -138,7 +138,7 @@ export const PTBR_OVERRIDES: DeepPartial<SectionCopy> = {
           cta: 'Leia sobre os animais',
         },
         {
-          tag: 'Aurora',
+          tag: 'Aurora boreal',
           title: 'Aurora boreal',
           blurb: 'Quando e onde dá para ver a aurora boreal, e o que levar.',
           cta: 'Leia sobre a aurora boreal',
@@ -240,11 +240,11 @@ export const PTBR_OVERRIDES: DeepPartial<SectionCopy> = {
       eyebrow: 'Perguntas frequentes',
       h2: 'Aurora boreal na Lapônia, perguntas frequentes',
       items: [
-        { q: 'Que índice Kp é preciso para ver a aurora na Lapônia?', a: 'No norte da Lapônia, Kp 1 ou 2 muitas vezes já basta quando o céu está limpo. Em Rovaniemi geralmente é preciso Kp 3. Céu limpo é mais importante do que um número alto.' },
+        { q: 'Que índice Kp é preciso para ver a aurora boreal na Lapônia?', a: 'No norte da Lapônia, Kp 1 ou 2 muitas vezes já basta quando o céu está limpo. Em Rovaniemi geralmente é preciso Kp 3. Céu limpo é mais importante do que um número alto.' },
         { q: 'Qual é o melhor mês para ver a aurora boreal na Lapônia?', a: 'Setembro e março são bons. Nesses meses costuma haver muita aurora boreal, e o tempo é mais ameno do que no meio do inverno. Dezembro e janeiro são os meses mais escuros, mas muitas vezes o céu está nublado.' },
-        { q: 'Dá para ver a aurora em Rovaniemi?', a: 'Dá, quando o céu está limpo. Vá para longe das luzes da cidade, por exemplo até a margem de um lago. Em Inari e Utsjoki a chance é maior.' },
-        { q: 'Em que horário da noite a aurora é mais ativa?', a: 'Na maioria das vezes por volta da meia-noite, umas duas horas antes e depois. Ela pode aparecer a qualquer momento enquanto estiver escuro, então olhe para fora mais de uma vez.' },
-        { q: 'É preciso reservar um tour ou dá para ver a aurora por conta própria?', a: 'Você pode vê-la por conta própria, se conseguir chegar a um lugar escuro. Um guia ajuda em uma noite nublada, porque dirige até onde o céu está limpo.' },
+        { q: 'Dá para ver a aurora boreal em Rovaniemi?', a: 'Dá, quando o céu está limpo. Vá para longe das luzes da cidade, por exemplo até a margem de um lago. Em Inari e Utsjoki a chance é maior.' },
+        { q: 'Em que horário da noite a aurora boreal é mais ativa?', a: 'Na maioria das vezes por volta da meia-noite, umas duas horas antes e depois. Ela pode aparecer a qualquer momento enquanto estiver escuro, então olhe para fora mais de uma vez.' },
+        { q: 'É preciso reservar um tour ou dá para ver a aurora boreal por conta própria?', a: 'Você pode vê-la por conta própria, se conseguir chegar a um lugar escuro. Um guia ajuda em uma noite nublada, porque dirige até onde o céu está limpo.' },
       ],
     },
   },
@@ -273,7 +273,7 @@ export const PTBR_OVERRIDES: DeepPartial<SectionCopy> = {
     days: [
       { day: 'Etapa 1', title: 'Hetta → Pyhäkero', body: 'Saindo de Hetta, atravessa-se o lago Ounasjärvi de barco. Reserve o transporte com antecedência, porque é um serviço particular. Da margem, a trilha sobe pela floresta até a cabana de Pyhäkero.', note: 'Pyhäkero. Cabana aberta' },
       { day: 'Etapa 2', title: 'Pyhäkero → Sioskuru', body: 'A trilha sobe para o fell aberto. Com neblina, siga as marcações com muita atenção, e não comece a caminhada durante uma tempestade.', note: 'Sioskuru. Cabana aberta e cabana com reserva' },
-      { day: 'Etapa 3', title: 'Sioskuru → Hannukuru', body: 'A trilha desce aos desfiladeiros e volta a subir para o fell. Hannukuru fica na metade da trilha, e muita gente dorme lá.', note: 'Hannukuru. Cabana aberta e cabana com reserva' },
+      { day: 'Etapa 3', title: 'Sioskuru → Hannukuru', body: 'A trilha desce aos desfiladeiros e volta a subir para o fell. As cabanas de Hannukuru ficam ao longo da trilha sinalizada, e é permitido dormir nelas. É proibido entrar no desfiladeiro ao lado.', note: 'Hannukuru. Cabana aberta e cabana com reserva' },
       { day: 'Etapa 4', title: 'Hannukuru → Nammalakuru → Pallas', body: 'O último trecho passa por Nammalakuru e vai até Pallas. No caminho fica o Taivaskero, com 807 metros de altura.', note: 'Nammalakuru. Cabana aberta e cabana com reserva' },
     ],
     differentlyH3: 'Antes de partir',
@@ -406,7 +406,7 @@ export const PTBR_OVERRIDES: DeepPartial<SectionCopy> = {
     ruskaWeek4Suffix: ' (veja ',
     ruskaWeek4SuffixLink: 'o Karhunkierros, etapa por etapa',
     ruskaWeek5Suffix: ' Veja ',
-    ruskaWeek5SuffixLink: 'como se desenrola uma noite de aurora',
+    ruskaWeek5SuffixLink: 'como se desenrola uma noite de aurora boreal',
     bookingH3: 'Antes de reservar',
     bookingItems: [
       'Reserve cedo a hospedagem de setembro. Saariselkä, Hetta e Pallas têm muita gente nessa época.',
@@ -493,7 +493,7 @@ export const PTBR_OVERRIDES: DeepPartial<SectionCopy> = {
       items: [
         { q: 'Quanto tempo leva o Karhunkierros (Trilha do Urso)?', a: 'A maioria das pessoas leva 4–6 dias. A trilha tem 81 quilômetros. Se você tem pouco tempo, faça o Pieni Karhunkierros. São 12 quilômetros.' },
         { q: 'Qual é a trilha mais popular da Lapônia?', a: 'A trilha longa mais conhecida da Lapônia vai de Hetta a Pallas e tem cerca de 50 quilômetros. O Karhunkierros é igualmente conhecido, mas a maior parte dele fica em Kuusamo.' },
-        { q: 'É preciso reservar os refúgios com antecedência?', a: 'A cabana aberta não pode ser reservada e é gratuita. Ela pode estar cheia, então leve barraca. Já a cabana com reserva você reserva e paga com antecedência em eraluvat.fi.' },
+        { q: 'É preciso reservar as cabanas com antecedência?', a: 'A cabana aberta não pode ser reservada e é gratuita. Ela pode estar cheia, então leve barraca. Já a cabana com reserva você reserva e paga com antecedência em eraluvat.fi.' },
         { q: 'Qual é a altura do ponto mais alto da Finlândia, e dá para chegar a pé?', a: 'O ponto mais alto da Finlândia fica na encosta do Halti, a 1.324 metros. De Kilpisjärvi até lá são cerca de 55 quilômetros em cada sentido, e a travessia dura 6–8 dias. A trilha é exigente.' },
         { q: 'Qual é a melhor época para fazer trilhas na Lapônia?', a: 'De meados de junho ao fim de setembro. Em julho faz calor, mas há muitos mosquitos. Em setembro há cores de outono, e à noite a temperatura pode ficar abaixo de zero.' },
       ],
@@ -501,7 +501,7 @@ export const PTBR_OVERRIDES: DeepPartial<SectionCopy> = {
   },
   conservation: {
     metaTitle: "Conservação da natureza na Lapônia finlandesa",
-    metaDescription: "Quem cuida da natureza da Lapônia. Metsähallitus, a associação de conservação SLL, o WWF e o Parlamento Sámi, e o que permite o direito de acesso à natureza.",
+    metaDescription: "Quem cuida da natureza da Lapônia e o que você pode fazer em uma área protegida. Metsähallitus, a associação SLL, o direito de acesso e as áreas restritas.",
     hero: {
       alt: 'Pinheiros mortos e vivos na floresta antiga do Kivitunturi, em Savukoski',
       eyebrow: 'Guia',

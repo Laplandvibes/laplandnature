@@ -238,7 +238,7 @@ export const SV_OVERRIDES: DeepPartial<SectionCopy> = {
     days: [
       { day: 'Etapp 1', title: 'Hetta → Pyhäkero', body: 'Från Hetta åker du båt över Ounasjärvi. Boka överfarten i förväg, för båten är privat. Från stranden går stigen upp genom skogen till stugan Pyhäkero.', note: 'Pyhäkero. Ödestuga' },
       { day: 'Etapp 2', title: 'Pyhäkero → Sioskuru', body: 'Leden går upp på kalfjället. Följ markeringarna noga i dimma, och ge dig inte av i storm.', note: 'Sioskuru. Ödestuga och bokningsstuga' },
-      { day: 'Etapp 3', title: 'Sioskuru → Hannukuru', body: 'Stigen går ner i raviner och upp på fjället igen. Hannukuru ligger halvvägs, och många övernattar där.', note: 'Hannukuru. Ödestuga och bokningsstuga' },
+      { day: 'Etapp 3', title: 'Sioskuru → Hannukuru', body: 'Stigen går ner i raviner och upp på fjället igen. Stugorna i Hannukuru ligger längs den markerade leden, och du får övernatta i dem. Du får inte gå in i ravinen intill.', note: 'Hannukuru. Ödestuga och bokningsstuga' },
       { day: 'Etapp 4', title: 'Hannukuru → Nammalakuru → Pallas', body: 'Den sista sträckan går förbi Nammalakuru till Pallas. På vägen ligger Taivaskero, som är 807 meter högt.', note: 'Nammalakuru. Ödestuga och bokningsstuga' },
     ],
     differentlyH3: 'Innan du ger dig av',
@@ -466,7 +466,7 @@ export const SV_OVERRIDES: DeepPartial<SectionCopy> = {
   },
   conservation: {
     metaTitle: "Naturvård i Lappland. Vem som skyddar vildmarken",
-    metaDescription: "Vem som sköter naturen och nationalparkerna i Lappland. Metsähallitus, Finlands naturskyddsförbund, WWF och Sametinget samt vad allemansrätten tillåter.",
+    metaDescription: "Vem som sköter naturen i Lappland och vad du får göra i ett skyddsområde. Metsähallitus, naturskyddsförbundet, allemansrätten och begränsningsområden.",
     hero: {
       eyebrow: 'Guide',
       title: 'Naturvård',

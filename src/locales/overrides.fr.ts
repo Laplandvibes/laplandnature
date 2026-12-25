@@ -238,7 +238,7 @@ export const FR_OVERRIDES: DeepPartial<SectionCopy> = {
     days: [
       { day: 'Étape 1', title: 'Hetta → Pyhäkero', body: 'Depuis Hetta, on traverse le lac Ounasjärvi en bateau. Réservez le trajet à l’avance, car c’est un service privé. Depuis la rive, le sentier monte à travers la forêt jusqu’au refuge de Pyhäkero.', note: 'Pyhäkero. Refuge libre' },
       { day: 'Étape 2', title: 'Pyhäkero → Sioskuru', body: 'L’itinéraire monte sur le fjäll dénudé. Dans le brouillard, suivez les balises avec attention, et ne partez pas pendant une tempête.', note: 'Sioskuru. Refuge libre et refuge sur réservation' },
-      { day: 'Étape 3', title: 'Sioskuru → Hannukuru', body: 'Le sentier descend dans des gorges puis remonte sur le fjäll. Hannukuru est à mi-parcours, et beaucoup de gens y passent la nuit.', note: 'Hannukuru. Refuge libre et refuge sur réservation' },
+      { day: 'Étape 3', title: 'Sioskuru → Hannukuru', body: 'Le sentier descend dans des gorges puis remonte sur le fjäll. Les refuges de Hannukuru se trouvent le long de l’itinéraire balisé, et vous pouvez y passer la nuit. Il est interdit d’entrer dans la gorge voisine.', note: 'Hannukuru. Refuge libre et refuge sur réservation' },
       { day: 'Étape 4', title: 'Hannukuru → Nammalakuru → Pallas', body: 'Le dernier tronçon passe par Nammalakuru et mène à Pallas. En chemin se trouve le Taivaskero, haut de 807 mètres.', note: 'Nammalakuru. Refuge libre et refuge sur réservation' }
     ],
     differentlyH3: 'Avant de partir',
@@ -333,7 +333,7 @@ export const FR_OVERRIDES: DeepPartial<SectionCopy> = {
       h2: 'Observation de la faune en Laponie, questions fréquentes',
       items: [
         { q: 'Quand peut-on voir des ours bruns en Laponie finlandaise ?', a: 'Du printemps à l’automne. Les affûts se trouvent à Kuusamo et à Suomussalmi, au sud de la limite de la Laponie. Bear Kuusamo est ouvert du 1ᵉʳ mai au 30 septembre. Pour les autres, la saison varie.' },
-        { q: 'Quelles sont mes chances de vraiment voir un ours depuis un affût ?', a: 'Ce n’est jamais certain. Les entreprises donnent leurs propres chiffres, et il n’existe pas de statistiques indépendantes. Vos chances sont meilleures la nuit que le soir.' },
+        { q: 'Quelles sont mes chances de voir un ours depuis un affût ?', a: 'Ce n’est jamais certain. Les entreprises donnent leurs propres chiffres, et il n’existe pas de statistiques indépendantes. Vos chances sont meilleures la nuit que le soir.' },
         { q: 'Combien y a-t-il de rennes en Laponie, et sont-ils sauvages ?', a: 'La Finlande compte environ 180 000 rennes. Ils ne sont pas sauvages, car chacun a un propriétaire et une marque à l’oreille. En été, les rennes circulent librement.' },
         { q: 'Quel est l\'animal le plus rare de Laponie ?', a: 'Le renard polaire et le harfang des neiges sont en danger critique d’extinction en Finlande. Le glouton est lui aussi menacé.' },
         { q: 'Combien coûte un affût d\'observation des ours ?', a: 'Le prix dépend de la durée, une soirée ou une nuit dans l’affût. Consultez-le sur le site de l’entreprise et vérifiez si le transport et les repas sont compris.' },
@@ -466,7 +466,7 @@ export const FR_OVERRIDES: DeepPartial<SectionCopy> = {
   },
   conservation: {
     metaTitle: "Protection de la nature en Laponie finlandaise",
-    metaDescription: "Qui protège la nature en Laponie. Metsähallitus, l’association de protection SLL, le WWF et le Parlement sami, et ce que permet le droit d’accès à la nature.",
+    metaDescription: "Qui protège la nature en Laponie et ce que vous pouvez faire dans une aire protégée. Metsähallitus, association SLL, droit d’accès et zones réglementées.",
     hero: {
       alt: 'Pins morts et vivants dans la vieille forêt du Kivitunturi, à Savukoski',
       eyebrow: 'Guide',

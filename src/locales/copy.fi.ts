@@ -381,7 +381,7 @@ const fi: SectionCopy = {
       {
         day: 'Osuus 3',
         title: 'Sioskuru → Hannukuru',
-        body: 'Polku laskee kuruihin ja nousee taas tunturiin. Hannukuru on reitin puolivälissä, ja moni yöpyy siellä.',
+        body: 'Polku laskee kuruihin ja nousee taas tunturiin. Hannukurun tuvat ovat merkityn reitin varrella ja niissä saa yöpyä. Viereiseen kuruun ei saa mennä.',
         note: 'Hannukuru. Autiotupa ja varaustupa',
       },
       {
@@ -865,7 +865,7 @@ const fi: SectionCopy = {
   },
   conservation: {
     metaTitle: "Luonnonsuojelu Lapissa. Kuka erämaita hoitaa",
-    metaDescription: "Kuka hoitaa Lapin luontoa ja puistoja. Metsähallitus, Suomen luonnonsuojeluliitto, WWF Suomi ja Saamelaiskäräjät sekä mitä jokaisenoikeudet sallivat.",
+    metaDescription: "Kuka hoitaa Lapin luontoa ja mitä saat tehdä suojelualueella. Metsähallitus, luonnonsuojeluliitto, jokaisenoikeudet ja rajoitusalueet.",
     hero: {
       alt: 'Kelo ja elävä mänty Kivitunturin vanhassa metsässä Savukoskella',
       eyebrow: 'Opas',

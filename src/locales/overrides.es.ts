@@ -34,7 +34,7 @@ export const ES_OVERRIDES: DeepPartial<SectionCopy> = {
     h2Line2: 'cuando hay algo que contar.',
     lead: 'Enviamos un boletín cuando cambia la estación en Laponia. Hablamos de los colores de otoño, la primera nieve, las auroras boreales y la nieve de primavera.',
     benefits: [
-      { title: 'La temporada de auroras', body: 'Cuándo empieza la temporada oscura y dónde suele estar despejado el cielo. Consulte la previsión de la noche en la web del Instituto Meteorológico de Finlandia.' },
+      { title: 'La temporada de auroras boreales', body: 'Cuándo empieza la temporada oscura y dónde suele estar despejado el cielo. Consulte la previsión de la noche en la web del Instituto Meteorológico de Finlandia.' },
       { title: 'Senderos y refugios', body: 'Cuándo empiezan los colores de otoño, cuándo se pueden reservar cabañas y cómo aguanta el peso la nieve de primavera.' },
       { title: 'Fauna', body: 'Cuándo abren los hides de osos y cuándo se reúnen los renos para la separación.' },
       { title: 'Novedades en el sitio', body: 'Nuevas guías y noticias sobre la naturaleza de Laponia.' },
@@ -53,7 +53,7 @@ export const ES_OVERRIDES: DeepPartial<SectionCopy> = {
     h: 'Recíbalo desde Laponia.',
     lead: 'Hablamos de las auroras boreales, los renos, el deshielo y el estado de las rutas.',
     bullets: [
-      'Cuándo se abre la ventana de la aurora',
+      'Cuándo se abre la ventana de la aurora boreal',
       'A qué parque nacional conviene ir ahora',
       'Calendario de senderismo y cuándo reservar',
     ],
@@ -76,7 +76,7 @@ export const ES_OVERRIDES: DeepPartial<SectionCopy> = {
     foot: 'El mapa es de OpenStreetMap. Los lugares los hemos elegido nosotros.',
     openGuide: 'Abrir guía →',
     resetView: 'Mostrar todo',
-    legend: { park: 'Parque nacional', aurora: 'Observación de aurora', trail: 'Inicio de ruta', wildlife: 'Fauna' },
+    legend: { park: 'Parque nacional', aurora: 'Observación de auroras boreales', trail: 'Inicio de ruta', wildlife: 'Fauna' },
     pins: [
       { name: 'PN Urho Kekkonen', note: '2.º parque más grande de Finlandia · acceso: Saariselkä' },
       { name: 'PN Pallas-Yllästunturi', note: 'Sendero Hetta–Pallas, unos 50 km · accesos: Hetta, Muonio' },
@@ -85,7 +85,7 @@ export const ES_OVERRIDES: DeepPartial<SectionCopy> = {
       { name: 'PN Pyhä-Luosto', note: 'Árboles de hasta unos 400 años · mina de amatista' },
       { name: 'Inari', note: 'Centro de la cultura sami · poca contaminación lumínica · horizonte abierto sobre el lago' },
       { name: 'Utsjoki', note: 'El municipio más septentrional de Finlandia · unos 52 días de kaamos' },
-      { name: 'Kilpisjärvi', note: 'Punto de los tres países · aurora en cerca del 75 % de las noches oscuras (FMI)' },
+      { name: 'Kilpisjärvi', note: 'Punto de los tres países · auroras boreales en cerca del 75 % de las noches oscuras (FMI)' },
       { name: 'Enontekiö', note: 'Entre los cielos más oscuros de Finlandia según los mapas de contaminación lumínica' },
       { name: 'Hetta', note: 'Aquí empieza la ruta a Pallas' },
       { name: 'Ruka / Oulanka', note: 'Karhunkierros de 81 km · puentes colgantes y rápidos · Kuusamo, justo al sur de Laponia' },
@@ -117,7 +117,7 @@ export const ES_OVERRIDES: DeepPartial<SectionCopy> = {
         { value: '30 %', primary: 'de Finlandia', body: 'es la región de Laponia, 100 367 km²' },
         { value: '7', primary: 'parques nacionales', body: 'unos 6900 km² en la región de Laponia' },
         { value: '70+', primary: 'días de sol de medianoche', body: 'Utsjoki, de mediados de mayo a finales de julio' },
-        { value: '75 %', primary: 'de las noches despejadas', body: 'tienen aurora en Kilpisjärvi (FMI)' },
+        { value: '75 %', primary: 'de las noches despejadas', body: 'tienen auroras boreales en Kilpisjärvi (FMI)' },
       ],
     },
     featured: {
@@ -138,7 +138,7 @@ export const ES_OVERRIDES: DeepPartial<SectionCopy> = {
           cta: 'Lea sobre los animales',
         },
         {
-          tag: 'Aurora',
+          tag: 'Aurora boreal',
           title: 'Aurora boreal',
           blurb: 'Cuándo y dónde se ven auroras boreales, y qué llevar.',
           cta: 'Lea sobre auroras boreales',
@@ -241,7 +241,7 @@ export const ES_OVERRIDES: DeepPartial<SectionCopy> = {
       h2: 'Aurora boreal en Laponia, preguntas frecuentes',
       items: [
         {
-          q: '¿Qué índice Kp necesito para ver la aurora en Laponia?',
+          q: '¿Qué índice Kp necesito para ver auroras boreales en Laponia?',
           a: 'En el norte de Laponia suele bastar con Kp 1 o 2 cuando el cielo está despejado. En Rovaniemi normalmente hace falta Kp 3. Un cielo despejado importa más que un número alto.',
         },
         {
@@ -249,15 +249,15 @@ export const ES_OVERRIDES: DeepPartial<SectionCopy> = {
           a: 'Septiembre y marzo son buenos meses. Suele haber muchas auroras boreales y el tiempo es más suave que en pleno invierno. En diciembre y enero es cuando más oscuridad hay, pero a menudo está nublado.',
         },
         {
-          q: '¿Se puede ver la aurora desde Rovaniemi?',
+          q: '¿Se pueden ver auroras boreales desde Rovaniemi?',
           a: 'Sí, cuando el cielo está despejado. Aléjese mucho de las luces de la ciudad, por ejemplo hasta la orilla de un lago. En Inari y Utsjoki hay más posibilidades.',
         },
         {
-          q: '¿A qué hora de la noche es más activa la aurora?',
+          q: '¿A qué hora de la noche son más activas las auroras boreales?',
           a: 'Lo más habitual es alrededor de la medianoche, un par de horas antes y después. Pueden aparecer en cualquier momento mientras esté oscuro, así que mire afuera más de una vez.',
         },
         {
-          q: '¿Hace falta reservar un tour o se puede ver la aurora por cuenta propia?',
+          q: '¿Hace falta reservar un tour o se pueden ver auroras boreales por cuenta propia?',
           a: 'Puede verlas por su cuenta si llega a un lugar oscuro. Un guía es útil en una noche nublada, porque conduce hasta donde está despejado.',
         },
       ],
@@ -288,7 +288,7 @@ export const ES_OVERRIDES: DeepPartial<SectionCopy> = {
     days: [
       { day: 'Etapa 1', title: 'Hetta → Pyhäkero', body: 'Desde Hetta se cruza en barca el lago Ounasjärvi. Reserve el trayecto con antelación, porque es un servicio privado. Desde la orilla, el sendero sube por el bosque hasta la cabaña de Pyhäkero.', note: 'Pyhäkero. Cabaña libre' },
       { day: 'Etapa 2', title: 'Pyhäkero → Sioskuru', body: 'La ruta sube al fell abierto. Con niebla, siga las señales con mucha atención, y no se ponga en marcha con tormenta.', note: 'Sioskuru. Cabaña libre y cabaña de reserva' },
-      { day: 'Etapa 3', title: 'Sioskuru → Hannukuru', body: 'El sendero baja a las gargantas y vuelve a subir al fell. Hannukuru está a mitad de la ruta, y muchos pasan allí la noche.', note: 'Hannukuru. Cabaña libre y cabaña de reserva' },
+      { day: 'Etapa 3', title: 'Sioskuru → Hannukuru', body: 'El sendero baja a las gargantas y vuelve a subir al fell. Las cabañas de Hannukuru están junto a la ruta señalizada y se puede dormir en ellas. Está prohibido entrar en la garganta contigua.', note: 'Hannukuru. Cabaña libre y cabaña de reserva' },
       { day: 'Etapa 4', title: 'Hannukuru → Nammalakuru → Pallas', body: 'El último tramo pasa por Nammalakuru y llega a Pallas. Por el camino está Taivaskero, de 807 metros de altura.', note: 'Nammalakuru. Cabaña libre y cabaña de reserva' },
     ],
     differentlyH3: 'Antes de salir',
@@ -402,7 +402,7 @@ export const ES_OVERRIDES: DeepPartial<SectionCopy> = {
           a: 'De primavera a otoño. Los hides están en Kuusamo y Suomussalmi, al sur del límite de Laponia. Bear Kuusamo abre del 1 de mayo al 30 de septiembre. La temporada de los demás varía.',
         },
         {
-          q: '¿Qué probabilidades tengo de ver realmente un oso desde un hide?',
+          q: '¿Qué probabilidades tengo de ver un oso desde un hide?',
           a: 'No está garantizado. Las empresas dan sus propias cifras y no hay estadísticas independientes. De noche hay más posibilidades que por la tarde.',
         },
         {
@@ -451,7 +451,7 @@ export const ES_OVERRIDES: DeepPartial<SectionCopy> = {
     ruskaWeek4Suffix: ' (vea ',
     ruskaWeek4SuffixLink: 'el Karhunkierros, etapa a etapa',
     ruskaWeek5Suffix: ' Vea ',
-    ruskaWeek5SuffixLink: 'cómo transcurre una noche de aurora',
+    ruskaWeek5SuffixLink: 'cómo transcurre una noche de auroras boreales',
     bookingH3: 'Antes de reservar',
     bookingItems: [
       'Reserve con tiempo el alojamiento de septiembre. En Saariselkä, Hetta y Pallas hay mucha gente en esas fechas.',
@@ -560,7 +560,7 @@ export const ES_OVERRIDES: DeepPartial<SectionCopy> = {
           a: 'La ruta larga más conocida de Laponia va de Hetta a Pallas y tiene unos 50 kilómetros. El Karhunkierros es igual de conocido, pero la mayor parte está en Kuusamo.',
         },
         {
-          q: '¿Hay que reservar los refugios con antelación?',
+          q: '¿Hay que reservar las cabañas con antelación?',
           a: 'La cabaña libre no se puede reservar y es gratuita. Puede estar llena, así que lleve una tienda de campaña. La cabaña de reserva se reserva y se paga con antelación en eraluvat.fi.',
         },
         {
@@ -576,7 +576,7 @@ export const ES_OVERRIDES: DeepPartial<SectionCopy> = {
   },
   conservation: {
     metaTitle: "Conservación de la naturaleza en la Laponia finlandesa",
-    metaDescription: "Quién cuida la naturaleza de Laponia. Metsähallitus, la asociación ecologista SLL, WWF y el Parlamento sami, y qué permite el derecho de acceso a la naturaleza.",
+    metaDescription: "Quién cuida la naturaleza de Laponia y qué puede hacer en un área protegida. Metsähallitus, la asociación SLL, el derecho de acceso y las zonas restringidas.",
     hero: {
       alt: 'Pinos muertos y vivos en el bosque viejo del Kivitunturi, en Savukoski',
       eyebrow: 'Guía',

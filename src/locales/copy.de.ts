@@ -371,7 +371,7 @@ const de: SectionCopy = {
       {
         day: 'Etappe 3',
         title: 'Sioskuru → Hannukuru',
-        body: 'Der Pfad führt hinab in Schluchten und wieder hinauf auf den Fjäll. Hannukuru liegt auf halber Strecke, und viele übernachten dort.',
+        body: 'Der Pfad führt hinab in Schluchten und wieder hinauf auf den Fjäll. Die Hütten von Hannukuru liegen am markierten Weg, und Sie dürfen dort übernachten. Die Schlucht daneben dürfen Sie nicht betreten.',
         note: 'Hannukuru. Offene Hütte und Reservierungshütte',
       },
       {
@@ -855,7 +855,7 @@ const de: SectionCopy = {
   },
   conservation: {
     metaTitle: "Naturschutz in Finnisch-Lappland",
-    metaDescription: "Wer sich um Natur und Nationalparks in Lappland kümmert. Metsähallitus, der Finnische Naturschutzbund, WWF und Sámi-Parlament sowie das Jedermannsrecht.",
+    metaDescription: "Wer sich um Lapplands Natur kümmert und was im Schutzgebiet erlaubt ist. Metsähallitus, Naturschutzbund, Jedermannsrecht und Sperrgebiete.",
     hero: {
       alt: 'Tote und lebende Kiefern im alten Wald des Kivitunturi in Savukoski',
       eyebrow: 'Reiseführer',
