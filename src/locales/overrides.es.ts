@@ -8,7 +8,7 @@ export const ES_OVERRIDES: DeepPartial<SectionCopy> = {
   heroParks: {
     title: '¿Qué parque nacional\u00A0elegir?',
     lead: 'Vea el tiempo, la nieve y la posibilidad de auroras boreales esta noche en cinco parques nacionales.',
-    listLabel: 'Parques nacionales de Laponia',
+    listLabel: 'Parques nacionales de Laponia. Senderos y mejor época',
     names: ['Urho Kekkonen', 'Pallas-Yllästunturi', 'Lemmenjoki', 'Riisitunturi', 'Pyhä-Luosto'],
     alts: ['Parque nacional de Urho Kekkonen en invierno', 'Parque nacional de Pallas-Yllästunturi en invierno', 'Parque nacional de Lemmenjoki en invierno', 'Parque nacional de Riisitunturi en invierno', 'Parque nacional de Pyhä-Luosto en invierno'],
     stayCta: 'Alojamiento en {kyla}',
@@ -534,7 +534,7 @@ export const ES_OVERRIDES: DeepPartial<SectionCopy> = {
       { name: 'Sendero Hetta–Pallas', description: 'De Hetta a Pallas por fells abiertos. Por el camino hay cabañas. Solo se permite hacer la ruta cuando no hay nieve.', distance: 'unos 50 km', duration: '3–4 días', difficulty: 'Exigente' },
       { name: 'Karhunkierros (Senda del Oso)', description: 'De Hautajärvi a Ruka por el Parque nacional de Oulanka. Por el camino hay rápidos, puentes colgantes y valles fluviales.', distance: '81 km', duration: '4–6 días', difficulty: 'Exigente' },
       { name: 'Rutas de día de Saariselkä', description: 'Senderos señalizados alrededor de Saariselkä, Kiilopää y Kakslauttanen. Algunos son senderos cortos de naturaleza, y los más largos tienen unos 14 kilómetros.', distance: '1–14 km', duration: '1–6 horas', difficulty: 'Fácil' },
-      { name: 'Sendero del Halti: el punto más alto de Finlandia', description: 'Una travesía larga desde Kilpisjärvi hasta el Halti, a 1324 metros. El tiempo puede cambiar rápido y el teléfono no funciona en todas partes. No vaya si no sabe orientarse con mapa y brújula.', distance: 'unos 55 km solo ida', duration: '6–8 días ida y vuelta', difficulty: 'Muy exigente' },
+      { name: 'Sendero del Halti. El punto más alto de Finlandia', description: 'Una travesía larga desde Kilpisjärvi hasta el Halti, a 1324 metros. El tiempo puede cambiar rápido y el teléfono no funciona en todas partes. No vaya si no sabe orientarse con mapa y brújula.', distance: 'unos 55 km solo ida', duration: '6–8 días ida y vuelta', difficulty: 'Muy exigente' },
       { name: 'Garganta de Isokuru y circuito de Karhunjuomalampi', description: 'Un circuito en Pyhä. Se camina por el fondo de la garganta, sobre pasarelas de madera, hasta una cascada, y luego se suben 447 escalones. A la garganta también se puede llegar sin escaleras.', distance: '10 km (circuito)', duration: '3–4 horas', difficulty: 'Moderada' },
       { name: 'Sendero del Oro de Lemmenjoki', description: 'Un circuito por las tierras de los buscadores de oro. En verano se llega al punto de salida, Kultahamina, en barca desde Njurkulahti. Si hace también ese tramo a pie, la ruta tiene unos 62 kilómetros.', distance: '25,5 km (circuito)', duration: '1–2 días', difficulty: 'Moderada' },
     ],
@@ -576,7 +576,7 @@ export const ES_OVERRIDES: DeepPartial<SectionCopy> = {
   },
   conservation: {
     metaTitle: "Conservación de la naturaleza en la Laponia finlandesa",
-    metaDescription: "Metsähallitus gestiona el 85 % de las zonas de fjäll de Laponia y todos sus parques nacionales.",
+    metaDescription: "Quién cuida la naturaleza de Laponia. Metsähallitus, la asociación ecologista SLL, WWF y el Parlamento sami, y qué permite el derecho de acceso a la naturaleza.",
     hero: {
       alt: 'Pinos muertos y vivos en el bosque viejo del Kivitunturi, en Savukoski',
       eyebrow: 'Guía',
@@ -759,7 +759,7 @@ export const ES_OVERRIDES: DeepPartial<SectionCopy> = {
   },
   privacy: {
     metaTitle: 'Política de privacidad',
-    metaDescription: 'Cómo trata LaPeso Oy (LaplandNature) los datos personales: altas de boletín, analítica y cookies de afiliación. Conforme al RGPD / ePrivacy.',
+    metaDescription: 'Cómo trata LaPeso Oy (LaplandNature) los datos personales. Altas de boletín, analítica y cookies de afiliación. Conforme al RGPD / ePrivacy.',
   },
   terms: {
     metaTitle: 'Condiciones de uso',

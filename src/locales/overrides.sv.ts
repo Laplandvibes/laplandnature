@@ -466,7 +466,7 @@ export const SV_OVERRIDES: DeepPartial<SectionCopy> = {
   },
   conservation: {
     metaTitle: "Naturvård i Lappland. Vem som skyddar vildmarken",
-    metaDescription: "Metsähallitus förvaltar 85 % av Lapplands fjällområden och alla dess nationalparker. Plus SLL, WWF Finland, Sametinget och vad allemansrätten tillåter.",
+    metaDescription: "Vem som sköter naturen och nationalparkerna i Lappland. Metsähallitus, Finlands naturskyddsförbund, WWF och Sametinget samt vad allemansrätten tillåter.",
     hero: {
       eyebrow: 'Guide',
       title: 'Naturvård',
@@ -607,7 +607,7 @@ export const SV_OVERRIDES: DeepPartial<SectionCopy> = {
   },
   privacy: {
     metaTitle: 'Integritetspolicy',
-    metaDescription: 'Hur LaPeso Oy (LaplandNature) behandlar personuppgifter: nyhetsbrevsanmälningar, analys och affiliatecookies. GDPR / ePrivacy-förenligt.',
+    metaDescription: 'Hur LaPeso Oy (LaplandNature) behandlar personuppgifter. Nyhetsbrevsanmälningar, analys och affiliatecookies. GDPR / ePrivacy-förenligt.',
   },
   terms: {
     metaTitle: 'Användarvillkor',

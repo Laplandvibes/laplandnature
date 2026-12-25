@@ -816,7 +816,7 @@ export const NL_OVERRIDES: DeepPartial<SectionCopy> = {
   },
   conservation: {
     metaTitle: "Natuurbehoud in Fins Lapland",
-    metaDescription: "Metsähallitus beheert 85 % van de fjällgebieden van Lapland en al zijn nationale parken.",
+    metaDescription: "Wie de natuur en de parken in Lapland beheert. Metsähallitus, natuurvereniging SLL, WWF Finland en het Sámi-parlement, en wat het allemansrecht toestaat.",
     hero: {
       alt: 'Dode en levende dennen in het oude bos van de Kivitunturi in Savukoski',
       eyebrow: 'Reisgids',
@@ -1043,7 +1043,7 @@ export const NL_OVERRIDES: DeepPartial<SectionCopy> = {
   },
   privacy: {
     metaTitle: 'Privacybeleid',
-    metaDescription: 'Hoe LaPeso Oy (LaplandNature) persoonsgegevens verwerkt: nieuwsbriefaanmeldingen, analytics en affiliate-cookies. AVG / ePrivacy-conform.',
+    metaDescription: 'Hoe LaPeso Oy (LaplandNature) persoonsgegevens verwerkt. Nieuwsbriefaanmeldingen, analytics en affiliate-cookies. AVG / ePrivacy-conform.',
   },
   terms: {
     metaTitle: 'Gebruiksvoorwaarden',

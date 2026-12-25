@@ -8,7 +8,7 @@ export const IT_OVERRIDES: DeepPartial<SectionCopy> = {
   heroParks: {
     title: 'Quale parco nazionale\u00A0scegliere?',
     lead: 'Controlli il meteo, la neve e la possibilità di aurora boreale stanotte in cinque parchi nazionali.',
-    listLabel: 'Parchi nazionali della Lapponia',
+    listLabel: 'Parchi nazionali della Lapponia. Sentieri e quando andare',
     names: ['Urho Kekkonen', 'Pallas-Yllästunturi', 'Lemmenjoki', 'Riisitunturi', 'Pyhä-Luosto'],
     alts: ['Parco nazionale di Urho Kekkonen in inverno', 'Parco nazionale di Pallas-Yllästunturi in inverno', 'Parco nazionale di Lemmenjoki in inverno', 'Parco nazionale di Riisitunturi in inverno', 'Parco nazionale di Pyhä-Luosto in inverno'],
     stayCta: 'Alloggi a {kyla}',
@@ -466,7 +466,7 @@ export const IT_OVERRIDES: DeepPartial<SectionCopy> = {
   },
   conservation: {
     metaTitle: "Tutela della natura nella Lapponia finlandese",
-    metaDescription: "Metsähallitus gestisce l'85% delle aree di fjäll della Lapponia e tutti i suoi parchi nazionali.",
+    metaDescription: "Chi cura la natura della Lapponia. Metsähallitus, l’associazione ambientale SLL, il WWF e il Parlamento sami, e cosa permette il diritto di accesso alla natura.",
     hero: {
       alt: 'Pini morti e vivi nella vecchia foresta del Kivitunturi, a Savukoski',
       eyebrow: 'Guida',
@@ -607,7 +607,7 @@ export const IT_OVERRIDES: DeepPartial<SectionCopy> = {
   },
   privacy: {
     metaTitle: 'Informativa sulla privacy',
-    metaDescription: 'Come LaPeso Oy (LaplandNature) tratta i dati personali: iscrizioni alla newsletter, analytics e cookie di affiliazione. Conforme GDPR / ePrivacy.',
+    metaDescription: 'Come LaPeso Oy (LaplandNature) tratta i dati personali. Iscrizioni alla newsletter, analytics e cookie di affiliazione. Conforme GDPR / ePrivacy.',
   },
   terms: {
     metaTitle: 'Termini di utilizzo',

@@ -108,7 +108,7 @@ const COPY: Record<Lang, {
   cookiePolicy: string;
 }> = {
   en: {
-    h1: 'Privacy Policy',
+    h1: 'Privacy policy',
     lastUpdated: 'Last updated: December 2026',
     s1Title: '1. Controller',
     s1Body: () => <>LaPeso Oy (business ID 3309136-7), Finland. Email: <a href="mailto:info@laplandvibes.com" className="text-vibe-pink">info@laplandvibes.com</a></>,
@@ -188,7 +188,7 @@ const COPY: Record<Lang, {
     cookiePolicy: 'Cookie Policy →',
   },
   fi: {
-    h1: 'Tietosuojaseloste',
+    h1: 'Tietosuojakäytäntö',
     lastUpdated: 'Viimeksi päivitetty: joulukuu 2026',
     s1Title: '1. Rekisterinpitäjä',
     s1Body: () => <>LaPeso Oy (Y-tunnus 3309136-7), Suomi. Sähköposti: <a href="mailto:info@laplandvibes.com" className="text-vibe-pink">info@laplandvibes.com</a></>,
@@ -428,7 +428,7 @@ const COPY: Record<Lang, {
     cookiePolicy: 'クッキーポリシー →',
   },
   es: {
-    h1: 'Política de Privacidad',
+    h1: 'Política de privacidad',
     lastUpdated: 'Última actualización: diciembre de 2026',
     s1Title: '1. Responsable del Tratamiento',
     s1Body: () => <>LaPeso Oy (ID 3309136-7), Finlandia. Correo electrónico: <a href="mailto:info@laplandvibes.com" className="text-vibe-pink">info@laplandvibes.com</a></>,
@@ -508,7 +508,7 @@ const COPY: Record<Lang, {
     cookiePolicy: 'Política de Cookies →',
   },
   'pt-BR': {
-    h1: 'Política de Privacidade',
+    h1: 'Política de privacidade',
     lastUpdated: 'Última atualização: dezembro de 2026',
     s1Title: '1. Controlador',
     s1Body: () => <>LaPeso Oy (registro 3309136-7), Finlândia. E-mail: <a href="mailto:info@laplandvibes.com" className="text-vibe-pink">info@laplandvibes.com</a></>,
@@ -668,7 +668,7 @@ const COPY: Record<Lang, {
     cookiePolicy: 'Cookie 政策 →',
   },
   ko: {
-    h1: '개인정보 처리방침',
+    h1: '개인정보처리방침',
     lastUpdated: '최종 업데이트: 2026년 12월',
     s1Title: '1. 관리자',
     s1Body: () => <>LaPeso Oy(ID 3309136-7), 핀란드. 이메일: <a href="mailto:info@laplandvibes.com" className="text-vibe-pink">info@laplandvibes.com</a></>,
@@ -748,7 +748,7 @@ const COPY: Record<Lang, {
     cookiePolicy: '쿠키 정책 →',
   },
   fr: {
-    h1: 'Politique de Confidentialité',
+    h1: 'Politique de confidentialité',
     lastUpdated: 'Dernière mise à jour : décembre 2026',
     s1Title: '1. Responsable du traitement',
     s1Body: () => <>LaPeso Oy (n° 3309136-7), Finlande. Courriel : <a href="mailto:info@laplandvibes.com" className="text-vibe-pink">info@laplandvibes.com</a></>,
@@ -828,7 +828,7 @@ const COPY: Record<Lang, {
     cookiePolicy: 'Politique de Cookies →',
   },
   it: {
-    h1: 'Informativa sulla Privacy',
+    h1: 'Informativa sulla privacy',
     lastUpdated: 'Ultimo aggiornamento: dicembre 2026',
     s1Title: '1. Titolare del trattamento',
     s1Body: () => <>LaPeso Oy (ID 3309136-7), Finlandia. Email: <a href="mailto:info@laplandvibes.com" className="text-vibe-pink">info@laplandvibes.com</a></>,
@@ -1108,11 +1108,11 @@ export default function PrivacyContent({
     : lang === 'pt-BR' ? 'Política de Cookies'
     : lang === 'zh-CN' ? 'Cookie 政策'
     : lang === 'ko' ? '쿠키 정책'
-    : lang === 'fr' ? 'Politique de Cookies'
-    : lang === 'it' ? 'Informativa sui Cookie'
+    : lang === 'fr' ? 'Politique des cookies'
+    : lang === 'it' ? 'Informativa sui cookie'
     : lang === 'nl' ? 'Cookiebeleid'
     : lang === 'sv' ? 'cookiepolicy'
-    : 'Cookie Policy'
+    : 'Cookie policy'
   }</Link>;
   const unsubLink = <a href={hubUnsubscribeUrl(lang)} target="_blank" rel="noopener" className="text-vibe-pink">{
     lang === 'fi' ? 'peruutussivulta'
@@ -1886,7 +1886,7 @@ const META_PIXEL_PRIVACY: Record<Lang, MetaPixelPrivacyCopy> = {
     title: 'Meta pixel (Facebook and Instagram ads)',
     body1: 'If you accept cookies, this site loads the Meta pixel (ID 1492705142722059) from connect.facebook.net. Only laplandvibes.com and app.laplandvibes.com use it. We use it to measure how well our Facebook and Instagram ads work, that is, whether an ad brought a visitor to the site, and to help Meta show our ads to people who are more likely to be interested in them. The pixel sends Meta the address of the page and of the previous page (referrer), a page view event, details of your browser and device, your IP address, a timestamp, the ID in the _fbp cookie and, if you arrive from a Facebook or Instagram link with the click ID fbclid in its address (such as our ad), the click ID in the _fbc cookie. It sends no form content, no name and no email address (we do not use "advanced matching"), and the automatic collection of buttons and page metadata is switched off. If you are logged in to Facebook in the same browser, Meta can link this information to your account. If you decline cookies, the pixel script is not loaded and nothing is sent to Meta.',
     body2: (meta, ads) => <>LaPeso Oy and Meta Platforms Ireland Ltd (4 Grand Canal Square, Grand Canal Harbour, Dublin 2, Ireland) are joint controllers for collecting this data and transmitting it to Meta (Art. 26 GDPR and Meta's "Controller Addendum"). After that, Meta processes the data as an independent controller under its own {meta}. Meta may transfer data to the United States; Meta Platforms, Inc. is certified under the EU–US Data Privacy Framework. The legal basis is your consent (Art. 6(1)(a)). You can withdraw it at any time with the "Change cookie choice" button in our Cookie Policy, which also deletes the _fbp and _fbc cookies. You can manage your ad settings on Facebook in {ads}.</>,
-    metaPrivacy: 'Privacy Policy',
+    metaPrivacy: 'Privacy policy',
     adPrefs: 'Ad preferences',
     s6: "The Meta pixel's cookies _fbp, _fbc and fr last 90 days. How long Meta keeps the data it has received is decided by Meta under its own privacy policy.",
     s7Item: (n) => `Meta (Facebook, Instagram): measuring our ads, only after you accept cookies (joint controller, see section ${n})`,
@@ -1956,7 +1956,7 @@ const META_PIXEL_PRIVACY: Record<Lang, MetaPixelPrivacyCopy> = {
     title: 'Pixel da Meta (anúncios no Facebook e no Instagram)',
     body1: 'Se você aceitar os cookies, este site carrega o pixel da Meta (ID 1492705142722059) a partir de connect.facebook.net. Só laplandvibes.com e app.laplandvibes.com o utilizam. Nós o usamos para medir como funcionam nossos anúncios no Facebook e no Instagram, ou seja, se um anúncio trouxe um visitante ao site, e para ajudar a Meta a mostrar nossos anúncios a pessoas com mais chance de se interessar por eles. O pixel envia à Meta o endereço da página e o da página anterior (URL de referência), o evento "visualização de página", informações sobre o seu navegador e dispositivo, o seu endereço IP, um registro de data e hora, o identificador do cookie _fbp e, se você chegar por um link do Facebook ou do Instagram com o identificador de clique fbclid no endereço (por exemplo, pelo nosso anúncio), o identificador de clique do cookie _fbc. Ele não envia o conteúdo de formulários, o seu nome nem o seu endereço de e-mail (não usamos a "correspondência avançada" da Meta), e a coleta automática de botões e metadados da página está desativada. Se você tiver uma sessão do Facebook aberta no mesmo navegador, a Meta pode vincular essas informações à sua conta. Se você recusar os cookies, o script do pixel não é carregado e nada é enviado à Meta.',
     body2: (meta, ads) => <>A LaPeso Oy e a Meta Platforms Ireland Ltd (4 Grand Canal Square, Grand Canal Harbour, Dublin 2, Irlanda) são controladoras conjuntas na coleta desses dados e na sua transmissão à Meta (art. 26 do GDPR e o "Controller Addendum" da Meta). Depois disso, a Meta trata os dados como controladora independente, de acordo com a própria {meta}. A Meta pode transferir dados para os Estados Unidos; a Meta Platforms, Inc. é certificada no Quadro de Privacidade de Dados UE–EUA. A base legal é o seu consentimento (Art. 6(1)(a) GDPR / Art. 7º, I LGPD). Você pode retirá-lo a qualquer momento pelo botão "Alterar escolha de cookies" da nossa Política de Cookies, que também apaga os cookies _fbp e _fbc. Você pode gerenciar as suas configurações de anúncios do Facebook em {ads}.</>,
-    metaPrivacy: 'Política de Privacidade',
+    metaPrivacy: 'Política de privacidade',
     adPrefs: 'Preferências de anúncios',
     s6: 'Os cookies _fbp, _fbc e fr do pixel da Meta duram 90 dias. Por quanto tempo a Meta guarda os dados recebidos é decidido pela Meta de acordo com a própria política de privacidade.',
     s7Item: (n) => `Meta (Facebook, Instagram): medição dos nossos anúncios, só depois que você aceita os cookies (controladora conjunta; veja a seção ${n})`,

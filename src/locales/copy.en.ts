@@ -40,7 +40,7 @@ const en: SectionCopy = {
     errorPrefix: 'Could not subscribe',
     errorFallback: 'We could not add you. Try again or write to info@laplandvibes.com.',
     footnote: 'You can unsubscribe at any time from the link in the letter.',
-    privacyLink: 'Privacy Policy',
+    privacyLink: 'Privacy policy',
   },
   popup: {
     eyebrow: 'Before you go',
@@ -55,7 +55,7 @@ const en: SectionCopy = {
     sending: 'Sending…',
     placeholder: 'your@email.com',
     success: 'Open your email and confirm your subscription.',
-    privacy: 'Privacy Policy',
+    privacy: 'Privacy policy',
   },
   affiliateDisclosure: {
     body: 'Some links on this page route through go.laplandvibes.com and earn us a small commission if you book, at no extra cost to you. It never decides what we recommend.',
@@ -859,7 +859,7 @@ const en: SectionCopy = {
   },
   conservation: {
     metaTitle: "Conservation in Lapland. Who Protects the Wilderness",
-    metaDescription: "Metsähallitus manages 85% of Lapland's fell areas and all of its national parks. Plus SLL, WWF Finland, the Sámi Parliament and what Everyman's Right allows.",
+    metaDescription: "Who looks after nature in Lapland. Metsähallitus, the Finnish Association for Nature Conservation, WWF, the Sámi Parliament and what everyone’s rights allow.",
     hero: {
       eyebrow: 'Guide',
       title: 'Conservation',
@@ -1086,15 +1086,15 @@ const en: SectionCopy = {
     parks: 'National parks',
   },
   privacy: {
-    metaTitle: 'Privacy Policy',
-    metaDescription: 'How LaPeso Oy (LaplandNature) processes personal data: newsletter signups, analytics and affiliate cookies. GDPR / ePrivacy compliant.',
+    metaTitle: 'Privacy policy',
+    metaDescription: 'How LaPeso Oy (LaplandNature) processes personal data. Newsletter signups, analytics and affiliate cookies. GDPR / ePrivacy compliant.',
   },
   terms: {
-    metaTitle: 'Terms of Use',
+    metaTitle: 'Terms of use',
     metaDescription: 'Terms governing use of LaplandNature.com, content licensing, affiliate disclosures, and editorial standards. Operated by LaPeso Oy in Finland.',
   },
   cookie: {
-    metaTitle: 'Cookie Policy',
+    metaTitle: 'Cookie policy',
     metaDescription: 'What cookies LaplandNature.com uses, why, and how to manage them. GDPR / ePrivacy compliant cookie disclosures from LaPeso Oy.',
   },
 }

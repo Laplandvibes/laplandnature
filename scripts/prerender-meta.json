@@ -1,108 +1,108 @@
 {
   "/": {
     "en": {
-      "title": "Lapland Nature: Aurora, Parks & Wildlife Guide",
-      "description": "Finnish Lapland's arctic wilderness: seven national parks, aurora skies from late August to early April, the kaamos polar night and hiking trails up to 81 km."
+      "title": "Lapland Nature, Wildlife, National Parks and Aurora",
+      "description": "Finnish Lapland's arctic wilderness. Seven national parks, aurora skies from late August to early April, the kaamos polar night and hiking trails up to 81 km."
     },
     "fi": {
-      "title": "Lapin luonto: erämaat ja kansallispuistot",
-      "description": "Suomen Lapin erämaat: seitsemän kansallispuistoa, revontulet elokuun lopulta huhtikuun alkuun, kaamos ja vaellusreitit lyhyistä lenkeistä 81 kilometriin."
+      "title": "Lapin luonto, eläimet, erämaat ja kansallispuistot",
+      "description": "Suomen Lapin erämaat. Seitsemän kansallispuistoa, revontulet elokuun lopulta huhtikuun alkuun, kaamos ja vaellusreitit lyhyistä lenkeistä 81 kilometriin."
     },
     "de": {
-      "title": "Lapplands Natur: Wildnis & Nationalparks",
-      "description": "Finnisch-Lapplands arktische Wildnis: sieben Nationalparks, Nordlichter von Ende August bis Anfang April, die Polarnacht (Kaamos) und Wege bis 81 km."
+      "title": "Lapplands Natur, Nationalparks, Tiere und Wildnis",
+      "description": "Finnisch-Lapplands arktische Wildnis. Sieben Nationalparks, Nordlichter von Ende August bis Anfang April, die Polarnacht (Kaamos) und Wege bis 81 km."
     },
     "ja": {
-      "title": "ラップランドの自然：北極圏の原野、オーロラと国立公園",
+      "title": "フィンランド・ラップランドの自然、動物と国立公園",
       "description": "フィンランド・ラップランドの北極圏の原野。7つの国立公園、8月下旬から4月上旬まで続くオーロラの空、極夜カーモス、最長81kmのハイキングトレイル。"
     },
     "es": {
-      "title": "Naturaleza de Laponia: parques y aurora",
-      "description": "La naturaleza ártica de la Laponia finlandesa: siete parques nacionales, auroras de finales de agosto a abril, el kaamos y senderos de hasta 81 km."
+      "title": "Naturaleza de Laponia, parques nacionales, fauna y auroras",
+      "description": "La naturaleza ártica de la Laponia finlandesa. Siete parques nacionales, auroras de finales de agosto a principios de abril, kaamos y senderos de hasta 81 km."
     },
     "pt-BR": {
-      "title": "Natureza da Lapônia: parques e aurora",
-      "description": "A natureza ártica da Lapônia finlandesa: sete parques nacionais, auroras do fim de agosto ao início de abril, o kaamos e trilhas de até 81 km."
+      "title": "Natureza da Lapônia, animais, parques nacionais e aurora",
+      "description": "A natureza ártica da Lapônia finlandesa. Sete parques nacionais, auroras do fim de agosto ao início de abril, o kaamos e trilhas de até 81 km."
     },
     "zh-CN": {
-      "title": "拉普兰自然：北极荒野、极光与国家公园",
-      "description": "芬兰拉普兰的北极荒野：七座国家公园、八月下旬至四月初的极光季、kaamos 极夜，以及最长 81 公里的徒步步道。"
+      "title": "芬兰拉普兰自然，野生动物、极光与国家公园",
+      "description": "芬兰拉普兰的北极荒野。七座国家公园、八月下旬至四月初的极光季、kaamos 极夜，以及最长 81 公里的徒步步道。"
     },
     "ko": {
-      "title": "라플란드의 자연: 북극 자연, 오로라, 국립공원",
-      "description": "핀란드 라플란드의 북극 자연: 일곱 국립공원, 8월 말부터 4월 초까지 이어지는 오로라 시즌, 카모스(극야), 그리고 최장 81km의 하이킹 트레일."
+      "title": "핀란드 라플란드의 자연, 동물과 국립공원, 오로라",
+      "description": "핀란드 라플란드의 북극 자연. 일곱 국립공원, 8월 말부터 4월 초까지 이어지는 오로라 시즌, 카모스(극야), 그리고 최장 81km의 하이킹 트레일."
     },
     "fr": {
-      "title": "Nature de Laponie : parcs et aurore",
-      "description": "La nature arctique de la Laponie finlandaise : sept parcs nationaux, des aurores de fin août à début avril, le kaamos et des sentiers jusqu'à 81 km."
+      "title": "Nature de Laponie, animaux, parcs nationaux et aurores",
+      "description": "La nature arctique de la Laponie finlandaise. Sept parcs nationaux, des aurores de fin août à début avril, le kaamos et des sentiers jusqu'à 81 km."
     },
     "it": {
-      "title": "Natura della Lapponia: parchi e aurora",
-      "description": "La natura artica della Lapponia finlandese: sette parchi nazionali, aurore da fine agosto a inizio aprile, il kaamos e sentieri fino a 81 km."
+      "title": "Natura della Lapponia, animali, parchi nazionali e aurora",
+      "description": "La natura artica della Lapponia finlandese. Sette parchi nazionali, aurore da fine agosto a inizio aprile, il kaamos e sentieri fino a 81 km."
     },
     "nl": {
-      "title": "Natuur van Lapland: parken en noorderlicht",
-      "description": "De arctische wildernis van Fins Lapland: zeven nationale parken, noorderlicht van eind augustus tot begin april, de poolnacht kaamos en wandelpaden tot 81 km."
+      "title": "Natuur van Lapland, dieren, nationale parken en noorderlicht",
+      "description": "De arctische wildernis van Fins Lapland. Zeven nationale parken, noorderlicht van eind augustus tot begin april, de poolnacht kaamos en wandelpaden tot 81 km."
     },
     "sv": {
-      "title": "Lapplands natur: norrsken, parker och djurliv",
-      "description": "Finska Lapplands arktiska vildmark: sju nationalparker, norrsken från slutet av augusti till början av april, polarnatten kaamos och leder upp till 81 km."
+      "title": "Lapplands natur, nationalparker, djur och norrsken",
+      "description": "Finska Lapplands arktiska vildmark. Sju nationalparker, norrsken från slutet av augusti till början av april, polarnatten kaamos och leder upp till 81 km."
     }
   },
   "/bear-kuusamo": {
     "en": {
-      "title": "Bear Kuusamo: Ethical Bear Watching in Finland",
+      "title": "Bear Watching in Finland. Bear Kuusamo near Lapland",
       "description": "Bear Kuusamo runs the oldest and northernmost bear hides in the Ruka–Kuusamo region. Real bear watching on the edge of Lapland, 1 May to 30 September."
     },
     "fi": {
-      "title": "Bear Kuusamo: eettistä karhunkatselua",
+      "title": "Karhunkatselu Kuusamossa. Bear Kuusamo Lapin rajalla",
       "description": "Bear Kuusamo pitää Ruka–Kuusamon alueen vanhimpia ja pohjoisimpia karhunkatselukojuja. Aitoa karhunkatselua Suomessa, aivan Lapin rajalla, 1.5.–30.9."
     },
     "de": {
-      "title": "Bear Kuusamo: ethische Bärenbeobachtung",
+      "title": "Bären beobachten in Finnland. Bear Kuusamo nahe Lappland",
       "description": "Bear Kuusamo betreibt die ältesten und nördlichsten Bärenverstecke in Ruka–Kuusamo. Echte Bärenbeobachtung am Rand Lapplands, 1. Mai bis 30. September."
     },
     "ja": {
-      "title": "ベア・クーサモ：フィンランドの倫理的なクマ観察",
+      "title": "フィンランドのクマ観察｜Bear Kuusamo",
       "description": "ベア・クーサモは、ルカ・クーサモ地域で最も歴史が長く、最も北にあるクマ観察用ハイドを運営しています。ラップランドのすぐそば、フィンランドで本物のクマ観察を、5月1日から9月30日まで。"
     },
     "es": {
-      "title": "Bear Kuusamo: observación ética de osos",
+      "title": "Observación de osos en Finlandia. Bear Kuusamo",
       "description": "Bear Kuusamo gestiona los hides de osos más antiguos y septentrionales de Ruka–Kuusamo. Observación real de osos, del 1 de mayo al 30 de septiembre."
     },
     "pt-BR": {
-      "title": "Bear Kuusamo: observação ética de ursos",
+      "title": "Observação de ursos na Finlândia. Bear Kuusamo",
       "description": "A Bear Kuusamo mantém os esconderijos de ursos mais antigos e ao norte de Ruka–Kuusamo. Observação real de ursos, de 1º de maio a 30 de setembro."
     },
     "zh-CN": {
-      "title": "Bear Kuusamo：芬兰的生态观熊之旅",
+      "title": "芬兰观熊，Bear Kuusamo",
       "description": "Bear Kuusamo 经营着 Ruka–Kuusamo 地区历史最悠久、位置最靠北的观熊小屋。在芬兰、拉普兰边缘进行真正的观熊，5 月 1 日至 9 月 30 日。"
     },
     "ko": {
-      "title": "Bear Kuusamo: 핀란드의 윤리적인 곰 관찰",
+      "title": "핀란드 곰 관찰, Bear Kuusamo",
       "description": "Bear Kuusamo는 루카·쿠사모 지역에서 가장 오래되고 가장 북쪽에 있는 곰 관찰 은신처를 운영합니다. 라플란드 바로 곁, 핀란드에서 진짜 곰 관찰을 5월 1일부터 9월 30일까지."
     },
     "fr": {
-      "title": "Bear Kuusamo : observation éthique des ours",
+      "title": "Observer les ours en Finlande. Bear Kuusamo",
       "description": "Bear Kuusamo exploite les affûts à ours les plus anciens et septentrionaux de Ruka–Kuusamo. Vraie observation des ours, du 1er mai au 30 septembre."
     },
     "it": {
-      "title": "Bear Kuusamo: osservazione etica degli orsi",
+      "title": "Osservare gli orsi in Finlandia. Bear Kuusamo",
       "description": "Bear Kuusamo gestisce i capanni per orsi più antichi e settentrionali di Ruka–Kuusamo. Vera osservazione degli orsi, dal 1° maggio al 30 settembre."
     },
     "nl": {
-      "title": "Bear Kuusamo: ethisch beren kijken",
+      "title": "Beren kijken in Finland. Bear Kuusamo bij Lapland",
       "description": "Bear Kuusamo runt de oudste en noordelijkste berenhutten van Ruka–Kuusamo. Echt beren kijken aan de rand van Lapland, 1 mei tot 30 september."
     },
     "sv": {
-      "title": "Bear Kuusamo: etisk björnskådning i Finland",
+      "title": "Björnskådning i Finland. Bear Kuusamo nära Lappland",
       "description": "Bear Kuusamo driver de äldsta och nordligaste björngömslena i Ruka–Kuusamo. Äkta björnskådning vid kanten av Lappland, 1 maj till 30 september."
     }
   },
   "/conservation": {
     "en": {
-      "title": "Conservation in Lapland: Who Protects the Wilderness",
-      "description": "Metsähallitus manages 85% of Lapland's fell areas and all of its national parks. Plus SLL, WWF Finland, the Sámi Parliament and what Everyman's Right allows.",
+      "title": "Conservation in Lapland. Who Protects the Wilderness",
+      "description": "Who looks after nature in Lapland. Metsähallitus, the Finnish Association for Nature Conservation, WWF, the Sámi Parliament and what everyone’s rights allow.",
       "faq": [
         {
           "q": "What is Everyman's Right in Finland?",
@@ -127,8 +127,8 @@
       ]
     },
     "fi": {
-      "title": "Luonnonsuojelu Lapissa: kuka erämaita hoitaa",
-      "description": "Metsähallitus hoitaa 85 % Lapin tunturialueista ja kaikkia kansallispuistoja. Lisäksi SLL, WWF Suomi, Saamelaiskäräjät ja mitä jokaisenoikeudet sallivat.",
+      "title": "Luonnonsuojelu Lapissa. Kuka erämaita hoitaa",
+      "description": "Kuka hoitaa Lapin luontoa ja puistoja. Metsähallitus, Suomen luonnonsuojeluliitto, WWF Suomi ja Saamelaiskäräjät sekä mitä jokaisenoikeudet sallivat.",
       "faq": [
         {
           "q": "Mitä jokaisenoikeudet ovat?",
@@ -154,7 +154,7 @@
     },
     "de": {
       "title": "Naturschutz in Finnisch-Lappland",
-      "description": "Metsähallitus verwaltet 85 % der Fjällgebiete Lapplands und alle seine Nationalparks.",
+      "description": "Wer sich um Natur und Nationalparks in Lappland kümmert. Metsähallitus, der Finnische Naturschutzbund, WWF und Sámi-Parlament sowie das Jedermannsrecht.",
       "faq": [
         {
           "q": "Was ist das Jedermannsrecht in Finnland?",
@@ -179,8 +179,8 @@
       ]
     },
     "ja": {
-      "title": "フィンランド・ラップランドの自然保護：原野を守る組織",
-      "description": "メッツァハッリトゥスはラップランドの山岳地域の85%と、すべての国立公園を管理しています。SLL、WWFフィンランド、サーミ議会、そして自然享受権で認められていることもご紹介します。",
+      "title": "フィンランド・ラップランドの自然保護｜自然を守る組織",
+      "description": "ラップランドの自然と国立公園を守っているのは誰か。メッツァハッリトゥス、フィンランド自然保護連盟、WWFフィンランド、サーミ議会の役割と、自然享受権で認められていることを紹介します。",
       "faq": [
         {
           "q": "フィンランドの「自然享受権」とは何ですか？",
@@ -205,8 +205,8 @@
       ]
     },
     "es": {
-      "title": "Conservación en la Laponia finlandesa",
-      "description": "Metsähallitus gestiona el 85 % de las zonas de fjäll de Laponia y todos sus parques nacionales.",
+      "title": "Conservación de la naturaleza en la Laponia finlandesa",
+      "description": "Quién cuida la naturaleza de Laponia. Metsähallitus, la asociación ecologista SLL, WWF y el Parlamento sami, y qué permite el derecho de acceso a la naturaleza.",
       "faq": [
         {
           "q": "¿Qué es el derecho de acceso a la naturaleza en Finlandia?",
@@ -231,8 +231,8 @@
       ]
     },
     "pt-BR": {
-      "title": "Conservação na Lapônia finlandesa",
-      "description": "A Metsähallitus administra 85% das áreas de fjäll da Lapônia e todos os seus parques nacionais.",
+      "title": "Conservação da natureza na Lapônia finlandesa",
+      "description": "Quem cuida da natureza da Lapônia. Metsähallitus, a associação de conservação SLL, o WWF e o Parlamento Sámi, e o que permite o direito de acesso à natureza.",
       "faq": [
         {
           "q": "O que é o direito de acesso à natureza na Finlândia?",
@@ -257,8 +257,8 @@
       ]
     },
     "zh-CN": {
-      "title": "芬兰拉普兰的自然保护：谁在守护荒野",
-      "description": "Metsähallitus 管理拉普兰 85% 的山地区域和全部国家公园。此外还有 SLL、WWF 芬兰、萨米议会，以及自然享用权允许做什么。",
+      "title": "芬兰拉普兰的自然保护，谁在守护荒野",
+      "description": "谁在守护拉普兰的自然与国家公园。介绍芬兰林业局Metsähallitus、芬兰自然保护协会、WWF芬兰和萨米议会的职责，以及自然享用权允许做什么。",
       "faq": [
         {
           "q": "芬兰的自然享用权是什么？",
@@ -283,8 +283,8 @@
       ]
     },
     "ko": {
-      "title": "핀란드 라플란드의 자연 보호: 누가 황야를 지키는가",
-      "description": "Metsähallitus는 라플란드 펠 지역의 85%와 모든 국립공원을 관리합니다. 그리고 SLL, WWF 핀란드, 사미 의회, 자연향유권이 허용하는 것까지.",
+      "title": "핀란드 라플란드의 자연 보호, 누가 황야를 지키는가",
+      "description": "라플란드의 자연과 국립공원은 누가 돌볼까. Metsähallitus, 핀란드 자연보호협회, WWF 핀란드, 사미 의회의 역할과 자연향유권으로 할 수 있는 일을 소개합니다.",
       "faq": [
         {
           "q": "핀란드의 자연향유권이란 무엇인가요?",
@@ -309,8 +309,8 @@
       ]
     },
     "fr": {
-      "title": "Conservation en Laponie finlandaise",
-      "description": "Metsähallitus gère 85 % des zones de fjälls de Laponie et tous ses parcs nationaux.",
+      "title": "Protection de la nature en Laponie finlandaise",
+      "description": "Qui protège la nature en Laponie. Metsähallitus, l’association de protection SLL, le WWF et le Parlement sami, et ce que permet le droit d’accès à la nature.",
       "faq": [
         {
           "q": "Qu'est-ce que le droit d'accès à la nature en Finlande ?",
@@ -335,8 +335,8 @@
       ]
     },
     "it": {
-      "title": "Conservazione nella Lapponia finlandese",
-      "description": "Metsähallitus gestisce l'85% delle aree di fjäll della Lapponia e tutti i suoi parchi nazionali.",
+      "title": "Tutela della natura nella Lapponia finlandese",
+      "description": "Chi cura la natura della Lapponia. Metsähallitus, l’associazione ambientale SLL, il WWF e il Parlamento sami, e cosa permette il diritto di accesso alla natura.",
       "faq": [
         {
           "q": "Che cos'è il diritto di accesso alla natura in Finlandia?",
@@ -362,7 +362,7 @@
     },
     "nl": {
       "title": "Natuurbehoud in Fins Lapland",
-      "description": "Metsähallitus beheert 85 % van de fjällgebieden van Lapland en al zijn nationale parken.",
+      "description": "Wie de natuur en de parken in Lapland beheert. Metsähallitus, natuurvereniging SLL, WWF Finland en het Sámi-parlement, en wat het allemansrecht toestaat.",
       "faq": [
         {
           "q": "Wat is het allemansrecht (jokamiehenoikeudet) in Finland?",
@@ -387,8 +387,8 @@
       ]
     },
     "sv": {
-      "title": "Naturvård i Lappland: vem som skyddar vildmarken",
-      "description": "Metsähallitus förvaltar 85 % av Lapplands fjällområden och alla dess nationalparker. Plus SLL, WWF Finland, Sametinget och vad allemansrätten tillåter.",
+      "title": "Naturvård i Lappland. Vem som skyddar vildmarken",
+      "description": "Vem som sköter naturen och nationalparkerna i Lappland. Metsähallitus, Finlands naturskyddsförbund, WWF och Sametinget samt vad allemansrätten tillåter.",
       "faq": [
         {
           "q": "Vad är allemansrätten (jokamiehenoikeudet) i Finland?",
@@ -415,7 +415,7 @@
   },
   "/cookie-policy": {
     "en": {
-      "title": "Cookie Policy",
+      "title": "Cookie policy",
       "description": "What cookies LaplandNature.com uses, why, and how to manage them. GDPR / ePrivacy compliant cookie disclosures from LaPeso Oy."
     },
     "fi": {
@@ -515,7 +515,7 @@
   },
   "/freshwater": {
     "en": {
-      "title": "Freshwater Lapland: Lakes, Rivers, Mires & Fish",
+      "title": "Lakes and Rivers of Lapland. Mires, Fish and Clean Water",
       "description": "Finland has roughly 188,000 lakes and ponds (SYKE). Lapland holds some of the cleanest, plus the unregulated Tornio-Muonio river, aapa mires and shady forests.",
       "faq": [
         {
@@ -541,7 +541,7 @@
       ]
     },
     "fi": {
-      "title": "Lapin vesistöt: järvet, joet, suot ja kalat",
+      "title": "Lapin vesistöt. Järvet, joet, suot ja kalat",
       "description": "Suomessa on noin 188 000 järveä ja lampea (SYKE), ja Lapin vedet ovat maan puhtaimpia. Lisäksi vapaana virtaava Tornion–Muonionjoki ja aapasuot.",
       "faq": [
         {
@@ -567,7 +567,7 @@
       ]
     },
     "de": {
-      "title": "Lapplands Süßwasser: Seen, Flüsse & Moore",
+      "title": "Seen und Flüsse in Lappland. Moore, Fische, klares Wasser",
       "description": "Finnland hat rund 188.000 Seen (SYKE). Lappland birgt einige der saubersten, dazu das unregulierte Flusssystem Tornio-Muonio, Aapa-Moore und kühlende Wälder.",
       "faq": [
         {
@@ -593,7 +593,7 @@
       ]
     },
     "ja": {
-      "title": "ラップランドの淡水：湖、川、湿原、そして魚",
+      "title": "ラップランドの湖と川｜湿原、魚、きれいな水",
       "description": "フィンランドには約188,000の湖沼があります（SYKE）。ラップランドにはその中でも最も清らかな部類の水があり、加えて未開発のトルニオ・ムオニオ川水系、アーパ湿原、そして水を冷たく保つ森が広がります。",
       "faq": [
         {
@@ -619,7 +619,7 @@
       ]
     },
     "es": {
-      "title": "Agua dulce en Laponia: lagos, ríos, peces",
+      "title": "Lagos y ríos de Laponia. Turberas, peces y agua limpia",
       "description": "Finlandia tiene unos 188 000 lagos (SYKE). Laponia alberga algunos de los más limpios, con el río Tornio-Muonio sin regular, turberas aapa y bosques fríos.",
       "faq": [
         {
@@ -645,7 +645,7 @@
       ]
     },
     "pt-BR": {
-      "title": "Água doce na Lapônia: lagos, rios, peixes",
+      "title": "Lagos e rios da Lapônia. Turfeiras, peixes e água limpa",
       "description": "A Finlândia tem cerca de 188.000 lagos (SYKE). A Lapônia abriga alguns dos mais limpos, com o rio Tornio-Muonio não regulado, turfeiras aapa e florestas frias.",
       "faq": [
         {
@@ -671,8 +671,8 @@
       ]
     },
     "zh-CN": {
-      "title": "拉普兰的淡水：湖泊、河流、沼泽与鱼",
-      "description": "芬兰约有 188,000 个湖泊与水塘（SYKE）。拉普兰拥有其中最洁净的一部分，还有未经调控的托尔尼奥-穆奥尼奥（Tornio-Muonio）水系、aapa 沼泽，以及让水保持清凉的森林。为什么洁净的水是这一地区最稀有的资产。",
+      "title": "拉普兰的湖泊与河流，沼泽、鱼类与清澈水质",
+      "description": "芬兰约有 188,000 个湖泊与水塘（SYKE）。拉普兰拥有其中最洁净的一部分，还有未经调控的托尔尼奥-穆奥尼奥（Tornio-Muonio）水系、aapa 沼泽，以及让水保持清凉的森林。",
       "faq": [
         {
           "q": "芬兰有多少个湖泊？",
@@ -697,8 +697,8 @@
       ]
     },
     "ko": {
-      "title": "라플란드의 담수: 호수, 강, 습원, 그리고 물고기",
-      "description": "핀란드에는 약 188,000개의 호수와 못이 있습니다(SYKE). 라플란드는 그중 가장 맑은 축에 드는 물을 품고 있으며, 댐이 없는 토르니오-무오니오 수계, 아파 습원, 물을 차갑게 유지하는 숲도 함께 있습니다.",
+      "title": "라플란드의 호수와 강, 습지와 물고기",
+      "description": "핀란드에는 약 188,000개의 호수와 못이 있습니다(SYKE). 라플란드에는 그중 가장 맑은 축에 드는 물, 댐이 없는 토르니오-무오니오 수계, 아파 습원, 물을 차갑게 지켜 주는 숲이 있습니다.",
       "faq": [
         {
           "q": "핀란드에는 호수가 몇 개나 있나요?",
@@ -723,7 +723,7 @@
       ]
     },
     "fr": {
-      "title": "Eaux douces de Laponie : lacs et rivières",
+      "title": "Lacs et rivières de Laponie. Tourbières, poissons, eau pure",
       "description": "La Finlande compte environ 188 000 lacs (SYKE). La Laponie abrite certains des plus purs, avec le Tornio-Muonio non aménagé, les tourbières aapa et ses forêts.",
       "faq": [
         {
@@ -749,7 +749,7 @@
       ]
     },
     "it": {
-      "title": "Acque dolci di Lapponia: laghi, fiumi, pesci",
+      "title": "Laghi e fiumi della Lapponia. Torbiere, pesci, acqua pulita",
       "description": "La Finlandia conta circa 188.000 laghi (SYKE). La Lapponia ospita alcuni dei più puri, con il Tornio-Muonio non regolato, le torbiere aapa e le foreste fredde.",
       "faq": [
         {
@@ -775,7 +775,7 @@
       ]
     },
     "nl": {
-      "title": "Zoet water in Lapland: meren, rivieren, vis",
+      "title": "Meren en rivieren in Lapland. Venen, vis en schoon water",
       "description": "Finland telt ongeveer 188.000 meren (SYKE). Lapland herbergt enkele van de schoonste, plus het ongereguleerde Tornio-Muonio, aapa-venen en schaduwrijke bossen.",
       "faq": [
         {
@@ -801,7 +801,7 @@
       ]
     },
     "sv": {
-      "title": "Sötvatten i Lappland: sjöar, älvar, myrar och fisk",
+      "title": "Sjöar och älvar i finska Lappland. Myrar och fisk",
       "description": "Finland har ungefär 188 000 sjöar (SYKE). Lappland rymmer några av de renaste, plus det oreglerade Torne–Muonio-älvsystemet, aapamyrar och svala skogar.",
       "faq": [
         {
@@ -829,8 +829,8 @@
   },
   "/hiking-trails": {
     "en": {
-      "title": "Lapland Hiking Trails: Day Loops to the 81 km Karhunkierros",
-      "description": "Six hiking trails in and around Finnish Lapland: Hetta–Pallas (about 50 km), Karhunkierros (81 km), Halti (about 55 km one way) and three shorter routes.",
+      "title": "Hiking in Lapland. Day Trails, Hetta–Pallas and Karhunkierros",
+      "description": "Six hiking trails in and around Finnish Lapland. Hetta–Pallas (about 50 km), Karhunkierros (81 km), Halti (about 55 km one way) and three shorter routes.",
       "faq": [
         {
           "q": "How long does the Karhunkierros (Bear Trail) take?",
@@ -855,8 +855,8 @@
       ]
     },
     "fi": {
-      "title": "Lapin vaellusreitit: päivälenkeistä Karhunkierrokseen",
-      "description": "Kuusi vaellusreittiä Lapissa ja sen lähellä: Hetta–Pallas (noin 50 km), Karhunkierros (81 km), Halti (noin 55 km suuntaansa) ja kolme lyhyempää reittiä.",
+      "title": "Lapin vaellusreitit. Päivälenkeistä Karhunkierrokseen",
+      "description": "Kuusi vaellusreittiä Lapissa ja sen lähellä. Hetta–Pallas (noin 50 km), Karhunkierros (81 km), Halti (noin 55 km suuntaansa) ja kolme lyhyempää reittiä.",
       "faq": [
         {
           "q": "Kuinka kauan Karhunkierros kestää?",
@@ -881,8 +881,8 @@
       ]
     },
     "de": {
-      "title": "Lapplands Wanderwege: Tagesrunden bis Karhunkierros (81 km)",
-      "description": "Sechs Wanderwege in Finnisch-Lappland und Umgebung: Hetta–Pallas (etwa 50 km), Karhunkierros (81 km), Halti (etwa 55 km einfach) und drei kürzere Routen.",
+      "title": "Wandern in Lappland. Tagestouren und Karhunkierros",
+      "description": "Sechs Wanderwege in Finnisch-Lappland und Umgebung. Hetta–Pallas (etwa 50 km), Karhunkierros (81 km), Halti (etwa 55 km einfach) und drei kürzere Routen.",
       "faq": [
         {
           "q": "Wie lange dauert der Karhunkierros (Bärenpfad)?",
@@ -907,8 +907,8 @@
       ]
     },
     "ja": {
-      "title": "ラップランドのハイキングトレイル：日帰り周回から81kmのカルフンキエッロスまで",
-      "description": "フィンランド・ラップランドとその周辺の6つのハイキングトレイル：ヘッタ〜パッラス（約50km）、カルフンキエッロス（81km）、ハルティ（片道約55km）と、より短い3つのルート。",
+      "title": "ラップランドのハイキング｜日帰りコースと長距離トレイル",
+      "description": "フィンランド・ラップランドとその周辺の6つのハイキングトレイル。ヘッタ〜パッラス（約50km）、カルフンキエッロス（81km）、ハルティ（片道約55km）と、より短い3つのルート。",
       "faq": [
         {
           "q": "カルフンキエッロス（クマのトレイル）はどのくらいかかりますか？",
@@ -933,8 +933,8 @@
       ]
     },
     "es": {
-      "title": "Senderos de Laponia: de rutas cortas al Karhunkierros de 81 km",
-      "description": "Seis senderos en la Laponia finlandesa y sus alrededores: Hetta–Pallas (unos 50 km), Karhunkierros (81 km), Halti (unos 55 km solo ida) y tres rutas más cortas.",
+      "title": "Senderismo en Laponia. Rutas de un día y Karhunkierros",
+      "description": "Seis senderos en la Laponia finlandesa y sus alrededores. Hetta–Pallas (unos 50 km), Karhunkierros (81 km), Halti (unos 55 km solo ida) y tres rutas más cortas.",
       "faq": [
         {
           "q": "¿Cuánto se tarda en recorrer el Karhunkierros (Senda del Oso)?",
@@ -959,8 +959,8 @@
       ]
     },
     "pt-BR": {
-      "title": "Trilhas da Lapônia: de circuitos curtos ao Karhunkierros de 81 km",
-      "description": "Seis trilhas na Lapônia finlandesa e arredores: Hetta–Pallas (cerca de 50 km), Karhunkierros (81 km), Halti (cerca de 55 km só de ida) e três rotas mais curtas.",
+      "title": "Trilhas na Lapônia. Percursos de um dia e Karhunkierros",
+      "description": "Seis trilhas na Lapônia finlandesa e arredores. Hetta–Pallas (cerca de 50 km), Karhunkierros (81 km), Halti (cerca de 55 km só de ida) e três rotas mais curtas.",
       "faq": [
         {
           "q": "Quanto tempo leva o Karhunkierros (Trilha do Urso)?",
@@ -985,8 +985,8 @@
       ]
     },
     "zh-CN": {
-      "title": "拉普兰徒步步道：从单日环线到 81 公里的 Karhunkierros",
-      "description": "芬兰拉普兰及周边的六条徒步步道：Hetta–Pallas（约 50 公里）、Karhunkierros（81 公里）、Halti（单程约 55 公里），以及三条较短的路线。",
+      "title": "拉普兰徒步，一日路线与长线步道",
+      "description": "芬兰拉普兰及周边的六条徒步步道。Hetta–Pallas（约 50 公里）、Karhunkierros（81 公里）、Halti（单程约 55 公里），以及三条较短的路线。",
       "faq": [
         {
           "q": "Karhunkierros（熊径）要走多久？",
@@ -1011,8 +1011,8 @@
       ]
     },
     "ko": {
-      "title": "라플란드 하이킹 트레일: 당일 순환 코스부터 81km 카르훈키에로스까지",
-      "description": "핀란드 라플란드와 그 주변의 하이킹 트레일 여섯 곳: 헤타–팔라스(약 50km), 카르훈키에로스(81km), 할티(편도 약 55km), 그리고 더 짧은 세 코스.",
+      "title": "라플란드 하이킹, 당일 코스와 장거리 트레일",
+      "description": "핀란드 라플란드와 그 주변의 하이킹 트레일 여섯 곳. 헤타–팔라스(약 50km), 카르훈키에로스(81km), 할티(편도 약 55km), 그리고 더 짧은 세 코스.",
       "faq": [
         {
           "q": "카르훈키에로스(베어 트레일)는 얼마나 걸리나요?",
@@ -1037,8 +1037,8 @@
       ]
     },
     "fr": {
-      "title": "Randonnée en Laponie : boucles d'un jour et Karhunkierros 81 km",
-      "description": "Six sentiers en Laponie finlandaise et alentour : Hetta–Pallas (environ 50 km), Karhunkierros (81 km), Halti (environ 55 km aller) et trois plus courts.",
+      "title": "Randonnée en Laponie. Boucles à la journée et Karhunkierros",
+      "description": "Six sentiers en Laponie finlandaise et alentour. Hetta–Pallas (environ 50 km), Karhunkierros (81 km), Halti (environ 55 km aller) et trois plus courts.",
       "faq": [
         {
           "q": "Combien de temps prend le Karhunkierros (Sentier de l'ours) ?",
@@ -1063,8 +1063,8 @@
       ]
     },
     "it": {
-      "title": "Trekking in Lapponia: anelli di un giorno e Karhunkierros 81 km",
-      "description": "Sei sentieri nella Lapponia finlandese e dintorni: Hetta–Pallas (circa 50 km), Karhunkierros (81 km), Halti (circa 55 km solo andata) e tre più brevi.",
+      "title": "Trekking in Lapponia. Sentieri giornalieri e Karhunkierros",
+      "description": "Sei sentieri nella Lapponia finlandese e dintorni. Hetta–Pallas (circa 50 km), Karhunkierros (81 km), Halti (circa 55 km solo andata) e tre più brevi.",
       "faq": [
         {
           "q": "Quanto tempo richiede il Karhunkierros (Sentiero dell'orso)?",
@@ -1089,8 +1089,8 @@
       ]
     },
     "nl": {
-      "title": "Wandelpaden in Lapland: van dagrondjes tot de Karhunkierros van 81 km",
-      "description": "Zes wandelpaden in en rond Fins Lapland: Hetta–Pallas (ongeveer 50 km), Karhunkierros (81 km), Halti (ongeveer 55 km enkele reis) en drie kortere routes.",
+      "title": "Wandelen in Lapland. Dagroutes en Karhunkierros",
+      "description": "Zes wandelpaden in en rond Fins Lapland. Hetta–Pallas (ongeveer 50 km), Karhunkierros (81 km), Halti (ongeveer 55 km enkele reis) en drie kortere routes.",
       "faq": [
         {
           "q": "Hoe lang duurt de Karhunkierros (Berenronde)?",
@@ -1115,8 +1115,8 @@
       ]
     },
     "sv": {
-      "title": "Vandringsleder i Lappland: dagsslingor till 81 km Karhunkierros",
-      "description": "Sex vandringsleder i finska Lappland med omnejd: Hetta–Pallas (cirka 50 km), Karhunkierros (81 km), Halti (cirka 55 km enkel väg) och tre kortare leder.",
+      "title": "Vandring i Lappland. Dagsleder och Karhunkierros",
+      "description": "Sex vandringsleder i finska Lappland med omnejd. Hetta–Pallas (cirka 50 km), Karhunkierros (81 km), Halti (cirka 55 km enkel väg) och tre kortare leder.",
       "faq": [
         {
           "q": "Hur lång tid tar Karhunkierros (Björnleden)?",
@@ -1143,8 +1143,8 @@
   },
   "/national-parks": {
     "en": {
-      "title": "Lapland National Parks: 5 Wildernesses to Hike",
-      "description": "Five Finnish Lapland national parks: Urho Kekkonen, Pallas-Yllästunturi, Lemmenjoki, Riisitunturi, Pyhä-Luosto. Gateway villages and when to visit.",
+      "title": "National Parks in Lapland, Finland. Trails and When to Go",
+      "description": "Five Finnish Lapland national parks. Urho Kekkonen, Pallas-Yllästunturi, Lemmenjoki, Riisitunturi, Pyhä-Luosto. Gateway villages and when to visit.",
       "faq": [
         {
           "q": "How many national parks are there in Lapland?",
@@ -1169,8 +1169,8 @@
       ]
     },
     "fi": {
-      "title": "Lapin kansallispuistot: viisi erämaata",
-      "description": "Viisi Lapin kansallispuistoa: Urho Kekkonen, Pallas-Yllästunturi, Lemmenjoki, Riisitunturi ja Pyhä-Luosto. Porttikylät, reitit ja paras vierailuaika.",
+      "title": "Lapin kansallispuistot. Reitit, porttikylät ja paras aika",
+      "description": "Viisi Lapin kansallispuistoa. Urho Kekkonen, Pallas-Yllästunturi, Lemmenjoki, Riisitunturi ja Pyhä-Luosto. Porttikylät, reitit ja paras vierailuaika.",
       "faq": [
         {
           "q": "Kuinka monta kansallispuistoa Lapissa on?",
@@ -1195,8 +1195,8 @@
       ]
     },
     "de": {
-      "title": "Lapplands Nationalparks: 5 Wildnisse",
-      "description": "Fünf der Nationalparks Finnisch-Lapplands: Urho Kekkonen, Pallas-Yllästunturi, Lemmenjoki, Riisitunturi und Pyhä-Luosto. Ausgangsorte und beste Reisezeit.",
+      "title": "Nationalparks in Lappland. Wanderwege und beste Reisezeit",
+      "description": "Fünf der Nationalparks Finnisch-Lapplands. Urho Kekkonen, Pallas-Yllästunturi, Lemmenjoki, Riisitunturi und Pyhä-Luosto. Ausgangsorte und beste Reisezeit.",
       "faq": [
         {
           "q": "Wie viele Nationalparks gibt es in Lappland?",
@@ -1221,7 +1221,7 @@
       ]
     },
     "ja": {
-      "title": "ラップランドの国立公園：5つの原野を歩く",
+      "title": "ラップランドの国立公園｜トレイルと訪れる時期",
       "description": "フィンランド・ラップランドの国立公園から5つをご紹介、ウルホ・ケッコネン、パッラス・ユッラス、レンメンヨキ、リーシトゥントゥリ、ピュハ・ルオスト。起点となる村、特徴、最適な訪問時期。",
       "faq": [
         {
@@ -1247,7 +1247,7 @@
       ]
     },
     "es": {
-      "title": "Parques nacionales de Laponia",
+      "title": "Parques nacionales de Laponia. Senderos y mejor época",
       "description": "Cinco de los parques nacionales de la Laponia finlandesa, Urho Kekkonen, Pallas-Yllästunturi, Lemmenjoki, Riisitunturi y Pyhä-Luosto.",
       "faq": [
         {
@@ -1273,7 +1273,7 @@
       ]
     },
     "pt-BR": {
-      "title": "Parques nacionais da Lapônia",
+      "title": "Parques nacionais da Lapônia. Trilhas e melhor época",
       "description": "Cinco dos parques nacionais da Lapônia finlandesa, Urho Kekkonen, Pallas-Yllästunturi, Lemmenjoki, Riisitunturi e Pyhä-Luosto.",
       "faq": [
         {
@@ -1299,7 +1299,7 @@
       ]
     },
     "zh-CN": {
-      "title": "拉普兰的国家公园：五片可徒步的荒野",
+      "title": "拉普兰国家公园，步道与最佳季节",
       "description": "芬兰拉普兰五座国家公园精选，Urho Kekkonen、Pallas-Yllästunturi、Lemmenjoki、Riisitunturi 与 Pyhä-Luosto。门户村庄、标志性特征与最佳到访时间。",
       "faq": [
         {
@@ -1325,7 +1325,7 @@
       ]
     },
     "ko": {
-      "title": "라플란드 국립공원: 하이킹할 다섯 곳의 황야",
+      "title": "라플란드 국립공원, 트레일과 가기 좋은 때",
       "description": "핀란드 라플란드 국립공원 다섯 곳, 우르호 케코넨, 팔라스-윌래스툰투리, 렘멘요키, 리시툰투리, 퓌해-루오스토. 출입구 마을, 대표적 특징, 방문 시기를 안내합니다.",
       "faq": [
         {
@@ -1351,7 +1351,7 @@
       ]
     },
     "fr": {
-      "title": "Parcs nationaux de Laponie",
+      "title": "Parcs nationaux de Laponie. Sentiers et meilleure saison",
       "description": "Cinq des parcs nationaux de la Laponie finlandaise, Urho Kekkonen, Pallas-Yllästunturi, Lemmenjoki, Riisitunturi et Pyhä-Luosto.",
       "faq": [
         {
@@ -1377,7 +1377,7 @@
       ]
     },
     "it": {
-      "title": "Parchi nazionali della Lapponia",
+      "title": "Parchi nazionali della Lapponia. Sentieri e quando andare",
       "description": "Cinque dei parchi nazionali della Lapponia finlandese, Urho Kekkonen, Pallas-Yllästunturi, Lemmenjoki, Riisitunturi e Pyhä-Luosto.",
       "faq": [
         {
@@ -1403,7 +1403,7 @@
       ]
     },
     "nl": {
-      "title": "Nationale parken van Lapland",
+      "title": "Nationale parken in Lapland. Routes en beste reistijd",
       "description": "Vijf van de nationale parken van Fins Lapland, Urho Kekkonen, Pallas-Yllästunturi, Lemmenjoki, Riisitunturi en Pyhä-Luosto.",
       "faq": [
         {
@@ -1429,8 +1429,8 @@
       ]
     },
     "sv": {
-      "title": "Lapplands nationalparker: 5 vildmarker att vandra",
-      "description": "Fem av finska Lapplands nationalparker: Urho Kekkonen, Pallas-Yllästunturi, Lemmenjoki, Riisitunturi och Pyhä-Luosto. Ingångsbyar och bästa tiden.",
+      "title": "Nationalparker i finska Lappland. Leder, byar och bästa tid",
+      "description": "Fem av finska Lapplands nationalparker. Urho Kekkonen, Pallas-Yllästunturi, Lemmenjoki, Riisitunturi och Pyhä-Luosto. Närmaste byar och bästa tiden.",
       "faq": [
         {
           "q": "Hur många nationalparker finns det i Lappland?",
@@ -1457,102 +1457,102 @@
   },
   "/news": {
     "en": {
-      "title": "Lapland nature news: research from the fells",
-      "description": "News about the nature of Finnish Lapland: research, protected areas and the rules on the trails. Every story names and links its sources."
+      "title": "Lapland nature news. Research from the fells",
+      "description": "News about the nature of Finnish Lapland. Research, protected areas and the rules on the trails. Every story names and links its sources."
     },
     "fi": {
-      "title": "Lapin luontouutiset: tutkimusta tuntureilta",
-      "description": "Uutisia Suomen Lapin luonnosta: tutkimus, suojelualueet ja retkeilyn säännöt. Jokainen juttu nimeää ja linkittää lähteensä."
+      "title": "Lapin luontouutiset. Tutkimusta tuntureilta",
+      "description": "Uutisia Suomen Lapin luonnosta. Tutkimus, suojelualueet ja retkeilyn säännöt. Jokainen juttu nimeää ja linkittää lähteensä."
     },
     "de": {
-      "title": "Naturnachrichten aus Lappland: Forschung im Fjell",
-      "description": "Nachrichten über die Natur des finnischen Lapplands: Forschung, Schutzgebiete und Regeln auf den Wanderwegen. Jeder Beitrag nennt und verlinkt seine Quellen."
+      "title": "Naturnachrichten aus Lappland. Forschung im Fjell",
+      "description": "Nachrichten über die Natur des finnischen Lapplands. Forschung, Schutzgebiete und Regeln auf den Wanderwegen. Jeder Beitrag nennt und verlinkt seine Quellen."
     },
     "ja": {
-      "title": "ラップランドの自然ニュース：ツンドラからの研究",
+      "title": "ラップランドの自然ニュース｜研究と自然保護区",
       "description": "フィンランド・ラップランドの自然に関するニュースです。研究、保護区、そしてトレイルのルールを取り上げ、すべての記事で出典を明記してリンクしています。"
     },
     "es": {
-      "title": "Noticias de naturaleza de Laponia: investigación",
-      "description": "Noticias sobre la naturaleza de la Laponia finlandesa: investigación, áreas protegidas y las normas de los senderos. Cada artículo cita y enlaza sus fuentes."
+      "title": "Noticias de naturaleza de Laponia. Investigación y parques",
+      "description": "Noticias sobre la naturaleza de la Laponia finlandesa. Investigación, áreas protegidas y las normas de los senderos. Cada artículo cita y enlaza sus fuentes."
     },
     "pt-BR": {
-      "title": "Notícias da natureza da Lapônia: pesquisa",
-      "description": "Notícias sobre a natureza da Lapônia finlandesa: pesquisa, áreas protegidas e as regras das trilhas. Cada texto cita e linka suas fontes."
+      "title": "Notícias da natureza da Lapônia. Pesquisa e áreas protegidas",
+      "description": "Notícias sobre a natureza da Lapônia finlandesa. Pesquisa, áreas protegidas e as regras das trilhas. Cada texto cita suas fontes, com links."
     },
     "zh-CN": {
-      "title": "拉普兰自然新闻：来自山地苔原的研究",
-      "description": "关于芬兰拉普兰自然的新闻：最新的研究成果、自然保护区，以及徒步步道上的规则。每篇报道都依据原始来源撰写，并注明与链接全部来源，读者可以自行核对。"
+      "title": "拉普兰自然新闻，科研与自然保护区",
+      "description": "关于芬兰拉普兰自然的新闻，包括最新研究、自然保护区和徒步步道的规则。每篇报道都注明来源并附上链接，方便读者自行核对。"
     },
     "ko": {
-      "title": "라플란드 자연 뉴스: 툰드라에서 온 연구",
+      "title": "라플란드 자연 뉴스, 연구와 보호구역 소식",
       "description": "핀란드 라플란드의 자연에 관한 뉴스입니다. 연구와 보호 구역, 트레일 이용 규칙을 다루며, 모든 기사에 출처를 밝히고 링크합니다."
     },
     "fr": {
-      "title": "Actualités nature de Laponie : la recherche",
-      "description": "L'actualité de la nature en Laponie finlandaise : recherche, aires protégées et règles sur les sentiers. Chaque article cite ses sources, liens à l'appui."
+      "title": "Actualités nature de Laponie. Recherche et aires protégées",
+      "description": "L'actualité de la nature en Laponie finlandaise. Recherche, aires protégées et règles sur les sentiers. Chaque article cite ses sources, liens à l'appui."
     },
     "it": {
-      "title": "Notizie dalla natura della Lapponia: ricerca",
-      "description": "Notizie sulla natura della Lapponia finlandese: la ricerca, le aree protette e le regole sui sentieri. Ogni articolo cita le proprie fonti, con i link."
+      "title": "Notizie dalla natura della Lapponia. Ricerca e aree protette",
+      "description": "Notizie sulla natura della Lapponia finlandese. La ricerca, le aree protette e le regole sui sentieri. Ogni articolo cita le proprie fonti, con i link."
     },
     "nl": {
-      "title": "Natuurnieuws uit Lapland: onderzoek op het fjeld",
-      "description": "Nieuws over de natuur van Fins Lapland: onderzoek, beschermde gebieden en de regels op de wandelpaden. Elk artikel noemt zijn bronnen en linkt ernaar."
+      "title": "Natuurnieuws uit Lapland. Onderzoek op het fjeld",
+      "description": "Nieuws over de natuur van Fins Lapland. Onderzoek, beschermde gebieden en de regels op de wandelpaden. Elk artikel noemt zijn bronnen en linkt ernaar."
     },
     "sv": {
-      "title": "Naturnyheter från Lappland: forskning på fjället",
-      "description": "Nyheter om naturen i finska Lappland: forskning, skyddsområden och reglerna på lederna. Varje artikel namnger och länkar sina källor."
+      "title": "Naturnyheter från Lappland. Forskning på fjället",
+      "description": "Nyheter om naturen i finska Lappland. Forskning, skyddsområden och reglerna på lederna. Varje artikel namnger sina källor och länkar till dem."
     }
   },
   "/news/arctic-circle-hiking-area-management-plan-rovaniemi": {
     "en": {
       "title": "Arctic Circle Hiking Area plan starts near Rovaniemi",
-      "description": "Metsähallitus started management and tourism plans for the Arctic Circle Hiking Area in November 2026, and a public survey is open until the end of the year."
+      "description": "Metsähallitus started management and tourism plans for the Arctic Circle Hiking Area in November, and a public survey is open until the end of the year."
     },
     "fi": {
       "title": "Napapiirin retkeilyalueen suunnittelu alkoi marraskuussa",
-      "description": "Metsähallitus aloitti Napapiirin retkeilyalueen hoidon ja matkailun suunnittelun marraskuussa 2026, ja alueen verkkokysely on auki vuoden loppuun."
+      "description": "Metsähallitus aloitti Napapiirin retkeilyalueen hoidon ja matkailun suunnittelun marraskuussa, ja alueen verkkokysely on auki vuoden loppuun."
     },
     "de": {
       "title": "Wandergebiet Polarkreis. Planung startet bei Rovaniemi",
-      "description": "Metsähallitus hat im November 2026 die Planung für Pflege und Tourismus im Wandergebiet Polarkreis begonnen, und eine Online-Umfrage läuft bis zum Jahresende."
+      "description": "Metsähallitus hat im November die Planung für Pflege und Tourismus im Wandergebiet Polarkreis begonnen, und eine Online-Umfrage läuft bis zum Jahresende."
     },
     "ja": {
       "title": "北極圏ハイキングエリア、ロヴァニエミ近郊で計画開始",
-      "description": "メッツァハッリトゥスは2026年11月、北極圏ハイキングエリアの管理と観光の計画づくりを始めました。だれでも答えられるアンケートは年末まで開いています。"
+      "description": "メッツァハッリトゥスは11月、北極圏ハイキングエリアの管理と観光の計画づくりを始めました。だれでも答えられるアンケートは年末まで開いています。"
     },
     "es": {
       "title": "Zona de senderismo del Círculo Polar. Empieza el plan",
-      "description": "Metsähallitus inició en noviembre de 2026 los planes de la zona de senderismo del Círculo Polar, y la encuesta en línea está abierta hasta fin de año."
+      "description": "Metsähallitus inició en noviembre los planes de la zona de senderismo del Círculo Polar, y la encuesta en línea está abierta hasta fin de año."
     },
     "pt-BR": {
       "title": "Área de trilhas do Círculo Polar. Planejamento começa",
-      "description": "A Metsähallitus começou em novembro de 2026 os planos de manejo e turismo da área de trilhas do Círculo Polar; a consulta online fica aberta até o fim do ano."
+      "description": "A Metsähallitus começou em novembro os planos de manejo e turismo da área de trilhas do Círculo Polar; a consulta online fica aberta até o fim do ano."
     },
     "zh-CN": {
       "title": "北极圈徒步区，罗瓦涅米近郊启动规划",
-      "description": "Metsähallitus于2026年11月启动了北极圈徒步区的管理与旅游规划，面向区域使用者、当地居民和其他关心此事者的在线问卷开放至今年年底。"
+      "description": "Metsähallitus于11月启动了北极圈徒步区的管理与旅游规划，面向区域使用者、当地居民和其他关心此事者的在线问卷开放至今年年底。"
     },
     "ko": {
       "title": "북극권 하이킹 구역, 로바니에미 인근 계획 시작",
-      "description": "Metsähallitus가 2026년 11월 북극권 하이킹 구역의 관리·관광 계획을 시작했고, 온라인 설문은 연말까지 열려 있습니다."
+      "description": "Metsähallitus가 11월 북극권 하이킹 구역의 관리·관광 계획을 시작했고, 온라인 설문은 연말까지 열려 있습니다."
     },
     "fr": {
       "title": "Zone de randonnée du Cercle polaire. Plan en préparation",
-      "description": "Metsähallitus a lancé en novembre 2026 les plans de la zone de randonnée du Cercle polaire ; l'enquête en ligne est ouverte jusqu'à la fin de l'année."
+      "description": "Metsähallitus a lancé en novembre les plans de la zone de randonnée du Cercle polaire, et l'enquête en ligne est ouverte jusqu'à la fin de l'année."
     },
     "it": {
       "title": "Area escursionistica del Circolo polare. Al via i piani",
-      "description": "Metsähallitus ha avviato a novembre 2026 i piani di gestione e turismo dell'area escursionistica del Circolo polare; sondaggio aperto fino a fine anno."
+      "description": "Metsähallitus ha avviato a novembre i piani di gestione e turismo dell'area escursionistica del Circolo polare; sondaggio aperto fino a fine anno."
     },
     "nl": {
       "title": "Wandelgebied Poolcirkel. Planning start bij Rovaniemi",
-      "description": "Metsähallitus begon in november 2026 met de beheer- en toerismeplannen voor wandelgebied Poolcirkel, en een online enquête loopt tot het einde van het jaar."
+      "description": "Metsähallitus begon in november met de beheer- en toerismeplannen voor wandelgebied Poolcirkel, en een online enquête loopt tot het einde van het jaar."
     },
     "sv": {
       "title": "Polcirkelns strövområde. Planeringen startar nära Rovaniemi",
-      "description": "Forststyrelsen inledde i november 2026 planeringen av skötsel och turism i Polcirkelns strövområde, och en webbenkät är öppen till årets slut."
+      "description": "Forststyrelsen inledde i november planeringen av skötsel och turism i Polcirkelns strövområde, och en webbenkät är öppen till årets slut."
     }
   },
   "/news/kilpisjarvi-reindeer-grazing-pollinators": {
@@ -1586,7 +1586,7 @@
     },
     "ko": {
       "title": "킬피스야르비, 순록 방목과 북극의 수분매개자",
-      "description": "킬피스야르비의 장기 실험에서 순록 방목이 양분 추가보다 산지의 꽃과 곤충 관계를 더 크게 바꾸는 것으로 나타났습니다. 효과는 척박한 툰드라에서 가장 컸고, 울타리로 막은 초지에 곤충이 가장 많이 모였습니다."
+      "description": "킬피스야르비의 장기 실험에서 순록 방목이 양분 추가보다 산지의 꽃과 곤충 관계를 더 크게 바꿨습니다. 효과는 척박한 툰드라에서 가장 컸고, 곤충은 울타리로 막은 초지에 가장 많았습니다."
     },
     "fr": {
       "title": "Kilpisjärvi. Pâturage des rennes et pollinisateurs",
@@ -1658,51 +1658,51 @@
   "/news/levi-immeljarvi-weak-ice-police-warning": {
     "en": {
       "title": "Levi ice warning. Tourist groups on Immeljärvi",
-      "description": "Lapland police had several reports of tourist groups on the new ice of Immeljärvi at Levi on 14 November 2026, and reindeer collisions across Lapland."
+      "description": "Lapland police had several reports of tourist groups on the new ice of Immeljärvi at Levi on 14 November, and reindeer collisions across Lapland."
     },
     "fi": {
       "title": "Levin Immeljärvi. Turistiryhmiä heikolla jäällä",
-      "description": "Lapin poliisille tuli vuorokaudessa useita ilmoituksia turistiryhmistä Levin Immeljärven jäällä 14.11.2026. Porokolareita sattui ympäri Lappia."
+      "description": "Lapin poliisille tuli vuorokaudessa useita ilmoituksia turistiryhmistä Levin Immeljärven jäällä 14.11. Porokolareita sattui ympäri Lappia."
     },
     "de": {
       "title": "Levi. Touristengruppen auf dem Eis des Immeljärvi",
-      "description": "Lapplands Polizei erhielt am 14. November 2026 mehrere Meldungen über Touristengruppen auf dem Neueis des Immeljärvi bei Levi, dazu Rentierunfälle in Lappland."
+      "description": "Lapplands Polizei erhielt am 14. November mehrere Meldungen über Touristengruppen auf dem Neueis des Immeljärvi bei Levi, dazu Rentierunfälle in Lappland."
     },
     "ja": {
       "title": "レヴィの氷に注意、イメルヤルヴィに観光客",
-      "description": "2026年11月14日、ラップランド警察にレヴィのイメルヤルヴィの新しい氷を歩く観光客グループの通報が相次ぎ、ラップランド各地でトナカイ衝突も起きました。"
+      "description": "11月14日、ラップランド警察にレヴィのイメルヤルヴィの新しい氷を歩く観光客グループの通報が相次ぎ、ラップランド各地でトナカイ衝突も起きました。"
     },
     "es": {
       "title": "Levi, aviso de hielo. Turistas en el Immeljärvi",
-      "description": "La policía de Laponia recibió el 14 de noviembre de 2026 varios avisos de grupos de turistas sobre el hielo nuevo del Immeljärvi, en Levi, y choques con renos."
+      "description": "La policía de Laponia recibió el 14 de noviembre varios avisos de grupos de turistas sobre el hielo nuevo del Immeljärvi, en Levi, y choques con renos."
     },
     "pt-BR": {
       "title": "Levi, alerta de gelo. Turistas no Immeljärvi",
-      "description": "A polícia da Lapônia recebeu em 14 de novembro de 2026 vários registros de grupos de turistas no gelo novo do Immeljärvi, em Levi, e colisões com renas."
+      "description": "A polícia da Lapônia recebeu em 14 de novembro vários registros de grupos de turistas no gelo novo do Immeljärvi, em Levi, e colisões com renas."
     },
     "zh-CN": {
       "title": "莱维冰情警告，游客走上伊梅尔耶尔维",
-      "description": "2026年11月14日，拉普兰警方在一天之内接到多起报警，称有游客团体走上莱维旁伊梅尔耶尔维湖刚结成的冰面，拉普兰各地同时发生多起驯鹿碰撞事故。"
+      "description": "11月14日，拉普兰警方在一天之内接到多起报警，称有游客团体走上莱维旁伊梅尔耶尔维湖刚结成的冰面，拉普兰各地同时发生多起驯鹿碰撞事故。"
     },
     "ko": {
       "title": "레비 얼음 주의, 임멜야르비에 관광객 무리",
-      "description": "2026년 11월 14일 라플란드 경찰에 레비 임멜야르비의 갓 언 얼음을 걷는 관광객 무리 신고가 잇따랐고, 순록 충돌도 곳곳에서 났습니다."
+      "description": "11월 14일 라플란드 경찰에 레비 임멜야르비의 갓 언 얼음을 걷는 관광객 무리 신고가 잇따랐고, 순록 충돌도 곳곳에서 났습니다."
     },
     "fr": {
       "title": "Glace à Levi. Des touristes sur l'Immeljärvi",
-      "description": "Plusieurs groupes de touristes ont marché sur la glace neuve de l'Immeljärvi, à Levi, le 14 novembre 2026. La police signale des collisions avec des rennes."
+      "description": "Plusieurs groupes de touristes ont marché sur la glace neuve de l'Immeljärvi, à Levi, le 14 novembre. La police signale des collisions avec des rennes."
     },
     "it": {
       "title": "Levi, allarme ghiaccio. Turisti sull'Immeljärvi",
-      "description": "Il 14 novembre 2026 più gruppi di turisti sono saliti sul ghiaccio nuovo dell'Immeljärvi, a Levi. La polizia segnala anche incidenti con le renne in Lapponia."
+      "description": "Il 14 novembre più gruppi di turisti sono saliti sul ghiaccio nuovo dell'Immeljärvi, a Levi. La polizia segnala anche incidenti con le renne in Lapponia."
     },
     "nl": {
       "title": "Levi, ijswaarschuwing. Toeristen op het Immeljärvi",
-      "description": "Toeristengroepen liepen op 14 november 2026 het nieuwe ijs van het Immeljärvi bij Levi op. De politie in Lapland meldt ook aanrijdingen met rendieren."
+      "description": "Toeristengroepen liepen op 14 november het nieuwe ijs van het Immeljärvi bij Levi op. De politie in Lapland meldt ook aanrijdingen met rendieren."
     },
     "sv": {
       "title": "Isvarning i Levi. Turistgrupper på Immeljärvi",
-      "description": "Lapplands polis fick flera anmälningar om turistgrupper på nyisen på Immeljärvi i Levi den 14 november 2026, och om renkrockar runt om i Lappland."
+      "description": "Lapplands polis fick flera anmälningar om turistgrupper på nyisen på Immeljärvi i Levi den 14 november, och om renkrockar runt om i Lappland."
     }
   },
   "/news/metsahallitus-fishing-lease-waters-lapland": {
@@ -1758,101 +1758,101 @@
   "/news/metsahallitus-visitor-centre-service-ends-lapland": {
     "en": {
       "title": "Lapland visitor centres lose Metsähallitus service",
-      "description": "Metsähallitus ended its own customer service at Kellokas, Hetta, Siida and Naava on 11 November 2026. What is still open, and where to get permits now."
+      "description": "Metsähallitus ended its own customer service at Kellokas, Hetta, Siida and Naava on 11 November. What is still open, and where to get permits now."
     },
     "fi": {
       "title": "Luontokeskusten asiakaspalvelu päättyi neljästä kohteesta",
-      "description": "Metsähallituksen oma asiakaspalvelu päättyi Kellokkaassa, Hetassa, Siidassa ja Naavassa 11.11.2026. Mikä on yhä auki ja mistä luvat saa nyt."
+      "description": "Metsähallituksen oma asiakaspalvelu päättyi Kellokkaassa, Hetassa, Siidassa ja Naavassa 11.11. Mikä on yhä auki ja mistä luvat saa nyt."
     },
     "de": {
       "title": "Lappland. Besucherzentren ohne Metsähallitus-Service",
-      "description": "Metsähallitus beendete seinen eigenen Kundendienst in Kellokas, Hetta, Siida und Naava am 11. November 2026. Was offen bleibt und wo es Genehmigungen gibt."
+      "description": "Metsähallitus beendete seinen eigenen Kundendienst in Kellokas, Hetta, Siida und Naava am 11. November. Was offen bleibt und wo es Genehmigungen gibt."
     },
     "ja": {
       "title": "ラップランドのビジターセンター、窓口業務が終了",
-      "description": "メッツァハッリトゥスは2026年11月11日、Kellokas、ヘッタ、Siida、Naavaでの窓口業務を終了しました。開いている場所と、許可証の入手先。"
+      "description": "メッツァハッリトゥスは11月11日、Kellokas、ヘッタ、Siida、Naavaでの窓口業務を終了しました。開いている場所と、許可証の入手先。"
     },
     "es": {
       "title": "Laponia. Centros de naturaleza sin Metsähallitus",
-      "description": "Metsähallitus cerró su propia atención en Kellokas, Hetta, Siida y Naava el 11 de noviembre de 2026. Esto sigue abierto y así se consiguen los permisos."
+      "description": "Metsähallitus cerró su servicio de atención en Kellokas, Hetta, Siida y Naava el 11 de noviembre. Qué sigue abierto y dónde se consiguen los permisos."
     },
     "pt-BR": {
       "title": "Lapônia. Centros de natureza sem Metsähallitus",
-      "description": "A Metsähallitus encerrou o próprio atendimento em Kellokas, Hetta, Siida e Naava em 11 de novembro de 2026. O que continua aberto e onde obter licenças."
+      "description": "A Metsähallitus encerrou o próprio atendimento em Kellokas, Hetta, Siida e Naava em 11 de novembro. O que continua aberto e onde obter licenças."
     },
     "zh-CN": {
       "title": "拉普兰游客中心，Metsähallitus窗口服务终止",
-      "description": "Metsähallitus于2026年11月11日终止了在Kellokas、Hetta、Siida和Naava的自有窗口服务。哪些还开着，许可在哪里买。"
+      "description": "Metsähallitus于11月11日终止了在Kellokas、Hetta、Siida和Naava的自有窗口服务。哪些还开着，许可在哪里买。"
     },
     "ko": {
       "title": "라플란드 방문자 센터 Metsähallitus 창구 종료",
-      "description": "Metsähallitus는 2026년 11월 11일 Kellokas, 헤타, Siida, Naava의 창구를 닫았습니다. 무엇이 남았을까요?"
+      "description": "Metsähallitus는 11월 11일 Kellokas, 헤타, Siida, Naava의 창구를 닫았습니다. 지금 열려 있는 곳과 허가증을 받는 곳을 정리했습니다."
     },
     "fr": {
       "title": "Laponie. Quatre centres nature sans accueil Metsähallitus",
-      "description": "Metsähallitus a mis fin à son propre accueil à Kellokas, Hetta, Siida et Naava le 11 novembre 2026. Ce qui reste ouvert et où obtenir les permis."
+      "description": "Metsähallitus a mis fin à son propre accueil à Kellokas, Hetta, Siida et Naava le 11 novembre. Ce qui reste ouvert et où obtenir les permis."
     },
     "it": {
       "title": "Lapponia. Centri natura senza sportello Metsähallitus",
-      "description": "Metsähallitus ha chiuso il proprio servizio a Kellokas, Hetta, Siida e Naava l'11 novembre 2026. Quello che resta aperto e dove ottenere i permessi."
+      "description": "Metsähallitus ha chiuso il proprio servizio a Kellokas, Hetta, Siida e Naava l'11 novembre. Quello che resta aperto e dove ottenere i permessi."
     },
     "nl": {
       "title": "Lapland. Bezoekerscentra zonder Metsähallitus-balie",
-      "description": "Metsähallitus stopte op 11 november 2026 met de eigen klantenservice in Kellokas, Hetta, Siida en Naava. Wat nog open is en waar u nu vergunningen krijgt."
+      "description": "Metsähallitus stopte op 11 november met de eigen klantenservice in Kellokas, Hetta, Siida en Naava. Wat nog open is en waar u nu vergunningen krijgt."
     },
     "sv": {
       "title": "Naturum i Lappland utan kundtjänst från Forststyrelsen",
-      "description": "Forststyrelsens egen kundtjänst upphörde i Kellokas, Hetta, Siida och Naava den 11 november 2026. Vad som är öppet och var du får tillstånd nu."
+      "description": "Forststyrelsens egen kundtjänst upphörde i Kellokas, Hetta, Siida och Naava den 11 november. Vad som är öppet och var du får tillstånd nu."
     }
   },
   "/news/muonio-buys-wilderness-huts-metsahallitus": {
     "en": {
       "title": "Muonio takes over Metsähallitus huts in January",
-      "description": "Parks & Wildlife Finland and the municipality of Muonio agreed that several wilderness huts and lean-tos move to the municipality at the start of 2027."
+      "description": "Parks & Wildlife Finland and the municipality of Muonio agreed that several wilderness huts and lean-tos move to the municipality in January."
     },
     "fi": {
       "title": "Muonio ostaa Metsähallituksen autiotupia ja laavuja",
-      "description": "Metsähallituksen Luontopalvelut ja Muonion kunta sopivat, että useat autiotuvat ja laavut siirtyvät kunnan omistukseen ja ylläpitoon vuoden 2027 alussa."
+      "description": "Metsähallituksen Luontopalvelut ja Muonion kunta sopivat, että useat autiotuvat ja laavut siirtyvät tammikuussa kunnan omistukseen ja ylläpitoon."
     },
     "de": {
       "title": "Muonio übernimmt im Januar Hütten von Metsähallitus",
-      "description": "Die Naturdienste von Metsähallitus und die Gemeinde Muonio haben vereinbart, dass mehrere Wildnishütten und Unterstände Anfang 2027 an die Gemeinde übergehen."
+      "description": "Die Naturdienste von Metsähallitus und die Gemeinde Muonio haben vereinbart, dass mehrere Wildnishütten und Unterstände im Januar an die Gemeinde übergehen."
     },
     "ja": {
       "title": "ムオニオ、メッツァハッリトゥスの小屋を1月に引き継ぐ",
-      "description": "メッツァハッリトゥスの自然局とムオニオの自治体は、いくつかの無人小屋と差し掛け小屋が2027年の初めに自治体の所有と管理に移ることで合意しました。"
+      "description": "メッツァハッリトゥスの自然局とムオニオの自治体は、いくつかの無人小屋と差し掛け小屋を1月に自治体の所有と管理に移すことで合意しました。"
     },
     "es": {
       "title": "Muonio se hace cargo en enero de refugios de Metsähallitus",
-      "description": "Los Servicios Naturales de Metsähallitus y el municipio de Muonio acordaron que varios refugios abiertos y cobertizos pasarán al municipio a inicios de 2027."
+      "description": "Los Servicios Naturales de Metsähallitus y el municipio de Muonio acordaron que varios refugios abiertos y cobertizos pasen al municipio en enero."
     },
     "pt-BR": {
       "title": "Muonio assume refúgios da Metsähallitus em janeiro",
-      "description": "Os Serviços de Natureza da Metsähallitus e o município de Muonio acertaram que vários refúgios abertos e abrigos passarão ao município no início de 2027."
+      "description": "Os Serviços de Natureza da Metsähallitus e o município de Muonio acertaram que vários refúgios abertos e abrigos passarão ao município em janeiro."
     },
     "zh-CN": {
       "title": "穆奥尼奥1月接手Metsähallitus山屋",
-      "description": "Parks & Wildlife Finland与穆奥尼奥市政府已经商定，多座开放式荒野山屋和单坡棚将于2027年年初转由该市政府所有和维护。"
+      "description": "Metsähallitus自然服务部门与穆奥尼奥市政府商定，多座开放式荒野山屋和单坡棚将于1月转由市政府所有和维护。"
     },
     "ko": {
       "title": "무오니오, 1월에 Metsähallitus 산장 인수",
-      "description": "Metsähallitus의 자연 부문과 무오니오 지자체는 여러 황야 산장과 라부가 2027년 초에 지자체 소유와 관리로 넘어가기로 합의했습니다."
+      "description": "Metsähallitus의 자연 부문과 무오니오 지자체는 여러 황야 산장과 간이 대피소를 1월에 지자체 소유와 관리로 넘기기로 합의했습니다."
     },
     "fr": {
       "title": "Muonio reprend des refuges de Metsähallitus en janvier",
-      "description": "Les Services de la nature de Metsähallitus et la commune de Muonio ont convenu que plusieurs refuges libres et abris ouverts passeront à la commune début 2027."
+      "description": "Les Services de la nature de Metsähallitus et la commune de Muonio ont convenu que plusieurs refuges libres et abris ouverts passeront à la commune en janvier."
     },
     "it": {
       "title": "Muonio rileva i rifugi di Metsähallitus da gennaio",
-      "description": "I Servizi per la natura di Metsähallitus e il comune di Muonio hanno concordato che diversi rifugi liberi e ripari aperti passeranno al comune a inizio 2027."
+      "description": "I Servizi per la natura di Metsähallitus e il comune di Muonio hanno concordato che diversi rifugi liberi e ripari aperti passeranno al comune a gennaio."
     },
     "nl": {
       "title": "Muonio neemt in januari hutten van Metsähallitus over",
-      "description": "De Natuurdiensten van Metsähallitus en de gemeente Muonio hebben afgesproken dat meerdere wildernishutten en schuilhutten begin 2027 overgaan naar de gemeente."
+      "description": "De Natuurdiensten van Metsähallitus en de gemeente Muonio hebben afgesproken dat meerdere wildernishutten en schuilhutten in januari overgaan naar de gemeente."
     },
     "sv": {
       "title": "Muonio tar över Forststyrelsens stugor i januari",
-      "description": "Forststyrelsens Naturtjänster och Muonio kommun har kommit överens om att flera ödestugor och vindskydd övergår till kommunen i början av 2027."
+      "description": "Forststyrelsens Naturtjänster och Muonio kommun har kommit överens om att flera ödestugor och vindskydd övergår till kommunen i januari."
     }
   },
   "/news/rusamo-open-pit-mine-plan-syote-national-park": {
@@ -1957,11 +1957,11 @@
   },
   "/news/syote-bioblitz-1549-species-2026": {
     "en": {
-      "title": "Syöte National Park BioBlitz. 1,549 Species in 24 hours",
+      "title": "Syöte National Park BioBlitz. 1,549 species in 24 hours",
       "description": "About 50 experts searched Syöte National Park for 24 hours in August. More than half of the species they found had never been recorded in the area before."
     },
     "fi": {
-      "title": "Syötteen Bioblitz. 1 549 Eliölajia vuorokaudessa",
+      "title": "Syötteen Bioblitz. 1 549 eliölajia vuorokaudessa",
       "description": "Noin 50 asiantuntijaa etsi lajeja Syötteen kansallispuistosta vuorokauden ajan elokuussa. Yli puolta löydetyistä lajeista ei ollut aiemmin havaittu alueelta."
     },
     "de": {
@@ -1973,11 +1973,11 @@
       "description": "8月、約50人の専門家がシュオテ国立公園で24時間にわたって生物の種を調べました。見つかった種の半数以上は、この地域でそれまで一度も記録されたことのないものでした。"
     },
     "es": {
-      "title": "Parque nacional de Syöte. 1549 Especies en 24 horas",
+      "title": "Parque nacional de Syöte. 1549 especies en 24 horas",
       "description": "Unos 50 expertos buscaron especies en el Parque nacional de Syöte durante 24 horas en agosto. Más de la mitad nunca se habían registrado antes en la zona."
     },
     "pt-BR": {
-      "title": "Parque Nacional de Syöte. 1.549 Espécies em 24 horas",
+      "title": "Parque Nacional de Syöte. 1.549 espécies em 24 horas",
       "description": "Cerca de 50 especialistas procuraram espécies no Parque Nacional de Syöte por 24 horas em agosto. Mais da metade nunca tinha sido registrada na área."
     },
     "zh-CN": {
@@ -1989,19 +1989,19 @@
       "description": "8월에 전문가 약 50명이 24시간 동안 쉬외테 국립공원에서 생물종을 조사했습니다. 발견된 종의 절반 이상은 이 지역에서 한 번도 기록된 적이 없던 종입니다."
     },
     "fr": {
-      "title": "BioBlitz au parc national de Syöte. 1 549 Espèces en 24 h",
+      "title": "BioBlitz au parc national de Syöte. 1 549 espèces en 24 h",
       "description": "Environ 50 experts ont exploré le parc national de Syöte pendant 24 heures en août. Plus de la moitié des espèces relevées n'y avaient jamais été signalées."
     },
     "it": {
-      "title": "BioBlitz nel Parco nazionale di Syöte. 1.549 Specie in 24 h",
+      "title": "BioBlitz nel Parco nazionale di Syöte. 1.549 specie in 24 h",
       "description": "Circa 50 esperti hanno esplorato il Parco nazionale di Syöte per 24 ore ad agosto. Più della metà delle specie trovate non era mai stata segnalata nella zona."
     },
     "nl": {
-      "title": "BioBlitz in nationaal park Syöte. 1.549 Soorten in 24 uur",
+      "title": "BioBlitz in nationaal park Syöte. 1.549 soorten in 24 uur",
       "description": "Ongeveer 50 experts zochten in augustus 24 uur lang naar soorten in het nationale park Syöte. Ruim de helft van de vondsten was er nooit eerder waargenomen."
     },
     "sv": {
-      "title": "BioBlitz i Syöte nationalpark. 1 549 Arter på 24 timmar",
+      "title": "BioBlitz i Syöte nationalpark. 1 549 arter på 24 timmar",
       "description": "Omkring 50 experter letade efter arter i Syöte nationalpark i 24 timmar i augusti. Över hälften av arterna hade aldrig tidigare påträffats i området."
     }
   },
@@ -2157,58 +2157,58 @@
   },
   "/news/wolves-killed-1163-reindeer-lapland-2026": {
     "en": {
-      "title": "Wolves killed 1163 reindeer in Lapland in 2026",
-      "description": "By 18 November 2026 Lapland's herding districts had recorded 1163 reindeer killed by wolves, and the wolf now does more damage up here than the wolverine."
+      "title": "Wolves in Lapland. Herders Lost 1,163 Reindeer",
+      "description": "By 18 November Lapland's herding districts had recorded 1,163 reindeer killed by wolves, and the wolf now does more damage up here than the wolverine."
     },
     "fi": {
-      "title": "Sudet tappoivat Lapissa 1163 poroa vuonna 2026",
-      "description": "Lapin paliskunnista on kirjattu 18. marraskuuta 2026 mennessä 1163 suden tappamaa poroa, ja susi tekee nyt poronhoitoalueella enemmän vahinkoa kuin ahma."
+      "title": "Susivahingot Lapissa. Sudet tappoivat 1 163 poroa",
+      "description": "Lapin paliskunnista on kirjattu 18. marraskuuta mennessä 1 163 suden tappamaa poroa, ja susi tekee nyt poronhoitoalueella enemmän vahinkoa kuin ahma."
     },
     "de": {
-      "title": "Wölfe töteten 2026 in Lappland 1163 Rentiere",
-      "description": "Bis zum 18. November 2026 wurden in Lapplands Rentiergebieten 1163 von Wölfen getötete Rentiere erfasst, und der Wolf schadet dort nun mehr als der Vielfraß."
+      "title": "Wölfe in Lappland. 1.163 Rentiere gerissen",
+      "description": "Bis zum 18. November wurden in Lapplands Rentiergebieten 1.163 von Wölfen getötete Rentiere erfasst, und der Wolf schadet dort nun mehr als der Vielfraß."
     },
     "ja": {
-      "title": "ラップランドのオオカミ被害、2026年にトナカイ1163頭",
-      "description": "2026年11月18日までにラップランドの放牧協同組合でトナカイ1163頭がオオカミに殺されました。オオカミによる被害は今やクズリを上回っています。"
+      "title": "ラップランドのオオカミ被害、トナカイ1163頭",
+      "description": "11月18日までにラップランドの放牧協同組合でトナカイ1163頭がオオカミに殺されました。オオカミによる被害は今やクズリを上回っています。"
     },
     "es": {
-      "title": "Los lobos mataron 1163 renos en Laponia en 2026",
-      "description": "Hasta el 18 de noviembre de 2026 las zonas de pastoreo de Laponia habían registrado 1163 renos muertos por lobos, y el lobo causa ya más daños que el glotón."
+      "title": "Lobos en Laponia. 1163 renos muertos",
+      "description": "Hasta el 18 de noviembre las zonas de pastoreo de Laponia habían registrado 1163 renos muertos por lobos, y el lobo causa ya más daños que el glotón."
     },
     "pt-BR": {
-      "title": "Lobos mataram 1163 renas na Lapônia em 2026",
-      "description": "Até 18 de novembro de 2026 as áreas de criação da Lapônia registraram 1163 renas mortas por lobos, e o lobo já causa mais prejuízo do que o glutão."
+      "title": "Lobos na Lapônia. 1.163 renas mortas",
+      "description": "Até 18 de novembro as áreas de criação da Lapônia registraram 1.163 renas mortas por lobos, e o lobo já causa mais prejuízo do que o glutão."
     },
     "zh-CN": {
-      "title": "拉普兰狼害，2026年杀死1163头驯鹿",
-      "description": "截至2026年11月18日，拉普兰各驯鹿放牧合作社共记录到1163头驯鹿被狼杀死。狼如今在驯鹿放牧区造成的损失已超过狼獾，成为危害最大的大型食肉动物。"
+      "title": "拉普兰狼害，1163头驯鹿被咬死",
+      "description": "截至11月18日，拉普兰各驯鹿放牧合作社共记录到1163头驯鹿被狼杀死。如今狼在驯鹿放牧区造成的损失已超过狼獾。"
     },
     "ko": {
-      "title": "라플란드 늑대 피해, 2026년 순록 1163마리",
-      "description": "2026년 11월 18일까지 라플란드에서 늑대가 죽인 순록 1163마리가 기록됐으며, 늑대 피해는 이제 순록 사육 지역에서 울버린보다 큽니다."
+      "title": "라플란드 늑대 피해, 순록 1163마리",
+      "description": "11월 18일까지 라플란드에서 늑대가 죽인 순록 1163마리가 기록됐으며, 늑대 피해는 이제 순록 사육 지역에서 울버린 피해보다 큽니다."
     },
     "fr": {
-      "title": "Les loups ont tué 1163 rennes en Laponie en 2026",
-      "description": "Au 18 novembre 2026, les zones d'élevage de Laponie avaient enregistré 1163 rennes tués par des loups. Le loup y fait désormais plus de dégâts que le glouton."
+      "title": "Loups en Laponie. 1 163 rennes tués",
+      "description": "Au 18 novembre, les zones d'élevage de Laponie avaient enregistré 1 163 rennes tués par des loups. Le loup y fait désormais plus de dégâts que le glouton."
     },
     "it": {
-      "title": "Lupi. 1163 Renne uccise in Lapponia nel 2026",
-      "description": "Entro il 18 novembre 2026 le zone di allevamento della Lapponia avevano registrato 1163 renne uccise dai lupi, e il lupo ora causa più danni del ghiottone."
+      "title": "Lupi in Lapponia. 1163 renne uccise",
+      "description": "Entro il 18 novembre le zone di allevamento della Lapponia avevano registrato 1163 renne uccise dai lupi, e il lupo ora causa più danni del ghiottone."
     },
     "nl": {
-      "title": "Wolven doodden 1163 rendieren in Lapland in 2026",
-      "description": "Tot 18 november 2026 registreerden de rendiergebieden van Lapland 1163 door wolven gedode rendieren. De wolf richt er nu meer schade aan dan de veelvraat."
+      "title": "Wolven in Lapland. 1163 rendieren gedood",
+      "description": "Tot 18 november registreerden de rendiergebieden van Lapland 1163 door wolven gedode rendieren. De wolf richt er nu meer schade aan dan de veelvraat."
     },
     "sv": {
-      "title": "Vargar dödade 1163 renar i Lappland 2026",
-      "description": "Fram till den 18 november 2026 hade Lapplands renbeteslag registrerat 1163 renar som dödats av varg, och vargen gör nu mer skada i renskötselområdet än järven."
+      "title": "Vargar i Lappland. 1 163 renar dödade",
+      "description": "Fram till den 18 november hade Lapplands renbeteslag registrerat 1 163 renar som dödats av varg, och vargen gör nu mer skada i renskötselområdet än järven."
     }
   },
   "/northern-lights": {
     "en": {
-      "title": "Northern Lights in Lapland: Where & When to See Them",
-      "description": "Where to see the northern lights in Finnish Lapland: Inari, Utsjoki, Kilpisjärvi, Enontekiö. The season runs from late August to early April.",
+      "title": "Northern Lights in Lapland, Finland. Where and When to See",
+      "description": "Where to see the northern lights in Finnish Lapland. Inari, Utsjoki, Kilpisjärvi, Enontekiö. The season runs from late August to early April.",
       "faq": [
         {
           "q": "What Kp index do I need to see the aurora in Lapland?",
@@ -2233,8 +2233,8 @@
       ]
     },
     "fi": {
-      "title": "Revontulet Lapissa: missä ja milloin ne näkee",
-      "description": "Missä revontulet näkyvät Suomen Lapissa: Inari, Utsjoki, Kilpisjärvi ja Enontekiö. Kausi kestää elokuun lopulta huhtikuun alkuun.",
+      "title": "Revontulet Lapissa. Missä ja milloin ne näkee",
+      "description": "Missä revontulet näkyvät Suomen Lapissa. Inari, Utsjoki, Kilpisjärvi ja Enontekiö. Kausi kestää elokuun lopulta huhtikuun alkuun.",
       "faq": [
         {
           "q": "Mikä Kp-indeksi tarvitaan, jotta revontulet näkyvät Lapissa?",
@@ -2259,8 +2259,8 @@
       ]
     },
     "de": {
-      "title": "Nordlichter in Lappland: Wo und wann",
-      "description": "Wo Sie die Nordlichter in Finnisch-Lappland sehen: Inari, Utsjoki, Kilpisjärvi, Enontekiö. Die Saison dauert von Ende August bis Anfang April.",
+      "title": "Polarlichter in Lappland. Wo und wann Sie sie sehen",
+      "description": "Wo Sie die Nordlichter in Finnisch-Lappland sehen. Inari, Utsjoki, Kilpisjärvi, Enontekiö. Die Saison dauert von Ende August bis Anfang April.",
       "faq": [
         {
           "q": "Welchen Kp-Index brauche ich, um in Lappland Polarlichter zu sehen?",
@@ -2285,8 +2285,8 @@
       ]
     },
     "ja": {
-      "title": "ラップランドのオーロラ：観察場所と時期",
-      "description": "フィンランド・ラップランドでオーロラが見られる場所：イナリ、ウツヨキ、キルピスヤルヴィ、エノンテキオ。シーズンは8月下旬から4月上旬までです。",
+      "title": "フィンランドのオーロラ｜ラップランドの観察場所と時期",
+      "description": "フィンランド・ラップランドでオーロラが見られる場所。イナリ、ウツヨキ、キルピスヤルヴィ、エノンテキオ。シーズンは8月下旬から4月上旬までです。",
       "faq": [
         {
           "q": "ラップランドでオーロラを見るには、どのくらいのKp指数が必要ですか？",
@@ -2311,8 +2311,8 @@
       ]
     },
     "es": {
-      "title": "Aurora boreal en Laponia: dónde y cuándo",
-      "description": "Dónde ver la aurora boreal en la Laponia finlandesa: Inari, Utsjoki, Kilpisjärvi y Enontekiö. La temporada va de finales de agosto a principios de abril.",
+      "title": "Auroras boreales en Laponia. Dónde y cuándo verlas",
+      "description": "Dónde ver la aurora boreal en la Laponia finlandesa. Inari, Utsjoki, Kilpisjärvi y Enontekiö. La temporada va de finales de agosto a principios de abril.",
       "faq": [
         {
           "q": "¿Qué índice Kp necesito para ver la aurora en Laponia?",
@@ -2337,8 +2337,8 @@
       ]
     },
     "pt-BR": {
-      "title": "Aurora boreal na Lapônia: onde e quando",
-      "description": "Onde ver a aurora boreal na Lapônia finlandesa: Inari, Utsjoki, Kilpisjärvi e Enontekiö. A temporada vai do fim de agosto ao início de abril.",
+      "title": "Aurora boreal na Finlândia. Onde e quando ver na Lapônia",
+      "description": "Onde ver a aurora boreal na Lapônia finlandesa. Inari, Utsjoki, Kilpisjärvi e Enontekiö. A temporada vai do fim de agosto ao início de abril.",
       "faq": [
         {
           "q": "Que índice Kp é preciso para ver a aurora na Lapônia?",
@@ -2363,8 +2363,8 @@
       ]
     },
     "zh-CN": {
-      "title": "拉普兰的极光：在哪里、何时观赏",
-      "description": "在芬兰拉普兰哪里能看到北极光：伊纳里、Utsjoki、基尔皮斯耶尔维、Enontekiö。极光季从八月下旬持续到四月初。",
+      "title": "芬兰极光，拉普兰的观赏地点与时间",
+      "description": "在芬兰拉普兰哪里能看到北极光。伊纳里、乌茨约基、基尔皮斯耶尔维和埃农泰基厄。极光季从八月下旬持续到四月初。",
       "faq": [
         {
           "q": "在拉普兰看极光需要多高的 Kp 指数？",
@@ -2389,8 +2389,8 @@
       ]
     },
     "ko": {
-      "title": "라플란드의 오로라: 어디서, 언제 볼 수 있을까",
-      "description": "핀란드 라플란드에서 오로라를 볼 수 있는 곳: 이나리, 우츠요키, 킬피스야르비, 에논테키외. 시즌은 8월 말부터 4월 초까지입니다.",
+      "title": "핀란드 오로라, 라플란드에서 볼 장소와 시기",
+      "description": "핀란드 라플란드에서 오로라를 볼 수 있는 곳. 이나리, 우츠요키, 킬피스야르비, 에논테키외. 시즌은 8월 말부터 4월 초까지입니다.",
       "faq": [
         {
           "q": "라플란드에서 오로라를 보려면 Kp 지수가 얼마나 되어야 하나요?",
@@ -2415,8 +2415,8 @@
       ]
     },
     "fr": {
-      "title": "Aurore boréale en Laponie : où & quand",
-      "description": "Où voir l'aurore boréale en Laponie finlandaise : Inari, Utsjoki, Kilpisjärvi, Enontekiö. La saison va de fin août à début avril.",
+      "title": "Aurores boréales en Laponie. Où et quand les voir",
+      "description": "Où voir l'aurore boréale en Laponie finlandaise. Inari, Utsjoki, Kilpisjärvi, Enontekiö. La saison va de fin août à début avril.",
       "faq": [
         {
           "q": "Quel indice Kp faut-il pour voir l'aurore en Laponie ?",
@@ -2441,8 +2441,8 @@
       ]
     },
     "it": {
-      "title": "Aurora boreale in Lapponia: dove e quando",
-      "description": "Dove vedere l'aurora boreale nella Lapponia finlandese: Inari, Utsjoki, Kilpisjärvi, Enontekiö. La stagione va da fine agosto a inizio aprile.",
+      "title": "Aurora boreale in Lapponia. Dove e quando vederla",
+      "description": "Dove vedere l'aurora boreale nella Lapponia finlandese. Inari, Utsjoki, Kilpisjärvi, Enontekiö. La stagione va da fine agosto a inizio aprile.",
       "faq": [
         {
           "q": "Quale indice Kp serve per vedere l'aurora in Lapponia?",
@@ -2467,8 +2467,8 @@
       ]
     },
     "nl": {
-      "title": "Noorderlicht in Lapland: waar & wanneer",
-      "description": "Waar u het noorderlicht ziet in Fins Lapland: Inari, Utsjoki, Kilpisjärvi en Enontekiö. Het seizoen loopt van eind augustus tot begin april.",
+      "title": "Noorderlicht in Lapland, Finland. Waar en wanneer",
+      "description": "Waar u het noorderlicht ziet in Fins Lapland. Inari, Utsjoki, Kilpisjärvi en Enontekiö. Het seizoen loopt van eind augustus tot begin april.",
       "faq": [
         {
           "q": "Welke Kp-index heb ik nodig om het noorderlicht in Lapland te zien?",
@@ -2493,8 +2493,8 @@
       ]
     },
     "sv": {
-      "title": "Norrsken i Lappland: var och när du ser det",
-      "description": "Var du ser norrsken i finska Lappland: Inari, Utsjoki, Kilpisjärvi, Enontekiö. Säsongen pågår från slutet av augusti till början av april.",
+      "title": "Norrsken i Lappland. Var och när du ser det",
+      "description": "Var du ser norrsken i finska Lappland. Inari, Utsjoki, Kilpisjärvi, Enontekiö. Säsongen pågår från slutet av augusti till början av april.",
       "faq": [
         {
           "q": "Vilket Kp-index behöver jag för att se norrskenet i Lappland?",
@@ -2521,32 +2521,32 @@
   },
   "/privacy": {
     "en": {
-      "title": "Privacy Policy",
-      "description": "How LaPeso Oy (LaplandNature) processes personal data: newsletter signups, analytics and affiliate cookies. GDPR / ePrivacy compliant."
+      "title": "Privacy policy",
+      "description": "How LaPeso Oy (LaplandNature) processes personal data. Newsletter signups, analytics and affiliate cookies. GDPR / ePrivacy compliant."
     },
     "fi": {
       "title": "Tietosuojakäytäntö",
-      "description": "Miten LaPeso Oy (LaplandNature) käsittelee henkilötietoja GDPR:n mukaisesti: uutiskirjeen tilaukset, analytiikka ja affiliate-evästeet."
+      "description": "Miten LaPeso Oy (LaplandNature) käsittelee henkilötietoja GDPR:n mukaisesti. Uutiskirjeen tilaukset, analytiikka ja affiliate-evästeet."
     },
     "de": {
       "title": "Datenschutzerklärung",
-      "description": "Wie LaPeso Oy (LaplandNature) personenbezogene Daten verarbeitet: Newsletter-Anmeldungen, Analyse und Affiliate-Cookies. GDPR / ePrivacy konform."
+      "description": "Wie LaPeso Oy (LaplandNature) personenbezogene Daten verarbeitet. Newsletter-Anmeldungen, Analyse und Affiliate-Cookies. DSGVO- und ePrivacy-konform."
     },
     "ja": {
       "title": "プライバシーポリシー",
-      "description": "LaPeso Oy(LaplandNature)が個人データをどのように処理するか：ニュースレター登録、アナリティクス、アフィリエイトクッキー。GDPR/eプライバシー準拠。"
+      "description": "LaPeso Oy(LaplandNature)が個人データをどのように処理するか。ニュースレター登録、アナリティクス、アフィリエイトクッキー。GDPR/eプライバシー準拠。"
     },
     "es": {
       "title": "Política de privacidad",
-      "description": "Cómo trata LaPeso Oy (LaplandNature) los datos personales: altas de boletín, analítica y cookies de afiliación. Conforme al RGPD / ePrivacy."
+      "description": "Cómo trata LaPeso Oy (LaplandNature) los datos personales. Altas de boletín, analítica y cookies de afiliación. Conforme al RGPD / ePrivacy."
     },
     "pt-BR": {
       "title": "Política de privacidade",
-      "description": "Como a LaPeso Oy (LaplandNature) trata os dados pessoais: inscrições na newsletter, analytics e cookies de afiliação. Em conformidade com GDPR / ePrivacy."
+      "description": "Como a LaPeso Oy (LaplandNature) trata os dados pessoais. Inscrições na newsletter, analytics e cookies de afiliação. Em conformidade com GDPR / ePrivacy."
     },
     "zh-CN": {
       "title": "隐私政策",
-      "description": "LaPeso Oy(LaplandNature)如何处理个人数据：简讯订阅、分析与联盟 Cookie。符合 GDPR / ePrivacy。"
+      "description": "LaPeso Oy(LaplandNature)如何处理个人数据。简讯订阅、分析与联盟 Cookie。符合 GDPR / ePrivacy。"
     },
     "ko": {
       "title": "개인정보처리방침",
@@ -2554,25 +2554,25 @@
     },
     "fr": {
       "title": "Politique de confidentialité",
-      "description": "Comment LaPeso Oy (LaplandNature) traite les données personnelles : inscriptions à la newsletter, analytics et cookies d’affiliation. Conforme RGPD."
+      "description": "Comment LaPeso Oy (LaplandNature) traite les données personnelles. Inscriptions à la newsletter, mesure d’audience et cookies d’affiliation. Conforme RGPD."
     },
     "it": {
       "title": "Informativa sulla privacy",
-      "description": "Come LaPeso Oy (LaplandNature) tratta i dati personali: iscrizioni alla newsletter, analytics e cookie di affiliazione. Conforme GDPR / ePrivacy."
+      "description": "Come LaPeso Oy (LaplandNature) tratta i dati personali. Iscrizioni alla newsletter, analytics e cookie di affiliazione. Conforme GDPR / ePrivacy."
     },
     "nl": {
       "title": "Privacybeleid",
-      "description": "Hoe LaPeso Oy (LaplandNature) persoonsgegevens verwerkt: nieuwsbriefaanmeldingen, analytics en affiliate-cookies. AVG / ePrivacy-conform."
+      "description": "Hoe LaPeso Oy (LaplandNature) persoonsgegevens verwerkt. Nieuwsbriefaanmeldingen, analytics en affiliate-cookies. AVG / ePrivacy-conform."
     },
     "sv": {
       "title": "Integritetspolicy",
-      "description": "Hur LaPeso Oy (LaplandNature) behandlar personuppgifter: nyhetsbrevsanmälningar, analys och affiliatecookies. GDPR / ePrivacy-förenligt."
+      "description": "Hur LaPeso Oy (LaplandNature) behandlar personuppgifter. Nyhetsbrevsanmälningar, analys och affiliatecookies. GDPR / ePrivacy-förenligt."
     }
   },
   "/seasons": {
     "en": {
-      "title": "Lapland's Four Seasons: Ruska, Kaamos & Midnight Sun",
-      "description": "Each season above the Arctic Circle is a different world: ruska autumn colour, kaamos polar night, midnight sun and the spring snow window. When to come.",
+      "title": "Lapland Seasons. Ruska, Kaamos and the Midnight Sun",
+      "description": "Each season above the Arctic Circle is a different world. Ruska autumn colour, kaamos polar night, midnight sun and the spring snow window. When to come.",
       "faq": [
         {
           "q": "When is the kaamos polar night in Lapland?",
@@ -2597,8 +2597,8 @@
       ]
     },
     "fi": {
-      "title": "Lapin vuodenajat: ruska, kaamos ja yötön yö",
-      "description": "Napapiirin pohjoispuolella jokainen vuodenaika on oma maailmansa: ruska, kaamos, yötön yö ja kevättalven hanget. Milloin kannattaa tulla.",
+      "title": "Lapin vuodenajat. Ruska, kaamos ja yötön yö",
+      "description": "Napapiirin pohjoispuolella jokainen vuodenaika on oma maailmansa. Ruska, kaamos, yötön yö ja kevättalven hanget. Milloin kannattaa tulla.",
       "faq": [
         {
           "q": "Milloin Lapissa on kaamos?",
@@ -2623,7 +2623,7 @@
       ]
     },
     "de": {
-      "title": "Lapplands vier Jahreszeiten: Ruska–Kaamos",
+      "title": "Jahreszeiten in Lappland. Herbst, Polarnacht, Mitternachtssonne",
       "description": "Jede Jahreszeit nördlich des Polarkreises ist eine andere Welt, Ruska-Herbstfarben, Polarnacht (Kaamos), Mitternachtssonne und Frühlingsschnee.",
       "faq": [
         {
@@ -2649,7 +2649,7 @@
       ]
     },
     "ja": {
-      "title": "ラップランドの4つの季節：ルスカ、カーモス、白夜、春",
+      "title": "ラップランドの四季｜紅葉、極夜、白夜",
       "description": "北極圏の各季節はそれぞれ別世界です、紅葉のルスカ、極夜のカーモス、白夜、春の雪の窓。訪問のタイミングと、見られるもの。",
       "faq": [
         {
@@ -2675,7 +2675,7 @@
       ]
     },
     "es": {
-      "title": "Las cuatro estaciones de Laponia",
+      "title": "Estaciones de Laponia. Otoño, noche polar y sol de medianoche",
       "description": "Cada estación más allá del Círculo Polar es un mundo distinto, el color otoñal del ruska, la noche polar kaamos, el sol de medianoche y la nieve de primavera.",
       "faq": [
         {
@@ -2701,7 +2701,7 @@
       ]
     },
     "pt-BR": {
-      "title": "As quatro estações da Lapônia",
+      "title": "Estações da Lapônia. Outono, noite polar e sol da meia-noite",
       "description": "Cada estação acima do Círculo Polar Ártico é um mundo diferente, a cor de outono do ruska, a noite polar kaamos, o sol da meia-noite e a neve da primavera.",
       "faq": [
         {
@@ -2727,7 +2727,7 @@
       ]
     },
     "zh-CN": {
-      "title": "拉普兰的四季：ruska、kaamos、午夜阳光、春雪",
+      "title": "拉普兰的四季，秋色、极夜与午夜阳光",
       "description": "北极圈以北的每个季节都是另一个世界，ruska 的秋色、kaamos 极夜、午夜阳光，以及春雪的窗口。何时前来，会遇见什么。",
       "faq": [
         {
@@ -2753,7 +2753,7 @@
       ]
     },
     "ko": {
-      "title": "라플란드의 네 계절: 루스카, 카모스, 백야, 봄눈",
+      "title": "라플란드의 사계절, 단풍과 극야와 백야",
       "description": "북극권 너머의 각 계절은 전혀 다른 세계입니다. 루스카의 가을 색, 카모스의 극야, 백야, 그리고 봄눈의 창. 언제 와야 하고 무엇을 기대할 수 있는지 안내합니다.",
       "faq": [
         {
@@ -2779,7 +2779,7 @@
       ]
     },
     "fr": {
-      "title": "Quatre saisons de Laponie",
+      "title": "Saisons en Laponie. Automne, nuit polaire et soleil de minuit",
       "description": "Chaque saison au-delà du cercle polaire est un monde différent, la couleur du ruska, la nuit polaire kaamos, le soleil de minuit et la neige de printemps.",
       "faq": [
         {
@@ -2805,7 +2805,7 @@
       ]
     },
     "it": {
-      "title": "Le quattro stagioni della Lapponia",
+      "title": "Stagioni in Lapponia. Autunno, notte polare, sole di mezzanotte",
       "description": "Ogni stagione oltre il circolo polare è un mondo diverso, i colori autunnali del ruska, la notte polare kaamos, il sole di mezzanotte e la neve primaverile.",
       "faq": [
         {
@@ -2831,7 +2831,7 @@
       ]
     },
     "nl": {
-      "title": "Vier seizoenen van Lapland",
+      "title": "Seizoenen in Lapland. Herfst, poolnacht en middernachtzon",
       "description": "Elk seizoen boven de poolcirkel is een andere wereld, de herfstkleuren van de ruska, de poolnacht kaamos, de middernachtzon en het lentesneeuwvenster.",
       "faq": [
         {
@@ -2857,8 +2857,8 @@
       ]
     },
     "sv": {
-      "title": "Lapplands fyra årstider: ruska, kaamos och midnattssol",
-      "description": "Varje årstid norr om polcirkeln är en annan värld: ruska-höstfärger, kaamos-polarnatt, midnattssol och vårsnöfönstret. När du ska komma.",
+      "title": "Årstider i Lappland. Höstfärger (ruska), polarnatt, midnattssol",
+      "description": "Varje årstid norr om polcirkeln är en egen värld. Höstens ruska, polarnatten kaamos, midnattssolen och vårvinterns snö. När det passar bäst att komma.",
       "faq": [
         {
           "q": "När är kaamos-polarnatten i Lappland?",
@@ -2885,12 +2885,12 @@
   },
   "/terms": {
     "en": {
-      "title": "Terms of Use",
+      "title": "Terms of use",
       "description": "Terms governing use of LaplandNature.com, content licensing, affiliate disclosures, and editorial standards. Operated by LaPeso Oy in Finland."
     },
     "fi": {
       "title": "Käyttöehdot",
-      "description": "LaplandNature.comin käyttöehdot: sisällön käyttöoikeudet, affiliate-ilmoitukset ja toimitukselliset periaatteet. Ylläpitäjä LaPeso Oy."
+      "description": "LaplandNature.comin käyttöehdot. Sisällön käyttöoikeudet, affiliate-ilmoitukset ja toimitukselliset periaatteet. Ylläpitäjä LaPeso Oy."
     },
     "de": {
       "title": "Nutzungsbedingungen",
@@ -2935,7 +2935,7 @@
   },
   "/wildlife": {
     "en": {
-      "title": "Lapland Wildlife: Reindeer, Bears, Wolverine & Fox",
+      "title": "Lapland Animals and Wildlife. Reindeer, Bears, Wolverine",
       "description": "Six arctic species of Finnish Lapland, from reindeer to the critically endangered arctic fox and snowy owl, with their status on Finland's Red List.",
       "faq": [
         {
@@ -2961,7 +2961,7 @@
       ]
     },
     "fi": {
-      "title": "Lapin eläimistö: porot, karhut, ahma ja naali",
+      "title": "Lapin eläimet. Porot, karhut, ahma, naali ja tunturipöllö",
       "description": "Kuusi Lapin eläinlajia poroista äärimmäisen uhanalaisiin naaliin ja tunturipöllöön. Uhanalaisuus Suomen Punaisen kirjan mukaan.",
       "faq": [
         {
@@ -2987,7 +2987,7 @@
       ]
     },
     "de": {
-      "title": "Lapplands Tierwelt: Rentier, Bär, Vielfraß",
+      "title": "Tiere in Lappland. Rentier, Bär, Vielfraß und Polarfuchs",
       "description": "Sechs arktische Arten Finnisch-Lapplands, vom Rentier im Rentierhaltungsgebiet bis zu den vom Aussterben bedrohten Polarfüchsen und Schnee-Eulen.",
       "faq": [
         {
@@ -3013,7 +3013,7 @@
       ]
     },
     "ja": {
-      "title": "ラップランドの野生動物：トナカイ、ヒグマ、クズリほか",
+      "title": "ラップランドの動物｜トナカイ、ヒグマ、クズリほか",
       "description": "フィンランド・ラップランドの北極圏の動物6種。トナカイからホッキョクギツネ、シロフクロウまで、フィンランドのレッドリスト評価とともに紹介します。",
       "faq": [
         {
@@ -3039,7 +3039,7 @@
       ]
     },
     "es": {
-      "title": "Fauna de Laponia: renos, osos, glotones",
+      "title": "Animales de Laponia. Renos, osos, glotones y zorro ártico",
       "description": "Seis especies árticas de la Laponia finlandesa, del reno al zorro ártico y el búho nival, en peligro crítico según la Lista Roja de Finlandia.",
       "faq": [
         {
@@ -3065,7 +3065,7 @@
       ]
     },
     "pt-BR": {
-      "title": "Fauna da Lapônia: renas, ursos, glutões",
+      "title": "Animais da Lapônia. Renas, ursos, glutão e raposa-do-ártico",
       "description": "Seis espécies árticas da Lapônia finlandesa, das renas à raposa-do-ártico e à coruja-das-neves, em perigo crítico segundo a Lista Vermelha da Finlândia.",
       "faq": [
         {
@@ -3091,7 +3091,7 @@
       ]
     },
     "zh-CN": {
-      "title": "拉普兰的野生动物：驯鹿、熊、狼獾及更多",
+      "title": "拉普兰的动物，驯鹿、棕熊、狼獾与北极狐",
       "description": "芬兰拉普兰的六种北极物种，从驯鹿放牧区的驯鹿，到极危的北极狐和雪鸮，并附芬兰红色名录中的受威胁等级。",
       "faq": [
         {
@@ -3117,7 +3117,7 @@
       ]
     },
     "ko": {
-      "title": "라플란드 야생동물: 순록, 곰, 울버린 외",
+      "title": "라플란드 동물, 순록과 불곰과 울버린과 북극여우",
       "description": "핀란드 라플란드의 북극 동물 여섯 종. 순록 사육 지역의 순록부터 위급 멸종 위기종인 북극여우와 흰올빼미까지, 핀란드 적색목록의 등급과 함께 소개합니다.",
       "faq": [
         {
@@ -3143,7 +3143,7 @@
       ]
     },
     "fr": {
-      "title": "Faune de Laponie : rennes, ours, gloutons",
+      "title": "Animaux de Laponie. Rennes, ours, glouton, renard polaire",
       "description": "Six espèces arctiques de Laponie finlandaise, du renne au renard polaire et au harfang des neiges, en danger critique selon la Liste rouge finlandaise.",
       "faq": [
         {
@@ -3169,7 +3169,7 @@
       ]
     },
     "it": {
-      "title": "Fauna della Lapponia: renne, orsi, ghiottoni",
+      "title": "Animali della Lapponia. Renne, orsi, ghiottone e volpe artica",
       "description": "Sei specie artiche della Lapponia finlandese, dalle renne alla volpe artica e al gufo delle nevi, in pericolo critico secondo la Lista rossa finlandese.",
       "faq": [
         {
@@ -3195,7 +3195,7 @@
       ]
     },
     "nl": {
-      "title": "Wilde dieren in Lapland: rendieren, beren",
+      "title": "Dieren in Lapland. Rendieren, beren, veelvraat en poolvos",
       "description": "Zes arctische soorten van Fins Lapland, van rendieren tot de ernstig bedreigde poolvos en sneeuwuil, met hun status op de Finse Rode Lijst.",
       "faq": [
         {
@@ -3221,7 +3221,7 @@
       ]
     },
     "sv": {
-      "title": "Lapplands djurliv: renar, björnar, järv och räv",
+      "title": "Djur i Lappland. Renar, björnar, järv och fjällräv",
       "description": "Sex arktiska arter i finska Lappland, från renarna i renskötselområdet till den akut hotade fjällräven och fjällugglan, med status enligt Finlands rödlista.",
       "faq": [
         {

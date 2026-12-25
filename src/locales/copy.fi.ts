@@ -865,7 +865,7 @@ const fi: SectionCopy = {
   },
   conservation: {
     metaTitle: "Luonnonsuojelu Lapissa. Kuka erämaita hoitaa",
-    metaDescription: "Metsähallitus hoitaa 85 % Lapin tunturialueista ja kaikkia kansallispuistoja. Lisäksi SLL, WWF Suomi, Saamelaiskäräjät ja mitä jokaisenoikeudet sallivat.",
+    metaDescription: "Kuka hoitaa Lapin luontoa ja puistoja. Metsähallitus, Suomen luonnonsuojeluliitto, WWF Suomi ja Saamelaiskäräjät sekä mitä jokaisenoikeudet sallivat.",
     hero: {
       alt: 'Kelo ja elävä mänty Kivitunturin vanhassa metsässä Savukoskella',
       eyebrow: 'Opas',
@@ -1093,11 +1093,11 @@ const fi: SectionCopy = {
   },
   privacy: {
     metaTitle: 'Tietosuojakäytäntö',
-    metaDescription: 'Miten LaPeso Oy (LaplandNature) käsittelee henkilötietoja GDPR:n mukaisesti: uutiskirjeen tilaukset, analytiikka ja affiliate-evästeet.',
+    metaDescription: 'Miten LaPeso Oy (LaplandNature) käsittelee henkilötietoja GDPR:n mukaisesti. Uutiskirjeen tilaukset, analytiikka ja affiliate-evästeet.',
   },
   terms: {
     metaTitle: 'Käyttöehdot',
-    metaDescription: 'LaplandNature.comin käyttöehdot: sisällön käyttöoikeudet, affiliate-ilmoitukset ja toimitukselliset periaatteet. Ylläpitäjä LaPeso Oy.',
+    metaDescription: 'LaplandNature.comin käyttöehdot. Sisällön käyttöoikeudet, affiliate-ilmoitukset ja toimitukselliset periaatteet. Ylläpitäjä LaPeso Oy.',
   },
   cookie: {
     metaTitle: 'Evästekäytäntö',

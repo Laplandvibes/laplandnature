@@ -120,7 +120,7 @@ interface CookieCopy {
 const COPY: Record<Lang, CookieCopy> = {
   en: {
     kicker: 'Legal',
-    h1: 'Cookie Policy',
+    h1: 'Cookie policy',
     lastUpdated: 'Last updated: December 2026',
     whatAreTitle: 'What Are Cookies?',
     whatAreBody: 'Cookies are small text files stored on your device when you visit a website. They help websites remember your preferences and understand how you use the site. You can control cookies through your browser settings or in our cookie settings.',
@@ -528,7 +528,7 @@ const COPY: Record<Lang, CookieCopy> = {
   },
   fr: {
     kicker: 'Mentions légales',
-    h1: 'Politique de Cookies',
+    h1: 'Politique des cookies',
     lastUpdated: 'Dernière mise à jour : décembre 2026',
     whatAreTitle: 'Que sont les cookies ?',
     whatAreBody: 'Les cookies sont de petits fichiers texte stockés sur votre appareil lorsque vous visitez un site web. Ils aident les sites à mémoriser vos préférences et à comprendre comment vous utilisez le site. Vous pouvez gérer les cookies dans les paramètres de votre navigateur ou dans les paramètres des cookies de ce site.',
@@ -579,7 +579,7 @@ const COPY: Record<Lang, CookieCopy> = {
   },
   it: {
     kicker: 'Note legali',
-    h1: 'Informativa sui Cookie',
+    h1: 'Informativa sui cookie',
     lastUpdated: 'Ultimo aggiornamento: dicembre 2026',
     whatAreTitle: 'Cosa sono i cookie?',
     whatAreBody: 'I cookie sono piccoli file di testo memorizzati sul Suo dispositivo quando visita un sito web. Aiutano i siti a ricordare le Sue preferenze e a comprendere come Lei utilizza la pagina. Può gestire i cookie nelle impostazioni del browser o nelle nostre impostazioni dei cookie.',

@@ -439,7 +439,7 @@ export const ZHCN_OVERRIDES: DeepPartial<SectionCopy> = {
       { name: 'Hetta–Pallas 步道', description: '从赫塔越过开阔的山丘到帕拉斯。途中有小屋。只有没有雪的时候才能走这条路线。', distance: '约 50 公里', duration: '3–4 天', difficulty: '较难' },
       { name: 'Karhunkierros（熊径）', description: '从Hautajärvi穿过Oulanka国家公园到鲁卡。途中有急流、吊桥和河谷。', distance: '81 公里', duration: '4–6 天', difficulty: '较难' },
       { name: 'Saariselkä 单日步道', description: '萨利色尔卡、Kiilopää和Kakslauttanen周围有标记的步道。有些是短的自然步道，最长的约14公里。', distance: '1–14 公里', duration: '1–6 小时', difficulty: '简单' },
-      { name: 'Halti 步道：芬兰最高点', description: '从基尔皮斯耶尔维到海拔1,324米的Halti的长途徒步。天气可能很快变化，手机也不是到处都有信号。只有会用地图和指南针辨别方向，才可以出发。', distance: '单程约 55 公里', duration: '往返 6–8 天', difficulty: '高难' },
+      { name: 'Halti 步道，芬兰最高点', description: '从基尔皮斯耶尔维到海拔1,324米的Halti的长途徒步。天气可能很快变化，手机也不是到处都有信号。只有会用地图和指南针辨别方向，才可以出发。', distance: '单程约 55 公里', duration: '往返 6–8 天', difficulty: '高难' },
       { name: 'Isokuru 峡谷与 Karhunjuomalampi 环线', description: '皮哈的一条环线。您先沿峡谷底部的木栈道走到瀑布，再登上447级台阶。也可以不走台阶进入峡谷。', distance: '10 公里（环线）', duration: '3–4 小时', difficulty: '中等' },
       { name: 'Lemmenjoki 淘金步道', description: '穿过淘金者土地的环线。夏天可以从Njurkulahti乘船到起点Kultahamina。如果这一段也步行，路线全长约62公里。', distance: '25.5 公里（环线）', duration: '1–2 天', difficulty: '中等' },
     ],
@@ -466,7 +466,7 @@ export const ZHCN_OVERRIDES: DeepPartial<SectionCopy> = {
   },
   conservation: {
     metaTitle: "芬兰拉普兰的自然保护，谁在守护荒野",
-    metaDescription: "Metsähallitus 管理拉普兰 85% 的山地区域和全部国家公园。此外还有 SLL、WWF 芬兰、萨米议会，以及自然享用权允许做什么。",
+    metaDescription: "谁在守护拉普兰的自然与国家公园。介绍芬兰林业局Metsähallitus、芬兰自然保护协会、WWF芬兰和萨米议会的职责，以及自然享用权允许做什么。",
     hero: {
       alt: 'Savukoski 的 Kivitunturi 古老森林中枯死与存活的松树',
       eyebrow: '指南',
@@ -607,7 +607,7 @@ export const ZHCN_OVERRIDES: DeepPartial<SectionCopy> = {
   },
   privacy: {
     metaTitle: '隐私政策',
-    metaDescription: 'LaPeso Oy(LaplandNature)如何处理个人数据：简讯订阅、分析与联盟 Cookie。符合 GDPR / ePrivacy。',
+    metaDescription: 'LaPeso Oy(LaplandNature)如何处理个人数据。简讯订阅、分析与联盟 Cookie。符合 GDPR / ePrivacy。',
   },
   terms: {
     metaTitle: '使用条款',

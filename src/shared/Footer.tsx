@@ -383,9 +383,9 @@ const DEFAULT_DICT: Required<FooterDict> & {
   copyright: '© {{year}} #LaplandVibes, part of the #LaplandVibes Network',
   websiteBy: 'Website by Yrityspaketit.fi',
   legal: {
-    privacy: 'Privacy Policy',
-    cookie: 'Cookie Policy',
-    terms: 'Terms of Use',
+    privacy: 'Privacy policy',
+    cookie: 'Cookie policy',
+    terms: 'Terms of use',
     contact: 'Contact',
   },
   siteLabels: {
@@ -586,7 +586,7 @@ const BUILT_IN_FULL_DICT: Record<string, Partial<typeof DEFAULT_DICT>> = {
     partner: { title: 'Tee yhteistyötä kanssamme', body: 'Mainosta tai tee yhteistyötä yli 25 Lappi-sivuston verkostossa.', cta: 'Ota yhteyttä →' },
     press: { title: 'Lehdistö & media', body: 'Toimitukselliset yhteistyöt ja mediapaketit.', cta: 'Lehdistökyselyt →' },
     affiliate: 'Tämä sivusto sisältää kumppanilinkkejä. Jos varaat näiden linkkien kautta, LaplandVibes voi saada provision sinulle ilman lisäkustannuksia.',
-    legal: { privacy: 'Tietosuojaseloste', cookie: 'Evästekäytäntö', terms: 'Käyttöehdot', contact: 'Yhteystiedot' },
+    legal: { privacy: 'Tietosuojakäytäntö', cookie: 'Evästekäytäntö', terms: 'Käyttöehdot', contact: 'Yhteystiedot' },
   },
   de: {
     copyright: '{{year}} #LaplandVibes, Teil des #LaplandVibes-Netzwerks',
@@ -682,7 +682,7 @@ const BUILT_IN_FULL_DICT: Record<string, Partial<typeof DEFAULT_DICT>> = {
     partner: { title: '저희와 협력하세요', body: '25개 이상의 라플란드 사이트에서 광고 또는 협업.', cta: '문의하기 →' },
     press: { title: '언론·미디어', body: '편집 제휴 및 보도 자료.', cta: '언론 문의 →' },
     affiliate: '이 사이트에는 제휴 링크가 포함되어 있습니다. 이러한 링크를 통해 예약하시면 귀하에게 추가 비용이 발생하지 않으며, LaplandVibes가 수수료를 받습니다.',
-    legal: { privacy: '개인정보 처리방침', cookie: '쿠키 정책', terms: '이용 약관', contact: '연락처' },
+    legal: { privacy: '개인정보처리방침', cookie: '쿠키 정책', terms: '이용 약관', contact: '연락처' },
   },
   fr: {
     copyright: '{{year}} #LaplandVibes, partie du réseau #LaplandVibes',

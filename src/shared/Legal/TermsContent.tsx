@@ -71,7 +71,7 @@ interface TermsCopy {
 const COPY: Record<Lang, Omit<TermsCopy, 's2Body' | 's3P2'>> = {
   en: {
     kicker: 'Legal',
-    h1: 'Terms of Use',
+    h1: 'Terms of use',
     lastUpdated: 'Last updated: October 2026 · Operated by LaPeso Oy',
     s1Title: '1. About This Site',
     s1P1: (siteName, siteUrl) => (
@@ -337,7 +337,7 @@ const COPY: Record<Lang, Omit<TermsCopy, 's2Body' | 's3P2'>> = {
   },
   es: {
     kicker: 'Legal',
-    h1: 'Términos de Uso',
+    h1: 'Condiciones de uso',
     lastUpdated: 'Última actualización: octubre de 2026 · Operado por LaPeso Oy',
     s1Title: '1. Sobre este sitio',
     s1P1: (siteName, siteUrl) => (
@@ -407,7 +407,7 @@ const COPY: Record<Lang, Omit<TermsCopy, 's2Body' | 's3P2'>> = {
   },
   'pt-BR': {
     kicker: 'Aspectos legais',
-    h1: 'Termos de Uso',
+    h1: 'Termos de uso',
     lastUpdated: 'Última atualização: outubro de 2026 · Operado pela LaPeso Oy',
     s1Title: '1. Sobre este site',
     s1P1: (siteName, siteUrl) => (
@@ -477,7 +477,7 @@ const COPY: Record<Lang, Omit<TermsCopy, 's2Body' | 's3P2'>> = {
   },
   'zh-CN': {
     kicker: '法律信息',
-    h1: '服务条款',
+    h1: '使用条款',
     lastUpdated: '最后更新：2026年10月 · 运营方：LaPeso Oy',
     s1Title: '1. 关于本网站',
     s1P1: (siteName, siteUrl) => (
@@ -538,7 +538,7 @@ const COPY: Record<Lang, Omit<TermsCopy, 's2Body' | 's3P2'>> = {
   },
   ko: {
     kicker: '법적 고지',
-    h1: '이용약관',
+    h1: '이용 약관',
     lastUpdated: '최종 업데이트: 2026년 10월 · LaPeso Oy 운영',
     s1Title: '1. 본 사이트 소개',
     s1P1: (siteName, siteUrl) => (
@@ -607,7 +607,7 @@ const COPY: Record<Lang, Omit<TermsCopy, 's2Body' | 's3P2'>> = {
   },
   fr: {
     kicker: 'Mentions légales',
-    h1: 'Conditions d\'Utilisation',
+    h1: "Conditions d'utilisation",
     lastUpdated: 'Dernière mise à jour : octobre 2026 · Exploité par LaPeso Oy',
     s1Title: '1. À propos de ce site',
     s1P1: (siteName, siteUrl) => (
@@ -678,7 +678,7 @@ const COPY: Record<Lang, Omit<TermsCopy, 's2Body' | 's3P2'>> = {
   },
   it: {
     kicker: 'Note legali',
-    h1: 'Termini di Utilizzo',
+    h1: 'Termini di utilizzo',
     lastUpdated: 'Ultimo aggiornamento: ottobre 2026 · Gestito da LaPeso Oy',
     s1Title: '1. Informazioni su questo sito',
     s1P1: (siteName, siteUrl) => (
@@ -1528,15 +1528,15 @@ export default function TermsContent({
       {lang === 'fi' ? 'tietosuojaselosteemme'
       : lang === 'de' ? 'Datenschutzerklärung'
       : lang === 'ja' ? 'プライバシーポリシー'
-      : lang === 'es' ? 'Política de Privacidad'
-      : lang === 'pt-BR' ? 'Política de Privacidade'
+      : lang === 'es' ? 'Política de privacidad'
+      : lang === 'pt-BR' ? 'Política de privacidade'
       : lang === 'zh-CN' ? '隐私政策'
-      : lang === 'ko' ? '개인정보 처리방침'
-      : lang === 'fr' ? 'Politique de Confidentialité'
-      : lang === 'it' ? 'Informativa sulla Privacy'
+      : lang === 'ko' ? '개인정보처리방침'
+      : lang === 'fr' ? 'Politique de confidentialité'
+      : lang === 'it' ? 'Informativa sulla privacy'
       : lang === 'nl' ? 'Privacybeleid'
       : lang === 'sv' ? 'integritetspolicy'
-      : 'Privacy Policy'}
+      : 'Privacy policy'}
     </a>
   );
 

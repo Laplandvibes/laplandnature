@@ -55,12 +55,12 @@ export const DATA_LINKS = {
 }
 
 const fi: FaContent = {
-  metaTitle: 'Viiankiaapa ylhäältä: aapasuo ilmakuvassa, kartalla ja korkeusmallissa',
+  metaTitle: 'Viiankiaapa ylhäältä. Aapasuo ilmakuvassa ja kartalla',
   metaDescription:
     'Miksi Sodankylän Viiankiaapa näyttää ylhäältä sormenjäljeltä? Vertaa ilmakuvaa, peruskarttaa, korkeusmallia ja maaperäkarttaa samasta paikasta.',
   crumb: 'Viiankiaapa ylhäältä',
   kicker: 'Lappi ylhäältä',
-  h1: 'Viiankiaapa ylhäältä: suo, joka näyttää sormenjäljeltä',
+  h1: 'Viiankiaapa ylhäältä',
   dek:
     'Sodankylän Viiankiaavalla suon pinta laskee vain noin metrin kilometrillä, ja silti vesi on järjestänyt koko suon riveihin. Kuviot näkee kunnolla vasta ylhäältä.',
   factsTitle: 'Lyhyesti',
@@ -189,12 +189,12 @@ const fi: FaContent = {
 }
 
 const en: FaContent = {
-  metaTitle: 'Viiankiaapa from above: an aapa mire in aerial photo, map and lidar',
+  metaTitle: 'Viiankiaapa from Above. An Aapa Mire in Photo, Map and Lidar',
   metaDescription:
     "Why does Viiankiaapa in Sodankylä look like a fingerprint from above? Compare an aerial photo, topographic map, lidar relief and soil map of the same spot.",
   crumb: 'Viiankiaapa from above',
   kicker: 'Lapland from above',
-  h1: 'Viiankiaapa from above: the mire that looks like a fingerprint',
+  h1: 'Viiankiaapa from above',
   dek:
     'At Viiankiaapa in Sodankylä the surface drops only about a metre per kilometre, yet water has arranged the whole mire into rows. You only see the pattern properly from above.',
   factsTitle: 'At a glance',

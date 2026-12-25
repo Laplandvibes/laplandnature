@@ -855,7 +855,7 @@ const de: SectionCopy = {
   },
   conservation: {
     metaTitle: "Naturschutz in Finnisch-Lappland",
-    metaDescription: "Metsähallitus verwaltet 85 % der Fjällgebiete Lapplands und alle seine Nationalparks.",
+    metaDescription: "Wer sich um Natur und Nationalparks in Lappland kümmert. Metsähallitus, der Finnische Naturschutzbund, WWF und Sámi-Parlament sowie das Jedermannsrecht.",
     hero: {
       alt: 'Tote und lebende Kiefern im alten Wald des Kivitunturi in Savukoski',
       eyebrow: 'Reiseführer',
@@ -1083,7 +1083,7 @@ const de: SectionCopy = {
   },
   privacy: {
     metaTitle: 'Datenschutzerklärung',
-    metaDescription: 'Wie LaPeso Oy (LaplandNature) personenbezogene Daten verarbeitet: Newsletter-Anmeldungen, Analyse und Affiliate-Cookies. GDPR / ePrivacy konform.',
+    metaDescription: 'Wie LaPeso Oy (LaplandNature) personenbezogene Daten verarbeitet. Newsletter-Anmeldungen, Analyse und Affiliate-Cookies. DSGVO- und ePrivacy-konform.',
   },
   terms: {
     metaTitle: 'Nutzungsbedingungen',

@@ -8,7 +8,7 @@ export const PTBR_OVERRIDES: DeepPartial<SectionCopy> = {
   heroParks: {
     title: 'Qual parque nacional\u00A0escolher?',
     lead: 'Veja o tempo, a neve e a chance de aurora boreal esta noite em cinco parques nacionais.',
-    listLabel: 'Parques nacionais da Lapônia',
+    listLabel: 'Parques nacionais da Lapônia. Trilhas e melhor época',
     names: ['Urho Kekkonen', 'Pallas-Yllästunturi', 'Lemmenjoki', 'Riisitunturi', 'Pyhä-Luosto'],
     alts: ['Parque Nacional de Urho Kekkonen no inverno', 'Parque Nacional de Pallas-Yllästunturi no inverno', 'Parque Nacional de Lemmenjoki no inverno', 'Parque Nacional de Riisitunturi no inverno', 'Parque Nacional de Pyhä-Luosto no inverno'],
     stayCta: 'Hospedagem em {kyla}',
@@ -501,7 +501,7 @@ export const PTBR_OVERRIDES: DeepPartial<SectionCopy> = {
   },
   conservation: {
     metaTitle: "Conservação da natureza na Lapônia finlandesa",
-    metaDescription: "A Metsähallitus administra 85% das áreas de fjäll da Lapônia e todos os seus parques nacionais.",
+    metaDescription: "Quem cuida da natureza da Lapônia. Metsähallitus, a associação de conservação SLL, o WWF e o Parlamento Sámi, e o que permite o direito de acesso à natureza.",
     hero: {
       alt: 'Pinheiros mortos e vivos na floresta antiga do Kivitunturi, em Savukoski',
       eyebrow: 'Guia',
@@ -669,7 +669,7 @@ export const PTBR_OVERRIDES: DeepPartial<SectionCopy> = {
   },
   privacy: {
     metaTitle: 'Política de privacidade',
-    metaDescription: 'Como a LaPeso Oy (LaplandNature) trata os dados pessoais: inscrições na newsletter, analytics e cookies de afiliação. Em conformidade com GDPR / ePrivacy.',
+    metaDescription: 'Como a LaPeso Oy (LaplandNature) trata os dados pessoais. Inscrições na newsletter, analytics e cookies de afiliação. Em conformidade com GDPR / ePrivacy.',
   },
   terms: {
     metaTitle: 'Termos de uso',

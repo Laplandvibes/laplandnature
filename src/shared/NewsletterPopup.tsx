@@ -488,7 +488,7 @@ const LOCALE_DICTS: Record<SupportedLang, Required<NewsletterPopupDict>> = {
     socialLead: 'Meanwhile, my posts from around Lapland:',
     founderAlt: 'Vesa, founder of LaplandVibes',
     consent: `Yes, send the LaplandVibes newsletter (travel tips, seasonal updates and offers) to this email address. I confirm I am 18 or over.`,
-    privacy: `Privacy Policy`,
+    privacy: `Privacy policy`,
   },
   fi: {
     successHeadline: 'Melkein valmista.',
@@ -506,7 +506,7 @@ const LOCALE_DICTS: Record<SupportedLang, Required<NewsletterPopupDict>> = {
     socialLead: 'Sillä välin voit seurata postauksiani Lapin reissuilta:',
     founderAlt: 'Vesa, LaplandVibesin perustaja',
     consent: `LaplandVibes saa lähettää minulle uutiskirjettä (matkailuvinkkejä, sesonkitietoa ja tarjouksia) antamaani sähköpostiosoitteeseen. Olen täyttänyt 18 vuotta.`,
-    privacy: `Tietosuojaseloste`,
+    privacy: `Tietosuojakäytäntö`,
   },
   de: {
     successHeadline: 'Fast geschafft.',
@@ -578,7 +578,7 @@ const LOCALE_DICTS: Record<SupportedLang, Required<NewsletterPopupDict>> = {
     socialLead: 'Enquanto isso, meus posts da Lapônia:',
     founderAlt: 'Vesa, fundador do LaplandVibes',
     consent: `Aceito receber a newsletter do LaplandVibes no e-mail informado, com dicas de viagem, informações de temporada e ofertas. Tenho 18 anos ou mais.`,
-    privacy: `Política de Privacidade`,
+    privacy: `Política de privacidade`,
   },
   'zh-CN': {
     successHeadline: '就快好了。',

@@ -45,7 +45,7 @@ export const TEKSTIT: Record<Kieli, Evasteteksti> = {
     markkinointi: 'Marketing',
     markkinointiLause: 'We see if our ads work.',
     tallenna: 'Save',
-    evastekaytanto: 'Cookie Policy',
+    evastekaytanto: 'Cookie policy',
   },
   fi: {
     otsikko: 'Käytämme evästeitä',

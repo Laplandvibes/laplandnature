@@ -1,7 +1,7 @@
 [
   {
     "path": "/",
-    "fallbackTitle": "Lapland Nature: Aurora, Parks & Wildlife Guide",
+    "fallbackTitle": "Lapland Nature, Wildlife, National Parks and Aurora",
     "fallbackDescription": "Explore the nature of Finnish Lapland: aurora science, national parks, Arctic wildlife, hiking trails and the seasons of the far north.",
     "appendSiteName": false,
     "copyKey": "home"
@@ -35,7 +35,7 @@
   },
   {
     "path": "/bear-kuusamo",
-    "fallbackTitle": "Bear Kuusamo: Ethical Bear Watching in Finland",
+    "fallbackTitle": "Bear Watching in Finland. Bear Kuusamo near Lapland",
     "copyKey": "bearKuusamo",
     "ogImage": "/og/bear-kuusamo.jpg",
     "ogCard": {
@@ -66,10 +66,10 @@
       "en",
       "fi"
     ],
-    "fallbackTitle": "Viiankiaapa from above: an aapa mire in aerial photo, map and lidar",
+    "fallbackTitle": "Viiankiaapa from Above. An Aapa Mire in Photo, Map and Lidar",
     "fallbackDescription": "Why does Viiankiaapa in Sodankylä look like a fingerprint from above? Compare an aerial photo, topographic map, lidar relief and soil map of the same spot.",
     "fallbackTitleByLang": {
-      "fi": "Viiankiaapa ylhäältä: aapasuo ilmakuvassa, kartalla ja korkeusmallissa"
+      "fi": "Viiankiaapa ylhäältä. Aapasuo ilmakuvassa ja kartalla"
     },
     "fallbackDescriptionByLang": {
       "fi": "Miksi Sodankylän Viiankiaapa näyttää ylhäältä sormenjäljeltä? Vertaa ilmakuvaa, peruskarttaa, korkeusmallia ja maaperäkarttaa samasta paikasta."
@@ -101,15 +101,15 @@
   },
   {
     "path": "/cookie-policy",
-    "fallbackTitle": "Cookie Policy",
+    "fallbackTitle": "Cookie policy",
     "harvestFiles": [
       "src/shared/Legal/CookieContent.tsx"
     ]
   },
   {
     "path": "/news",
-    "fallbackTitle": "Lapland nature news: research from the fells",
-    "fallbackDescription": "News about the nature of Finnish Lapland: research, protected areas and the rules on the trails. Every story names and links its sources.",
+    "fallbackTitle": "Lapland nature news. Research from the fells",
+    "fallbackDescription": "News about the nature of Finnish Lapland. Research, protected areas and the rules on the trails. Every story names and links its sources.",
     "ogImage": "/og/news.jpg",
     "ogCard": {
       "hero": "/images/freshwater-mires.webp",
@@ -140,7 +140,7 @@
   {
     "path": "/news/muonio-buys-wilderness-huts-metsahallitus",
     "fallbackTitle": "Muonio takes over Metsähallitus huts in January",
-    "fallbackDescription": "Parks & Wildlife Finland and the municipality of Muonio agreed that several wilderness huts and lean-tos move to the municipality at the start of 2027.",
+    "fallbackDescription": "Parks & Wildlife Finland and the municipality of Muonio agreed that several wilderness huts and lean-tos move to the municipality in January.",
     "ogImage": "/og/news-muonio-buys-wilderness-huts-metsahallitus.jpg",
     "ogCard": {
       "hero": "/images/news/mustavaara-wilderness-hut-muonio-1600.webp",
@@ -156,7 +156,7 @@
   {
     "path": "/news/arctic-circle-hiking-area-management-plan-rovaniemi",
     "fallbackTitle": "Arctic Circle Hiking Area plan starts near Rovaniemi",
-    "fallbackDescription": "Metsähallitus started management and tourism plans for the Arctic Circle Hiking Area in November 2026, and a public survey is open until the end of the year.",
+    "fallbackDescription": "Metsähallitus started management and tourism plans for the Arctic Circle Hiking Area in November, and a public survey is open until the end of the year.",
     "ogImage": "/og/news-arctic-circle-hiking-area-management-plan-rovaniemi.jpg",
     "ogCard": {
       "hero": "/images/news/koivusaari-boardwalk-rovaniemi-1600.webp",
@@ -171,8 +171,8 @@
   },
   {
     "path": "/news/wolves-killed-1163-reindeer-lapland-2026",
-    "fallbackTitle": "Wolves killed 1163 reindeer in Lapland in 2026",
-    "fallbackDescription": "By 18 November 2026 Lapland's herding districts had recorded 1163 reindeer killed by wolves, and the wolf now does more damage up here than the wolverine.",
+    "fallbackTitle": "Wolves in Lapland. Herders Lost 1,163 Reindeer",
+    "fallbackDescription": "By 18 November Lapland's herding districts had recorded 1,163 reindeer killed by wolves, and the wolf now does more damage up here than the wolverine.",
     "ogImage": "/og/news-wolves-killed-1163-reindeer-lapland-2026.jpg",
     "ogCard": {
       "hero": "/images/news/inari-kaamanen-frosted-mire-october-1600.webp",
@@ -188,7 +188,7 @@
   {
     "path": "/news/levi-immeljarvi-weak-ice-police-warning",
     "fallbackTitle": "Levi ice warning. Tourist groups on Immeljärvi",
-    "fallbackDescription": "Lapland police had several reports of tourist groups on the new ice of Immeljärvi at Levi on 14 November 2026, and reindeer collisions across Lapland.",
+    "fallbackDescription": "Lapland police had several reports of tourist groups on the new ice of Immeljärvi at Levi on 14 November, and reindeer collisions across Lapland.",
     "ogImage": "/og/news-levi-immeljarvi-weak-ice-police-warning.jpg",
     "ogCard": {
       "hero": "/images/news/levi-first-snow-forest-path-october-1600.webp",
@@ -204,7 +204,7 @@
   {
     "path": "/news/metsahallitus-visitor-centre-service-ends-lapland",
     "fallbackTitle": "Lapland visitor centres lose Metsähallitus service",
-    "fallbackDescription": "Metsähallitus ended its own customer service at Kellokas, Hetta, Siida and Naava on 11 November 2026. What is still open, and where to get permits now.",
+    "fallbackDescription": "Metsähallitus ended its own customer service at Kellokas, Hetta, Siida and Naava on 11 November. What is still open, and where to get permits now.",
     "ogImage": "/og/news-metsahallitus-visitor-centre-service-ends-lapland.jpg",
     "ogCard": {
       "hero": "/images/news/metsahallitus-siida-service-point-inari-october-1600.webp",
@@ -281,7 +281,7 @@
   },
   {
     "path": "/news/syote-bioblitz-1549-species-2026",
-    "fallbackTitle": "Syöte National Park BioBlitz. 1,549 Species in 24 hours",
+    "fallbackTitle": "Syöte National Park BioBlitz. 1,549 species in 24 hours",
     "fallbackDescription": "About 50 experts searched Syöte National Park for 24 hours in August. More than half of the species they found had never been recorded in the area before.",
     "harvestRecord": {
       "file": "node_modules/.cache/lv-news/syote-bioblitz-1549-species-2026/{lang}.json",

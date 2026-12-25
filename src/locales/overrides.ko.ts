@@ -467,7 +467,7 @@ export const KO_OVERRIDES: DeepPartial<SectionCopy> = {
   },
   conservation: {
     metaTitle: "핀란드 라플란드의 자연 보호, 누가 황야를 지키는가",
-    metaDescription: "Metsähallitus는 라플란드 펠 지역의 85%와 모든 국립공원을 관리합니다. 그리고 SLL, WWF 핀란드, 사미 의회, 자연향유권이 허용하는 것까지.",
+    metaDescription: "라플란드의 자연과 국립공원은 누가 돌볼까. Metsähallitus, 핀란드 자연보호협회, WWF 핀란드, 사미 의회의 역할과 자연향유권으로 할 수 있는 일을 소개합니다.",
     hero: {
       alt: '사부코스키 키비툰투리의 오래된 숲에 선 죽은 소나무와 살아 있는 소나무',
       eyebrow: '여행 안내',

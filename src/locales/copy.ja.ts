@@ -643,7 +643,7 @@ const ja: SectionCopy = {
         difficulty: '初級',
       },
       {
-        name: 'ハルティ・トレイル：フィンランド最高地点へ',
+        name: 'ハルティ・トレイル｜フィンランド最高地点へ',
         description: 'キルピスヤルヴィから標高1,324メートルのハルティへ向かう長いコースです。天気は急に変わることがあり、携帯電話が通じない場所もあります。地図とコンパスで進路を見つけられる場合にだけ、出発してください。',
         distance: '片道約55km',
         duration: '往復6〜8日',
@@ -703,7 +703,7 @@ const ja: SectionCopy = {
   },
   conservation: {
     metaTitle: "フィンランド・ラップランドの自然保護｜自然を守る組織",
-    metaDescription: "メッツァハッリトゥスはラップランドの山岳地域の85%と、すべての国立公園を管理しています。SLL、WWFフィンランド、サーミ議会、そして自然享受権で認められていることもご紹介します。",
+    metaDescription: "ラップランドの自然と国立公園を守っているのは誰か。メッツァハッリトゥス、フィンランド自然保護連盟、WWFフィンランド、サーミ議会の役割と、自然享受権で認められていることを紹介します。",
     hero: {
       alt: 'サヴコスキのキヴィトゥントゥリの古い森に立つ枯れた松と生きた松',
       eyebrow: '旅行ガイド',
@@ -919,7 +919,7 @@ const ja: SectionCopy = {
   },
   privacy: {
     metaTitle: 'プライバシーポリシー',
-    metaDescription: 'LaPeso Oy(LaplandNature)が個人データをどのように処理するか：ニュースレター登録、アナリティクス、アフィリエイトクッキー。GDPR/eプライバシー準拠。',
+    metaDescription: 'LaPeso Oy(LaplandNature)が個人データをどのように処理するか。ニュースレター登録、アナリティクス、アフィリエイトクッキー。GDPR/eプライバシー準拠。',
   },
   terms: {
     metaTitle: '利用規約',
