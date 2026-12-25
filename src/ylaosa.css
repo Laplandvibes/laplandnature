@@ -56,37 +56,7 @@
 
 /* Sääntö 122 (Vesa 23.12.2026, 2560 px): vähintään 1680 px:n näytöllä yläkuva jatkuu ensimmäisen osion
    otsikon ja tekstin taakse ja häipyy ~10 px ennen kortteja. H1 enintään 94 px, yläosa noin 830 px. */
-@media (min-width: 1680px) {
-  .sk-alku-jatkuu { position: relative; overflow: hidden; background: linear-gradient(var(--ev-jaa) 0 1090px, var(--ev-lumi) 100%); }
-  .sk-hero--iso { position: static; min-height: 830px; background: transparent; overflow: visible; }
-  .sk-hero--iso .sk-hero-kuva {
-    position: absolute;
-    inset: 0 0 auto 0;
-    height: 1090px;
-    z-index: 0;
-    -webkit-mask-image: linear-gradient(#000 0%, #000 66%, rgb(0 0 0 / .52) 78%, rgb(0 0 0 / .27) 89%, transparent 100%);
-    mask-image: linear-gradient(#000 0%, #000 66%, rgb(0 0 0 / .52) 78%, rgb(0 0 0 / .27) 89%, transparent 100%);
-  }
-  /* Laskijat olivat otsikon "Missä haluat laskea?" takana: kuva on 900 px korkea ja 16 % oikealla, joten he ovat kokonaan
-     yläosassa tekstin oikealla puolella. Kuvan alla ja vasemmalla on sen omat värit, häivytys on sama kuin mallissa. */
-  .sk-hero--iso .sk-hero-kuva { background: linear-gradient(180deg, #3A4C74 0, #3A4C74 52%, #B7C2D8 74%, #D6E1F1 100%); }
-  .sk-hero--iso .sk-hero-kuva img {
-    inset: 0 auto auto 16%; width: 100%; height: 900px; object-position: 0 100%;
-    -webkit-mask-image: linear-gradient(90deg, transparent 0, rgb(0 0 0 / .3) 22%, #000 33%), linear-gradient(#000 84%, transparent 100%); -webkit-mask-composite: source-in;
-    mask-image: linear-gradient(90deg, transparent 0, rgb(0 0 0 / .3) 22%, #000 33%), linear-gradient(#000 84%, transparent 100%); mask-composite: intersect;
-  }
-  .sk-hero--iso .sk-hero-kuva::after {
-    background: linear-gradient(90deg, rgb(4 20 48 / .84) 0%, rgb(4 20 48 / .68) 32%, rgb(4 20 48 / .30) 50%, rgb(4 20 48 / .06) 66%, transparent 100%);
-    -webkit-mask-image: linear-gradient(#000 56%, transparent 72%); mask-image: linear-gradient(#000 56%, transparent 72%);
-  }
-  .sk-hero--iso .ev-sisus { position: relative; z-index: 1; }
-  .sk-hero--iso .sk-levy { gap: 24px; max-width: 920px; padding: 64px 0 96px; }
-  .sk-hero--iso .sk-levy h1 { font-size: clamp(76px, 3.6vw, 94px); }
-  .sk-hero--iso .sk-levy-johdanto { font-size: clamp(19px, .45vw + 11px, 23px); max-width: 54ch; }
-  .sk-alku-jatkuu > .sk-eka-osio { position: relative; z-index: 1; background: transparent !important; padding-top: 28px; }
-  .sk-alku-jatkuu > .sk-eka-osio .ev-ots h2,
-  .sk-alku-jatkuu > .sk-eka-osio .ev-ots-johdanto { color: #0F172A; }
-}
+
 
 /* Kun linkki jatkuu toiselle riville, nuoli on viimeisen sanan perässä eikä laatikon oikeassa reunassa. */
 .sk-nuoli-tekstissa { display: inline; }

@@ -69,7 +69,6 @@ export default function NewsIndex() {
         image="hero-news.webp"
         priority
         alt={ui.index.heroAlt}
-        eyebrow={ui.section}
         title={ui.index.heroTitle}
         subtitle={ui.index.heroSubtitle}
         description={ui.index.lead}
@@ -95,7 +94,7 @@ export default function NewsIndex() {
         <div className="wrap nw-about-in">
           <h2 className="nw-about-h">{ui.index.aboutTitle}</h2>
           <p>{ui.index.aboutText}</p>
-          <LocaleLink to="/wildlife" className="nw-inlink">{ui.index.allRoutes} →</LocaleLink>
+          <LocaleLink to="/wildlife" className="nw-inlink">{ui.index.allRoutes}</LocaleLink>
         </div>
       </section>
     </NewsChrome>

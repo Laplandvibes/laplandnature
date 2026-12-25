@@ -3,7 +3,6 @@ import L from 'leaflet'
 import 'leaflet/dist/leaflet.css'
 import { useLang, langPrefix } from '../i18n/useLang'
 import { COPY } from '../locales/copy'
-import { Erotinrivi, erotinOsat } from '../shared/Erotin';
 
 type PinKind = 'park' | 'aurora' | 'trail' | 'wildlife'
 
@@ -18,12 +17,14 @@ interface PinGeo {
 }
 
 const pinGeo: PinGeo[] = [
-  // National parks (5)
+  // National parks (7)
   { lat: 68.40, lng: 27.70, kind: 'park', href: '/national-parks' },
   { lat: 68.05, lng: 24.05, kind: 'park', href: '/national-parks' },
   { lat: 68.70, lng: 25.85, kind: 'park', href: '/national-parks' },
   { lat: 66.20, lng: 28.50, kind: 'park', href: '/national-parks' },
   { lat: 67.05, lng: 27.20, kind: 'park', href: '/national-parks' },
+  { lat: 65.62, lng: 24.35, kind: 'park', href: '/national-parks' },
+  { lat: 66.77, lng: 28.80, kind: 'park', href: '/national-parks' },
 
   // Aurora viewing spots (4)
   { lat: 68.91, lng: 27.03, kind: 'aurora', href: '/northern-lights' },
@@ -45,14 +46,14 @@ const pinGeo: PinGeo[] = [
 
 // Pin colours (hex without # because we paint via SVG fill).
 const pinColor: Record<PinKind, string> = {
-  park: '#10B981',     // aurora-green
-  aurora: '#A78BFA',   // aurora purple
-  trail: '#06B6D4',    // arctic-cyan
-  wildlife: '#F59E0B', // amber
+  park: '#5FA8E8',     // vaalea sininen
+  aurora: '#A78BFA',   // violetti
+  trail: '#F472B6',    // vaalea pinkki
+  wildlife: '#FFFFFF', // valkoinen
 }
 
 /**
- * Three of the sixteen entries share a village with another entry: Kilpisjärvi
+ * Three of the eighteen entries share a village with another entry: Kilpisjärvi
  * is both an aurora spot and the Halti trailhead, Hetta IS Enontekiö's church
  * village, and Pyhä is both the national park and the gorge trail. Drawn as
  * separate markers they landed exactly on top of each other and whichever one
@@ -71,7 +72,7 @@ interface Place {
 }
 
 const places: Place[] = []
-/** entry index (0..15) → index of the marker it lives on. */
+/** entry index (0..17) → index of the marker it lives on. */
 const placeOfEntry: number[] = []
 
 pinGeo.forEach((p, i) => {
@@ -112,7 +113,7 @@ function makeIcon(kind: PinKind, n: number, active: boolean) {
   const h = active ? 52 : 42
   const svg = `
     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 42" width="${w}" height="${h}">
-      <path d="M16 2 C8 2 2 8 2 16 c0 9 14 24 14 24 s14-15 14-24 C30 8 24 2 16 2 z" fill="${colour}" stroke="${active ? '#EC4899' : '#0F172A'}" stroke-width="${active ? 2.6 : 1.4}"/>
+      <path d="M16 2 C8 2 2 8 2 16 c0 9 14 24 14 24 s14-15 14-24 C30 8 24 2 16 2 z" fill="${colour}" stroke="${active ? '#DB2777' : '#0F172A'}" stroke-width="${active ? 2.6 : 1.4}"/>
       <circle cx="16" cy="15.6" r="8.2" fill="#F9FAFB"/>
       <text x="16" y="19.8" text-anchor="middle" font-family="'Schibsted Grotesk', system-ui, sans-serif" font-size="11" font-weight="700" fill="#0F172A">${n}</text>
     </svg>`
@@ -223,10 +224,10 @@ export default function LaplandMap() {
           const href = `${prefix}${pinGeo[i].href}`
           return `
             <div style="padding-top:8px">
-              <div style="font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:0.12em;color:${pinColor[kind]};margin-bottom:4px">${esc(pinLabel[kind])}</div>
+              <div style="font-size:14px;font-weight:700;color:#334155;margin-bottom:2px">${esc(pinLabel[kind])}</div>
               <div style="font-family:var(--font-heading),sans-serif;font-weight:700;font-size:18px;letter-spacing:-0.02em;color:#0F172A;margin-bottom:6px">${esc(text.name)}</div>
-              <div style="font-size:13px;color:#374151;line-height:1.45;margin-bottom:8px">${esc(text.note)}</div>
-              <a href="${esc(href)}" style="display:inline-block;font-size:12px;font-weight:600;color:#EC4899;text-decoration:none">${esc(map.openGuide)}</a>
+              <div style="font-size:16px;color:#0F172A;line-height:1.45;margin-bottom:8px">${esc(text.note)}</div>
+              <a href="${esc(href)}" style="display:inline-block;font-size:16px;font-weight:700;color:#002F6C;text-decoration:underline">${esc(map.openGuide)}</a>
             </div>`
         })
         .join('<hr style="border:0;border-top:1px solid rgba(15,23,42,0.12);margin:10px 0 0" />')
@@ -309,7 +310,7 @@ export default function LaplandMap() {
         <div className="relative">
           <div
             ref={ref}
-            className="w-full h-[400px] sm:h-[460px] lg:h-[560px] rounded-2xl overflow-hidden border border-deep-night/10 shadow-md"
+            className="w-full h-[400px] sm:h-[460px] lg:h-[560px] rounded-2xl overflow-hidden border border-[#B4C7DD] shadow-md"
             style={{ background: '#dbe7d4' }}
           />
           {/* z above Leaflet's own panes (markers sit at 600, controls at 800)
@@ -317,17 +318,17 @@ export default function LaplandMap() {
           <button
             type="button"
             onClick={resetView}
-            className="absolute top-3 right-3 z-[1000] min-h-[44px] sm:min-h-0 bg-snow/95 hover:bg-snow text-deep-night text-xs font-semibold px-4 py-3 sm:py-2 rounded-full border border-deep-night/15 shadow-sm transition-colors"
+            className="absolute top-3 right-3 z-[1000] min-h-[44px] sm:min-h-0 bg-snow/95 hover:bg-snow text-deep-night text-sm font-semibold px-4 py-3 sm:py-2 rounded-full border border-deep-night/15 shadow-sm transition-colors"
           >
             {resetLabel}
           </button>
         </div>
 
         {/* The place list is the map's other half, not a decoration: at the zoom
-            that fits all sixteen pins the tile layer shows no village names at
+            that fits all eighteen pins the tile layer shows no village names at
             all, so without this the reader had a green blob with unlabelled
             pins on it. */}
-        <ol className="lg:max-h-[560px] lg:overflow-y-auto rounded-2xl border border-deep-night/10 bg-snow divide-y divide-deep-night/8">
+        <ol className="lg:max-h-[560px] lg:overflow-y-auto rounded-2xl border border-[#B4C7DD] bg-white divide-y divide-[#D5E2F0]">
           {pinGeo.map((p, i) => {
             const text = map.pins[i] ?? COPY.en.map.pins[i]
             const pi = placeOfEntry[i]
@@ -339,21 +340,21 @@ export default function LaplandMap() {
                   onClick={() => focusPlace(pi)}
                   aria-pressed={isActive}
                   className={`w-full text-left flex gap-3 px-4 py-3 transition-colors ${
-                    isActive ? 'bg-aurora-green/10' : 'hover:bg-deep-night/[0.04]'
+                    isActive ? 'bg-[#DCE9F7]' : 'hover:bg-[#EFF5FC]'
                   }`}
                 >
                   <span
-                    className="shrink-0 mt-0.5 w-6 h-6 rounded-full grid place-items-center text-[11px] font-bold text-deep-night border border-deep-night/20"
+                    className="shrink-0 mt-0.5 w-7 h-7 rounded-full grid place-items-center text-sm font-bold text-deep-night border border-deep-night/20"
                     style={{ background: pinColor[p.kind] }}
                     aria-hidden="true"
                   >
                     {pi + 1}
                   </span>
                   <span className="min-w-0">
-                    <span className="block font-heading text-lg text-deep-night tracking-wide leading-tight">
+                    <span className="block font-bold text-[17px] text-[#0F172A] leading-tight">
                       {text.name}
                     </span>
-                    <Erotinrivi as="span" className="text-[13px] text-deep-night/65 leading-snug mt-0.5" osat={erotinOsat(text.note)} />
+                    <span className="block text-base text-[#334155] leading-snug mt-0.5">{text.note}</span>
                   </span>
                 </button>
               </li>
@@ -363,9 +364,9 @@ export default function LaplandMap() {
       </div>
 
       {/* Legend */}
-      <div className="mt-4 flex flex-wrap justify-center gap-4 sm:gap-6 text-xs sm:text-sm">
+      <div className="mt-4 flex flex-wrap justify-center gap-4 sm:gap-6 text-sm sm:text-base">
         {(Object.keys(pinColor) as PinKind[]).map((k) => (
-          <div key={k} className="inline-flex items-center gap-2 text-deep-night/75">
+          <div key={k} className="inline-flex items-center gap-2 text-[#334155]">
             <span className="w-3 h-3 rounded-full border border-deep-night/30" style={{ background: pinColor[k] }} aria-hidden="true" />
             {pinLabel[k]}
           </div>

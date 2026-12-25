@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { ArrowUpRight, BedDouble, Maximize2, TreePine, Users } from 'lucide-react'
+import { Nuoli } from './evOsat'
 import { CABINS_API, lomarengasCabinUrl } from '../lib/affiliate'
 import { trackAffiliateClick } from '../lib/analytics'
 import { useLang, type Lang } from '../i18n/useLang'
@@ -174,77 +174,41 @@ export default function ParkGateCabins({ sid }: { sid: string }) {
   const date = feedDate(updatedAt, lang)
 
   return (
-    <div className="mx-auto mb-8 max-w-5xl text-left">
-      {/* Phone: one sideways row, the next card peeking in and the right edge fading
-          (gate:asettelu katkaistu-rivi). From sm two across, from lg three; a lone
-          third card on a tablet is centred at the same width. Columns follow the
-          card count, so two cabins never leave an empty third column. */}
-      <div className={`relative -mx-4 flex snap-x snap-mandatory scroll-px-4 gap-4 overflow-x-auto px-4 pb-2 [mask-image:linear-gradient(to_right,#000_calc(100%_-_44px),transparent_100%)] sm:mx-0 sm:grid sm:grid-cols-2 sm:gap-5 sm:overflow-visible sm:px-0 sm:[mask-image:none] ${cabins.length >= 3 ? 'lg:grid-cols-3 sm:max-lg:[&>*:last-child:nth-child(odd)]:col-span-2 sm:max-lg:[&>*:last-child:nth-child(odd)]:justify-self-center sm:max-lg:[&>*:last-child:nth-child(odd)]:w-[calc(50%_-_0.625rem)]' : ''}`}>
+    <>
+      <ul className="nt-ruudut nt-ruudut-3">
         {cabins.map((cab) => {
           const href = lomarengasCabinUrl(cab.slug, `${sid}_cabin_${cab.id}`, lang)
           const name = properName(cab.name)
+          const koko = [
+            cab.sqm ? `${fmt(cab.sqm)} ${c.sqm}` : '',
+            cab.br ? `${cab.br} ${c.bedrooms}` : '',
+            cab.p ? `${c.sleeps} ${cab.p}${cab.pe ? `+${cab.pe}` : ''}` : '',
+          ].filter(Boolean).join(lang === 'ja' ? '、' : lang === 'zh-CN' ? '，' : ', ')
           return (
-            <a
-              key={cab.id}
-              href={href}
-              target="_blank"
-              rel="sponsored nofollow noopener"
-              onClick={() => trackAffiliateClick('lomarengas', `${sid}_cabin_${cab.id}`, href)}
-              className="group flex min-w-[80%] snap-start flex-col overflow-hidden rounded-2xl border border-deep-night/10 bg-white no-underline shadow-[0_18px_40px_-28px_rgba(15,23,42,0.55)] transition-[transform,box-shadow] duration-300 ease-out hover:-translate-y-1 hover:shadow-[0_28px_56px_-28px_rgba(15,23,42,0.6)] sm:min-w-0"
-            >
-              <div className="aspect-[4/3] w-full overflow-hidden bg-deep-night/5">
-                <img
-                  src={cab.img}
-                  alt={`${name}, ${cab.place}`}
-                  translate="no"
-                  loading="lazy"
-                  decoding="async"
-                  width={800}
-                  height={600}
-                  className="h-full w-full object-cover"
-                />
-              </div>
-              <div className="flex flex-1 flex-col p-5">
-                <p className="text-xs font-semibold uppercase tracking-[0.14em] text-deep-night/65" translate="no">
-                  {cab.place === cab.muni ? cab.place : `${cab.place}, ${cab.muni}`}
-                </p>
-                <p className="mt-1.5 inline-flex items-start gap-1.5 text-[13px] font-semibold leading-snug text-[#002F6C]">
-                  <TreePine className="mt-0.5 h-3.5 w-3.5 shrink-0" aria-hidden="true" />
-                  {c.park[cab.park]}
-                </p>
-                <h3 className="mt-2 font-heading text-2xl leading-tight tracking-wide text-deep-night" translate="no">{name}</h3>
-                <ul className="mt-2 mb-4 flex flex-wrap gap-x-4 gap-y-1 text-sm text-deep-night/75">
-                  {cab.sqm ? (
-                    <li className="inline-flex items-center gap-1.5">
-                      <Maximize2 className="h-3.5 w-3.5" aria-hidden="true" />
-                      {fmt(cab.sqm)} {c.sqm}
-                    </li>
-                  ) : null}
-                  {cab.br ? (
-                    <li className="inline-flex items-center gap-1.5">
-                      <BedDouble className="h-3.5 w-3.5" aria-hidden="true" />
-                      {cab.br} {c.bedrooms}
-                    </li>
-                  ) : null}
-                  {cab.p ? (
-                    <li className="inline-flex items-center gap-1.5">
-                      <Users className="h-3.5 w-3.5" aria-hidden="true" />
-                      {c.sleeps} {cab.p}{cab.pe ? `+${cab.pe}` : ''}
-                    </li>
-                  ) : null}
-                </ul>
-                <span className="mt-auto inline-flex items-center gap-1.5 self-start text-sm font-semibold text-[#BE185D] group-hover:underline">
-                  {c.cta}
-                  <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
-                </span>
-              </div>
-            </a>
+            <li key={cab.id}>
+              <a
+                href={href}
+                target="_blank"
+                rel="sponsored nofollow noopener"
+                onClick={() => trackAffiliateClick('lomarengas', `${sid}_cabin_${cab.id}`, href)}
+                className="ev-kortti"
+              >
+                <div className="ev-kortti-kuva">
+                  <img src={cab.img} alt={`${name}, ${cab.place}`} translate="no" loading="lazy" decoding="async" width={800} height={600} />
+                </div>
+                <div className="ev-kortti-teksti">
+                  <h3 translate="no">{name}</h3>
+                  <p className="nt-paikka" translate="no">{cab.place === cab.muni ? cab.place : `${cab.place}, ${cab.muni}`}</p>
+                  <p className="ev-fakta">{c.park[cab.park]}</p>
+                  {koko && <p>{koko}</p>}
+                  <span className="ev-linkki">{c.cta}<Nuoli suunta="ulos" /></span>
+                </div>
+              </a>
+            </li>
           )
         })}
-      </div>
-      {date && (
-        <p className="mt-3 text-sm leading-relaxed text-deep-night/70 max-lg:w-fit">{c.sourceNote(date)}</p>
-      )}
-    </div>
+      </ul>
+      {date && <p className="nt-selite">{c.sourceNote(date)}</p>}
+    </>
   )
 }

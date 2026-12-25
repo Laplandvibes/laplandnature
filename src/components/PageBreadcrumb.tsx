@@ -2,12 +2,7 @@ import Breadcrumbs from '../shared/Breadcrumbs'
 import { useLang, useLocalePath } from '../i18n/useLang'
 import { COPY } from '../locales/copy'
 
-/**
- * Ecosystem breadcrumb, rendered BELOW the hero (mounted once inside HeroImage)
- * so it reads as the first line of page content instead of a bar wedged between
- * the nav and the hero. Self-hides on home + unmapped routes (shared/Breadcrumbs
- * returns null there), so HeroImage can mount it unconditionally.
- */
+/** Murupolku yläkortin sisällä, otsikon yläpuolella (Hero 25.12.2026, kohta 17). Piilossa etusivulla ja sivuilla ilman nimeä. */
 export default function PageBreadcrumb({ currentLabel }: { currentLabel?: string } = {}) {
   const lang = useLang()
   const c = COPY[lang]
@@ -28,10 +23,9 @@ export default function PageBreadcrumb({ currentLabel }: { currentLabel?: string
       to={to}
       labelMap={labelMap}
       currentLabel={currentLabel}
-      className="bg-transparent text-[#334155] py-2"
-      accentClassName="hover:text-vibe-pink hover:opacity-100"
-      // Alle 1024 px murupolku keskelle samalle akselille kuin keskitetty otsikko (Vesa 17.10.2026); tietokoneella vasen reuna ennallaan.
-      containerClassName="ev-sisus max-lg:justify-center"
+      className="text-[#334155]"
+      accentClassName="hover:text-[#002F6C]"
+      containerClassName="p-0"
     />
   )
 }

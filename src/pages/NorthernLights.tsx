@@ -1,18 +1,17 @@
 import ProductRail, { type RailLang } from '../shared/ads/ProductRail'
 import northoutdoorRail from '../shared/ads/rails/northoutdoor'
 import northoutdoorPicks from '../shared/ads/data/northoutdoorPicks'
-import { Link } from 'react-router-dom'
-import { MapPin, Calendar, Lightbulb, ArrowRight, Moon, Activity, Camera, HelpCircle, Plus } from 'lucide-react'
 import SEO from '../components/SEO'
+import { Nuoli, OsionOtsikko } from '../components/evOsat'
+import { JatkoLinkki, KorttiKuva, Kulku, Loppu, Ohjekortit, Ukk } from '../components/nt'
+import { KORTTIKUVAT, type Korttikuva } from '../data/korttikuvat'
 import AffiliateCTA from '../components/AffiliateCTA'
-import HubLink from '../components/HubLink'
 import HeroImage from '../components/HeroImage'
 import { PhotoCreditsList } from '../components/PhotoCredit'
 import { useLang, useLocalePath } from '../i18n/useLang'
 import { COPY } from '../locales/copy'
-import FaqLinks, { type FaqNavKey } from '../components/FaqLinks'
+import { type FaqNavKey } from '../components/FaqLinks'
 import { AppPromoAurora } from '../components/AppPromo'
-import { Erotinrivi, erotinOsat } from '../shared/Erotin';
 
 const spotSids = ['aurora_spot_inari', 'aurora_spot_utsjoki', 'aurora_spot_kilpisjarvi', 'aurora_spot_enontekio']
 const spotDestinations = ['Inari, Finland', 'Utsjoki, Finland', 'Kilpisjärvi, Finland', 'Enontekiö, Finland']
@@ -34,6 +33,8 @@ const NL_JSONLD = {
 // Per-question cross-pillar links backing each FAQ answer (index-aligned
 // with copy.en.ts faq.items; see FaqLinks.tsx).
 const FAQ_LINKS: FaqNavKey[][] = [[], ['seasons'], [], ['seasons'], ['nationalParks']]
+
+const PAIKKAKUVAT: readonly Korttikuva[] = ['paikka-inari', 'paikka-utsjoki', 'paikka-kilpisjarvi', 'paikka-enontekio']
 
 export default function NorthernLights() {
   const lang = useLang()
@@ -64,185 +65,73 @@ export default function NorthernLights() {
         image="hero-northern-lights.webp"
         priority
         alt={c.hero.alt}
-        eyebrow={c.hero.eyebrow}
         title={c.hero.title}
         subtitle={c.hero.subtitle}
         description={c.hero.description}
       />
 
-      <section className="pt-12 sm:pt-16 pb-8 px-4 sm:px-6">
-        <div className="max-w-4xl mx-auto">
-          <div className="inline-flex items-start gap-3 bg-aurora-green/10 border border-aurora-green/25 rounded-2xl px-4 py-2.5">
-            <Calendar className="w-4 h-4 text-aurora-green shrink-0 mt-0.5" />
-            <Erotinrivi as="span" className="text-deep-night/80 text-sm leading-snug" osat={(([alku, ...loput]) => [
-              <>{c.bestSeason} <span className="font-semibold text-aurora-green">{c.bestSeasonValue}</span>{alku}</>,
-              ...loput.filter(Boolean),
-            ])(c.bestSeasonSuffix.split(/\s+·\s+/))} />
-          </div>
-        </div>
-        {/* Appin revontuliyksikkö johdannon perään: nappi avaa appin revontulinäkymän (tämän yön todennäköisyys
-            tunneittain, Kp-indeksi, pilvisyys). 🔴 Vesa 20.10.2026: "aivan liian alhaalla" — "Yksi revontuliyö"
-            -osion lopussa se oli 5,7 näytöllistä alhaalla puhelimella. Oma 5xl-palsta: 4xl:ssä (896 px) puhelin ja
-            QR pinoutuivat (19.10.). */}
-        <div className="max-w-5xl mx-auto">
+      <section>
+        <div className="ev-sisus">
+          <p className="nt-kausi">{c.bestSeason} <b>{c.bestSeasonValue}</b>{c.bestSeasonSuffix.replace(/\s+·\s+/g, lang === 'ja' ? '、' : lang === 'zh-CN' ? '，' : ', ')}</p>
+          {/* Appin revontuliyksikkö johdannon perään: nappi avaa appin revontulinäkymän (tämän yön todennäköisyys
+              tunneittain, Kp-indeksi, pilvisyys). 🔴 Vesa 20.10.2026: "aivan liian alhaalla". */}
           <AppPromoAurora placement="aurora_intro" />
         </div>
       </section>
 
-      <section className="pb-16 sm:pb-20 px-4 sm:px-6">
-        <div className="max-w-6xl mx-auto">
-          <h2 className="font-heading text-3xl sm:text-4xl text-deep-night tracking-wider mb-3 flex flex-col items-center gap-2 sm:flex-row sm:gap-3 justify-center lg:justify-start text-center lg:text-left">
-            <MapPin className="w-6 h-6 text-vibe-pink" />
-            {c.spotsH2}
-          </h2>
-          <p className="text-deep-night/65 max-w-2xl mb-10 mx-auto w-fit lg:mx-0 lg:w-auto">{c.spotsLead}</p>
-
-          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+      <section>
+        <div className="ev-sisus">
+          <OsionOtsikko otsikko={c.spotsH2} johdanto={c.spotsLead} />
+          <ul className="nt-ruudut nt-ruudut-4">
             {c.spots.map((spot, i) => (
-              <div
-                key={spot.name}
-                className="rounded-2xl border border-[#B4C7DD] bg-snow p-6 hover:border-aurora-green/40 hover:shadow-md transition-all"
-              >
-                <h3 className="font-heading text-2xl text-deep-night tracking-wide mb-2">{spot.name}</h3>
-                <p className="text-deep-night/70 leading-relaxed mb-5">{spot.description}</p>
-                <AffiliateCTA
-                  partner="hotels"
-                  sid={spotSids[i]}
-                  destination={spotDestinations[i]}
-                  className="inline-flex items-center gap-1.5 text-vibe-pink hover:text-pink-600 text-sm font-semibold"
-                >
-                  {c.stayCta} {spot.name}
-                  <ArrowRight className="w-3.5 h-3.5" />
-                </AffiliateCTA>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <section className="pb-16 sm:pb-20 px-4 sm:px-6">
-        <div className="max-w-4xl mx-auto rounded-3xl border border-[#B4C7DD] bg-gradient-to-br from-[#DCE9F7] via-white to-[#EAF2FB] p-8 sm:p-10">
-          <h2 className="font-heading text-3xl sm:text-4xl text-deep-night tracking-wider mb-6 flex items-center gap-3">
-            <Lightbulb className="w-6 h-6 text-vibe-pink" />
-            {c.tipsH2}
-          </h2>
-
-          <ol className="space-y-4">
-            {c.tips.map((tip, i) => (
-              <li key={i} className="flex gap-4 items-start">
-                <span className="flex-shrink-0 w-7 h-7 rounded-full bg-aurora-green text-white flex items-center justify-center text-sm font-bold">
-                  {i + 1}
-                </span>
-                <span className="text-deep-night/80 leading-relaxed pt-0.5">{tip}</span>
-              </li>
-            ))}
-          </ol>
-        </div>
-      </section>
-
-      <section className="py-12 sm:py-16 px-4 sm:px-6 border-y border-[#B4C7DD] bg-gradient-to-br bg-white text-[#0F172A]">
-        <div className="max-w-4xl mx-auto">
-          <div className="flex items-center gap-2 text-aurora-green text-xs uppercase tracking-[0.25em] mb-3 justify-center lg:justify-start">
-            <Moon className="w-4 h-4" />
-            {c.oneNightKicker}
-          </div>
-          <h2 className="font-heading text-3xl sm:text-4xl md:text-5xl tracking-wider mb-4 leading-tight text-center lg:text-left">
-            {c.oneNightH2}
-          </h2>
-          <p className="text-[#334155] leading-relaxed mb-8 text-lg mx-auto w-fit lg:mx-0 lg:w-auto">
-            {c.oneNightLead}
-          </p>
-
-          <ol className="space-y-5 mb-10">
-            {c.oneNightSteps.map((s) => (
-              <li key={s.time} className="flex flex-col sm:flex-row gap-1 sm:gap-4 items-start">
-                <span className={`sm:flex-shrink-0 sm:w-36 sm:text-right font-heading text-lg sm:text-xl leading-tight tracking-wider ${s.highlight ? 'text-vibe-pink' : 'text-aurora-green'}`}>
-                  {s.time}
-                </span>
-                <div className={`border-l-2 pl-4 ${s.highlight ? 'border-vibe-pink/40' : 'border-aurora-green/40'}`}>
-                  <p className={`font-heading text-lg tracking-wide mb-1 ${s.highlight ? 'text-vibe-pink' : ''}`}>
-                    {s.title}
-                  </p>
-                  <p className={`text-sm leading-relaxed ${s.highlight ? 'text-[#0F172A]/85' : 'text-[#334155]'}`}>
-                    {s.body}
-                  </p>
-                </div>
-              </li>
-            ))}
-          </ol>
-
-          <div className="rounded-2xl border border-[#B4C7DD] bg-[#F4F8FD] backdrop-blur-sm p-6 sm:p-8">
-            <div className="grid sm:grid-cols-3 gap-5 sm:gap-8 text-sm">
-              {c.cards.map((card, i) => {
-                const Icon = i === 0 ? Activity : i === 1 ? Camera : Moon
-                return (
-                  <div key={card.title}>
-                    <Icon className="w-5 h-5 text-aurora-green mb-2" />
-                    <p className="font-heading text-base tracking-wide mb-1">{card.title}</p>
-                    <Erotinrivi className="text-[#0F172A]/70 leading-relaxed" osat={erotinOsat(card.body)} />
+              <li key={spot.name}>
+                <article className="ev-kortti">
+                  <KorttiKuva nimi={PAIKKAKUVAT[i]} />
+                  <div className="ev-kortti-teksti">
+                    <h3>{spot.name}</h3>
+                    <p>{spot.description}</p>
+                    <AffiliateCTA partner="hotels" sid={spotSids[i]} destination={spotDestinations[i]} className="ev-linkki">
+                      {c.stays[i]}<Nuoli suunta="ulos" />
+                    </AffiliateCTA>
                   </div>
-                )
-              })}
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section className="pt-12 sm:pt-16 pb-4 px-4 sm:px-6">
-        <div className="max-w-4xl mx-auto">
-          <div className="flex items-center gap-2 text-aurora-green text-xs uppercase tracking-[0.25em] mb-3 justify-center lg:justify-start">
-            <HelpCircle className="w-4 h-4" />
-            {c.faq.eyebrow}
-          </div>
-          <h2 className="font-heading text-3xl sm:text-4xl text-deep-night tracking-wider mb-8 text-center lg:text-left">
-            {c.faq.h2}
-          </h2>
-          <div className="space-y-3">
-            {c.faq.items.map((item, faqIndex) => (
-              <details key={item.q} className="group rounded-2xl border border-[#B4C7DD] bg-snow p-5 sm:p-6 [&_summary::-webkit-details-marker]:hidden">
-                <summary className="flex items-start justify-between gap-4 cursor-pointer list-none font-heading text-lg sm:text-xl text-deep-night tracking-wide">
-                  <span>{item.q}</span>
-                  <Plus className="w-5 h-5 text-aurora-green shrink-0 mt-1 transition-transform group-open:rotate-45" />
-                </summary>
-                <p className="text-deep-night/75 text-sm sm:text-base leading-relaxed mt-3">{item.a}</p>
-                <FaqLinks keys={FAQ_LINKS[faqIndex]} />
-              </details>
+                </article>
+              </li>
             ))}
-          </div>
+          </ul>
         </div>
       </section>
 
-      <section className="pb-20 pt-12 sm:pt-16 px-4 sm:px-6">
-        <div className="max-w-3xl mx-auto text-center">
-          <h2 className="font-heading text-3xl sm:text-4xl text-deep-night tracking-wider mb-4">
-            {c.finalH2}
-          </h2>
-          <p className="text-deep-night/70 mb-7 max-w-xl mx-auto max-lg:w-fit max-lg:text-left">
-            {c.finalLead}
-          </p>
-          <AffiliateCTA
-            partner="activities"
-            sid="aurora_tour_cta"
-            destination="lappi-suomi-l2652"
-            className="inline-flex items-center gap-2 bg-vibe-pink hover:bg-pink-600 text-white font-semibold px-7 py-3.5 rounded-full transition-colors"
-          >
-            {c.finalCta}
-            <ArrowRight className="w-4 h-4" />
-          </AffiliateCTA>
+      <section>
+        <div className="ev-sisus">
+          <OsionOtsikko otsikko={c.tipsH2} />
+          <ol className="nt-vinkit">{c.tips.map((t) => <li key={t}>{t}</li>)}</ol>
+        </div>
+      </section>
 
-          <div className="mt-12 pt-8 border-t border-[#B4C7DD]">
-            <div className="flex flex-col items-stretch gap-2 max-w-sm mx-auto text-sm sm:max-w-none sm:flex-row sm:flex-wrap sm:justify-center">
-              <Link to={to('/seasons')} className="px-4 py-2 rounded-full bg-aurora-green/10 text-aurora-green border border-aurora-green/25 hover:bg-aurora-green hover:text-white transition-colors font-semibold">
-                {c.crossLinks.aurora}
-              </Link>
-              <Link to={to('/national-parks')} className="px-4 py-2 rounded-full bg-aurora-green/10 text-aurora-green border border-aurora-green/25 hover:bg-aurora-green hover:text-white transition-colors font-semibold">
-                {c.crossLinks.parks}
-              </Link>
-              <HubLink href="https://laplandstays.com" placement="aurora_stays" className="px-4 py-2 rounded-full bg-vibe-pink/10 text-vibe-pink border border-vibe-pink/25 hover:bg-vibe-pink hover:text-white transition-colors font-semibold">
-                {c.crossLinks.igloos}
-              </HubLink>
-            </div>
-          </div>
+      <section>
+        <div className="ev-sisus">
+          <OsionOtsikko otsikko={c.oneNightH2} johdanto={c.oneNightLead} />
+          <Kulku vaiheet={c.oneNightSteps} />
+          <Ohjekortit kortit={c.cards} />
+        </div>
+      </section>
+
+      <section>
+        <div className="ev-sisus">
+          <Ukk h2={c.faq.h2} items={c.faq.items} links={FAQ_LINKS} />
+        </div>
+      </section>
+
+      <section>
+        <div className="ev-sisus">
+          <Loppu otsikko={c.finalH2} teksti={c.finalLead}>
+            <AffiliateCTA partner="activities" sid="aurora_tour_cta" destination="lappi-suomi-l2652" className="ev-nappi ev-nappi--teko">
+              {c.finalCta}<Nuoli suunta="ulos" />
+            </AffiliateCTA>
+            <JatkoLinkki to={to('/seasons')} teksti={c.crossLinks.aurora} />
+            <JatkoLinkki to={to('/national-parks')} teksti={c.crossLinks.parks} />
+            <JatkoLinkki hub="https://laplandstays.com" placement="aurora_stays" teksti={c.crossLinks.igloos} />
+          </Loppu>
         </div>
       </section>
       {/* Tuoterivi sivulle jolla ei ollut yhtään mainosta (Vesa 4.9.: lisää potentiaalisille sivuille). */}
@@ -251,7 +140,7 @@ export default function NorthernLights() {
           <ProductRail partner={northoutdoorRail} snapshot={northoutdoorPicks} lang={lang as RailLang} sid="aurora_merino" variant="light" />
         </div>
       </section>
-      <PhotoCreditsList srcs={['/images/hero-northern-lights.webp']} />
+      <PhotoCreditsList srcs={['/images/hero-northern-lights.webp', ...PAIKKAKUVAT.map((n) => KORTTIKUVAT[n])]} />
     </>
   )
 }

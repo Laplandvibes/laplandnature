@@ -43,8 +43,8 @@ export default function FeaturedArticle() {
   const c = COPY[lang].bearKuusamo
 
   return (
-    <section className="px-4 sm:px-6 pb-16 sm:pb-20">
-      <div className="max-w-6xl mx-auto">
+    <section>
+      <div className="ev-sisus">
         <Link
           to={to('/bear-kuusamo/')}
           onClick={() => trackPartnerClick('home_article_teaser')}
@@ -64,22 +64,22 @@ export default function FeaturedArticle() {
 
           <div className="flex flex-col justify-center gap-5 p-6 sm:p-10">
             <span
-              className="inline-flex w-fit items-center gap-2 rounded-full px-3 py-1.5 text-xs font-semibold"
+              className="inline-flex w-fit items-center gap-2 rounded-full px-3 py-1.5 text-sm font-semibold"
               style={{ color: BEAR_GREEN, backgroundColor: 'rgba(0,126,46,0.08)', border: '1px solid rgba(0,126,46,0.28)' }}
             >
               <span className="h-2 w-2 shrink-0 rounded-full" style={{ backgroundColor: BEAR_GREEN }} aria-hidden="true" />
               <Erotinrivi as="span" osat={erotinOsat(c.partnership)} />
             </span>
 
-            <h2 className="nt-kortin-otsikko font-heading text-4xl leading-[1.05] tracking-wider text-deep-night">
-              {c.hero.title} <span className="text-[#002F6C]">{c.hero.subtitle}</span>
+            <h2 className="nt-kortin-otsikko">
+              {c.hero.title}{lang === 'ja' || lang === 'zh-CN' ? '' : ' '}{c.hero.subtitle}
             </h2>
 
-            <p className="text-base sm:text-lg leading-relaxed text-deep-night/75">
+            <p className="text-base sm:text-lg leading-relaxed text-[#334155]">
               {c.hero.description}
             </p>
 
-            <span className="inline-flex w-fit items-center gap-2 rounded-full bg-[#002F6C] px-6 py-3 text-sm font-semibold text-white transition-colors group-hover:bg-[#DB2777]">
+            <span className="ev-nappi w-fit">
               {READ_MORE[lang] ?? READ_MORE.en}
               <ArrowRight className="h-4 w-4 transition-transform duration-300 ease-out group-hover:translate-x-0.5" aria-hidden="true" />
             </span>

@@ -96,8 +96,8 @@ export default function LayerViewer({
         {comparing && (
           <>
             <div aria-hidden="true" className="pointer-events-none absolute inset-y-0 w-0.5 bg-white shadow-[0_0_0_1px_rgba(15,23,42,0.35)]" style={{ left: `${pos}%` }} />
-            <span aria-hidden="true" className="pointer-events-none absolute left-2 top-2 rounded bg-[rgba(15,23,42,0.82)] px-2 py-1 text-xs font-semibold text-white">{base.label}</span>
-            <span aria-hidden="true" className="pointer-events-none absolute right-2 top-2 rounded bg-[rgba(15,23,42,0.82)] px-2 py-1 text-xs font-semibold text-white">{top.label}</span>
+            <span aria-hidden="true" className="pointer-events-none absolute left-2 top-2 rounded bg-[rgba(15,23,42,0.82)] px-2 py-1 text-sm font-semibold text-white">{base.label}</span>
+            <span aria-hidden="true" className="pointer-events-none absolute right-2 top-2 rounded bg-[rgba(15,23,42,0.82)] px-2 py-1 text-sm font-semibold text-white">{top.label}</span>
           </>
         )}
 
@@ -108,7 +108,7 @@ export default function LayerViewer({
             className="pointer-events-none absolute rounded-sm border-2 border-dashed border-white shadow-[0_0_0_1px_rgba(15,23,42,0.4)]"
             style={{ left: `${a.x0}%`, top: `${a.y0}%`, width: `${a.x1 - a.x0}%`, height: `${a.y1 - a.y0}%` }}
           >
-            <span className="absolute bottom-0 left-0 whitespace-nowrap rounded-tr-sm bg-[rgba(15,23,42,0.82)] px-1.5 py-0.5 text-xs font-semibold text-white">{a.label}</span>
+            <span className="absolute bottom-0 left-0 whitespace-nowrap rounded-tr-sm bg-[rgba(15,23,42,0.82)] px-1.5 py-0.5 text-sm font-semibold text-white">{a.label}</span>
           </div>
         ))}
 
@@ -116,7 +116,7 @@ export default function LayerViewer({
           <span
             key={m.n}
             aria-hidden="true"
-            className="pointer-events-none absolute flex h-7 w-7 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full bg-white text-sm font-bold text-deep-night shadow-[0_1px_4px_rgba(0,0,0,0.5)] ring-2 ring-deep-night"
+            className="pointer-events-none absolute flex h-7 w-7 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full bg-white text-base font-bold text-deep-night shadow-[0_1px_4px_rgba(0,0,0,0.5)] ring-2 ring-deep-night"
             style={{ left: `${m.x}%`, top: `${m.y}%` }}
           >
             {m.n}
@@ -124,13 +124,13 @@ export default function LayerViewer({
         ))}
 
       </div>
-      <figcaption className="mt-2 text-xs leading-relaxed text-[#334155]">
+      <figcaption className="mt-2 text-sm leading-relaxed text-[#334155]">
         {comparing ? <>{base.credit}<br />{top.credit}</> : base.credit}
       </figcaption>
 
       {comparing && (
         <div className="mt-3 flex items-center gap-3">
-          <span className="shrink-0 text-xs font-semibold text-deep-night/70">{base.label}</span>
+          <span className="shrink-0 text-sm font-semibold text-[#334155]">{base.label}</span>
           <input
             type="range"
             min={0}
@@ -141,7 +141,7 @@ export default function LayerViewer({
             aria-controls={`${id}-frame`}
             className="lv-compare-range h-11 w-full cursor-ew-resize accent-[#0F172A]"
           />
-          <span className="shrink-0 text-xs font-semibold text-deep-night/70">{top.label}</span>
+          <span className="shrink-0 text-sm font-semibold text-[#334155]">{top.label}</span>
         </div>
       )}
 
@@ -150,8 +150,8 @@ export default function LayerViewer({
       {markers.length > 0 && (
         <ol className="mt-4 grid gap-2 sm:grid-cols-2">
           {markers.map((m) => (
-            <li key={m.n} className="flex items-start gap-3 text-sm leading-relaxed text-deep-night/80">
-              <span aria-hidden="true" className="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#002F6C] text-xs font-bold text-white">{m.n}</span>
+            <li key={m.n} className="flex items-start gap-3 text-base leading-relaxed text-[#334155]">
+              <span aria-hidden="true" className="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#002F6C] text-sm font-bold text-white">{m.n}</span>
               <span>{m.text}</span>
             </li>
           ))}

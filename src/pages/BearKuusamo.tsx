@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom'
-import { ArrowRight, Sunset, Moon, MapPin } from 'lucide-react'
+import { ArrowRight } from 'lucide-react'
 import SEO from '../components/SEO'
+import { OsionOtsikko } from '../components/evOsat'
 import HeroImage from '../components/HeroImage'
 import { PhotoCreditsList } from '../components/PhotoCredit'
 import HubLink from '../components/HubLink'
@@ -61,7 +62,7 @@ export default function BearKuusamo() {
 
   const PartnershipLabel = () => (
     <span
-      className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full text-xs font-semibold"
+      className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full text-sm font-semibold"
       style={{
         color: BEAR_GREEN,
         backgroundColor: 'rgba(0,126,46,0.08)',
@@ -73,8 +74,7 @@ export default function BearKuusamo() {
     </span>
   )
 
-  const tourIcons = [Sunset, Moon]
-
+  
   return (
     <>
       <SEO
@@ -90,12 +90,9 @@ export default function BearKuusamo() {
         image="hero-bear-kuusamo.webp"
         priority
         alt={c.hero.alt}
-        eyebrow={c.hero.eyebrow}
         title={c.hero.title}
         subtitle={c.hero.subtitle}
         description={c.hero.description}
-        overlay="feature"
-        align="top"
         objectPosition="center 80%"
       />
 
@@ -107,10 +104,10 @@ export default function BearKuusamo() {
           </div>
           {/* Jaa-nappi jutun alkuun omalle rivilleen ja jako loppuun (Vesa 24.10.2026). */}
           <ShareButton lang={lang} title={c.hero.title} excerpt={c.metaDescription} tone="light" className="mb-6" />
-          <div className="max-w-none text-deep-night/80 leading-relaxed space-y-5">
+          <div className="max-w-none text-[#334155] leading-relaxed space-y-5">
             {/* Lead paragraph — larger, so the feature has a clear opening beat
                 under the photo. */}
-            <p className="text-xl sm:text-2xl font-light text-deep-night/90 leading-snug">
+            <p className="text-xl sm:text-2xl font-light text-[#334155] leading-snug">
               {c.intro}
             </p>
             <p className="text-base sm:text-lg">
@@ -133,11 +130,8 @@ export default function BearKuusamo() {
       {/* A night in a hide + tree photo */}
       <section className="py-12 sm:py-16 px-4 sm:px-6 border-y border-[#B4C7DD] bg-snow">
         <div className="max-w-3xl mx-auto">
-          <p className="text-aurora-green uppercase tracking-[0.25em] text-xs mb-3">{c.hideKicker}</p>
-          <h2 className="font-heading text-3xl sm:text-4xl md:text-5xl text-deep-night tracking-wider mb-5">
-            {c.hideH2}
-          </h2>
-          <div className="prose prose-deep-night max-w-none text-deep-night/80 leading-relaxed space-y-4">
+          <OsionOtsikko otsikko={c.hideH2} />
+          <div className="prose prose-deep-night max-w-none text-[#334155] leading-relaxed space-y-4">
             {c.hideBody.map((p, i) => (
               <p key={i}>{p}</p>
             ))}
@@ -157,7 +151,7 @@ export default function BearKuusamo() {
             </div>
             {/* Kuvateksti on virke ja krediitti lähdeviite ⇒ leipätekstiä: 16 px, muste /80 ja /75.
                 /45 vaalealla oli 2,9:1 eli alle WCAG AA:n (§33, Vesa 20.9.2026). */}
-            <figcaption className="mt-3 text-base text-deep-night/80 leading-relaxed">
+            <figcaption className="mt-3 text-base text-[#334155] leading-relaxed">
               {c.treeCaption}
             </figcaption>
           </figure>
@@ -167,32 +161,25 @@ export default function BearKuusamo() {
       {/* Two ways to go */}
       <section className="py-12 sm:py-16 px-4 sm:px-6">
         <div className="max-w-4xl mx-auto">
-          <p className="text-aurora-green uppercase tracking-[0.25em] text-xs mb-3">{c.waysKicker}</p>
-          <h2 className="font-heading text-3xl sm:text-4xl md:text-5xl text-deep-night tracking-wider mb-8">
-            {c.waysH2}
-          </h2>
+          <OsionOtsikko otsikko={c.waysH2} />
 
           <div className="grid sm:grid-cols-2 gap-5 sm:gap-6 mb-10">
-            {c.ways.map((w, i) => {
-              const Icon = tourIcons[i] ?? Sunset
+            {c.ways.map((w) => {
               return (
                 <article
                   key={w.title}
                   className="rounded-2xl border border-[#B4C7DD] bg-snow p-6 sm:p-7 hover:border-aurora-green/40 hover:shadow-md transition-all"
                 >
-                  <div className="w-11 h-11 rounded-xl bg-aurora-green/10 flex items-center justify-center mb-4">
-                    <Icon className="w-5 h-5 text-aurora-green" />
-                  </div>
                   <h3 className="font-heading text-2xl text-deep-night tracking-wide mb-2 leading-tight">
                     {w.title}
                   </h3>
-                  <p className="text-deep-night/75 text-sm sm:text-base leading-relaxed">{w.body}</p>
+                  <p className="text-[#334155] text-base sm:text-base leading-relaxed">{w.body}</p>
                 </article>
               )
             })}
           </div>
 
-          <div className="prose prose-deep-night max-w-none text-deep-night/80 leading-relaxed space-y-4">
+          <div className="prose prose-deep-night max-w-none text-[#334155] leading-relaxed space-y-4">
             {c.season.map((p, i) => (
               <p key={i}>{p}</p>
             ))}
@@ -216,14 +203,8 @@ export default function BearKuusamo() {
       {/* Where it is */}
       <section className="py-12 sm:py-16 px-4 sm:px-6 border-y border-[#B4C7DD] bg-snow">
         <div className="max-w-3xl mx-auto">
-          <div className="flex items-center gap-2 text-aurora-green text-xs uppercase tracking-[0.25em] mb-3">
-            <MapPin className="w-4 h-4" />
-            {c.whereKicker}
-          </div>
-          <h2 className="font-heading text-3xl sm:text-4xl md:text-5xl text-deep-night tracking-wider mb-5">
-            {c.whereH2}
-          </h2>
-          <p className="text-deep-night/80 leading-relaxed text-base sm:text-lg">
+          <OsionOtsikko otsikko={c.whereH2} />
+          <p className="text-[#334155] leading-relaxed text-base sm:text-lg">
             {c.whereBefore}
             <a
               href={bearUrl('where_keyword')}
@@ -238,7 +219,7 @@ export default function BearKuusamo() {
           </p>
 
           <div className="mt-8 pt-6 border-t border-[#B4C7DD]">
-            <div className="flex flex-col items-stretch gap-2 max-w-sm text-sm text-center sm:max-w-none sm:flex-row sm:flex-wrap sm:text-left">
+            <div className="flex flex-col items-stretch gap-2 max-w-sm text-base text-center sm:max-w-none sm:flex-row sm:flex-wrap sm:text-left">
               <Link
                 to={to('/wildlife')}
                 className="px-4 py-2 rounded-full bg-aurora-green/10 text-aurora-green border border-aurora-green/25 hover:bg-aurora-green hover:text-white transition-colors font-semibold"
@@ -289,7 +270,7 @@ export default function BearKuusamo() {
                 className="h-12 sm:h-14 w-auto mx-auto"
               />
             </a>
-            <p className="mt-5 text-[#0F172A]/55 text-xs tracking-wide">{c.photosCredit}</p>
+            <p className="mt-5 text-[#0F172A]/55 text-sm tracking-wide">{c.photosCredit}</p>
           </div>
         </div>
       </section>
