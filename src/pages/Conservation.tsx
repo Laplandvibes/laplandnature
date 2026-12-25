@@ -21,7 +21,7 @@ const CONSERVATION_JSONLD = {
   '@context': 'https://schema.org',
   '@type': 'Article',
   headline: 'Conservation in Finnish Lapland: who protects the wilderness, and how',
-  description: "Metsähallitus manages 85% of Lapland's fell areas and all of its national parks.",
+  description: "Who looks after nature in Lapland and what you may do in a protected area.",
   author: { '@type': 'Organization', name: 'LaplandNature editorial' },
   publisher: { '@type': 'Organization', name: 'LaPeso Oy' },
   datePublished: '2026-04-27',
