@@ -68,7 +68,7 @@ const fi: SectionCopy = {
     privacy: 'Tietosuojakäytäntö',
   },
   affiliateDisclosure: {
-    body: 'Osa sivun linkeistä kulkee go.laplandvibes.com-osoitteen kautta, ja saamme pienen palkkion, jos varaat. Hinta ei nouse sinulle, eikä palkkio vaikuta suosituksiimme.',
+    body: 'Osa sivun linkeistä on mainoslinkkejä, ja saamme pienen palkkion, jos varaat. Hinta ei nouse sinulle, eikä palkkio vaikuta suosituksiimme.',
   },
   footerCookie: {
     affiliateNote: 'Ylläpitäjä LaPeso Oy · tiedot tarkistettu lähteistä syyskuussa 2026 · saamme palkkion osasta varauksista, ja sivuilla on merkittyjä maksettuja kumppanipaikkoja. Kumpikaan ei vaikuta siihen, mitä oppaissa kerrotaan.',

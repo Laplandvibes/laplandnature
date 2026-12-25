@@ -58,7 +58,7 @@ const de: SectionCopy = {
     privacy: 'Datenschutzerklärung',
   },
   affiliateDisclosure: {
-    body: 'Einige Links auf dieser Seite werden über go.laplandvibes.com weitergeleitet und bringen uns eine kleine Provision, wenn Sie buchen, ohne Mehrkosten für Sie. Die Empfehlungen ändert das nie.',
+    body: 'Einige Links auf dieser Seite sind Werbelinks und bringen uns eine kleine Provision, wenn Sie buchen, ohne Mehrkosten für Sie. Die Empfehlungen ändert das nie.',
   },
   footerCookie: {
     affiliateNote: 'Betrieben von LaPeso Oy, Finnland · Fakten im September 2026 an den Quellen geprüft · wir erhalten auf einige Buchungen eine Affiliate-Provision und zeigen gekennzeichnete bezahlte Partnerplatzierungen; beides ändert nichts an dem, was in den Guides steht.',

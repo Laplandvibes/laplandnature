@@ -64,7 +64,7 @@ export const SV_OVERRIDES: DeepPartial<SectionCopy> = {
     privacy: 'Integritetspolicy',
   },
   affiliateDisclosure: {
-    body: 'Vissa länkar på den här sidan går via go.laplandvibes.com och ger oss en liten provision om du bokar, utan extra kostnad för dig. Det avgör aldrig vad vi rekommenderar.',
+    body: 'Vissa länkar på den här sidan är annonslänkar och ger oss en liten provision om du bokar, utan extra kostnad för dig. Det avgör aldrig vad vi rekommenderar.',
   },
   footerCookie: {
     affiliateNote: 'Drivs av LaPeso Oy, Finland · fakta kontrollerade mot källorna i september 2026 · vi får affiliateprovision på vissa bokningar och har märkta betalda partnerplaceringar; inget av det ändrar vad guiderna säger.',

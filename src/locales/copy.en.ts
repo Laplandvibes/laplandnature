@@ -58,7 +58,7 @@ const en: SectionCopy = {
     privacy: 'Privacy policy',
   },
   affiliateDisclosure: {
-    body: 'Some links on this page route through go.laplandvibes.com and earn us a small commission if you book, at no extra cost to you. It never decides what we recommend.',
+    body: 'Some links on this page are affiliate links and earn us a small commission if you book, at no extra cost to you. It never decides what we recommend.',
   },
   footerCookie: {
     affiliateNote: 'Maintained by LaPeso Oy, Finland · facts checked against the sources in September 2026 · we earn an affiliate commission on some bookings and carry labelled paid partner placements; neither changes what the guides say.',
