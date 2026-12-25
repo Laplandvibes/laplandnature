@@ -1,0 +1,32 @@
+name: Esikatselun mittaus (ei julkaise)
+on:
+  push:
+    branches: [mittaus-nostot-bars]
+concurrency:
+  group: mittaus-nostot-bars
+  cancel-in-progress: true
+permissions:
+  contents: read
+jobs:
+  mittaa:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    strategy:
+      fail-fast: false
+      matrix:
+        s: [{"n": "laplandbars", "j": "https://laplandbars.com", "e": "https://yhteiset.laplandbars.pages.dev", "d": "laplandbars.com"}]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+      - run: timeout 100 sudo apt-get install -y -qq fonts-noto-cjk > /dev/null || echo "fonttia ei saatu"
+      - run: mkdir ../k ulos && cp mittaus/* ../k/ && cd ../k && npm init -y > /dev/null && npm i --no-audit --no-fund playwright-core@1.56
+      - run: cd ../k && node oma.mjs "${{ matrix.s.j }}" "${{ matrix.s.e }}" ulos | tee mittaus.txt; cp -r ulos/. mittaus.txt "$GITHUB_WORKSPACE/ulos/" || true
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ${{ matrix.s.n }}
+          path: ulos
+          retention-days: 3
+          compression-level: 0
