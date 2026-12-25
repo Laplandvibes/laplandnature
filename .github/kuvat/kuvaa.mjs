@@ -1,0 +1,15 @@
+// Kumppanilinkit ja seurantatapahtumat: elävä vs esikatselu. sivut.json: [{osoite}]. Tulostaa vain erot.
+import { chromium } from 'playwright-core'; import fs from 'node:fs'
+const [uusi, out] = process.argv.slice(2), VANHA = 'https://laplandskiresorts.com'; fs.mkdirSync(out, { recursive: true })
+const S = JSON.parse(fs.readFileSync('sivut.json', 'utf8')); const b = await chromium.launch({ channel: 'chrome' })
+async function keraa(base, osoite) {
+  const ctx = await b.newContext({ viewport: { width: 1280, height: 900 }, locale: osoite.startsWith('/fi') ? 'fi-FI' : osoite.startsWith('/de') ? 'de-DE' : 'en-GB' })
+  await ctx.addInitScript(() => { try { localStorage.setItem('laplandskiresorts_cookie_consent', 'declined'); localStorage.setItem('lv_nl_popup_dismissed', String(Date.now())) } catch {} })
+  const p = await ctx.newPage(); await p.goto(base + osoite, { waitUntil: 'load', timeout: 45000 }); await p.waitForSelector('h1'); await p.waitForTimeout(1500)
+  await p.evaluate(async () => { for (let y = 0; y < document.body.scrollHeight; y += 700) { scrollTo(0, y); await new Promise((r) => setTimeout(r, 60)) } }); await p.waitForTimeout(4000)
+  const r = await p.evaluate(() => ({ linkit: [...document.querySelectorAll('a[href]')].map((a) => a.href).filter((h) => /go\.laplandvibes|getyourguide|booking|discovercars|lomarengas|awin|adtraction|tradedoubler|partner|aff/i.test(h)).map((h) => { const u = new URL(h); return u.hostname + u.pathname + ' sid=' + (u.searchParams.get('sid') || u.searchParams.get('cmp') || '') }), tapahtumat: [...document.querySelectorAll('[data-umami-event]')].map((e) => e.dataset.umamiEvent + '|' + (e.dataset.umamiEventSid || e.dataset.umamiEventSurface || '')), mainokset: [...document.querySelectorAll('[data-lv-sales-surface],[data-ad-slot],[data-gyg-widget],[data-lv-ad]')].map((e) => e.dataset.lvSalesSurface || e.dataset.adSlot || e.dataset.gygWidget || e.dataset.lvAd), skriptit: [...document.scripts].map((s) => s.src).filter((s) => s && !s.includes('/assets/')).map((s) => s.split('?')[0]) }))
+  await ctx.close(); return r
+}
+const ero = (a, c) => { const n = [...c]; return a.filter((x) => { const i = n.indexOf(x); if (i < 0) return true; n.splice(i, 1); return false }) }
+let i = 0, puuttuu = 0; await Promise.all([1, 2, 3, 4].map(async () => { while (i < S.length) { const { osoite } = S[i++]; try { const [v, u] = await Promise.all([keraa(VANHA, osoite), keraa(uusi, osoite)]); const e = {}; for (const k of Object.keys(v)) { const pois = [...new Set(v[k])].filter((x) => !u[k].includes(x)), lisaa = [...new Set(u[k])].filter((x) => !v[k].includes(x)); if (pois.length) e['pois ' + k] = pois; if (lisaa.length) e['uusi ' + k] = lisaa } if (Object.keys(e).some((k) => k.startsWith('pois'))) puuttuu++; console.log(osoite, JSON.stringify({ maara: [v.linkit.length, u.linkit.length], ...e })) } catch (x) { console.log('VIRHE', osoite, String(x).slice(0, 150)) } } }))
+await b.close(); fs.writeFileSync(out + '/ok.txt', 'ok'); console.log('SIVUJA JOILTA PUUTTUU JOTAIN', puuttuu)
