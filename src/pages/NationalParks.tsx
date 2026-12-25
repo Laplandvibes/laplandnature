@@ -132,7 +132,7 @@ export default function NationalParks() {
           </h2>
           <p className="text-deep-night/75 leading-relaxed mb-8 mx-auto w-fit lg:mx-0 lg:w-auto">{c.hettaLead}</p>
 
-          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6 mb-8">
+          <div className="grid sm:grid-cols-2 gap-5 sm:gap-6 mb-8">
             {c.days.map((d) => (
               <div key={d.day} className="rounded-2xl border border-[#B4C7DD] bg-cream p-6">
                 <div className="flex items-center gap-2 text-vibe-pink text-xs font-bold uppercase tracking-wider mb-2">
