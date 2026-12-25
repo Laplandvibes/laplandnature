@@ -136,8 +136,15 @@ function ArticleView({ meta }: { meta: NewsMeta }) {
         <p className="nw-art-cap nw-art-cap-end">
           {text.heroCaption && <span>{text.heroCaption} </span>}
           <span className="nw-art-credit-line">
-            {labelPrefix(ui.ui.photo, lang)}<a href={credit.sourceUrl} target="_blank" rel="noopener">{credit.author} / {credit.sourceName}</a>,{' '}
-                        <a href={credit.licenseUrl} target="_blank" rel="noopener license">{credit.license}</a>
+            {(() => {
+              const local = (url: string) => {
+                if (!url || !url.startsWith(SITE.origin)) return url;
+                const path = new URL(url).pathname.replace(/\/+$/, '') || '/';
+                return to(path);
+              };
+              return <>{labelPrefix(ui.ui.photo, lang)}<a href={local(credit.sourceUrl)} target="_blank" rel="noopener">{credit.author} / {credit.sourceName}</a>,{' '}
+              <a href={local(credit.licenseUrl)} target="_blank" rel="noopener license">{credit.license}</a></>;
+            })()}
           </span>
         </p>
         <section className="nw-sources" aria-labelledby="nw-sources-h">

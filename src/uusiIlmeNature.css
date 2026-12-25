@@ -424,3 +424,11 @@ body {
   .nt-oppaat p { font-size: 14px; line-height: 1.42; margin-bottom: 0; }
   .nt-oppaat > a > div:last-child > span { margin-bottom: 4px; }
 }
+
+/* Saksassa pitkä yhdyssana mahtuu tilastokorttiin myos 390 px:lla. */
+.nt-tilasto-nimi { hyphens: auto; -webkit-hyphens: auto; hyphenate-limit-chars: 14 5 5; overflow-wrap: break-word; }
+@media (max-width: 639.98px) {
+  .nt-tilasto-nimi { font-size: 14.5px; line-height: 1.25; }
+}
+/* Uutisjutun otsikot tavuttuvat tarvittaessa, mutta eivät katkea ilman tavuviivaa. */
+.nt-sivu .nw :is(h1, h2, h3) { hyphens: auto; -webkit-hyphens: auto; hyphenate-limit-chars: 12 5 5; overflow-wrap: break-word; }

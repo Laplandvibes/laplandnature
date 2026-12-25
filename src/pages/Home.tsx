@@ -243,7 +243,7 @@ export default function Home() {
                 <div className="font-heading text-5xl sm:text-7xl text-[#0F172A] tracking-wider leading-none">
                   {s.value}
                 </div>
-                <div className="font-heading text-aurora-green text-base sm:text-xl tracking-wide mt-3 sm:mt-4 leading-tight">
+                <div className="nt-tilasto-nimi font-heading text-aurora-green text-base sm:text-xl tracking-wide mt-3 sm:mt-4 leading-tight">
                   {s.primary}
                 </div>
                 <div className="text-[#334155] text-xs sm:text-sm leading-relaxed mt-2 sm:mt-3 max-w-[24ch] mx-auto">
