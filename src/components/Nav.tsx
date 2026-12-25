@@ -74,7 +74,7 @@ export default function Nav() {
             </div>
           </div>
 
-          <nav className="hidden xl:flex items-center gap-0.5" aria-label={c.openMenu || 'Menu'}>
+          <nav className="hidden xl:flex items-center gap-0.5">
             {links.map((l) => {
               const active = samePath(location.pathname, l.href)
               return (
