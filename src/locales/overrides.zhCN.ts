@@ -470,8 +470,8 @@ export const ZHCN_OVERRIDES: DeepPartial<SectionCopy> = {
     hero: {
       alt: 'Savukoski 的 Kivitunturi 古老森林中枯死与存活的松树',
       eyebrow: '指南',
-      title: '自然保护',
-      subtitle: '芬兰拉普兰',
+      title: '芬兰拉普兰的',
+      subtitle: '自然保护',
       description: '在自然中可以做什么，什么是禁止的，由谁管理这些区域。',
     },
     orgsKicker: '谁负责什么',

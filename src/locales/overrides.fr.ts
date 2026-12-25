@@ -470,7 +470,7 @@ export const FR_OVERRIDES: DeepPartial<SectionCopy> = {
     hero: {
       alt: 'Pins morts et vivants dans la vieille forêt du Kivitunturi, à Savukoski',
       eyebrow: 'Guide',
-      title: 'Conservation',
+      title: 'Protection de la nature',
       subtitle: 'en Laponie finlandaise',
       description: 'Ce que vous avez le droit de faire dans la nature, ce qui est interdit et qui gère ces espaces.',
     },

@@ -707,8 +707,8 @@ const ja: SectionCopy = {
     hero: {
       alt: 'サヴコスキのキヴィトゥントゥリの古い森に立つ枯れた松と生きた松',
       eyebrow: '旅行ガイド',
-      title: '自然保護',
-      subtitle: 'フィンランド・ラップランド',
+      title: 'フィンランド・ラップランドの',
+      subtitle: '自然保護',
       description: '自然の中で何をしてよいか、何が禁止されているか、誰が管理しているかを紹介します。',
     },
     orgsKicker: '誰が何をするか',

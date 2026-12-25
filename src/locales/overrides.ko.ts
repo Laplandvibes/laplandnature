@@ -471,8 +471,8 @@ export const KO_OVERRIDES: DeepPartial<SectionCopy> = {
     hero: {
       alt: '사부코스키 키비툰투리의 오래된 숲에 선 죽은 소나무와 살아 있는 소나무',
       eyebrow: '여행 안내',
-      title: '자연 보호',
-      subtitle: '핀란드 라플란드',
+      title: '핀란드 라플란드의',
+      subtitle: '자연 보호',
       description: '자연에서 무엇을 해도 되는지, 무엇이 금지되는지, 누가 지역을 관리하는지 알려 드립니다.',
     },
     orgsKicker: '누가 무슨 일을 하나',

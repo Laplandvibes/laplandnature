@@ -1,5 +1,6 @@
 import type { ReactNode } from 'react'
 import PageBreadcrumb from './PageBreadcrumb'
+import { useLang } from '../i18n/useLang'
 
 interface HeroImageProps {
   image: string
@@ -36,6 +37,8 @@ export default function HeroImage({
   objectPosition,
   crumbLabel,
 }: HeroImageProps) {
+  const lang = useLang()
+  const liitos = lang === 'ja' || lang === 'zh-CN' ? '' : ' '
   const derivedAlt = typeof title === 'string' ? `${title} in Finnish Lapland` : ''
   const decorative = alt === null
   const altText = decorative ? '' : (alt ?? derivedAlt)
@@ -68,7 +71,7 @@ export default function HeroImage({
               )}
               <h1 className="m-0 font-heading text-[clamp(32px,5vw,58px)] font-bold leading-[1.04] tracking-[-0.03em] text-[#0F172A] text-balance">
                 {title}
-                {subtitle ? <> {subtitle}</> : null}
+                {subtitle ? <>{liitos}{subtitle}</> : null}
               </h1>
               {description && (
                 <p className="mt-4 mb-0 max-w-[62ch] text-[17px] leading-[1.6] text-[#0F172A] sm:text-[19px]">
