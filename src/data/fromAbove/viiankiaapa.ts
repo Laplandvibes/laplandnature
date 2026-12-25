@@ -156,6 +156,7 @@ const fi: FaContent = {
     body: [
       'Polun lähtöpaikalle on Sodankylän keskustasta 25 kilometriä, ja pysäköintialueelle mahtuu 3–4 autoa. Reitti on 6,3 kilometriä pitkä ja helppo, ja suuri osa siitä kulkee pitkospuilla. Noin 4 kilometrin rengas sopii lyhyeksi päiväretkeksi, ja sivupolku vie lintutornille.',
       'Pitkospuilta jänteet ja rimmet näkyvät maan tasalta: jänne on kuivempi mätäsvyö, rimpi se, jossa vesi kimaltaa. Reitillä ei ole talvikunnossapitoa eikä jäteastioita, joten vie roskat mennessäsi.',
+      'Karttakerrokset on koottu samasta rajauksesta. Ilmakuva ja peruskartta ovat Maanmittauslaitoksen avointa aineistoa, korkeusmalli 2 metriä ja maaperäkartta GTK:n aineistoa. Korkeuserot on laskettu korkeusmallista, ja merkkien paikat on luettu peruskartasta. Luontopolku on 6,3 kilometriä pitkä, ja suuri osa siitä kulkee pitkospuilla. Lintutornille johtaa sivupolku. Aineistot on haettu joulukuussa 2026, ja ne havainnollistavat suon rakennetta. Maastossa tarvitset erillisen kartan.',
     ],
     cta: 'Katso majoitus Sodankylästä',
     ctaNote: 'Sodankylästä on luontopolulle 25 kilometriä.',
@@ -290,6 +291,7 @@ const en: FaContent = {
     body: [
       'The trailhead is 25 kilometres from the centre of Sodankylä, and the car park takes 3–4 cars. The trail is 6.3 kilometres long and easy, much of it on duckboards. A loop of about 4 kilometres suits a short day trip, and a side path leads to the bird tower.',
       'From the duckboards you see strings and flarks at ground level: the string is the drier belt of hummocks, the flark is where water glints. The trail has no winter maintenance and no bins, so take your rubbish with you.',
+      'The layers cover the same area. The aerial photo and topographic map are open data from the National Land Survey of Finland, the 2 m elevation model and soil map are from GTK. Height differences are calculated from the elevation model, and the marker positions are read from the topographic map. The nature trail is 6.3 kilometres long, and much of it runs on duckboards. A side path leads to the bird tower. The data was retrieved in December 2026 and illustrates the structure of the mire. On the ground you need a separate map.',
     ],
     cta: 'See places to stay in Sodankylä',
     ctaNote: 'The trailhead is 25 kilometres from Sodankylä.',

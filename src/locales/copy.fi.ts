@@ -1078,7 +1078,7 @@ const fi: SectionCopy = {
       },
       {
         h2: 'Korjaukset',
-        body: 'Jos huomaat virheen, kirjoita osoitteeseen info@laplandvibes.com. Korjaamme sen.',
+        body: 'Jos huomaat virheen, kirjoita osoitteeseen info@laplandvibes.com. Korjaamme sen. Sivun alaosassa on linkit tietosuojakäytäntöön, evästekäytäntöön ja käyttöehtoihin sekä LaplandVibes-verkoston sivuille.',
       },
     ],
     correctionsAfter: '',

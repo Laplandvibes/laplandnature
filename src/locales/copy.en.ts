@@ -1072,7 +1072,7 @@ const en: SectionCopy = {
       },
       {
         h2: 'Corrections',
-        body: 'If you find a mistake, write to info@laplandvibes.com. We will correct it.',
+        body: 'If you find a mistake, write to info@laplandvibes.com. We will correct it. Links to the privacy policy, cookie policy and terms of use are at the bottom of every page, together with the LaplandVibes network.',
       },
     ],
     correctionsAfter: '',
