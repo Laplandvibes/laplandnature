@@ -1,8 +1,8 @@
 import { ArrowRight } from 'lucide-react'
 import type { LucideIcon } from 'lucide-react'
 import type { PartnerSnapshot } from './data/partnerTypes'
-import partnerBrand from './data/partnerBrand'
 import { saatavilla } from './data/loppuneet'
+import partnerBrand from './data/partnerBrand'
 
 // ─────────────────────────────────────────────────────────────────────────────
 // ProductRail — the reusable version of the Kalevala carousel, for any partner
@@ -110,6 +110,8 @@ const AD_LABEL: Record<RailLang, string> = {
 }
 
 const INK = '#141413'
+/** Nappi, kun kumppanin logo on yksivärinen: verkoston tummansininen, ei musta (Hero 22.12.2026). */
+const NAPPI = '#002F6C'
 const SNOW = '#F9FAFB'
 const EASE = 'cubic-bezier(0.23, 1, 0.32, 1)'
 
@@ -190,7 +192,7 @@ export default function ProductRail({
   const brand = partnerBrand[partner.key]
   // Measured brand wins. null accent = monochrome logo ⇒ ink, never a guess.
   const accent = brand
-    ? (dark ? brand.accentDark : brand.accent) ?? (dark ? SNOW : INK)
+    ? (dark ? brand.accentDark : brand.accent) ?? (dark ? SNOW : NAPPI)
     : (dark ? partner.accentDark : partner.accent)
   const halo = brand ? (brand.accent ?? (dark ? SNOW : INK)) : partner.accent
   const pillText = textOn(accent)
@@ -214,7 +216,7 @@ export default function ProductRail({
 
   const allHref = linkFor(categoryUrl, `${sid}_all`)
   const ink = dark ? 'text-snow' : 'text-[#141413]'
-  const muted = dark ? 'text-white/60' : 'text-black/55'
+  const muted = dark ? 'text-white/85' : 'text-[#1E293B]'
   // Hintarivi on täysi virke ⇒ leipätekstiä: ≥ 16 px ja muste ≥ /75 (§33, gate:kuvateksti, 18.10.2026; oli 11 px /40).
   const faint = dark ? 'text-white/75' : 'text-black/75'
 
@@ -237,17 +239,19 @@ export default function ProductRail({
 
       <div className="relative p-6 sm:p-8">
         <div className="flex flex-wrap items-center justify-between gap-x-6 gap-y-3">
+          {/* Logo ja heti sen vieressä sana Mainos ja kumppanin nimi (KSL 2:4). Ennen merkintä oli vasta kortin alareunassa. */}
+          <div className="flex min-w-0 flex-wrap items-center gap-x-2 gap-y-2 sm:gap-x-4">
           {brand?.logo ? (
             // The advertiser's own mark, untouched apart from trim + scale. On a
             // dark surface a black logotype needs a plate, like any real ad slot.
             <span
-              className={`inline-flex h-16 xl:h-11 max-w-full items-center rounded-xl px-3 ${
+              className={`inline-flex h-12 max-w-full items-center rounded-xl ${
                 // Tumma logo tummalla pohjalla saa valkoisen laatan; vaalea logo
                 // vaalealla pohjalla tumman (Nordicbuddies). Muuten ei laattaa.
                 dark && brand.logoTone !== 'light'
-                  ? 'bg-white shadow-[0_6px_16px_-8px_rgba(0,0,0,0.6)]'
+                  ? 'bg-white px-3 shadow-[0_6px_16px_-8px_rgba(0,0,0,0.6)]'
                   : !dark && brand.logoTone === 'light'
-                    ? 'bg-[#141413] shadow-[0_6px_16px_-8px_rgba(15,23,42,0.5)]'
+                    ? 'bg-[#141413] px-3 shadow-[0_6px_16px_-8px_rgba(15,23,42,0.5)]'
                     : ''
               }`}
             >
@@ -258,7 +262,7 @@ export default function ProductRail({
                 height={brand.logoH}
                 loading="eager"
                 decoding="async"
-                className="h-12 xl:h-7 w-auto max-w-[9.5rem] object-contain"
+                className="h-9 w-auto max-w-[7.75rem] object-contain sm:max-w-[9.5rem]"
               />
             </span>
           ) : (
@@ -269,6 +273,15 @@ export default function ProductRail({
               </span>
             </span>
           )}
+            <span
+              data-ad-label=""
+              className={`inline-flex min-h-7 items-center rounded-full border px-2.5 py-0.5 text-[14px] sm:px-3 font-semibold leading-tight ${
+                dark ? 'border-white/30 bg-white/10 text-white' : 'border-[#9DB4D2] bg-white text-[#0F172A]'
+              }`}
+            >
+              {AD_LABEL[lang] ?? 'Ad'} {c.eyebrow}
+            </span>
+          </div>
           <a
             href={allHref}
             target="_blank"
@@ -290,7 +303,7 @@ export default function ProductRail({
         <h2 className={`mt-5 max-w-xl font-heading text-2xl leading-none tracking-wide text-balance sm:text-[1.9rem] ${ink}`}>
           {c.headline}
         </h2>
-        <p className={`mt-2 max-w-xl text-[14px] leading-snug text-pretty ${muted}`}>
+        <p className={`mt-2 max-w-2xl text-[16px] leading-normal text-pretty ${muted}`}>
           {c.sub}
         </p>
 
@@ -308,28 +321,20 @@ export default function ProductRail({
             dark ? 'bg-white/[0.04] ring-1 ring-white/10' : 'bg-black/[0.02] ring-1 ring-black/[0.07]'
           }`}
         >
-        {/* Kun kortit mahtuvat ruutuun, ne täyttävät rivin leveyden (li: grow), joten vajaaseen riviin ei jää tyhjää
-            päätyä. Neljä mahtuu aina lg:stä ylöspäin: silloin ei häivytystä eikä vieritysvaraa oikealla. */}
         <ul
-          className={`flex snap-x snap-mandatory gap-4 overflow-x-auto py-3 pl-3 pr-10 [scrollbar-width:thin] ${
-            tuotteet.length <= 4 ? 'lg:pr-3 lg:![mask-image:none] lg:![-webkit-mask-image:none]' : ''
-          }`}
-          style={{
-            maskImage:
-              'linear-gradient(to right, transparent 0, #000 12px, #000 calc(100% - 40px), transparent 100%)',
-            WebkitMaskImage:
-              'linear-gradient(to right, transparent 0, #000 12px, #000 calc(100% - 40px), transparent 100%)',
-          }}
+          className="grid grid-cols-2 gap-3 p-3 sm:gap-4 lg:grid-cols-4"
         >
-          {tuotteet.map((p) => {
+          {tuotteet.slice(0, 4).map((p) => {
             // The shop's own language for that one locale; the feed's title
             // everywhere else. Both come from the partner, neither is ours.
             const label =
               partner.localNameLang === lang && p.localName ? p.localName : p.name
+            // Koko pois nimen perästä (linkki vie tuotteeseen, jossa koon voi valita). Pitkä yhdyssana katkeaa vain oikeasta kohdasta, eikä rivi ala viivalla.
+            const nimi = label.replace(/ - (?:X{0,3}[SL]|M|\d{2}(?:[-\s/][\d/\s]+)?)$/, '').replace(/villapaita/g, '\u00ADvillapaita').replace(/ - /g, '\u00A0- ').replace(/T-(?=p)/gi, 'T-\u2060')
             const placement = `${sid}_${p.sku}`
             const href = linkFor(p.url, placement)
             return (
-              <li key={p.sku} className="w-[48vw] max-w-[11rem] shrink-0 snap-start sm:w-auto sm:min-w-0 sm:max-w-none sm:grow sm:basis-[10.5rem]">
+              <li key={p.sku} className="w-full">
                 <a
                   href={href}
                   target="_blank"
@@ -362,19 +367,19 @@ export default function ProductRail({
                       KalevalaRailissa, jotta rivit näyttävät samalta kun ne
                       ovat samalla sivulla (gifts, store). */}
                   <div className="flex flex-1 flex-col gap-1.5 border-t border-black/[0.06] px-3.5 pb-3.5 pt-2.5">
-                    <span className="line-clamp-2 text-[12.5px] font-semibold leading-snug text-[#141413]" translate="no">
-                      {label}
+                    <span className="text-[14px] [overflow-wrap:break-word] font-semibold leading-snug text-[#141413]" translate="no">
+                      {nimi}
                     </span>
                     {tuore ? (
                       <span className="mt-auto flex items-baseline gap-1">
                         {c.from && !c.fromAfter ? (
-                          <span className="text-[10.5px] text-black/45">{c.from}</span>
+                          <span className="text-[12px] text-black/70">{c.from}</span>
                         ) : null}
                         <span className="text-[14px] font-bold" style={{ color: brand?.accent ?? (brand ? INK : partner.accent) }}>
                           {fmtPrice(p.price)}
                         </span>
                         {c.from && c.fromAfter ? (
-                          <span className="text-[10.5px] text-black/45">{c.from}</span>
+                          <span className="text-[12px] text-black/70">{c.from}</span>
                         ) : null}
                       </span>
                     ) : null}
@@ -401,15 +406,8 @@ export default function ProductRail({
           <ArrowRight className="h-4 w-4" aria-hidden="true" />
         </a>
 
-        <div className="mt-2 flex flex-wrap items-end justify-between gap-x-6 gap-y-2">
+        <div className="mt-2 flex flex-wrap items-end justify-between gap-x-6 gap-y-2 sm:mt-4">
           {note ? <p className={`max-w-xl text-base leading-snug ${faint}`}>{note}</p> : <span />}
-          <span
-            className={`inline-flex items-center rounded-full px-2.5 py-1 text-[10px] font-semibold uppercase tracking-[0.16em] ${
-              dark ? 'bg-white/10 text-white/60' : 'bg-black/[0.05] text-black/50'
-            }`}
-          >
-            {AD_LABEL[lang] ?? 'Ad'}
-          </span>
         </div>
 
         {disclosure ? <div className="mt-3">{disclosure}</div> : null}

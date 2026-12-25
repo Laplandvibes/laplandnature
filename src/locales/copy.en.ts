@@ -61,7 +61,7 @@ const en: SectionCopy = {
     body: 'Some links on this page are affiliate links and earn us a small commission if you book, at no extra cost to you. It never decides what we recommend.',
   },
   footerCookie: {
-    affiliateNote: 'Maintained by LaPeso Oy, Finland · facts checked against the sources in September 2026 · we earn an affiliate commission on some bookings and carry labelled paid partner placements; neither changes what the guides say.',
+    affiliateNote: "This site is run by LaPeso Oy, Finland. · We check the facts against the sources. · We earn a commission on some bookings, and paid partner placements are labelled. Neither changes what the guides say.",
   },
   map: {
     kicker: 'The map',
@@ -72,22 +72,24 @@ const en: SectionCopy = {
     resetView: 'Show all',
     legend: { park: 'National park', aurora: 'Aurora viewing', trail: 'Trailhead', wildlife: 'Wildlife' },
     pins: [
-      { name: 'Urho Kekkonen NP', note: "Finland's 2nd largest park · gateway: Saariselkä" },
-      { name: 'Pallas-Yllästunturi NP', note: 'Hetta–Pallas trail, about 50 km · gateways: Hetta, Muonio' },
-      { name: 'Lemmenjoki NP', note: "Finland's largest national park · gold panning · Inari" },
-      { name: 'Riisitunturi NP', note: 'Crown snow (tykky) on the spruces · gateway: Posio' },
-      { name: 'Pyhä-Luosto NP', note: 'Trees up to about 400 years old · amethyst mine' },
-      { name: 'Inari', note: 'Centre of Sámi culture · little light pollution · open lake horizon' },
-      { name: 'Utsjoki', note: "Finland's northernmost municipality · about 52 days of kaamos" },
-      { name: 'Kilpisjärvi', note: 'Three-country corner · aurora on about 75% of dark nights (FMI)' },
-      { name: 'Enontekiö', note: 'Among the darkest skies in Finland on light-pollution maps' },
-      { name: 'Hetta', note: 'The trail to Pallas starts here' },
-      { name: 'Ruka / Oulanka', note: '81 km Karhunkierros · suspension bridges and rapids · Kuusamo, just south of Lapland' },
-      { name: 'Kilpisjärvi (Halti)', note: "About 55 km one way to Halti, Finland's highest point (1,324 m)" },
-      { name: 'Pyhä', note: "Isokuru, Finland's deepest gorge · 10 km Karhunjuomalampi loop" },
-      { name: 'Kuusamo bear hides', note: 'Brown-bear hides · spring to autumn · just south of Lapland' },
-      { name: 'Nellim wilderness', note: 'Wilderness lodge country · wolverine and brown-bear range' },
-      { name: 'Kaamanen reindeer', note: 'Reindeer herding area · round-ups in autumn and early winter' },
+      {"name": "Urho Kekkonen National Park", "note": "Finland's 2nd largest park, nearest village Saariselkä"},
+      {"name": "Pallas-Yllästunturi National Park", "note": "Hetta–Pallas trail, about 50 km, nearest villages Hetta and Muonio"},
+      {"name": "Lemmenjoki National Park", "note": "Finland's largest national park, gold panning, Inari"},
+      {"name": "Riisitunturi National Park", "note": "Crown snow (tykky) on the spruces, nearest village Posio"},
+      {"name": "Pyhä-Luosto National Park", "note": "Trees up to about 400 years old, amethyst mine"},
+      {"name": "Bothnian Bay National Park", "note": "Islands and skerries at sea, nearest towns Kemi and Tornio"},
+      {"name": "Salla National Park", "note": "Old forests and fells, nearest village Salla"},
+      {"name": "Inari", "note": "Centre of Sámi culture, little light pollution, open lake horizon"},
+      {"name": "Utsjoki", "note": "Finland's northernmost municipality, about 52 days of kaamos"},
+      {"name": "Kilpisjärvi", "note": "Three-country corner, aurora on about 75% of dark nights (FMI)"},
+      {"name": "Enontekiö", "note": "Among the darkest skies in Finland on light-pollution maps"},
+      {"name": "Hetta", "note": "The trail to Pallas starts here"},
+      {"name": "Ruka / Oulanka", "note": "81 km Karhunkierros, suspension bridges and rapids, Kuusamo, just south of Lapland"},
+      {"name": "Kilpisjärvi (Halti)", "note": "About 55 km one way to Halti, Finland's highest point (1,324 m)"},
+      {"name": "Pyhä", "note": "Isokuru, Finland's deepest gorge, 10 km Karhunjuomalampi loop"},
+      {"name": "Kuusamo bear hides", "note": "Brown-bear hides, spring to autumn, just south of Lapland"},
+      {"name": "Nellim wilderness", "note": "Wilderness lodge country, wolverine and brown-bear range"},
+      {"name": "Kaamanen reindeer", "note": "Reindeer herding area, round-ups in autumn and early winter"},
     ],
   },
   heroParks: {
@@ -105,6 +107,8 @@ const en: SectionCopy = {
     noWeather: 'No weather for this park right now.',
   },
   home: {
+    kuukausi: {"label": "When are you coming?", "day": "Day length", "temp": "Temperature", "aurora": "Northern lights", "rule": "Remember", "dayValue": "about {h} h", "dayAll": "The sun does not set", "tempValue": "{max} °C by day, {min} °C at night", "source": "Day length is calculated for Rovaniemi in the middle of the month. Temperature is the Sodankylä average for 1991–2020 from the Finnish Meteorological Institute.", "cta": "Read about this season", "months": [{"see": "In the north the polar night ends in the middle of the month. Sodankylä has about 53 cm of snow.", "aurora": "Plenty of darkness, but often cloudy", "rule": "The summer trail from Hetta to Pallas is not safe in winter. Ski the track that runs lower down."}, {"see": "The sun is back and skiing is good. Sodankylä has about 68 cm of snow.", "aurora": "Visible on dark, clear nights", "rule": "The restricted areas of Pahakuru, Hannukuru and Suaskuru are closed to everyone."}, {"see": "The deepest snow of the winter, and the days are already long.", "aurora": "A good time, the lights are often active", "rule": "An open wilderness hut is free and cannot be booked. Book a reservable hut at eraluvat.fi."}, {"see": "Plenty of snow early in the month. Late in the month it melts fast.", "aurora": "The season ends early in the month", "rule": "The ice weakens late in the month. Do not go on it without local advice."}, {"see": "The snow goes and bear watching starts in Kuusamo. In Utsjoki the sun does not set from 18 May.", "aurora": "Not visible, the nights are light", "rule": "In Bothnian Bay National Park you may not land on some islands from 1 May to 31 July, because birds are nesting."}, {"see": "In Rovaniemi the sun does not set from 6 June to 7 July. The hiking season starts in the middle of the month.", "aurora": "Not visible, the nights are light", "rule": "Open fires are banned during a forest fire warning, even at marked sites."}, {"see": "The warmest month of the year, with light day and night. There are many mosquitoes.", "aurora": "Not visible, the nights are light", "rule": "Make a fire only at a marked site and use the wood provided there."}, {"see": "The nights get darker. Autumn colours start in Utsjoki and Kilpisjärvi at the end of the month.", "aurora": "The season starts late in the month", "rule": "Huts can be full, so bring a tent."}, {"see": "Autumn colours move from north to south. There are few mosquitoes, and you can hike all month.", "aurora": "A good time, the lights are often active", "rule": "In a national park, camp only where it is allowed. Nights can drop below zero."}, {"see": "The first snow usually comes now, but it often melts away.", "aurora": "Visible on dark, clear nights", "rule": "Do not walk on ice unless you know it will hold."}, {"see": "Sodankylä has about 13 cm of snow in the middle of the month, but years differ a lot.", "aurora": "Visible on dark, clear nights", "rule": "Tell someone where you are going and when you will be back. Download the 112 Suomi app."}, {"see": "In Utsjoki the sun does not rise. In Rovaniemi it rises briefly every day. Sodankylä has about 33 cm of snow.", "aurora": "Plenty of darkness, but often cloudy", "rule": "Drive slowly, because reindeer are often on the road."}]},
+    retket: {"h2": "Go out into nature with a guide", "lead": "You book on GetYourGuide. We read the prices there on {d}.", "leadIlman": "You book on GetYourGuide. The booking page shows the price and free dates.", "alkaen": "from {p}", "cta": "See free dates", "ehto": "Affiliate links. We earn a commission if you book. Your price stays the same.", "revontuli": "Aurora photography tour", "lumikenka": "Snowshoe walk in a national park", "poro": "Reindeer ride and stories", "husky": "Husky ride, 5 kilometres"},
     metaTitle: "Lapland Nature, Wildlife, National Parks and Aurora",
     metaDescription: "Finnish Lapland's arctic wilderness. Seven national parks, aurora skies from late August to early April, the kaamos polar night and hiking trails up to 81 km.",
     hero: {
@@ -136,7 +140,7 @@ const en: SectionCopy = {
         {
           tag: 'Protected areas',
           title: 'National Parks',
-          blurb: "Five parks, their nearest villages and the best time to go.",
+          blurb: "Seven parks, their nearest villages and the best time to go.",
           cta: 'See the national parks',
         },
         {
@@ -180,7 +184,7 @@ const en: SectionCopy = {
     map: {
       kicker: 'The map',
       h2: 'Where to find it',
-      lead: 'The map shows five national parks, four aurora spots, four trailheads and three wildlife areas. Tap a pin to see more.',
+      lead: "The map shows seven national parks, four aurora spots, four trailheads and three wildlife areas. Tap a pin to see more.",
       foot: 'The map is from OpenStreetMap. We chose the places.',
     },
     ctaBand: {
@@ -223,7 +227,7 @@ const en: SectionCopy = {
         description: 'A sparsely populated area with few lights.',
       },
     ],
-    stayCta: 'Find stays in',
+    stays: ["Stays in Inari", "Stays in Utsjoki", "Stays in Kilpisjärvi", "Stays in Enontekiö"],
     tipsH2: 'Aurora viewing tips',
     tips: [
       "Check the Finnish Meteorological Institute's aurora forecast and the clouds the same evening.",
@@ -309,13 +313,14 @@ const en: SectionCopy = {
     },
   },
   nationalParks: {
+    oulanka: "Oulanka National Park",
     metaTitle: "National Parks in Lapland, Finland. Trails and When to Go",
-    metaDescription: "Five Finnish Lapland national parks. Urho Kekkonen, Pallas-Yllästunturi, Lemmenjoki, Riisitunturi, Pyhä-Luosto. Gateway villages and when to visit.",
+    metaDescription: "Seven national parks in Finnish Lapland. Urho Kekkonen, Pallas-Yllästunturi, Lemmenjoki, Riisitunturi, Pyhä-Luosto, Bothnian Bay and Salla. Villages and rules.",
     hero: {
       eyebrow: 'Guide',
       title: 'National parks',
       subtitle: 'in Lapland',
-      description: "Five of Lapland's seven national parks. You see the nearest village, what you can do there and which rules to know.",
+      description: "Lapland has seven national parks. You see the nearest village, what you can do in each park and which rules to know.",
       alt: 'Duckboards across the Tunturiaapa string bog below the Pyhä fells in September, Pyhä-Luosto National Park',
     },
     parks: [
@@ -349,11 +354,13 @@ const en: SectionCopy = {
         highlight: 'Isokuru gorge and amethyst mine',
         visited: 'Pyhä and Luosto',
       },
+      {"name": "Bothnian Bay National Park", "description": "Small islands and skerries in the sea off Kemi and Tornio. You get there by boat, or on skis in winter. Some islands are closed from 1 May to 31 July because birds are nesting.", "highlight": "Islands out at sea", "visited": "Kemi and Tornio"},
+      {"name": "Salla National Park", "description": "Very old forest, mires and fells. You can see far from the top of Iso Pyhätunturi. The eastern edge is a border zone, and you may not enter it without a permit.", "highlight": "Old forests", "visited": "Salla"},
     ],
     weThere: 'Nearest villages:',
     stayNearby: 'Stay nearby',
     hettaKicker: 'Route card · Hetta–Pallas',
-    hettaH2: 'Hetta → Pallas, hut by hut',
+    hettaH2: "Hetta to Pallas, hut by hut",
     hettaLead: 'The trail is about 50 kilometres long, and most people walk it in three or four days. It crosses the fells and is demanding. Walk it only when the snow has melted. In winter the summer trail is not safe, so ski the track that runs lower down. Stay on the marked trail, because you may not enter the restricted areas of Pahakuru, Hannukuru and Suaskuru at all.',
     days: [
       {

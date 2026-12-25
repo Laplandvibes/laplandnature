@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState, type FormEvent } from 'react';
+import { useEffect, useRef, useState, type CSSProperties, type FormEvent } from 'react';
 import { fraasiLapset } from '../cjk/otsikko';
 import { OPAS, TEKSTIT, type Kieli } from './tekstit';
 import { KORTIN_FONTTI, KORTIN_TYYLIT } from './tyylit';
@@ -12,9 +12,9 @@ import { KORTIN_FONTTI, KORTIN_TYYLIT } from './tyylit';
  *   guide    vain laplandtransport.com, jossa tilaaja saa liikenneoppaan ja kortilla on oppaan otsikko.
  *   guides   vain laplandgifts.com, jossa tilaajalle on luvattu kaksi opasta. Otsikko on sama kuin muilla, ja lupaus on johdannossa.
  *            Oppaat ladataan napeista tilauksen jälkeen, myös silloin, kun osoite oli jo listalla.
- *   guidesNote  pieni rivi oppaista sivun kielellä, esimerkiksi oppaiden kieli. Näkyy johdannon perässä jo ennen tilausta ja
- *            uudelleen oppaiden nappien alla. Ilman tekstiä riviä ei ole.
- * Otsikko, nappi, logo, pinkki viiva, Vesan kuva, mitat, värit ja suostumus ovat kaikilla samat, eikä niille ole valitsinta.
+ *   topColor osion yläväri, kun yllä oleva osio on tumma: sama väri kuin sen alareunassa, esimerkiksi "#0F172A". Tausta alkaa siitä
+ *            ja liukuu suoraan alaosan siniseen. Väri voi vaihdella sivuittain. Vaalean osion alla kenttää ei anneta.
+ * Otsikko, nappi, logo, pinkki viiva, Vesan kuva, mitat, kortin värit ja suostumus ovat kaikilla samat, eikä niille ole valitsinta.
  *
  *   <UutiskirjeKortti siteId="laplandactivities" source="laplandactivities-inline" lang={lang} intro={JOHDANTO}
  *     supabaseUrl={SUPABASE_URL} supabaseAnonKey={SUPABASE_ANON_KEY} onSubscribed={trackNewsletterSignup} />
@@ -36,8 +36,8 @@ export interface UutiskirjeKorttiProps {
   guide?: { href: string };
   /** `label` on oppaan nimi sivun kielellä. */
   guides?: readonly { href: string; label: string }[];
-  /** Pieni rivi oppaista sivun kielellä, johdannon perään ja oppaiden alle. Näkyy vain oppaiden kanssa. */
-  guidesNote?: string;
+  /** Yllä olevan tumman osion väri. Ilman tätä osion tausta alkaa vaaleansinisestä. */
+  topColor?: string;
   /** Tietosuojaselosteen polku ilman kielietuliitettä. */
   privacyHref?: string;
   /** Uusi tilaus onnistui (ei silloin, kun osoite oli jo listalla). */
@@ -73,7 +73,7 @@ function track(event: string, data: Record<string, unknown>) {
 type Tila = 'idle' | 'loading' | 'success' | 'already' | 'error';
 
 /** Lomakkeen tilalle tuleva kiitos ja oppaat. */
-export function KortinKiitos({ tila, kieli, guide, guides, guidesNote }: { tila: 'success' | 'already'; kieli: Kieli } & Pick<UutiskirjeKorttiProps, 'guide' | 'guides' | 'guidesNote'>) {
+export function KortinKiitos({ tila, kieli, guide, guides }: { tila: 'success' | 'already'; kieli: Kieli } & Pick<UutiskirjeKorttiProps, 'guide' | 'guides'>) {
   const t = TEKSTIT[kieli], uusi = tila === 'success', pinta = uusi ? 'signup_success' : 'already_subscribed';
   return (
     <div className="lvuk-oikea lvuk-valmis" role="status">
@@ -95,12 +95,11 @@ export function KortinKiitos({ tila, kieli, guide, guides, guidesNote }: { tila:
           ))}
         </div>
       )}
-      {guides && guides.length > 0 && guidesNote && <p className="lvuk-opasrivi">{guidesNote}</p>}
     </div>
   );
 }
 
-export default function UutiskirjeKortti({ siteId, lang, supabaseUrl, supabaseAnonKey, source = `${siteId}-inline`, intro, guide, guides, guidesNote, privacyHref = '/privacy', onSubscribed }: UutiskirjeKorttiProps) {
+export default function UutiskirjeKortti({ siteId, lang, supabaseUrl, supabaseAnonKey, source = `${siteId}-inline`, intro, guide, guides, topColor, privacyHref = '/privacy', onSubscribed }: UutiskirjeKorttiProps) {
   const kieli = kortinKieli(lang);
   const t = TEKSTIT[kieli];
   const opas = guide ? OPAS[kieli] : null;
@@ -160,7 +159,7 @@ export default function UutiskirjeKortti({ siteId, lang, supabaseUrl, supabaseAn
         body: JSON.stringify({ email, source, website, site: siteId, language: kieli, channel: 'inline', consent: true, ageConfirmed: true, consentText: t.consent }),
       });
       const data = await res.json();
-      if (!res.ok) throw new Error(data.error || `HTTP ${res.status}`);
+      if (!res.ok) throw new Error(data.error || t.error);
       if (data.alreadySubscribed) {
         setTila('already');
         track('nl_success', { ...mittaus, already: true });
@@ -172,15 +171,15 @@ export default function UutiskirjeKortti({ siteId, lang, supabaseUrl, supabaseAn
       setEmail('');
     } catch (err) {
       setTila('error');
-      // Lukijalle aina oma teksti hänen kielellään. Palvelimen tai selaimen oma virheteksti menee vain konsoliin.
-      console.warn('[newsletter]', err);
+      // Lukija saa virheen omalla kielellään. Palvelimen ja selaimen omat lauseet ("Failed to fetch") ovat englantia, joten ne
+      // menevät vain mittaukseen (25.12.2026).
       setVirhe(t.error);
-      track('nl_error', mittaus);
+      track('nl_error', { ...mittaus, reason: err instanceof Error ? err.message.slice(0, 60) : '' });
     }
   };
 
   return (
-    <section ref={osio} id="newsletter" className={`lvuk${cjk ? ' lvuk-cjk' : ''}${kieli === 'ko' ? ' lvuk-ko' : ''}`}>
+    <section ref={osio} id="newsletter" className={`lvuk${cjk ? ' lvuk-cjk' : ''}${kieli === 'ko' ? ' lvuk-ko' : ''}${topColor ? ' lvuk-ylavari' : ''}`} style={topColor ? ({ '--lvuk-yla': topColor } as CSSProperties) : undefined}>
       <style>{(omaFontti ? '' : KORTIN_FONTTI) + KORTIN_TYYLIT}</style>
       <div className="lvuk-kortti">
         <div className="lvuk-vasen">
@@ -189,7 +188,6 @@ export default function UutiskirjeKortti({ siteId, lang, supabaseUrl, supabaseAn
             {fraasiLapset(opas ? opas.headline : t.headline)}
           </h2>
           <p className="lvuk-johdanto">{fraasiLapset(intro?.[kieli] ?? t.intro)}</p>
-          {guides && guides.length > 0 && guidesNote && <p className="lvuk-opasrivi">{guidesNote}</p>}
           <div className="lvuk-perustaja">
             <img src="/vesa-founder.webp" alt={t.founderAlt ?? t.founder} width={96} height={96} loading="lazy" onError={(e) => { e.currentTarget.style.display = 'none'; }} />
             <div>
@@ -199,7 +197,7 @@ export default function UutiskirjeKortti({ siteId, lang, supabaseUrl, supabaseAn
           </div>
         </div>
         {tila === 'success' || tila === 'already' ? (
-          <KortinKiitos tila={tila} kieli={kieli} guide={guide} guides={guides} guidesNote={guidesNote} />
+          <KortinKiitos tila={tila} kieli={kieli} guide={guide} guides={guides} />
         ) : (
           <form className="lvuk-oikea" onSubmit={laheta} onInvalidCapture={estetty}>
             <input className="lvuk-ansa" type="text" name="website" value={website} onChange={(e) => setWebsite(e.target.value)} tabIndex={-1} autoComplete="off" data-1p-ignore data-lpignore data-form-type="other" aria-hidden="true" />

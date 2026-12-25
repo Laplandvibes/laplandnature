@@ -1,0 +1,129 @@
+/* Yläosa, napit ja kysymykset mallista laplandskiresorts 66f5b1d (src/skiresorts.css). Luokat samat kuin mallissa. */
+
+/* ── Yläosa (SAANNOT 101, 113, 117, 122; malli stayinlapland.com + laplandactivities.fi) ── */
+.sk-hero { --hero-pohja: var(--ev-jaa); position: relative; padding-top: 67px; background: var(--hero-pohja); font-family: var(--font-body); color: var(--ev-teksti); }
+.sk-hero-kortti { position: relative; padding-bottom: 16px; }
+.sk-hero-kuva { position: relative; height: clamp(200px, 32svh, 290px); margin-inline: calc(-1 * var(--ev-reuna)); overflow: hidden; -webkit-mask-image: linear-gradient(#000 62%, transparent); mask-image: linear-gradient(#000 62%, transparent); }
+.sk-hero-kuva img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.sk-levy { position: relative; display: flex; flex-direction: column; gap: 16px; margin-top: -10px; }
+.sk-levy h1 { font-family: var(--font-body); font-weight: 760; font-size: clamp(32px, 9.2vw, 42px); line-height: 1.05; letter-spacing: -.034em; color: var(--ev-muste); text-wrap: balance; hyphens: manual; }
+.sk-levy-johdanto { font-size: 17px; line-height: 1.58; color: #0F172A; text-wrap: pretty; }
+.sk-ylarivi { margin-bottom: 4px; font-size: 15px; font-weight: 700; line-height: 1.35; color: #002F6C; }
+.sk-murut nav { font-size: 14px; }
+.sk-murut nav, .sk-murut nav * { color: #334155; opacity: 1; }
+.sk-murut nav ol { padding: 0; }
+.sk-murut nav a { min-height: 28px; font-weight: 600; color: #002F6C; }
+
+/* Etusivun iso yläosa */
+.sk-hero--iso .sk-hero-kuva { height: clamp(240px, 40svh, 350px); margin-inline: 0; -webkit-mask-image: linear-gradient(#000 70%, transparent); mask-image: linear-gradient(#000 70%, transparent); }
+.sk-hero--iso .sk-levy { margin-top: -6px; padding-bottom: 20px; }
+.sk-hero--iso .sk-levy h1 { font-size: clamp(34px, 9.6vw, 48px); }
+
+.sk-hero--iso .sk-hero-kuva img { object-position: 50% 78%; }
+
+@media (min-width: 640px) {
+  .sk-hero-kuva { height: 340px; }
+  .sk-hero--iso .sk-hero-kuva { height: 420px; }
+  .sk-levy { gap: 20px; }
+  .sk-levy h1, .sk-hero--iso .sk-levy h1 { font-size: 52px; }
+  .sk-levy-johdanto { max-width: 60ch; font-size: 18px; }
+}
+
+@media (min-width: 1024px) {
+  /* Alasivu: teksti vasemmalla, kuva oikealla samassa pyöristetyssä valkoisessa kortissa. */
+  .sk-hero { display: flow-root; background: linear-gradient(180deg, #CFE0F3 0%, var(--hero-pohja) 100%); }
+  .sk-hero-kortti { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.08fr); margin-top: 28px; margin-bottom: calc(var(--ev-vali) / 2); padding: 0; overflow: hidden; border: 1px solid var(--ev-reunaviiva); border-radius: 28px; background: #fff; box-shadow: var(--ev-varjo-iso); }
+  .sk-hero-kuva { order: 2; height: auto; margin: 0; -webkit-mask-image: none; mask-image: none; }
+  .sk-levy { justify-content: center; gap: 18px; min-height: min(460px, calc(100svh - 170px)); margin: 0; padding: 36px 44px 40px; }
+  .sk-levy h1 { font-size: clamp(40px, 3.3vw, 56px); }
+  .sk-levy .sk-teko { order: 1; }
+
+  /* Etusivu: kuva koko ruudun levyisenä tekstin takana, liukuu alhaalla sivun taustaan. */
+  .sk-hero--iso { display: grid; align-items: center; min-height: min(740px, calc(100svh - 60px)); overflow: hidden; background: var(--hero-pohja); }
+  .sk-hero--iso .sk-hero-kuva { position: absolute; inset: 0; height: auto; -webkit-mask-image: linear-gradient(#000 calc(100% - 140px), transparent); mask-image: linear-gradient(#000 calc(100% - 140px), transparent); }
+  /* Laskijat jäivät otsikon ja häivytyksen alle: kuva on 128 % levyinen, joten aihe siirtyy tekstin oikealle puolelle. */
+  .sk-hero--iso .sk-hero-kuva img { inset: 0 auto auto 0; width: 128%; max-width: none; object-position: 0 80%; }
+  .sk-hero--iso .sk-hero-kuva::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgb(4 20 48 / .84) 0%, rgb(4 20 48 / .70) 30%, rgb(4 20 48 / .34) 54%, rgb(4 20 48 / .06) 74%, transparent 100%); }
+  .sk-hero--iso .sk-levy { min-height: 0; max-width: 720px; padding: 48px 0 116px; color: #fff; }
+  .sk-hero--iso .sk-levy h1 { font-size: clamp(54px, 5vw, 78px); line-height: 1.03; color: #fff; }
+  .sk-hero--iso .sk-levy-johdanto { max-width: 48ch; font-size: 19px; color: #F1F6FC; }
+}
+
+@media (min-width: 1440px) {
+  .sk-levy { padding-inline: 52px; }
+  .sk-hero--iso .sk-levy { padding-inline: 0; }
+}
+
+/* Sääntö 122 (Vesa 23.12.2026, 2560 px): vähintään 1680 px:n näytöllä yläkuva jatkuu ensimmäisen osion
+   otsikon ja tekstin taakse ja häipyy ~10 px ennen kortteja. H1 enintään 94 px, yläosa noin 830 px. */
+@media (min-width: 1680px) {
+  .sk-alku-jatkuu { position: relative; overflow: hidden; background: linear-gradient(var(--ev-jaa) 0 1090px, var(--ev-lumi) 100%); }
+  .sk-hero--iso { position: static; min-height: 830px; background: transparent; overflow: visible; }
+  .sk-hero--iso .sk-hero-kuva {
+    position: absolute;
+    inset: 0 0 auto 0;
+    height: 1090px;
+    z-index: 0;
+    -webkit-mask-image: linear-gradient(#000 0%, #000 66%, rgb(0 0 0 / .52) 78%, rgb(0 0 0 / .27) 89%, transparent 100%);
+    mask-image: linear-gradient(#000 0%, #000 66%, rgb(0 0 0 / .52) 78%, rgb(0 0 0 / .27) 89%, transparent 100%);
+  }
+  /* Laskijat olivat otsikon "Missä haluat laskea?" takana: kuva on 900 px korkea ja 16 % oikealla, joten he ovat kokonaan
+     yläosassa tekstin oikealla puolella. Kuvan alla ja vasemmalla on sen omat värit, häivytys on sama kuin mallissa. */
+  .sk-hero--iso .sk-hero-kuva { background: linear-gradient(180deg, #3A4C74 0, #3A4C74 52%, #B7C2D8 74%, #D6E1F1 100%); }
+  .sk-hero--iso .sk-hero-kuva img {
+    inset: 0 auto auto 16%; width: 100%; height: 900px; object-position: 0 100%;
+    -webkit-mask-image: linear-gradient(90deg, transparent 0, rgb(0 0 0 / .3) 22%, #000 33%), linear-gradient(#000 84%, transparent 100%); -webkit-mask-composite: source-in;
+    mask-image: linear-gradient(90deg, transparent 0, rgb(0 0 0 / .3) 22%, #000 33%), linear-gradient(#000 84%, transparent 100%); mask-composite: intersect;
+  }
+  .sk-hero--iso .sk-hero-kuva::after {
+    background: linear-gradient(90deg, rgb(4 20 48 / .84) 0%, rgb(4 20 48 / .68) 32%, rgb(4 20 48 / .30) 50%, rgb(4 20 48 / .06) 66%, transparent 100%);
+    -webkit-mask-image: linear-gradient(#000 56%, transparent 72%); mask-image: linear-gradient(#000 56%, transparent 72%);
+  }
+  .sk-hero--iso .ev-sisus { position: relative; z-index: 1; }
+  .sk-hero--iso .sk-levy { gap: 24px; max-width: 920px; padding: 64px 0 96px; }
+  .sk-hero--iso .sk-levy h1 { font-size: clamp(76px, 3.6vw, 94px); }
+  .sk-hero--iso .sk-levy-johdanto { font-size: clamp(19px, .45vw + 11px, 23px); max-width: 54ch; }
+  .sk-alku-jatkuu > .sk-eka-osio { position: relative; z-index: 1; background: transparent !important; padding-top: 28px; }
+  .sk-alku-jatkuu > .sk-eka-osio .ev-ots h2,
+  .sk-alku-jatkuu > .sk-eka-osio .ev-ots-johdanto { color: #0F172A; }
+}
+
+/* Kun linkki jatkuu toiselle riville, nuoli on viimeisen sanan perässä eikä laatikon oikeassa reunassa. */
+.sk-nuoli-tekstissa { display: inline; }
+.sk-nuoli-tekstissa .ev-nuoli { display: inline-block; margin-left: 6px; vertical-align: -.14em; }
+
+/* ── Yläosan napit ── */
+.sk-teko { display: grid; gap: 11px; }
+.sk-teko > .ev-nappi { width: 100%; white-space: normal; text-align: center; }
+.sk-nappi-reuna { border: 1.5px solid #002F6C; background: #fff; color: #002F6C; box-shadow: none; }
+.sk-nappi-reuna:hover { background: #EAF2FB; }
+@media (min-width: 640px) {
+  .sk-hero--iso .sk-teko { display: flex; flex-wrap: wrap; gap: 14px; }
+  .sk-hero--iso .sk-teko > .ev-nappi { width: auto; min-width: 210px; }
+  .sk-teko { display: flex; flex-wrap: wrap; gap: 12px; }
+  .sk-teko > .ev-nappi { width: auto; }
+}
+@media (min-width: 1024px) {
+  .sk-hero--iso .sk-teko > .ev-nappi { min-height: 56px; font-size: 17.5px; }
+  .sk-hero--iso .sk-nappi-reuna { border-color: rgb(255 255 255 / .78); background: rgb(4 20 48 / .34); color: #fff; }
+  .sk-hero--iso .sk-nappi-reuna:hover { border-color: #fff; background: rgb(4 20 48 / .56); }
+}
+
+
+.sk-ukk { display: grid; gap: 12px; align-items: start; }
+@media (min-width: 1024px) {
+  .sk-ukk { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 20px; }
+  .sk-ukk-leve { grid-column: 1 / -1; }
+}
+.sk-ukk details { border: 1px solid var(--ev-reunaviiva); border-radius: 18px; background: #fff; box-shadow: var(--ev-varjo); }
+.sk-ukk summary { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 64px; padding: 14px 18px; list-style: none; cursor: pointer; font-size: 17.5px; font-weight: 700; line-height: 1.3; letter-spacing: -.01em; color: #0F172A; }
+.sk-ukk summary::-webkit-details-marker { display: none; }
+.sk-ukk summary i { position: relative; flex: none; width: 34px; height: 34px; border-radius: 50%; background: #DCE9F7; }
+.sk-ukk summary i::before, .sk-ukk summary i::after { content: ""; position: absolute; left: 10px; top: 16px; width: 14px; height: 2.4px; border-radius: 2px; background: #002F6C; transition: transform .2s ease; }
+.sk-ukk summary i::after { transform: rotate(90deg); }
+.sk-ukk details[open] summary i::after { transform: none; }
+.sk-ukk details > div { padding: 0 18px 18px; font-size: 16.5px; line-height: 1.6; color: #0F172A; }
+.sk-ukk details > div a { color: #002F6C; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+@media (min-width: 640px) { .sk-ukk summary { min-height: 74px; padding: 12px 24px; font-size: 18.5px; } .sk-ukk details > div { padding: 0 24px 22px; } }
+
+@media (max-width: 639.98px) { html:lang(ja) .sk-levy h1 { font-size: clamp(26px, 7.5vw, 34px); line-height: 1.18; letter-spacing: 0; } }

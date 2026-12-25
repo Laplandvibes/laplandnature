@@ -61,7 +61,7 @@ const de: SectionCopy = {
     body: 'Einige Links auf dieser Seite sind Werbelinks und bringen uns eine kleine Provision, wenn Sie buchen, ohne Mehrkosten für Sie. Die Empfehlungen ändert das nie.',
   },
   footerCookie: {
-    affiliateNote: 'Betrieben von LaPeso Oy, Finnland · Fakten im September 2026 an den Quellen geprüft · wir erhalten auf einige Buchungen eine Affiliate-Provision und zeigen gekennzeichnete bezahlte Partnerplatzierungen; beides ändert nichts an dem, was in den Guides steht.',
+    affiliateNote: "Diese Website betreibt LaPeso Oy, Finnland. · Wir prüfen die Angaben an den Quellen. · Für einige Buchungen erhalten wir eine Provision, und bezahlte Partnerplätze sind gekennzeichnet. Beides ändert nichts am Inhalt der Guides.",
   },
   map: {
     kicker: 'Die Karte',
@@ -72,22 +72,24 @@ const de: SectionCopy = {
     resetView: 'Alle anzeigen',
     legend: { park: 'Nationalpark', aurora: 'Nordlicht-Standort', trail: 'Wanderweg-Start', wildlife: 'Tierwelt' },
     pins: [
-      { name: 'Urho-Kekkonen-NP', note: 'Finnlands zweitgrößter Park · Tor: Saariselkä' },
-      { name: 'Pallas-Yllästunturi-NP', note: 'Hetta–Pallas-Weg, etwa 50 km · Tore: Hetta, Muonio' },
-      { name: 'Lemmenjoki-NP', note: 'Finnlands größter Nationalpark · Goldwäsche · Inari' },
-      { name: 'Riisitunturi-NP', note: 'Kronenschnee (Tykky) auf den Fichten · Tor: Posio' },
-      { name: 'Pyhä-Luosto-NP', note: 'Bäume bis etwa 400 Jahre alt · Amethyst-Mine' },
-      { name: 'Inari', note: 'Zentrum der Sámi-Kultur · wenig Lichtverschmutzung · offener Seehorizont' },
-      { name: 'Utsjoki', note: 'Finnlands nördlichste Gemeinde · etwa 52 Tage Kaamos' },
-      { name: 'Kilpisjärvi', note: 'Dreiländereck · Nordlicht in etwa 75 % der dunklen Nächte (FMI)' },
-      { name: 'Enontekiö', note: 'Auf Lichtverschmutzungskarten unter den dunkelsten Himmeln Finnlands' },
-      { name: 'Hetta', note: 'Hier beginnt der Weg nach Pallas' },
-      { name: 'Ruka / Oulanka', note: '81 km Karhunkierros · Hängebrücken und Stromschnellen · Kuusamo, knapp südlich von Lappland' },
-      { name: 'Kilpisjärvi (Halti)', note: 'Etwa 55 km einfach zum Halti, Finnlands höchstem Punkt (1.324 m)' },
-      { name: 'Pyhä', note: 'Isokuru, Finnlands tiefste Schlucht · 10 km Karhunjuomalampi-Runde' },
-      { name: 'Bärenverstecke Kuusamo', note: 'Braunbären-Verstecke · Frühling bis Herbst · knapp südlich von Lappland' },
-      { name: 'Nellim-Wildnis', note: 'Land der Wildnislodges · Revier von Vielfraß und Braunbär' },
-      { name: 'Kaamanen-Rentiere', note: 'Rentierhaltungsgebiet · Zusammentriebe im Herbst und Frühwinter' },
+      {"name": "Urho-Kekkonen-Nationalpark", "note": "Finnlands zweitgrößter Park, nächster Ort Saariselkä"},
+      {"name": "Pallas-Yllästunturi-Nationalpark", "note": "Hetta–Pallas-Weg, etwa 50 km, nächste Orte Hetta und Muonio"},
+      {"name": "Lemmenjoki-Nationalpark", "note": "Finnlands größter Nationalpark, Goldwäsche, Inari"},
+      {"name": "Riisitunturi-Nationalpark", "note": "Kronenschnee (Tykky) auf den Fichten, nächster Ort Posio"},
+      {"name": "Pyhä-Luosto-Nationalpark", "note": "Bäume bis etwa 400 Jahre alt, Amethyst-Mine"},
+      {"name": "Nationalpark Bottenwiek", "note": "Inseln und Schären im Meer, nächste Städte Kemi und Tornio"},
+      {"name": "Salla-Nationalpark", "note": "Alte Wälder und Fjälls, nächster Ort Salla"},
+      {"name": "Inari", "note": "Zentrum der Sámi-Kultur, wenig Lichtverschmutzung, offener Seehorizont"},
+      {"name": "Utsjoki", "note": "Finnlands nördlichste Gemeinde, etwa 52 Tage Kaamos"},
+      {"name": "Kilpisjärvi", "note": "Dreiländereck, Nordlicht in etwa 75 % der dunklen Nächte (FMI)"},
+      {"name": "Enontekiö", "note": "Auf Lichtverschmutzungskarten unter den dunkelsten Himmeln Finnlands"},
+      {"name": "Hetta", "note": "Hier beginnt der Weg nach Pallas"},
+      {"name": "Ruka / Oulanka", "note": "81 km Karhunkierros, Hängebrücken und Stromschnellen, Kuusamo, knapp südlich von Lappland"},
+      {"name": "Kilpisjärvi (Halti)", "note": "Etwa 55 km einfach zum Halti, Finnlands höchstem Punkt (1.324 m)"},
+      {"name": "Pyhä", "note": "Isokuru, Finnlands tiefste Schlucht, 10 km Karhunjuomalampi-Runde"},
+      {"name": "Bärenverstecke Kuusamo", "note": "Braunbären-Verstecke, Frühling bis Herbst, knapp südlich von Lappland"},
+      {"name": "Nellim-Wildnis", "note": "Land der Wildnislodges, Revier von Vielfraß und Braunbär"},
+      {"name": "Kaamanen-Rentiere", "note": "Rentierhaltungsgebiet, Zusammentriebe im Herbst und Frühwinter"},
     ],
   },
   heroParks: {
@@ -105,6 +107,8 @@ const de: SectionCopy = {
     noWeather: 'Für diesen Park gerade keine Wetterdaten.',
   },
   home: {
+    kuukausi: {"label": "Wann kommen Sie?", "day": "Tageslänge", "temp": "Temperatur", "aurora": "Polarlichter", "rule": "Wichtig", "dayValue": "etwa {h} Std.", "dayAll": "Die Sonne geht nicht unter", "tempValue": "tagsüber {max} °C, nachts {min} °C", "source": "Die Tageslänge ist für Rovaniemi zur Monatsmitte berechnet. Die Temperatur ist das Mittel in Sodankylä 1991–2020, Quelle Finnisches Meteorologisches Institut.", "cta": "Mehr zu dieser Jahreszeit", "months": [{"see": "Im Norden endet die Polarnacht Mitte des Monats. In Sodankylä liegen etwa 53 cm Schnee.", "aurora": "Viel Dunkelheit, aber oft bewölkt", "rule": "Der Sommerweg von Hetta nach Pallas ist im Winter nicht sicher. Nehmen Sie die tiefer verlaufende Loipe."}, {"see": "Die Sonne ist zurück, und die Loipen sind gut. In Sodankylä liegen etwa 68 cm Schnee.", "aurora": "Sichtbar in dunklen, klaren Nächten", "rule": "Die Sperrgebiete Pahakuru, Hannukuru und Suaskuru dürfen gar nicht betreten werden."}, {"see": "Der höchste Schnee des Winters, und die Tage sind schon lang.", "aurora": "Gute Zeit, oft starke Aktivität", "rule": "Eine offene Hütte ist kostenlos und nicht buchbar. Buchbare Hütten finden Sie auf eraluvat.fi."}, {"see": "Anfang des Monats liegt viel Schnee. Gegen Ende schmilzt er schnell.", "aurora": "Die Saison endet Anfang des Monats", "rule": "Das Eis wird Ende des Monats schwach. Betreten Sie es nur nach Rat von Einheimischen."}, {"see": "Der Schnee geht, und in Kuusamo beginnt die Bärenbeobachtung. In Utsjoki geht die Sonne ab dem 18. Mai nicht unter.", "aurora": "Nicht sichtbar, die Nächte sind hell", "rule": "Im Nationalpark Bottenwiek dürfen Sie einige Inseln vom 1.5. bis 31.7. nicht betreten, weil dort Vögel brüten."}, {"see": "In Rovaniemi geht die Sonne vom 6. Juni bis 7. Juli nicht unter. Die Wandersaison beginnt Mitte des Monats.", "aurora": "Nicht sichtbar, die Nächte sind hell", "rule": "Offenes Feuer ist bei Waldbrandwarnung verboten, auch an markierten Stellen."}, {"see": "Der wärmste Monat des Jahres, hell bei Tag und Nacht. Es gibt viele Mücken.", "aurora": "Nicht sichtbar, die Nächte sind hell", "rule": "Machen Sie nur an markierten Stellen Feuer und nehmen Sie das Holz dort."}, {"see": "Die Nächte werden dunkler. Die Herbstfärbung beginnt Ende des Monats in Utsjoki und Kilpisjärvi.", "aurora": "Die Saison beginnt Ende des Monats", "rule": "Die Hütten können voll sein, nehmen Sie also ein Zelt mit."}, {"see": "Die Herbstfärbung zieht von Norden nach Süden. Es gibt wenig Mücken, und Sie können den ganzen Monat wandern.", "aurora": "Gute Zeit, oft starke Aktivität", "rule": "Zelten Sie im Nationalpark nur, wo es erlaubt ist. Nachts kann es Frost geben."}, {"see": "Der erste Schnee kommt meist jetzt, taut aber oft wieder weg.", "aurora": "Sichtbar in dunklen, klaren Nächten", "rule": "Betreten Sie das Eis nur, wenn Sie wissen, dass es trägt."}, {"see": "Mitte des Monats liegen in Sodankylä etwa 13 cm Schnee, doch die Jahre sind sehr verschieden.", "aurora": "Sichtbar in dunklen, klaren Nächten", "rule": "Sagen Sie jemandem, wohin Sie gehen und wann Sie zurück sind. Laden Sie die App 112 Suomi."}, {"see": "In Utsjoki geht die Sonne nicht auf. In Rovaniemi geht sie jeden Tag kurz auf. In Sodankylä liegen etwa 33 cm Schnee.", "aurora": "Viel Dunkelheit, aber oft bewölkt", "rule": "Fahren Sie langsam, denn oft stehen Rentiere auf der Straße."}]},
+    retket: {"h2": "Mit Guide hinaus in die Natur", "lead": "Sie buchen bei GetYourGuide. Wir haben die Preise dort am {d} gelesen.", "leadIlman": "Sie buchen bei GetYourGuide. Preis und freie Tage sehen Sie auf der Buchungsseite.", "alkaen": "ab {p}", "cta": "Freie Tage ansehen", "ehto": "Werbelinks. Wir erhalten eine Provision, wenn Sie buchen. Ihr Preis bleibt gleich.", "revontuli": "Fototour zu den Polarlichtern", "lumikenka": "Schneeschuhtour im Nationalpark", "poro": "Rentierfahrt und Geschichten", "husky": "Huskyfahrt, 5 Kilometer"},
     metaTitle: "Lapplands Natur, Nationalparks, Tiere und Wildnis",
     metaDescription: "Finnisch-Lapplands arktische Wildnis. Sieben Nationalparks, Nordlichter von Ende August bis Anfang April, die Polarnacht (Kaamos) und Wege bis 81 km.",
     hero: {
@@ -136,7 +140,7 @@ const de: SectionCopy = {
         {
           tag: 'Schutzgebiete',
           title: 'Nationalparks',
-          blurb: 'Fünf Parks, die nächsten Orte und die beste Reisezeit.',
+          blurb: "Sieben Parks, die nächsten Orte und die beste Reisezeit.",
           cta: 'Nationalparks ansehen',
         },
         {
@@ -180,7 +184,7 @@ const de: SectionCopy = {
     map: {
       kicker: 'Die Karte',
       h2: 'Wo Sie es finden',
-      lead: 'Auf der Karte sehen Sie fünf Nationalparks, vier Orte für Polarlichter, vier Startpunkte von Wegen und drei Tiergebiete. Tippen Sie auf eine Markierung, um mehr zu sehen.',
+      lead: "Auf der Karte sehen Sie sieben Nationalparks, vier Orte für Polarlichter, vier Startpunkte von Wegen und drei Tiergebiete. Tippen Sie auf eine Markierung, um mehr zu sehen.",
       foot: 'Die Karte stammt von OpenStreetMap. Die Orte haben wir selbst ausgewählt.',
     },
     ctaBand: {
@@ -223,7 +227,7 @@ const de: SectionCopy = {
         description: 'Eine dünn besiedelte Gegend mit wenig Licht.',
       },
     ],
-    stayCta: 'Unterkünfte in',
+    stays: ["Unterkünfte in Inari", "Unterkünfte in Utsjoki", "Unterkünfte in Kilpisjärvi", "Unterkünfte in Enontekiö"],
     tipsH2: 'Tipps zur Nordlicht-Beobachtung',
     tips: [
       'Prüfen Sie am selben Abend die Polarlichtvorhersage des Finnischen Meteorologischen Instituts und die Wolken.',
@@ -309,14 +313,15 @@ const de: SectionCopy = {
     },
   },
   nationalParks: {
+    oulanka: "Oulanka-Nationalpark",
     metaTitle: "Nationalparks in Lappland. Wanderwege und beste Reisezeit",
-    metaDescription: "Fünf der Nationalparks Finnisch-Lapplands. Urho Kekkonen, Pallas-Yllästunturi, Lemmenjoki, Riisitunturi und Pyhä-Luosto. Ausgangsorte und beste Reisezeit.",
+    metaDescription: "Sieben Nationalparks in Finnisch-Lappland. Urho Kekkonen, Pallas-Yllästunturi, Lemmenjoki, Riisitunturi, Pyhä-Luosto, Bottenwiek, Salla. Orte und Regeln.",
     hero: {
       alt: 'Bohlenweg über das Strangmoor Tunturiaapa unter den Fjells von Pyhä im September, Nationalpark Pyhä-Luosto',
       eyebrow: 'Reiseführer',
       title: 'Nationalparks',
       subtitle: 'in Lappland',
-      description: 'Fünf der sieben Nationalparks in Lappland. Sie sehen, welcher Ort am nächsten liegt, was Sie dort tun können und welche Regeln Sie kennen müssen.',
+      description: "In Lappland gibt es sieben Nationalparks. Sie sehen, welcher Ort am nächsten liegt, was Sie im Park tun können und welche Regeln Sie kennen müssen.",
     },
     parks: [
       {
@@ -349,11 +354,13 @@ const de: SectionCopy = {
         highlight: 'Isokuru und Amethystmine',
         visited: 'Pyhä und Luosto',
       },
+      {"name": "Nationalpark Bottenwiek", "description": "Kleine Inseln und Schären im Meer vor Kemi und Tornio. Sie kommen mit dem Boot hin, im Winter auf Skiern. Einige Inseln sind vom 1.5. bis 31.7. gesperrt, weil dort Vögel brüten.", "highlight": "Inseln draußen im Meer", "visited": "Kemi und Tornio"},
+      {"name": "Salla-Nationalpark", "description": "Sehr alter Wald, Moore und Fjälls. Vom Gipfel des Iso Pyhätunturi sehen Sie weit. Der Ostrand ist Grenzzone, die Sie ohne Genehmigung nicht betreten dürfen.", "highlight": "Alte Wälder", "visited": "Salla"},
     ],
     weThere: 'Nächste Orte:',
     stayNearby: 'In der Nähe übernachten',
     hettaKicker: 'Routensteckbrief · Hetta–Pallas',
-    hettaH2: 'Hetta → Pallas, Hütte für Hütte',
+    hettaH2: "Von Hetta nach Pallas, Hütte für Hütte",
     hettaLead: 'Der Weg ist etwa 50 Kilometer lang, die meisten gehen ihn in drei oder vier Tagen. Er führt über die Fjälls und ist anspruchsvoll. Gehen Sie ihn nur, wenn der Schnee geschmolzen ist. Im Winter ist der Sommerweg nicht sicher, nehmen Sie dann die Loipe weiter unten. Bleiben Sie auf dem markierten Weg, denn die Sperrgebiete Pahakuru, Hannukuru und Suaskuru dürfen Sie überhaupt nicht betreten.',
     days: [
       {

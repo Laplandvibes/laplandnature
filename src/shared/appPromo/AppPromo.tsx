@@ -172,7 +172,7 @@ const CSS = `
 .lvap-title{margin:18px 0 0;font-family:inherit;font-weight:750;font-size:clamp(20px,6.4cqi,26px);line-height:1.14;letter-spacing:-.02em;color:#F9FAFB;text-wrap:balance;text-transform:none}
 /* Leipäteksti: korean sana ei katkea keskeltä, japani katkeaa sanojen väliin. */
 .lvap:lang(ko) .lvap-in{word-break:keep-all;overflow-wrap:break-word}
-.lvap:lang(ja) .lvap-in{word-break:auto-phrase}
+.lvap:lang(ja) .lvap-in{word-break:auto-phrase;overflow-wrap:anywhere}
 .lvap-cjk .lvap-title,.lvap-cjk .lvap-lab{word-break:keep-all;overflow-wrap:anywhere;letter-spacing:0;line-height:1.15;font-weight:700}
 .lvap-cjk .lvap-title{font-size:23px}
 .lvap-s{display:inline-block}

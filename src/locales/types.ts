@@ -78,6 +78,9 @@ export type SectionCopy = {
     villages?: Record<string, string>
   }
   home: {
+    /** Yläosan kuukauden valinta. {h}, {max} ja {min} täytetään luvuilla (src/data/kuukaudet.ts). */
+    kuukausi: { label: string; day: string; temp: string; aurora: string; rule: string; dayValue: string; dayAll: string; tempValue: string; source: string; cta: string; months: { see: string; aurora: string; rule: string }[] }
+    retket: { h2: string; lead: string; leadIlman: string; alkaen: string; cta: string; ehto: string; revontuli: string; lumikenka: string; poro: string; husky: string }
     metaTitle: string
     metaDescription: string
     hero: {
@@ -125,7 +128,8 @@ export type SectionCopy = {
     spotsH2: string
     spotsLead: string
     spots: { name: string; description: string }[]
-    stayCta: string
+    /** Majoituslinkki joka paikalle, samassa järjestyksessä kuin spots. */
+    stays: string[]
     tipsH2: string
     tips: string[]
     oneNightKicker: string
@@ -143,6 +147,8 @@ export type SectionCopy = {
     metaTitle: string
     metaDescription: string
     hero: { eyebrow: string; title: string; subtitle: string; description: string; alt?: string }
+    /** Oulangan puisto vaelluskortteihin. */
+    oulanka: string
     parks: { name: string; description: string; highlight: string; visited: string }[]
     weThere: string
     stayNearby: string

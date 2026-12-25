@@ -100,6 +100,7 @@ const CSS = `
 .lvl[data-koko=puhelin] .lvl-as{padding-top:10px;padding-bottom:calc(6px + env(safe-area-inset-bottom))}
 @media(max-height:340px){.lvl .lvl-as{max-height:calc(100vh - 14px);overflow-y:auto}}
 @media(forced-colors:active){.lvl .lvl-kytkin{border:2px solid ButtonText;forced-color-adjust:none}}
+html[data-lv-lippu] body{padding-bottom:var(--lv-lippu-korkeus)}
 @media print{.lvl{display:none}}
 `;
 
@@ -205,6 +206,13 @@ export function nostaLippu(o: LippuTiedot): Lippu {
     kyltti.dataset.lvCookie = koko === 'puhelin' ? 'sheet' : 'card';
     kyltti.dataset.lvCookiePrompt = 'true'; // uutiskirjeikkuna odottaa, kunnes tätä ei ole (NewsletterPopup.tsx)
 
+    // Sovelluskortti (AppPromo.tsx) odottaa niin kauan kuin sivulla on aria-modal-ikkuna. Kyltti ei ole modaali, joten merkki on piilossa.
+    const odota = el('i', 'lvl-odota');
+    odota.hidden = true;
+    odota.setAttribute('role', 'dialog');
+    odota.setAttribute('aria-modal', 'true');
+    kyltti.append(odota);
+
     const nayta = (n: Nakyma, kohdistus: HTMLElement | null, liiku = true) => {
       const uusi = n === 'asetukset' ? as : alku, vanha = n === 'asetukset' ? alku : as, h0 = vanha.offsetHeight, vaihtuu = uusi.hidden;
       alku.hidden = n === 'asetukset';
@@ -227,6 +235,13 @@ export function nostaLippu(o: LippuTiedot): Lippu {
       if (o.tila) sulje(); else vaihda('kysymys');
     });
     return { kyltti, nayta };
+  }
+
+  /* Puhelimella kysymys on koko alareunan levyinen. Sivuston oma alareunan palkki (esim. varausnappi) nousee sen yläpuolelle, kun sen
+     tyylissä on bottom: var(--lv-lippu-korkeus, 0px), ja sivun viimeisetkin linkit saa vieritettyä näkyviin. */
+  function varaaTila(korkeus: number) {
+    const h = document.documentElement;
+    if (korkeus) { h.style.setProperty('--lv-lippu-korkeus', `${korkeus}px`); h.dataset.lvLippu = 'auki'; } else { h.style.removeProperty('--lv-lippu-korkeus'); delete h.dataset.lvLippu; }
   }
 
   /* ── Salko, naru ja kangas ── */
@@ -257,6 +272,7 @@ export function nostaLippu(o: LippuTiedot): Lippu {
     }
     ala.style.height = `${salko}px`;
     const korkeus = kyltti.offsetHeight, U = M.lippu / H;
+    if (PUHELIN) varaaTila(korkeus);
     const D0 = LEVEA ? Math.max(7.5, salko * 0.0138) : PUHELIN ? 3.4 : 4.4; // salon paksuus juurella
     const nup = LEVEA ? D0 * 1.6 : D0 * 1.75;
     const nuppi = el('b', 'lvl-nuppi'), tanko = el('div', 'lvl-salko', el('i', ''), nuppi);
@@ -363,10 +379,12 @@ export function nostaLippu(o: LippuTiedot): Lippu {
     function kaynnista() { if (valmis || purettu || raf) return; ed = 0; raf = requestAnimationFrame(ruutu); }
     function pysayta() { cancelAnimationFrame(raf); raf = 0; }
     const nakyvyys = () => { if (document.hidden) pysayta(); else kaynnista(); };
-    function pura() { if (purettu) return; purettu = true; pysayta(); document.removeEventListener('visibilitychange', nakyvyys); juuri.remove(); }
+    function pura() { if (purettu) return; purettu = true; pysayta(); if (!kyltti.inert) varaaTila(0); document.removeEventListener('visibilitychange', nakyvyys); juuri.remove(); }
     function laske() { // kyltti pois heti, lippu laskeutuu ja salko häipyy
       kyltti.inert = true;
       kyltti.removeAttribute('data-lv-cookie-prompt');
+      kyltti.querySelector('.lvl-odota')?.remove();
+      varaaTila(0);
       Object.assign(kyltti.style, { transition: 'opacity .22s,transform .3s', pointerEvents: 'none', opacity: '0' });
       if (vahennetty || valmis || !LEVEA) {
         if (!vahennetty) kyltti.style.transform = PUHELIN ? 'translateY(105%)' : 'translateY(8px)';

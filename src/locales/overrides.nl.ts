@@ -79,7 +79,7 @@ export const NL_OVERRIDES: DeepPartial<SectionCopy> = {
     body: 'Deze pagina bevat affiliate-links. Als u via deze links boekt, kan LaplandVibes een commissie ontvangen zonder dat u extra betaalt.',
   },
   footerCookie: {
-    affiliateNote: 'Beheerd door LaPeso Oy, Finland · feiten in september 2026 getoetst aan de bronnen · we ontvangen een affiliate-commissie op sommige boekingen en tonen gemarkeerde betaalde partnerplaatsingen; geen van beide verandert wat de gidsen zeggen.',
+    affiliateNote: "Deze site wordt beheerd door LaPeso Oy, Finland. · We controleren de feiten bij de bronnen. · We krijgen commissie op sommige boekingen, en betaalde partnerplekken zijn gemarkeerd. Geen van beide verandert wat de gidsen zeggen.",
   },
   map: {
     kicker: 'De kaart',
@@ -90,25 +90,29 @@ export const NL_OVERRIDES: DeepPartial<SectionCopy> = {
     resetView: 'Alles tonen',
     legend: { park: 'Nationaal park', aurora: 'Noorderlicht kijken', trail: 'Startpunt route', wildlife: 'Wilde dieren' },
     pins: [
-      { name: 'NP Urho Kekkonen', note: 'Op één na grootste park van Finland · toegang: Saariselkä' },
-      { name: 'NP Pallas-Yllästunturi', note: 'Hetta–Pallas-route, ongeveer 50 km · toegang: Hetta, Muonio' },
-      { name: 'NP Lemmenjoki', note: 'Grootste nationale park van Finland · goudwassen · Inari' },
-      { name: 'NP Riisitunturi', note: 'Sneeuwkappen (tykky) op de sparren · toegang: Posio' },
-      { name: 'NP Pyhä-Luosto', note: 'Bomen tot ongeveer 400 jaar oud · amethistmijn' },
-      { name: 'Inari', note: 'Centrum van de Sami-cultuur · weinig lichtvervuiling · open horizon over het meer' },
-      { name: 'Utsjoki', note: 'Noordelijkste gemeente van Finland · ongeveer 52 dagen kaamos' },
-      { name: 'Kilpisjärvi', note: 'Drielandenpunt · noorderlicht in ongeveer 75 % van de donkere nachten (FMI)' },
-      { name: 'Enontekiö', note: 'Een van de donkerste hemels van Finland op lichtvervuilingskaarten' },
-      { name: 'Hetta', note: 'De route naar Pallas begint hier' },
-      { name: 'Ruka / Oulanka', note: 'Karhunkierros van 81 km · hangbruggen en stroomversnellingen · Kuusamo, net ten zuiden van Lapland' },
-      { name: 'Kilpisjärvi (Halti)', note: 'Ongeveer 55 km enkele reis naar de Halti, het hoogste punt van Finland (1.324 m)' },
-      { name: 'Pyhä', note: 'Isokuru, de diepste kloof van Finland · lus van 10 km via Karhunjuomalampi' },
-      { name: 'Berenhutten van Kuusamo', note: 'Kijkhutten voor bruine beren · van voorjaar tot herfst · net ten zuiden van Lapland' },
-      { name: 'Wildernis van Nellim', note: 'Streek van wildernislodges · leefgebied van veelvraat en bruine beer' },
-      { name: 'Rendieren van Kaamanen', note: 'Rendierhouderijgebied · rendieren bijeendrijven in de herfst en de vroege winter' },
+      {"name": "Nationaal park Urho Kekkonen", "note": "Op één na grootste park van Finland, dichtstbijzijnde dorp Saariselkä"},
+      {"name": "Nationaal park Pallas-Yllästunturi", "note": "Hetta–Pallas-route, ongeveer 50 km, dichtstbijzijnde dorpen Hetta en Muonio"},
+      {"name": "Nationaal park Lemmenjoki", "note": "Grootste nationale park van Finland, goudwassen, Inari"},
+      {"name": "Nationaal park Riisitunturi", "note": "Sneeuwkappen (tykky) op de sparren, dichtstbijzijnde dorp Posio"},
+      {"name": "Nationaal park Pyhä-Luosto", "note": "Bomen tot ongeveer 400 jaar oud, amethistmijn"},
+      {"name": "Nationaal park Perämeri", "note": "Eilanden en rotsen in zee, dichtstbijzijnde steden Kemi en Tornio"},
+      {"name": "Nationaal park Salla", "note": "Oude bossen en fjelds, dichtstbijzijnde dorp Salla"},
+      {"name": "Inari", "note": "Centrum van de Sami-cultuur, weinig lichtvervuiling, open horizon over het meer"},
+      {"name": "Utsjoki", "note": "Noordelijkste gemeente van Finland, ongeveer 52 dagen kaamos"},
+      {"name": "Kilpisjärvi", "note": "Drielandenpunt, noorderlicht in ongeveer 75 % van de donkere nachten (FMI)"},
+      {"name": "Enontekiö", "note": "Een van de donkerste hemels van Finland op lichtvervuilingskaarten"},
+      {"name": "Hetta", "note": "De route naar Pallas begint hier"},
+      {"name": "Ruka / Oulanka", "note": "Karhunkierros van 81 km, hangbruggen en stroomversnellingen, Kuusamo, net ten zuiden van Lapland"},
+      {"name": "Kilpisjärvi (Halti)", "note": "Ongeveer 55 km enkele reis naar de Halti, het hoogste punt van Finland (1.324 m)"},
+      {"name": "Pyhä", "note": "Isokuru, de diepste kloof van Finland, lus van 10 km via Karhunjuomalampi"},
+      {"name": "Berenhutten van Kuusamo", "note": "Kijkhutten voor bruine beren, van voorjaar tot herfst, net ten zuiden van Lapland"},
+      {"name": "Wildernis van Nellim", "note": "Streek van wildernislodges, leefgebied van veelvraat en bruine beer"},
+      {"name": "Rendieren van Kaamanen", "note": "Rendierhouderijgebied, rendieren bijeendrijven in de herfst en de vroege winter"},
     ],
   },
   home: {
+    kuukausi: {"label": "Wanneer komt u?", "day": "Daglengte", "temp": "Temperatuur", "aurora": "Noorderlicht", "rule": "Let op", "dayValue": "ongeveer {h} uur", "dayAll": "De zon gaat niet onder", "tempValue": "overdag {max} °C, ’s nachts {min} °C", "source": "De daglengte is berekend voor Rovaniemi halverwege de maand. De temperatuur is het gemiddelde in Sodankylä over 1991–2020, bron Fins Meteorologisch Instituut.", "cta": "Lees over dit seizoen", "months": [{"see": "In het noorden eindigt de poolnacht halverwege de maand. In Sodankylä ligt ongeveer 53 cm sneeuw.", "aurora": "Veel duisternis, maar vaak bewolkt", "rule": "Het zomerpad van Hetta naar Pallas is in de winter niet veilig. Neem de loipe die lager loopt."}, {"see": "De zon is terug en u kunt goed langlaufen. In Sodankylä ligt ongeveer 68 cm sneeuw.", "aurora": "Te zien in donkere, heldere nachten", "rule": "In de beperkingsgebieden Pahakuru, Hannukuru en Suaskuru mag u nooit komen."}, {"see": "De dikste sneeuw van de winter, en de dagen zijn al lang.", "aurora": "Goede tijd, vaak veel activiteit", "rule": "Een open hut is gratis en niet te reserveren. Een reserveerbare hut boekt u op eraluvat.fi."}, {"see": "Begin van de maand ligt er veel sneeuw. Aan het eind smelt die snel.", "aurora": "Het seizoen eindigt begin van de maand", "rule": "Het ijs wordt eind van de maand zwakker. Ga er niet op zonder advies van een plaatselijke bewoner."}, {"see": "De sneeuw verdwijnt en in Kuusamo begint het beren kijken. In Utsjoki gaat de zon vanaf 18 mei niet onder.", "aurora": "Niet te zien, de nachten zijn licht", "rule": "In Nationaal Park Botnische Baai mag u van 1 mei tot en met 31 juli op sommige eilanden niet aan land, omdat er vogels broeden."}, {"see": "In Rovaniemi gaat de zon van 6 juni tot 7 juli niet onder. Het wandelseizoen begint halverwege de maand.", "aurora": "Niet te zien, de nachten zijn licht", "rule": "Open vuur is verboden bij een waarschuwing voor bosbrand, ook op gemarkeerde plekken."}, {"see": "De warmste maand van het jaar, dag en nacht licht. Er zijn veel muggen.", "aurora": "Niet te zien, de nachten zijn licht", "rule": "Maak alleen vuur op een gemarkeerde plek en gebruik het hout dat er ligt."}, {"see": "De nachten worden donkerder. De herfstkleuren beginnen eind van de maand in Utsjoki en Kilpisjärvi.", "aurora": "Het seizoen begint eind van de maand", "rule": "De hutten kunnen vol zijn, dus neem een tent mee."}, {"see": "De herfstkleuren trekken van noord naar zuid. Er zijn weinig muggen en u kunt de hele maand wandelen.", "aurora": "Goede tijd, vaak veel activiteit", "rule": "Kampeer in een nationaal park alleen waar het mag. ’s Nachts kan het vriezen."}, {"see": "De eerste sneeuw valt meestal nu, maar smelt vaak weer weg.", "aurora": "Te zien in donkere, heldere nachten", "rule": "Loop niet op het ijs als u niet weet of het houdt."}, {"see": "Halverwege de maand ligt er in Sodankylä ongeveer 13 cm sneeuw, maar elk jaar is anders.", "aurora": "Te zien in donkere, heldere nachten", "rule": "Vertel iemand waar u heen gaat en wanneer u terug bent. Download de app 112 Suomi."}, {"see": "In Utsjoki komt de zon niet op. In Rovaniemi komt ze elke dag kort op. In Sodankylä ligt ongeveer 33 cm sneeuw.", "aurora": "Veel duisternis, maar vaak bewolkt", "rule": "Rijd langzaam, want er lopen vaak rendieren op de weg."}]},
+    retket: {"h2": "Met een gids de natuur in", "lead": "U boekt bij GetYourGuide. We hebben de prijzen daar op {d} gelezen.", "leadIlman": "U boekt bij GetYourGuide. De prijs en de vrije data ziet u op de boekingspagina.", "alkaen": "vanaf {p}", "cta": "Bekijk vrije data", "ehto": "Affiliatelinks. We krijgen een commissie als u boekt. Uw prijs blijft hetzelfde.", "revontuli": "Fototocht naar het noorderlicht", "lumikenka": "Sneeuwschoentocht in het nationaal park", "poro": "Rendierrit en verhalen", "husky": "Huskytocht, 5 kilometer"},
     metaTitle: "Natuur van Lapland, dieren, nationale parken en noorderlicht",
     metaDescription: "De arctische wildernis van Fins Lapland. Zeven nationale parken, noorderlicht van eind augustus tot begin april, de poolnacht kaamos en wandelpaden tot 81 km.",
     hero: {
@@ -140,7 +144,7 @@ export const NL_OVERRIDES: DeepPartial<SectionCopy> = {
         {
           tag: 'Beschermde gebieden',
           title: 'Nationale parken',
-          blurb: 'Vijf parken, de dichtstbijzijnde dorpen en de beste tijd om te gaan.',
+          blurb: "Zeven parken, de dichtstbijzijnde dorpen en de beste tijd om te gaan.",
           cta: 'Bekijk de nationale parken',
         },
         {
@@ -184,7 +188,7 @@ export const NL_OVERRIDES: DeepPartial<SectionCopy> = {
     map: {
       kicker: 'De kaart',
       h2: 'Waar u het vindt',
-      lead: 'Op de kaart staan vijf nationale parken, vier noorderlichtplekken, vier startpunten van routes en drie dierengebieden. Tik op een markering om meer te zien.',
+      lead: "Op de kaart staan zeven nationale parken, vier noorderlichtplekken, vier startpunten van routes en drie dierengebieden. Tik op een markering om meer te zien.",
       foot: 'De kaart komt van OpenStreetMap. De plekken hebben we zelf gekozen.',
     },
     ctaBand: {
@@ -224,7 +228,7 @@ export const NL_OVERRIDES: DeepPartial<SectionCopy> = {
       },
       { name: 'Enontekiö', description: 'Dunbevolkt gebied met weinig lichten.' },
     ],
-    stayCta: 'Vind accommodatie in',
+    stays: ["Overnachten in Inari", "Overnachten in Utsjoki", "Overnachten in Kilpisjärvi", "Overnachten in Enontekiö"],
     tipsH2: 'Tips voor het bekijken van het noorderlicht',
     tips: [
       'Bekijk dezelfde avond de noorderlichtvoorspelling van het Finse Meteorologische Instituut en de bewolking.',
@@ -316,14 +320,15 @@ export const NL_OVERRIDES: DeepPartial<SectionCopy> = {
     },
   },
   nationalParks: {
+    oulanka: "Nationaal park Oulanka",
     metaTitle: "Nationale parken in Lapland. Routes en beste reistijd",
-    metaDescription: "Vijf van de nationale parken van Fins Lapland, Urho Kekkonen, Pallas-Yllästunturi, Lemmenjoki, Riisitunturi en Pyhä-Luosto.",
+    metaDescription: "De zeven nationale parken van Fins Lapland. Urho Kekkonen, Pallas-Yllästunturi, Lemmenjoki, Riisitunturi, Pyhä-Luosto, Perämeri en Salla. Dorpen en regels.",
     hero: {
       alt: 'Vlonderpad over het hoogveen Tunturiaapa onder de fjells van Pyhä in september, nationaal park Pyhä-Luosto',
       eyebrow: 'Reisgids',
       title: 'Nationale parken',
       subtitle: 'in Lapland',
-      description: 'Vijf van de zeven nationale parken van Lapland. U ziet welk dorp het dichtstbij ligt, wat u er kunt doen en welke regels u moet kennen.',
+      description: "Lapland heeft zeven nationale parken. U ziet welk dorp het dichtstbij ligt, wat u in het park kunt doen en welke regels u moet kennen.",
     },
     parks: [
       {
@@ -356,11 +361,13 @@ export const NL_OVERRIDES: DeepPartial<SectionCopy> = {
         highlight: 'Isokuru en de amethistmijn',
         visited: 'Pyhä en Luosto',
       },
+      {"name": "Nationaal park Perämeri", "description": "Kleine eilanden en rotsen in zee voor Kemi en Tornio. U komt er met de boot, of op ski’s in de winter. Sommige eilanden zijn van 1 mei tot en met 31 juli gesloten, omdat er vogels broeden.", "highlight": "Eilanden in zee", "visited": "Kemi en Tornio"},
+      {"name": "Nationaal park Salla", "description": "Heel oud bos, venen en fjelds. Vanaf de top van Iso Pyhätunturi kijkt u ver. De oostrand is grenszone, daar mag u niet komen zonder vergunning.", "highlight": "Oude bossen", "visited": "Salla"},
     ],
     weThere: 'Dichtstbijzijnde dorpen:',
     stayNearby: 'Overnachten in de buurt',
     hettaKicker: 'Routekaart · Hetta–Pallas',
-    hettaH2: 'Hetta → Pallas, hut voor hut',
+    hettaH2: "Van Hetta naar Pallas, hut voor hut",
     hettaLead: 'De route is ongeveer 50 kilometer lang en de meesten lopen hem in drie of vier dagen. Hij gaat over de fjälls en is zwaar. Loop hem alleen als de sneeuw is gesmolten. In de winter is de zomerroute niet veilig, neem dan de loipe die lager loopt. Blijf op de gemarkeerde route, want de beperkingsgebieden Pahakuru, Hannukuru en Suaskuru mag u helemaal niet in.',
     days: [
       {

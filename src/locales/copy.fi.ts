@@ -71,7 +71,7 @@ const fi: SectionCopy = {
     body: 'Osa sivun linkeistä on mainoslinkkejä, ja saamme pienen palkkion, jos varaat. Hinta ei nouse sinulle, eikä palkkio vaikuta suosituksiimme.',
   },
   footerCookie: {
-    affiliateNote: 'Ylläpitäjä LaPeso Oy · tiedot tarkistettu lähteistä syyskuussa 2026 · saamme palkkion osasta varauksista, ja sivuilla on merkittyjä maksettuja kumppanipaikkoja. Kumpikaan ei vaikuta siihen, mitä oppaissa kerrotaan.',
+    affiliateNote: "Sivustoa ylläpitää LaPeso Oy. · Tiedot on tarkistettu lähteistä. · Saamme palkkion osasta varauksista, ja maksetut kumppanipaikat on merkitty. Kumpikaan ei vaikuta siihen, mitä oppaissa kerrotaan.",
   },
   map: {
     kicker: 'Kartta',
@@ -82,22 +82,24 @@ const fi: SectionCopy = {
     resetView: 'Näytä kaikki',
     legend: { park: 'Kansallispuisto', aurora: 'Revontulipaikka', trail: 'Reitin lähtöpiste', wildlife: 'Eläimet' },
     pins: [
-      { name: 'Urho Kekkosen kp', note: 'Suomen toiseksi suurin kansallispuisto · portti: Saariselkä' },
-      { name: 'Pallas-Yllästunturin kp', note: 'Hetta–Pallas-reitti, noin 50 km · portit: Hetta ja Muonio' },
-      { name: 'Lemmenjoen kp', note: 'Suomen suurin kansallispuisto · kullanhuuhdonta · Inari' },
-      { name: 'Riisitunturin kp', note: 'Tykkylumi kuusissa · portti: Posio' },
-      { name: 'Pyhä-Luoston kp', note: 'Jopa noin 400-vuotiaita puita · ametistikaivos' },
-      { name: 'Inari', note: 'Saamelaiskulttuurin keskus · vähän valosaastetta · avara järvinäkymä' },
-      { name: 'Utsjoki', note: 'Suomen pohjoisin kunta · kaamos noin 52 vuorokautta' },
-      { name: 'Kilpisjärvi', note: 'Kolmen valtakunnan raja · revontulia noin 75 %:na selkeistä öistä (IL)' },
-      { name: 'Enontekiö', note: 'Suomen pimeimpiä taivaita valosaastekartoilla' },
-      { name: 'Hetta', note: 'Reitti Pallakselle alkaa täältä' },
-      { name: 'Ruka / Oulanka', note: '81 km:n Karhunkierros · riippusillat ja kosket · Kuusamo, Lapin rajan eteläpuolella' },
-      { name: 'Kilpisjärvi (Halti)', note: 'Haltille noin 55 km suuntaansa · Suomen korkein kohta 1 324 m' },
-      { name: 'Pyhä', note: 'Isokuru, Suomen syvin rotko · Karhunjuomalammen kierros 10 km' },
-      { name: 'Kuusamon karhukojut', note: 'Karhujen katselukojut · keväästä syksyyn · Lapin rajan eteläpuolella' },
-      { name: 'Nellimin erämaat', note: 'Erämaamajoitusta · ahman ja karhun elinaluetta' },
-      { name: 'Kaamasen porot', note: 'Poronhoitoaluetta · erotukset syksyllä ja alkutalvesta' },
+      {"name": "Urho Kekkosen kansallispuisto", "note": "Suomen toiseksi suurin kansallispuisto, lähin kylä Saariselkä"},
+      {"name": "Pallas-Yllästunturin kansallispuisto", "note": "Hetta–Pallas-reitti, noin 50 km, lähimmät kylät Hetta ja Muonio"},
+      {"name": "Lemmenjoen kansallispuisto", "note": "Suomen suurin kansallispuisto, kullanhuuhdonta, Inari"},
+      {"name": "Riisitunturin kansallispuisto", "note": "Tykkylumi kuusissa, lähin kylä Posio"},
+      {"name": "Pyhä-Luoston kansallispuisto", "note": "Jopa noin 400-vuotiaita puita, ametistikaivos"},
+      {"name": "Perämeren kansallispuisto", "note": "Saaria ja kareja merellä, lähimmät kaupungit Kemi ja Tornio"},
+      {"name": "Sallan kansallispuisto", "note": "Vanhoja metsiä ja tuntureita, lähin kylä Salla"},
+      {"name": "Inari", "note": "Saamelaiskulttuurin keskus, vähän valosaastetta, avara järvinäkymä"},
+      {"name": "Utsjoki", "note": "Suomen pohjoisin kunta, kaamos noin 52 vuorokautta"},
+      {"name": "Kilpisjärvi", "note": "Kolmen valtakunnan raja, revontulia noin 75 %:na selkeistä öistä (IL)"},
+      {"name": "Enontekiö", "note": "Suomen pimeimpiä taivaita valosaastekartoilla"},
+      {"name": "Hetta", "note": "Reitti Pallakselle alkaa täältä"},
+      {"name": "Ruka / Oulanka", "note": "81 km:n Karhunkierros, riippusillat ja kosket, Kuusamo, Lapin rajan eteläpuolella"},
+      {"name": "Kilpisjärvi (Halti)", "note": "Haltille noin 55 km suuntaansa, Suomen korkein kohta 1 324 m"},
+      {"name": "Pyhä", "note": "Isokuru, Suomen syvin rotko, Karhunjuomalammen kierros 10 km"},
+      {"name": "Kuusamon karhukojut", "note": "Karhujen katselukojut, keväästä syksyyn, Lapin rajan eteläpuolella"},
+      {"name": "Nellimin erämaat", "note": "Erämaamajoitusta, ahman ja karhun elinaluetta"},
+      {"name": "Kaamasen porot", "note": "Poronhoitoaluetta, erotukset syksyllä ja alkutalvesta"},
     ],
   },
   heroParks: {
@@ -115,6 +117,8 @@ const fi: SectionCopy = {
     noWeather: 'Puiston säätä ei saatu juuri nyt.',
   },
   home: {
+    kuukausi: {"label": "Milloin tulet?", "day": "Päivän pituus", "temp": "Lämpötila", "aurora": "Revontulet", "rule": "Muista", "dayValue": "noin {h} h", "dayAll": "Aurinko ei laske", "tempValue": "päivällä {max} °C, yöllä {min} °C", "source": "Päivän pituus on laskettu Rovaniemelle kuun puoliväliin. Lämpötila on Sodankylän keskiarvo vuosilta 1991–2020, lähde Ilmatieteen laitos.", "cta": "Lue tästä vuodenajasta", "months": [{"see": "Pohjoisessa kaamos päättyy kuun puolivälissä. Lunta on Sodankylässä noin 53 cm.", "aurora": "Pimeää on paljon, mutta usein on pilvistä", "rule": "Kesäreitti Hetasta Pallakselle ei ole talvella turvallinen. Hiihdä alempana kulkevaa latua."}, {"see": "Aurinko on palannut, ja on hyvä aika hiihtää. Lunta on Sodankylässä noin 68 cm.", "aurora": "Näkyy pimeinä ja selkeinä öinä", "rule": "Pahakurun, Hannukurun ja Suaskurun rajoitusalueille ei saa mennä lainkaan."}, {"see": "Lunta on eniten koko talvena, ja päivät ovat jo pitkiä.", "aurora": "Hyvä aika, revontulia on usein paljon", "rule": "Autiotupa on ilmainen, eikä sitä voi varata. Varaustuvan varaat eraluvat.fi-palvelussa."}, {"see": "Hankia riittää kuun alussa. Lopussa lumi sulaa nopeasti.", "aurora": "Kausi päättyy kuun alussa", "rule": "Jää heikkenee kuun lopulla. Älä mene jäälle ilman paikallisen neuvoa."}, {"see": "Lumi lähtee, ja karhujen katselu alkaa Kuusamossa. Utsjoella aurinko ei laske 18.5. alkaen.", "aurora": "Ei näy, yöt ovat valoisia", "rule": "Perämeren kansallispuistossa osaan saarista ei saa nousta 1.5.–31.7., koska linnut pesivät."}, {"see": "Rovaniemellä aurinko ei laske 6.6.–7.7. Vaelluskausi alkaa kuun puolivälissä.", "aurora": "Ei näy, yöt ovat valoisia", "rule": "Avotuli on kielletty maastopalovaroituksen aikana, myös merkityllä paikalla."}, {"see": "Vuoden lämpimin kuukausi, ja valoa on yötä päivää. Hyttysiä on paljon.", "aurora": "Ei näy, yöt ovat valoisia", "rule": "Tee tuli vain merkitylle paikalle ja käytä siellä olevia puita."}, {"see": "Yöt pimenevät. Ruska alkaa Utsjoelta ja Kilpisjärveltä kuun lopussa.", "aurora": "Kausi alkaa kuun lopussa", "rule": "Tuvat voivat olla täynnä, joten ota teltta mukaan."}, {"see": "Ruska kulkee pohjoisesta etelään. Hyttysiä on vähän, ja vaeltaa voi koko kuun.", "aurora": "Hyvä aika, revontulia on usein paljon", "rule": "Leiriydy kansallispuistossa vain sallitulle paikalle. Yöllä voi olla pakkasta."}, {"see": "Ensimmäinen lumi tulee tavallisesti nyt, mutta se sulaa usein pois.", "aurora": "Näkyy pimeinä ja selkeinä öinä", "rule": "Älä kävele jäälle, jos et tiedä sen kestävän."}, {"see": "Lunta on kuun puolivälissä noin 13 cm Sodankylässä, mutta vuodet vaihtelevat paljon.", "aurora": "Näkyy pimeinä ja selkeinä öinä", "rule": "Kerro jollekin, minne menet ja milloin palaat. Lataa 112 Suomi -sovellus."}, {"see": "Utsjoella aurinko ei nouse. Rovaniemellä se nousee joka päivä hetkeksi. Lunta on Sodankylässä noin 33 cm.", "aurora": "Pimeää on paljon, mutta usein on pilvistä", "rule": "Aja hitaasti, sillä poroja on usein tiellä."}]},
+    retket: {"h2": "Lähde retkelle luontoon", "lead": "Varaat retken GetYourGuidessa. Luimme hinnat sieltä {d}.", "leadIlman": "Varaat retken GetYourGuidessa. Hinnan ja vapaat päivät näet varaussivulta.", "alkaen": "alkaen {p}", "cta": "Katso vapaat päivät", "ehto": "Mainoslinkkejä. Saamme palkkion, jos varaat. Sinun hintasi ei muutu.", "revontuli": "Revontulien kuvausretki", "lumikenka": "Lumikenkäretki kansallispuistossa", "poro": "Poroajelu ja tarinoita", "husky": "Huskyajelu, 5 kilometriä"},
     metaTitle: "Lapin luonto, eläimet, erämaat ja kansallispuistot",
     metaDescription: "Suomen Lapin erämaat. Seitsemän kansallispuistoa, revontulet elokuun lopulta huhtikuun alkuun, kaamos ja vaellusreitit lyhyistä lenkeistä 81 kilometriin.",
     hero: {
@@ -146,7 +150,7 @@ const fi: SectionCopy = {
         {
           tag: 'Suojelualueet',
           title: 'Kansallispuistot',
-          blurb: 'Viisi puistoa, niiden lähimmät kylät ja paras aika mennä.',
+          blurb: "Seitsemän puistoa, niiden lähimmät kylät ja paras aika mennä.",
           cta: 'Katso kansallispuistot',
         },
         {
@@ -190,7 +194,7 @@ const fi: SectionCopy = {
     map: {
       kicker: 'Kartta',
       h2: 'Missä mikin on',
-      lead: 'Kartalla on viisi kansallispuistoa, neljä revontulipaikkaa, neljä reitin alkua ja kolme eläinaluetta. Paina merkkiä, niin näet lisää.',
+      lead: "Kartalla on seitsemän kansallispuistoa, neljä revontulipaikkaa, neljä reitin alkua ja kolme eläinaluetta. Paina merkkiä, niin näet lisää.",
       foot: 'Kartta on OpenStreetMapista. Valitsimme paikat itse.',
     },
     ctaBand: {
@@ -233,7 +237,7 @@ const fi: SectionCopy = {
         description: 'Harvaan asuttua seutua, jossa on vähän valoja.',
       },
     ],
-    stayCta: 'Etsi majoitusta:',
+    stays: ["Majoitus Inarissa", "Majoitus Utsjoella", "Majoitus Kilpisjärvellä", "Majoitus Enontekiöllä"],
     tipsH2: 'Revontulivinkit',
     tips: [
       'Katso Ilmatieteen laitoksen revontuliennuste ja pilvet samana iltana.',
@@ -319,14 +323,15 @@ const fi: SectionCopy = {
     },
   },
   nationalParks: {
+    oulanka: "Oulangan kansallispuisto",
     metaTitle: "Lapin kansallispuistot. Reitit, porttikylät ja paras aika",
-    metaDescription: "Viisi Lapin kansallispuistoa. Urho Kekkonen, Pallas-Yllästunturi, Lemmenjoki, Riisitunturi ja Pyhä-Luosto. Porttikylät, reitit ja paras vierailuaika.",
+    metaDescription: "Lapin seitsemän kansallispuistoa. Urho Kekkonen, Pallas-Yllästunturi, Lemmenjoki, Riisitunturi, Pyhä-Luosto, Perämeri ja Salla. Lähimmät kylät ja säännöt.",
     hero: {
       alt: 'Pitkospuut Tunturiaavan rimpisuon poikki Pyhätunturin alla syyskuussa, Pyhä-Luoston kansallispuisto',
       eyebrow: 'Opas',
       title: 'Lapin',
       subtitle: 'kansallispuistot',
-      description: 'Viisi Lapin seitsemästä kansallispuistosta. Näet, mikä kylä on lähinnä, mitä siellä voi tehdä ja mitkä säännöt pitää tietää.',
+      description: "Lapissa on seitsemän kansallispuistoa. Näet, mikä kylä on lähinnä, mitä puistossa voi tehdä ja mitkä säännöt pitää tietää.",
     },
     parks: [
       {
@@ -359,11 +364,13 @@ const fi: SectionCopy = {
         highlight: 'Isokuru ja ametistikaivos',
         visited: 'Pyhä ja Luosto',
       },
+      {"name": "Perämeren kansallispuisto", "description": "Pieniä saaria ja kareja merellä Kemin ja Tornion edustalla. Puistoon pääsee veneellä ja talvella hiihtäen. Osaan saarista ei saa nousta 1.5.–31.7., koska linnut pesivät.", "highlight": "Saaria meren keskellä", "visited": "Kemi ja Tornio"},
+      {"name": "Sallan kansallispuisto", "description": "Hyvin vanhaa metsää, soita ja tuntureita. Ison Pyhätunturin laelta näkee kauas. Itäreuna on rajavyöhykettä, jonne ei saa mennä ilman lupaa.", "highlight": "Vanhat metsät", "visited": "Salla"},
     ],
     weThere: 'Lähimmät kylät:',
     stayNearby: 'Yövy lähellä',
     hettaKicker: 'Reittikortti · Hetta–Pallas',
-    hettaH2: 'Hetta → Pallas tupa tuvalta',
+    hettaH2: "Hetasta Pallakselle tupa tuvalta",
     hettaLead: 'Reitti on noin 50 kilometriä pitkä, ja useimmat kävelevät sen kolmessa tai neljässä päivässä. Se kulkee tunturien yli ja on vaativa. Kulje sitä vain, kun lumi on sulanut. Talvella kesäreitti ei ole turvallinen, joten hiihdä alempana kulkevaa latua. Pysy merkityllä reitillä, sillä Pahakurun, Hannukurun ja Suaskurun rajoitusalueille ei saa mennä lainkaan.',
     days: [
       {

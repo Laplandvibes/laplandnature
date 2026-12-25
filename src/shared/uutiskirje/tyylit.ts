@@ -8,7 +8,8 @@ export const KORTIN_FONTTI = "@font-face{font-family:'Schibsted Grotesk';font-we
 const FONTTI = "var(--font-body,'Schibsted Grotesk'),system-ui,sans-serif";
 
 export const KORTIN_TYYLIT = `
-.lvuk.lvuk { --lvuk-max: var(--ev-max, 1472px); --lvuk-reuna: 16px; --lvuk-vali: 64px; --lvuk-varjo: 0 2px 4px rgb(15 23 42 / .05), 0 18px 32px -20px rgb(0 47 108 / .5); position: relative; box-sizing: border-box; width: auto; max-width: none; margin: 0; padding: calc(var(--lvuk-vali) / 2) 0 calc(var(--lvuk-vali) * .8); border: 0; background: linear-gradient(180deg, #DCE9F7 0, #B7CDE6 22%, #5C81B4 48%, #14437F 74%, #002F6C 92%); color: #0F172A; font-family: ${FONTTI}; font-size: 16px; font-weight: 450; font-style: normal; line-height: 1.5; letter-spacing: normal; text-align: left; text-transform: none; text-shadow: none; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+.lvuk.lvuk { --lvuk-max: var(--ev-max, 1472px); --lvuk-reuna: 16px; --lvuk-vali: 64px; --lvuk-varjo: 0 2px 4px rgb(15 23 42 / .05), 0 18px 32px -20px rgb(0 47 108 / .5); position: relative; box-sizing: border-box; width: auto; max-width: none; margin: 0; padding: calc(var(--lvuk-vali) / 2) 0 calc(var(--lvuk-vali) * .8); border: 0; background: linear-gradient(180deg, var(--lvuk-alku, #DCE9F7) 0, #B7CDE6 22%, #5C81B4 48%, #14437F 74%, #002F6C 92%); color: #0F172A; font-family: ${FONTTI}; font-size: 16px; font-weight: 450; font-style: normal; line-height: 1.5; letter-spacing: normal; text-align: left; text-transform: none; text-shadow: none; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+.lvuk.lvuk.lvuk-ylavari { background: linear-gradient(180deg, var(--lvuk-yla) 0, #002F6C 92%); }
 @media (min-width: 640px) { .lvuk.lvuk { --lvuk-reuna: 32px; --lvuk-vali: 84px; } }
 @media (min-width: 1024px) { .lvuk.lvuk { --lvuk-vali: 108px; --lvuk-varjo: 0 2px 4px rgb(15 23 42 / .05), 0 26px 50px -30px rgb(0 47 108 / .6); } }
 @media (min-width: 2080px) { .lvuk.lvuk { --lvuk-vali: 124px; } }
@@ -49,8 +50,6 @@ export const KORTIN_TYYLIT = `
 .lvuk.lvuk .lvuk-oppaat { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 12px; width: 100%; margin: 4px 0 0; padding: 0; }
 .lvuk.lvuk .lvuk-oppaat .lvuk-nappi { width: 100%; padding: 12px 18px; white-space: normal; }
 .lvuk.lvuk .lvuk-oppaat .lvuk-nappi svg { width: 18px; height: 18px; animation: none; }
-.lvuk.lvuk p.lvuk-opasrivi { max-width: 50ch; margin: 0; padding: 0; color: #334155; font-size: 14px; font-weight: 450; line-height: 1.5; text-align: inherit; }
-.lvuk.lvuk .lvuk-vasen p.lvuk-opasrivi { margin-top: -8px; }
 .lvuk.lvuk .lvuk-ansa { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
 .lvuk.lvuk :is(a, button, input):focus-visible { outline: 3px solid #DB2777; outline-offset: 3px; }
 @media (max-width: 379.98px) { .lvuk.lvuk .lvuk-otsikko { font-size: 28px; } }
@@ -65,7 +64,7 @@ export const KORTIN_TYYLIT = `
 .lvuk.lvuk.lvuk-cjk .lvuk-otsikko { font-size: clamp(27px, 20px + 1.5vw, 48px); font-weight: 700; line-height: 1.22; letter-spacing: 0; word-break: keep-all; overflow-wrap: anywhere; }
 .lvuk.lvuk.lvuk-cjk :is(p, strong) { word-break: keep-all; overflow-wrap: anywhere; }
 .lvuk.lvuk.lvuk-ko { word-break: keep-all; overflow-wrap: break-word; }
-.lvuk.lvuk:lang(ja) { word-break: auto-phrase; line-break: strict; }
+.lvuk.lvuk:lang(ja) { word-break: auto-phrase; line-break: strict; overflow-wrap: anywhere; }
 @keyframes lvuk-pyorii { to { transform: rotate(360deg); } }
 @media (prefers-reduced-motion: reduce) { .lvuk.lvuk * { transition: none; } }
 `;

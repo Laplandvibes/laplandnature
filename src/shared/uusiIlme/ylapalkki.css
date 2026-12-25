@@ -63,10 +63,7 @@
 :root .yp .lv-eco-btn { background: #fff; border-color: #fff; color: #002F6C; -webkit-backdrop-filter: none; backdrop-filter: none; }
 :root .yp .lv-eco-btn .lv-eco-grid { color: #DB2777; }
 :root .yp .lv-eco-btn:hover, :root .yp .lv-eco-btn[aria-expanded="true"] { background: #DCE9F7; border-color: #DCE9F7; color: #002F6C; }
-:root .yp .lv-eco-hint-pill { background: #fff; color: #002F6C; box-shadow: 0 10px 24px -10px rgb(0 47 108 / .5), inset 0 0 0 1px #9DB4D2; }
-:root .yp .lv-eco-hint-arrow { background: #fff; box-shadow: inset 1px 1px 0 #9DB4D2; }
-:root .yp .lv-eco-hint-x { color: #002F6C; background: #DCE9F7; }
-:root .yp .lv-eco-hint-x:hover { color: #fff; background: #002F6C; }
+:root .yp .lv-eco-hint-pill { font-family: var(--font-body); }
 
 /* 4. Verkostovalikko(Vesa 19.12.2026: "verkosto on jotenkin nyt kontrastin puolesta huono, appi ei oikein erotu oikeasta
    alakulmasta"). Kolme selvää kerrosta: sininen pohja, valkoiset laatikot joilla on tummansininen otsikkopalkki, ja sovelluskortti
