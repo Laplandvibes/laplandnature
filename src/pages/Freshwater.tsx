@@ -5,6 +5,7 @@ import HeroImage from '../components/HeroImage'
 import PhotoCredit from '../components/PhotoCredit'
 import HubLink from '../components/HubLink'
 import { useLang, useLocalePath, type Lang } from '../i18n/useLang'
+import { sisterHref } from '../lib/sisterHref'
 import { COPY } from '../locales/copy'
 import FaqLinks, { type FaqNavKey } from '../components/FaqLinks'
 
@@ -108,8 +109,8 @@ const CHAPTER_ALTS: Record<string, [string, string, string, string]> = {
 
 /** Lappi ylhäältä -juttu on vain fi + en (muut kielet kysyntämittauksen jälkeen), joten linkki näkyy vain niillä. */
 const FROM_ABOVE_LINK: Partial<Record<Lang, string>> = {
-  fi: 'Katso, miltä Viiankiaapa näyttää ylhäältä',
-  en: 'See Viiankiaapa from above',
+  fi: 'Katso aapasuo ylhäältä: Viiankiaapa',
+  en: 'See an aapa mire from above: Viiankiaapa',
 }
 
 export default function Freshwater() {
@@ -258,7 +259,7 @@ export default function Freshwater() {
 
           <div className="flex justify-center">
             <a
-              href="https://laplandactivities.fi/fishing/"
+              href={sisterHref('https://laplandactivities.fi/fishing/', lang)}
               target="_blank"
               rel="noopener"
               className="inline-flex items-center justify-center gap-2 bg-vibe-pink hover:bg-pink-600 text-snow font-semibold px-6 py-3 rounded-full transition-colors"
@@ -306,7 +307,7 @@ export default function Freshwater() {
 
           <div className="flex flex-col items-stretch gap-2 max-w-sm mx-auto text-sm text-center mb-8 sm:max-w-none sm:flex-row sm:flex-wrap sm:justify-center lg:justify-start lg:mx-0 lg:text-left">
             <a
-              href="https://laplandactivities.fi/fishing/"
+              href={sisterHref('https://laplandactivities.fi/fishing/', lang)}
               target="_blank"
               rel="noopener"
               className="inline-flex items-center justify-center gap-1.5 px-4 py-2 rounded-full bg-vibe-pink/10 text-vibe-pink border border-vibe-pink/25 hover:bg-vibe-pink hover:text-snow transition-colors font-semibold"

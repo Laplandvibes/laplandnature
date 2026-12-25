@@ -361,7 +361,7 @@ export const NL_OVERRIDES: DeepPartial<SectionCopy> = {
     stayNearby: 'Overnachten in de buurt',
     hettaKicker: 'Routekaart · Hetta–Pallas',
     hettaH2: 'Hetta → Pallas, hut voor hut',
-    hettaLead: 'Metsähallitus geeft voor de Hetta–Pallas-route ongeveer 50 km op. De route werd in 1934 gemarkeerd en loopt grotendeels boven de boomgrens over de fjälls van het nationale park Pallas-Yllästunturi, en daarom doen de meeste mensen er drie of vier dagen over. Het is een zomerroute: loop hem als de grond sneeuwvrij is, en blijf in de winter op de lager gelegen skisporen. De wandeling begint in Hetta met een overtocht per boot over het meer Ounasjärvi.',
+    hettaLead: 'De route is ongeveer 50 kilometer lang en de meesten lopen hem in drie of vier dagen. Hij gaat over de fjälls en is zwaar. Loop hem alleen als de sneeuw is gesmolten. In de winter is de zomerroute niet veilig, neem dan de loipe die lager loopt. Blijf op de gemarkeerde route, want de beperkingsgebieden Pahakuru, Hannukuru en Suaskuru mag u helemaal niet in.',
     days: [
       {
         day: 'Etappe 1',
@@ -392,8 +392,8 @@ export const NL_OVERRIDES: DeepPartial<SectionCopy> = {
     differently: [
       'Open wildernishutten zijn gratis en werken op volgorde van aankomst; op het hoogtepunt van de ruska zitten ze vroeg vol. Reserveringshutten boekt en betaalt u via eraluvat.fi: € 20 per bed per nacht in 2026.',
       'Op het pad staan geen afvalbakken. Neem een afvalzak mee en neem alles weer mee terug; sorteerpunten zijn er bij het bezoekerscentrum Fell Lapland in Hetta en bij de parkeerplaats van Pallastunturi.',
-      'Drinkwater is verkrijgbaar bij het bezoekerscentrum Fell Lapland en bij het beginpunt in Pallastunturi. Metsähallitus raadt aan natuurlijk water te koken voordat u het drinkt.',
-      "In de meeste zones van het park mag u alleen kamperen bij hutten, kota's en schuilhutten; in de wildernissone mag u vrij een tent opzetten.",
+      'Vul uw waterfles al in Hetta. Onderweg kunt u water uit beken halen, maar kook het eerst. Bij de ingang van Pallastunturi is een waterpunt.',
+      "Kampeer alleen naast hutten, kota’s en schuilhutten. In de wilderniszone mag u ook elders kamperen, hoogstens drie nachten. Vuur maken mag alleen op een gemarkeerde plek, en nooit tijdens een waarschuwing voor bosbrand.",
     ],
     preWalkCta: 'Overnachtingen vóór de tocht in Hetta',
     postWalkCta: 'Overnachtingen na de tocht in Muonio',
@@ -445,7 +445,7 @@ export const NL_OVERRIDES: DeepPartial<SectionCopy> = {
     animals: [
       {
         name: 'Rendier',
-        description: 'Ongeveer 200.000 halfgedomesticeerde rendieren grazen in het Finse rendierhouderijgebied, dat het grootste deel van Lapland en delen van Noord-Österbotten en Kainuu beslaat. Elk dier heeft een eigenaar. In het Sami-woongebied in het uiterste noorden hoort de rendierhouderij bij de Sami-cultuur. U komt ze tegen op de wegen.',
+        description: 'In Finland zijn ongeveer 180.000 rendieren. Ze lopen vrij rond, maar elk rendier heeft een eigenaar. Rijd langzaam, want er lopen vaak rendieren op de weg.',
         status: 'Algemeen',
       },
       {
@@ -555,7 +555,7 @@ export const NL_OVERRIDES: DeepPartial<SectionCopy> = {
         },
         {
           q: 'Hoeveel rendieren zijn er in Lapland, en zijn ze wild?',
-          a: 'Ongeveer 200.000 halfgedomesticeerde rendieren grazen in het Finse rendierhouderijgebied, dat het grootste deel van Lapland en delen van Noord-Österbotten en Kainuu beslaat. Ze zijn niet wild: elk dier heeft een eigenaar en een oormerk, en de rendierhouderij is georganiseerd in ongeveer 54 rendierhoudersverenigingen (paliskunnat), die openstaan voor Sami- en niet-Sami-houders. In het Sami-woongebied in het uiterste noorden hoort de rendierhouderij bij de Sami-cultuur. Rendieren grazen vrij, dus u komt ze tegen op de wegen.',
+          a: 'In Finland zijn ongeveer 180.000 rendieren. Ze zijn niet wild, want elk rendier heeft een eigenaar en een merk in het oor. In de zomer lopen de rendieren vrij rond.',
         },
         {
           q: 'Wat is het zeldzaamste dier in Lapland?',
@@ -725,7 +725,7 @@ export const NL_OVERRIDES: DeepPartial<SectionCopy> = {
     differentlyH3: 'Voordat u vertrekt',
     differently: [
       'In de drukste zomerweken zitten de hutten en schuilhutten vol, dus neem een tent mee. U mag die alleen naast de open hutten en bij gemarkeerde vuurplaatsen opzetten.',
-      'Open vuur is alleen toegestaan op gemarkeerde vuurplaatsen, waar brandhout, een bijl en een zaag klaarliggen. Bij een bosbrandwaarschuwing is open vuur daar ook verboden; kookhutten en stookplaatsen met een schoorsteen blijven in gebruik, en een campingbrander is altijd toegestaan.',
+      'Maak alleen vuur op een gemarkeerde plek en gebruik het hout dat daar ligt. Tijdens een waarschuwing voor bosbrand is open vuur overal verboden. U mag dan een gasbrander gebruiken en kookhutten met een rookkanaal. Houtbranders zijn verboden.',
       'Het rivierwater is vrij schoon, maar kook het voordat u het drinkt.',
       'Houd honden aangelijnd. Huisdieren mogen niet in de open hutten, dus neem een tent mee als u met een huisdier wandelt.',
     ],
@@ -863,7 +863,7 @@ export const NL_OVERRIDES: DeepPartial<SectionCopy> = {
       },
       {
         title: 'Vuurregels verschillen per seizoen',
-        body: 'Bij droogte wordt een bosbrandwaarschuwing afgegeven. Zolang die geldt, is open vuur verboden, ook in eenvoudige gemarkeerde vuurkringen; overdekte stookplaatsen met een schoorsteen, zoals in hutten en sommige schuilhutten, mogen nog worden gebruikt. Controleer de waarschuwing voordat u de weg verlaat.',
+        body: 'Maak alleen vuur op een gemarkeerde vuurplaats. Tijdens een waarschuwing voor bosbrand is open vuur overal verboden, ook op gemarkeerde plekken. Controleer de waarschuwing dezelfde dag op de website van het Finse Meteorologische Instituut.',
       },
       {
         title: 'Neem alles mee terug',
@@ -894,7 +894,7 @@ export const NL_OVERRIDES: DeepPartial<SectionCopy> = {
         },
         {
           q: 'Mag u een kampvuur maken in Lapland?',
-          a: 'Alleen op openbare vuurplaatsen of met toestemming van de grondeigenaar, en niet in open vuurkringen zolang er een bosbrandwaarschuwing geldt. Het Fins Meteorologisch Instituut geeft de waarschuwing af tijdens droge periodes; overdekte stookplaatsen met een schoorsteen, zoals in hutten en sommige schuilhutten, mogen dan nog worden gebruikt. Controleer de actuele waarschuwing voordat u de weg verlaat, en gebruik bij twijfel een campingbrander.',
+          a: 'Ja, op een gemarkeerde vuurplaats. Elders hebt u toestemming van de grondeigenaar nodig. Tijdens een waarschuwing voor bosbrand is open vuur overal verboden. De kachel in een hut mag u ook dan gebruiken.',
         },
         {
           q: 'Wie beheert de nationale parken en wildernis van Lapland?',
@@ -976,8 +976,8 @@ export const NL_OVERRIDES: DeepPartial<SectionCopy> = {
       lead: "Als meren, rivieren, venen en bossen gezond zijn, is het vissen goed. Zo niet, dan verdwijnen de vissen het eerst. Vier voorbeelden uit de rivieren van Lapland laten zien hoe direct dat verband is.",
       stories: [
         {
-          title: 'De Teno: gesloten om de zalm te beschermen',
-          body: 'De Teno (Tenojoki) was een van de grote Atlantische-zalmrivieren ter wereld. Zijn bestanden zijn nu zo zwak dat het vissen op zalm voor 2026 verboden is onder het protocol van het Fins-Noorse visserijverdrag voor de Teno, van kracht tot en met 31 december 2026. Een vergunning voor andere soorten bestaat, maar de zalm wordt met rust gelaten. Bekijk de geldende regels op tenonkalatalousalue.fi.',
+          title: 'Teno. Zalmvissen verboden',
+          body: 'In de zomer van 2026 was zalmvissen in de Teno verboden, omdat de stand zwak is. In de hoofdrivier geldt het verbod sinds 2021. Op 25 december 2026 was er nog geen besluit over de regels voor 2027. Vis niet op zalm voordat u de geldende regels hebt gelezen op tenonkalatalousalue.fi.',
         },
         {
           title: 'De Tornio: een wilde rivier in herstel',
@@ -1021,8 +1021,8 @@ export const NL_OVERRIDES: DeepPartial<SectionCopy> = {
           a: 'Een veen werkt als de nier van een stroomgebied: het slaat smeltwater en regen op, geeft het langzaam vrij tijdens droge perioden en filtert sediment en voedingsstoffen weg voordat die een rivier bereiken. Dat houdt het water stroomafwaarts koud, helder en gelijkmatig, precies wat paaiende zalm en forel nodig hebben. Venen ontwateren maakt rivieren warmer en troebeler en verzwakt de visstand.',
         },
         {
-          q: 'Mag ik in 2026 op zalm vissen in de Teno?',
-          a: 'Nee. Het vissen op Atlantische zalm in de Teno (Tenojoki) is voor 2026 verboden onder het protocol van het Fins-Noorse visserijverdrag voor de Teno, van kracht tot en met 31 december 2026, omdat de zalmbestanden te zwak zijn. Er is een vergunning voor andere soorten beschikbaar, maar de zalm moet met rust worden gelaten. Controleer altijd de geldende regels op tenonkalatalousalue.fi voordat u afreist.',
+          q: 'Mag u in de Teno op zalm vissen?',
+          a: 'In de zomer van 2026 was het verboden. Op 25 december 2026 was er nog geen besluit over de regels voor 2027. Op andere vissen mag u met een vergunning vissen. Lees de geldende regels op tenonkalatalousalue.fi.',
         },
         {
           q: 'Heb ik een vergunning nodig om te vissen in Lapland?',

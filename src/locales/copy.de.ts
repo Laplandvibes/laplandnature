@@ -354,7 +354,7 @@ const de: SectionCopy = {
     stayNearby: 'In der Nähe übernachten',
     hettaKicker: 'Routensteckbrief · Hetta–Pallas',
     hettaH2: 'Hetta → Pallas, Hütte für Hütte',
-    hettaLead: 'Metsähallitus gibt die Länge des Hetta–Pallas-Wegs mit etwa 50 km an. Er wurde 1934 markiert und verläuft größtenteils oberhalb der Baumgrenze über die Fjälls des Pallas-Yllästunturi-Nationalparks, deshalb brauchen die meisten drei oder vier Tage. Es ist eine Sommerroute: Gehen Sie sie, wenn der Boden schneefrei ist, und bleiben Sie im Winter auf den tiefer gelegenen Skispuren. Die Wanderung beginnt in Hetta mit einer Bootsüberfahrt über den See Ounasjärvi.',
+    hettaLead: 'Der Weg ist etwa 50 Kilometer lang, die meisten gehen ihn in drei oder vier Tagen. Er führt über die Fjälls und ist anspruchsvoll. Gehen Sie ihn nur, wenn der Schnee geschmolzen ist. Im Winter ist der Sommerweg nicht sicher, nehmen Sie dann die Loipe weiter unten. Bleiben Sie auf dem markierten Weg, denn die Sperrgebiete Pahakuru, Hannukuru und Suaskuru dürfen Sie überhaupt nicht betreten.',
     days: [
       {
         day: 'Etappe 1',
@@ -385,8 +385,8 @@ const de: SectionCopy = {
     differently: [
       'Offene Wildnishütten sind kostenlos und werden nach dem Prinzip „wer zuerst kommt“ belegt; auf dem Ruska-Höhepunkt sind sie früh voll. Reservierungshütten werden über eraluvat.fi gebucht und bezahlt: 20 € pro Bett und Nacht im Jahr 2026.',
       'Am Weg gibt es keine Mülleimer. Nehmen Sie einen Müllbeutel mit und tragen Sie alles wieder hinaus; Sammelstellen zur Mülltrennung gibt es im Besucherzentrum Fell Lapland in Hetta und am Parkplatz Pallastunturi.',
-      'Trinkwasser gibt es im Besucherzentrum Fell Lapland und am Ausgangspunkt Pallastunturi. Metsähallitus empfiehlt, Wasser aus der Natur vor dem Trinken abzukochen.',
-      'In den meisten Zonen des Parks dürfen Sie nur neben Hütten, Kotas und Laavu-Unterständen zelten; in der Wildniszone können Sie Ihr Zelt frei aufschlagen.',
+      'Füllen Sie Ihre Wasserflasche schon in Hetta. Unterwegs gibt es Wasser aus Bächen, kochen Sie es aber zuerst ab. Am Tor von Pallastunturi gibt es eine Wasserstelle.',
+      'Zelten Sie nur neben Hütten, Kotas und Schutzdächern. In der Wildniszone dürfen Sie auch anderswo zelten, höchstens drei Nächte. Feuer dürfen Sie nur an einer markierten Stelle machen und bei Waldbrandwarnung gar nicht.',
     ],
     preWalkCta: 'Unterkünfte in Hetta vor der Wanderung',
     postWalkCta: 'Unterkünfte in Muonio nach der Wanderung',
@@ -438,7 +438,7 @@ const de: SectionCopy = {
     animals: [
       {
         name: 'Rentier',
-        description: 'Etwa 200.000 halbdomestizierte Rentiere weiden im finnischen Rentierhaltungsgebiet, das den Großteil Lapplands sowie Teile von Nord-Ostbottnien und Kainuu umfasst. Jedes Tier hat einen Besitzer. Im Heimatgebiet der Sámi im hohen Norden gehört die Rentierhaltung zur samischen Kultur. Sie werden ihnen auf den Straßen begegnen.',
+        description: 'In Finnland gibt es etwa 180.000 Rentiere. Sie laufen frei herum, aber jedes hat einen Besitzer. Fahren Sie langsam, denn oft sind Rentiere auf der Straße.',
         status: 'Häufig',
       },
       {
@@ -542,7 +542,7 @@ const de: SectionCopy = {
         },
         {
           q: 'Wie viele Rentiere gibt es in Lappland, und sind sie wild?',
-          a: 'Etwa 200.000 halbdomestizierte Rentiere weiden im finnischen Rentierhaltungsgebiet, das den Großteil Lapplands sowie Teile von Nord-Ostbottnien und Kainuu umfasst. Wild sind sie nicht: Jedes Tier hat einen Besitzer und ein Ohrzeichen, und die Rentierhaltung ist in etwa 54 Rentierhaltungsgenossenschaften (paliskunnat) organisiert, denen Sámi wie Nicht-Sámi angehören können. Im Heimatgebiet der Sámi im hohen Norden gehört die Rentierhaltung zur samischen Kultur. Rentiere weiden frei, deshalb begegnen Sie ihnen auf den Straßen.',
+          a: 'In Finnland gibt es etwa 180.000 Rentiere. Sie sind keine Wildtiere, denn jedes hat einen Besitzer und eine Markierung im Ohr. Im Sommer laufen die Rentiere frei herum.',
         },
         {
           q: 'Was ist das seltenste Tier Lapplands?',
@@ -763,7 +763,7 @@ const de: SectionCopy = {
     differentlyH3: 'Bevor Sie losgehen',
     differently: [
       'In den belebtesten Sommerwochen sind Hütten und Unterstände voll, nehmen Sie also ein Zelt mit. Aufschlagen dürfen Sie es nur neben den offenen Hütten und an markierten Feuerstellen.',
-      'Offenes Feuer ist nur an markierten Feuerstellen erlaubt, an denen Brennholz, eine Axt und eine Säge bereitliegen. Bei einer Waldbrandwarnung ist offenes Feuer auch dort verboten; Kochhütten und Feuerstellen mit Schornstein bleiben nutzbar, und ein Campingkocher ist immer erlaubt.',
+      'Machen Sie Feuer nur an einer markierten Stelle und benutzen Sie das Holz, das dort liegt. Bei Waldbrandwarnung ist offenes Feuer überall verboten. Dann dürfen Sie einen Gaskocher und Kochhütten mit Rauchabzug benutzen. Holzkocher sind verboten.',
       'Das Flusswasser ist recht sauber, kochen Sie es aber vor dem Trinken ab.',
       'Führen Sie Hunde an der Leine. Haustiere dürfen nicht in die offenen Hütten, nehmen Sie also ein Zelt mit, wenn Sie mit Haustier wandern.',
     ],
@@ -902,7 +902,7 @@ const de: SectionCopy = {
       },
       {
         title: 'Feuerregeln sind saisonal',
-        body: 'In Trockenperioden wird eine Waldbrandwarnung ausgegeben. Solange sie gilt, ist offenes Feuer verboten, auch an einfachen markierten Feuerringen; überdachte Feuerstellen mit Schornstein, etwa in Hütten und manchen Unterständen, dürfen weiter genutzt werden. Prüfen Sie die Warnung, bevor Sie die Straße verlassen.',
+        body: 'Machen Sie Feuer nur an einer markierten Feuerstelle. Bei Waldbrandwarnung ist offenes Feuer überall verboten, auch an markierten Stellen. Prüfen Sie die Warnung am selben Tag auf der Website des Finnischen Meteorologischen Instituts.',
       },
       {
         title: 'Alles wieder mitnehmen',
@@ -934,7 +934,7 @@ const de: SectionCopy = {
         },
         {
           q: 'Darf man in Lappland ein Lagerfeuer machen?',
-          a: 'Nur an öffentlichen Feuerstellen oder mit Erlaubnis des Grundbesitzers, und nicht an offenen Feuerringen, solange eine Waldbrandwarnung gilt. Das Finnische Meteorologische Institut gibt die Warnung in Trockenperioden heraus; überdachte Feuerstellen mit Schornstein, etwa in Hütten und manchen Unterständen, dürfen weiter genutzt werden. Prüfen Sie die aktuelle Warnung, bevor Sie die Straße verlassen, und nutzen Sie im Zweifel einen Campingkocher.',
+          a: 'Ja, an einer markierten Feuerstelle. Anderswo brauchen Sie die Erlaubnis des Grundbesitzers. Bei Waldbrandwarnung ist offenes Feuer überall verboten. Den Ofen in einer Hütte dürfen Sie auch dann benutzen.',
         },
         {
           q: 'Wer verwaltet Lapplands Nationalparks und Wildnis?',
@@ -992,8 +992,8 @@ const de: SectionCopy = {
       lead: "Wenn Seen, Flüsse, Moore und Wälder gesund sind, ist auch das Angeln gut. Wenn nicht, verschwinden die Fische zuerst. Vier Beispiele von Lapplands Flüssen zeigen, wie direkt beides zusammenhängt.",
       stories: [
         {
-          title: 'Der Teno: gesperrt zum Schutz des Lachses',
-          body: 'Der Teno (Tenojoki) war einer der großen Atlantiklachs-Flüsse der Welt. Seine Bestände sind heute so schwach, dass das Lachsangeln für 2026 nach dem Protokoll des finnisch-norwegischen Teno-Fischereiabkommens verboten ist, gültig bis zum 31. Dezember 2026. Eine Genehmigung für andere Arten gibt es, doch der Lachs wird in Ruhe gelassen. Aktuelle Regeln unter tenonkalatalousalue.fi.',
+          title: 'Teno. Kein Lachsangeln',
+          body: 'Im Sommer 2026 war das Lachsangeln am Teno verboten, weil der Bestand schwach ist. Im Hauptfluss gilt das Verbot seit 2021. Am 25. Dezember 2026 gab es noch keine Entscheidung zu den Regeln für 2027. Angeln Sie keinen Lachs, bevor Sie die geltenden Regeln auf tenonkalatalousalue.fi gelesen haben.',
         },
         {
           title: 'Der Tornio: ein sich erholender Wildfluss',
@@ -1037,8 +1037,8 @@ const de: SectionCopy = {
           a: 'Ein Moor wirkt wie die Niere eines Einzugsgebiets: Es speichert Schmelzwasser und Regen, gibt sie in Trockenperioden langsam ab und filtert Sediment und Nährstoffe heraus, bevor sie einen Fluss erreichen. Das hält das Wasser flussabwärts kalt, klar und gleichmäßig, genau das, was laichende Lachse und Forellen brauchen. Moore zu entwässern macht Flüsse wärmer und schlickiger und schwächt die Fischerei.',
         },
         {
-          q: 'Darf ich 2026 im Teno auf Lachs angeln?',
-          a: 'Nein. Das Angeln auf Atlantiklachs im Teno (Tenojoki) ist für 2026 nach dem Protokoll des finnisch-norwegischen Teno-Fischereiabkommens verboten, gültig bis zum 31. Dezember 2026, weil die Lachsbestände zu schwach sind. Eine Genehmigung für andere Arten ist verfügbar, doch der Lachs muss in Ruhe gelassen werden. Prüfen Sie stets die aktuellen Regeln unter tenonkalatalousalue.fi, bevor Sie reisen.',
+          q: 'Darf man am Teno Lachs angeln?',
+          a: 'Im Sommer 2026 war es verboten. Am 25. Dezember 2026 gab es noch keine Entscheidung zu den Regeln für 2027. Andere Fische dürfen Sie mit einer Genehmigung angeln. Lesen Sie die geltenden Regeln auf tenonkalatalousalue.fi.',
         },
         {
           q: 'Brauche ich zum Angeln in Lappland eine Genehmigung?',

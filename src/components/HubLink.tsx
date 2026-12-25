@@ -1,5 +1,7 @@
 import type { AnchorHTMLAttributes, ReactNode } from 'react';
+import { useLang } from '../i18n/useLang';
 import { trackHubClick } from '../lib/analytics';
+import { sisterHref } from '../lib/sisterHref';
 
 interface HubLinkProps extends AnchorHTMLAttributes<HTMLAnchorElement> {
   /** Destination tag for GA4 — e.g. `laplandvibes`, `laplandstays`. Defaults to host extracted from href. */
@@ -29,11 +31,12 @@ export default function HubLink({
   rel = 'noopener noreferrer',
   ...rest
 }: HubLinkProps) {
+  const lang = useLang();
   const dest = destination || extractHost(href);
   const label = placement ? `${dest}|${placement}` : dest;
   return (
     <a
-      href={href}
+      href={sisterHref(href, lang)}
       target={target}
       rel={rel}
       onClick={(e) => {
