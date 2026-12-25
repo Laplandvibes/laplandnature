@@ -13,7 +13,7 @@ async function one(item, when) {
   try {
     await page.goto(item[when === 'ennen' ? 'before' : 'now'], { waitUntil: 'load', timeout: 45000 }); await page.waitForSelector('h1, main p', { timeout: 20000 }); await page.evaluate(() => document.fonts.ready); await page.addStyleTag({ content: HIDE });
     const h = await page.evaluate(() => document.documentElement.scrollHeight); for (let y = 0; y < h; y += 900) { await page.evaluate((q) => scrollTo(0, q), y); await page.waitForTimeout(40); }
-    await page.evaluate(() => scrollTo(0, 0)); await page.waitForTimeout(250);
+    await page.evaluate(() => scrollTo(0, 0)); await page.waitForFunction(() => [...document.images].every(i => i.complete), null, { timeout: 30000 }).catch(() => {}); await page.waitForTimeout(600);
     const m = await page.evaluate(() => { const w = document.documentElement.clientWidth; const over = []; for (const e of document.querySelectorAll('main *')) { const r = e.getBoundingClientRect(); if (r.width > 1 && r.right > w + 1 && !e.closest('[class*="overflow-x"],[class*="snap"],[data-rulla]') && getComputedStyle(e).position !== 'fixed' && e.childElementCount === 0 && e.textContent.trim()) over.push(e.textContent.trim().slice(0, 40)); } return { sw: document.documentElement.scrollWidth, w, h: document.documentElement.scrollHeight, over: over.slice(0, 4) }; });
     await page.screenshot({ path: `${OUT}/${id}.jpg`, fullPage: true, type: 'jpeg', quality: 80, scale: 'css' });
     // The close picture can come out blank when a section far down is not painted yet: draw the whole page once more and retry. Never scroll here, it moves the sections and the menu bar

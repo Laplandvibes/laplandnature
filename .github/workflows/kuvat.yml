@@ -1,9 +1,9 @@
 name: Pictures (does not publish)
 on:
   push:
-    branches: [kuvat-nature-final]
+    branches: [kuvat-nature-final2]
 concurrency:
-  group: kuvat-nature-final
+  group: kuvat-nature-final2
   cancel-in-progress: true
 permissions:
   contents: read
