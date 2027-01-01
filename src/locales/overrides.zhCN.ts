@@ -16,7 +16,7 @@ export const ZHCN_OVERRIDES: DeepPartial<SectionCopy> = {
     others: '其他门户村镇的住宿',
     read: '芬兰气象研究所和 NOAA，读取于 {d}',
     photo: '照片',
-    disclosure: '这是合作伙伴链接。您预订后，我们会获得少量佣金，您支付的价格不变。',
+    disclosure: '广告链接',
     noWeather: '暂时无法获取该公园的天气。',
   },
   nav: {
@@ -64,10 +64,10 @@ export const ZHCN_OVERRIDES: DeepPartial<SectionCopy> = {
     privacy: '一键取消订阅。',
   },
   affiliateDisclosure: {
-    body: '本页面包含联盟营销链接。通过这些链接预订时，LaplandVibes 可能会获得佣金，您无需支付任何额外费用。',
+    body: '本页面包含广告链接。',
   },
   footerCookie: {
-    affiliateNote: "本网站由芬兰的LaPeso Oy运营。 · 我们对照来源核实信息。 · 我们从部分预订中获得佣金，付费合作位置都有标注。两者都不会影响指南的内容。",
+    affiliateNote: "本网站由芬兰的LaPeso Oy运营。 · 我们对照来源核实信息。",
   },
   map: {
     kicker: '地图',
@@ -100,7 +100,7 @@ export const ZHCN_OVERRIDES: DeepPartial<SectionCopy> = {
   },
   home: {
     kuukausi: {"label": "您什么时候来？", "day": "白昼长度", "temp": "气温", "aurora": "极光", "rule": "请注意", "dayValue": "约{h}小时", "dayAll": "太阳不落", "tempValue": "白天{max}℃，夜间{min}℃", "source": "白昼长度按罗瓦涅米当月中旬计算。气温为索丹屈莱1991至2020年的平均值，来源为芬兰气象研究所。", "cta": "了解这个季节", "months": [{"see": "北部的极夜在月中结束。索丹屈莱积雪约53厘米。", "aurora": "黑夜很长，但常常多云", "rule": "从赫塔到帕拉斯的夏季步道在冬天不安全。请走地势较低的滑雪道。"}, {"see": "太阳回来了，正适合滑雪。索丹屈莱积雪约68厘米。", "aurora": "在黑暗晴朗的夜晚可见", "rule": "Pahakuru、Hannukuru和Suaskuru限制区任何时候都不得进入。"}, {"see": "整个冬天积雪最深，白天也已经很长。", "aurora": "好时机，极光往往活跃", "rule": "开放式小屋免费，不能预订。可预订的小屋请在eraluvat.fi预订。"}, {"see": "月初积雪充足，月底融化得很快。", "aurora": "极光季在月初结束", "rule": "月底冰层变弱。没有当地人的建议，不要上冰。"}, {"see": "积雪消退，库萨莫开始观熊。乌茨约基从5月18日起太阳不落。", "aurora": "夜晚明亮，看不到", "rule": "在Perämeri国家公园，5月1日至7月31日部分岛屿禁止登岛，因为鸟类正在筑巢。"}, {"see": "罗瓦涅米从6月6日到7月7日太阳不落。徒步季在月中开始。", "aurora": "夜晚明亮，看不到", "rule": "森林火险警报期间禁止明火，标明的地点也不例外。"}, {"see": "一年中最暖和的月份，昼夜都亮。蚊子很多。", "aurora": "夜晚明亮，看不到", "rule": "只能在标明的地点生火，并使用那里的木柴。"}, {"see": "夜晚渐渐变暗。月底乌茨约基和基尔皮斯耶尔维开始出现秋色。", "aurora": "极光季在月底开始", "rule": "小屋可能住满，请带上帐篷。"}, {"see": "秋色从北向南推进。蚊子很少，整个月都可以徒步。", "aurora": "好时机，极光往往活跃", "rule": "在国家公园只能在允许的地点露营。夜里可能低于零度。"}, {"see": "第一场雪通常在这时到来，但常常会融化。", "aurora": "在黑暗晴朗的夜晚可见", "rule": "如果不确定冰面能承重，就不要走上去。"}, {"see": "月中索丹屈莱积雪约13厘米，但每年差别很大。", "aurora": "在黑暗晴朗的夜晚可见", "rule": "告诉别人您要去哪里、什么时候回来。请下载112 Suomi应用。"}, {"see": "乌茨约基太阳不升起。罗瓦涅米每天短暂升起。索丹屈莱积雪约33厘米。", "aurora": "黑夜很长，但常常多云", "rule": "请慢速驾驶，路上常有驯鹿。"}]},
-    retket: {"h2": "跟随向导走进自然", "lead": "在GetYourGuide预订。价格于{d}查看。", "leadIlman": "在GetYourGuide预订。价格和可订日期请在预订页面查看。", "alkaen": "{p}起", "cta": "查看可订日期", "ehto": "含推广链接。如果您预订，我们会获得佣金，您支付的价格不变。", "revontuli": "极光摄影之旅", "lumikenka": "国家公园雪鞋徒步", "poro": "驯鹿雪橇与故事", "husky": "哈士奇雪橇，5公里"},
+    retket: {"h2": "跟随向导走进自然", "lead": "在GetYourGuide预订。价格于{d}查看。", "leadIlman": "在GetYourGuide预订。价格和可订日期请在预订页面查看。", "alkaen": "{p}起", "cta": "查看可订日期", "ehto": "广告链接。", "revontuli": "极光摄影之旅", "lumikenka": "国家公园雪鞋徒步", "poro": "驯鹿雪橇与故事", "husky": "哈士奇雪橇，5公里"},
     metaTitle: "芬兰拉普兰自然，野生动物、极光与国家公园",
     metaDescription: "芬兰拉普兰的北极荒野。七座国家公园、八月下旬至四月初的极光季、kaamos 极夜，以及最长 81 公里的徒步步道。",
     hero: {
@@ -524,13 +524,12 @@ export const ZHCN_OVERRIDES: DeepPartial<SectionCopy> = {
   },
   editorial: {
     metaTitle: "编辑方针",
-    metaDescription: "LaplandNature 如何研究、撰写并核实其拉普兰自然指南。独立性方针，以及我们如何处理联盟收入。LaplandNature 是 LaplandVibes 网络的一部分，由一个芬兰小团队运营。",
+    metaDescription: "LaplandNature 如何研究、撰写并核实其拉普兰自然指南。独立性方针，以及我们如何标注广告。LaplandNature 是 LaplandVibes 网络的一部分，由一个芬兰小团队运营。",
     h1: '编辑方针',
     lastUpdated: '2026年12月更新',
     sections: [
       { h2: '谁在撰写本站', body: 'LaplandNature属于LaplandVibes网络，由一个芬兰小团队制作。我们向Metsähallitus、芬兰气象研究所和Luke等机构核实信息。' },
       { h2: '推荐如何选定', body: '我们根据在那里能做什么、怎样到达来选择地点。如果有公司付费获得展示，页面上会注明。' },
-      { h2: '联盟收入', body: '部分链接是合作伙伴链接。您预订后，我们会获得少量佣金，您支付的价格不变。佣金不影响我们推荐的内容。' },
       { h2: '更正', body: '如果您发现错误，请写信至info@laplandvibes.com。我们会更正。' },
     ],
   },

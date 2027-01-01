@@ -58,10 +58,10 @@ const en: SectionCopy = {
     privacy: 'Privacy policy',
   },
   affiliateDisclosure: {
-    body: 'Some links on this page are affiliate links and earn us a small commission if you book, at no extra cost to you. It never decides what we recommend.',
+    body: 'This page contains advertising links.',
   },
   footerCookie: {
-    affiliateNote: "This site is run by LaPeso Oy, Finland. · We check the facts against the sources. · We earn a commission on some bookings, and paid partner placements are labelled. Neither changes what the guides say.",
+    affiliateNote: "This site is run by LaPeso Oy, Finland. · We check the facts against the sources.",
   },
   map: {
     kicker: 'The map',
@@ -103,12 +103,12 @@ const en: SectionCopy = {
     others: 'Stays in the other gateway villages',
     read: 'Finnish Meteorological Institute and NOAA, read at {d}',
     photo: 'Photo',
-    disclosure: 'This is a partner link. We earn a small commission on bookings, and you pay the same price.',
+    disclosure: 'Advertising link',
     noWeather: 'No weather for this park right now.',
   },
   home: {
     kuukausi: {"label": "When are you coming?", "day": "Day length", "temp": "Temperature", "aurora": "Northern lights", "rule": "Remember", "dayValue": "about {h} h", "dayAll": "The sun does not set", "tempValue": "{max} °C by day, {min} °C at night", "source": "Day length is calculated for Rovaniemi in the middle of the month. Temperature is the Sodankylä average for 1991–2020 from the Finnish Meteorological Institute.", "cta": "Read about this season", "months": [{"see": "In the north the polar night ends in the middle of the month. Sodankylä has about 53 cm of snow.", "aurora": "Plenty of darkness, but often cloudy", "rule": "The summer trail from Hetta to Pallas is not safe in winter. Ski the track that runs lower down."}, {"see": "The sun is back and skiing is good. Sodankylä has about 68 cm of snow.", "aurora": "Visible on dark, clear nights", "rule": "The restricted areas of Pahakuru, Hannukuru and Suaskuru are closed to everyone."}, {"see": "The deepest snow of the winter, and the days are already long.", "aurora": "A good time, the lights are often active", "rule": "An open wilderness hut is free and cannot be booked. Book a reservable hut at eraluvat.fi."}, {"see": "Plenty of snow early in the month. Late in the month it melts fast.", "aurora": "The season ends early in the month", "rule": "The ice weakens late in the month. Do not go on it without local advice."}, {"see": "The snow goes and bear watching starts in Kuusamo. In Utsjoki the sun does not set from 18 May.", "aurora": "Not visible, the nights are light", "rule": "In Bothnian Bay National Park you may not land on some islands from 1 May to 31 July, because birds are nesting."}, {"see": "In Rovaniemi the sun does not set from 6 June to 7 July. The hiking season starts in the middle of the month.", "aurora": "Not visible, the nights are light", "rule": "Open fires are banned during a forest fire warning, even at marked sites."}, {"see": "The warmest month of the year, with light day and night. There are many mosquitoes.", "aurora": "Not visible, the nights are light", "rule": "Make a fire only at a marked site and use the wood provided there."}, {"see": "The nights get darker. Autumn colours start in Utsjoki and Kilpisjärvi at the end of the month.", "aurora": "The season starts late in the month", "rule": "Huts can be full, so bring a tent."}, {"see": "Autumn colours move from north to south. There are few mosquitoes, and you can hike all month.", "aurora": "A good time, the lights are often active", "rule": "In a national park, camp only where it is allowed. Nights can drop below zero."}, {"see": "The first snow usually comes now, but it often melts away.", "aurora": "Visible on dark, clear nights", "rule": "Do not walk on ice unless you know it will hold."}, {"see": "Sodankylä has about 13 cm of snow in the middle of the month, but years differ a lot.", "aurora": "Visible on dark, clear nights", "rule": "Tell someone where you are going and when you will be back. Download the 112 Suomi app."}, {"see": "In Utsjoki the sun does not rise. In Rovaniemi it rises briefly every day. Sodankylä has about 33 cm of snow.", "aurora": "Plenty of darkness, but often cloudy", "rule": "Drive slowly, because reindeer are often on the road."}]},
-    retket: {"h2": "Go out into nature with a guide", "lead": "You book on GetYourGuide. We read the prices there on {d}.", "leadIlman": "You book on GetYourGuide. The booking page shows the price and free dates.", "alkaen": "from {p}", "cta": "See free dates", "ehto": "Affiliate links. We earn a commission if you book. Your price stays the same.", "revontuli": "Aurora photography tour", "lumikenka": "Snowshoe walk in a national park", "poro": "Reindeer ride and stories", "husky": "Husky ride, 5 kilometres"},
+    retket: {"h2": "Go out into nature with a guide", "lead": "You book on GetYourGuide. We read the prices there on {d}.", "leadIlman": "You book on GetYourGuide. The booking page shows the price and free dates.", "alkaen": "from {p}", "cta": "See free dates", "ehto": "Advertising links.", "revontuli": "Aurora photography tour", "lumikenka": "Snowshoe walk in a national park", "poro": "Reindeer ride and stories", "husky": "Husky ride, 5 kilometres"},
     metaTitle: "Lapland Nature, Wildlife, National Parks and Aurora",
     metaDescription: "Finnish Lapland's arctic wilderness. Seven national parks, aurora skies from late August to early April, the kaamos polar night and hiking trails up to 81 km.",
     hero: {
@@ -1061,7 +1061,7 @@ const en: SectionCopy = {
   },
   editorial: {
     metaTitle: "Editorial Policy",
-    metaDescription: "How LaplandNature researches, writes and verifies its Lapland nature guides. Independence policy and how we handle affiliate income.",
+    metaDescription: "How LaplandNature researches, writes and verifies its Lapland nature guides. Independence policy and how we label ads.",
     h1: 'Editorial Policy',
     lastUpdated: 'Updated in December 2026',
     sections: [
@@ -1072,10 +1072,6 @@ const en: SectionCopy = {
       {
         h2: 'How recommendations are chosen',
         body: 'We choose places by what you can do there and how you get there. If a company has paid for visibility, the page says so.',
-      },
-      {
-        h2: 'Affiliate income',
-        body: 'Some links are partner links. We earn a small commission on bookings, and you pay the same price. The commission does not affect what we recommend.',
       },
       {
         h2: 'Corrections',

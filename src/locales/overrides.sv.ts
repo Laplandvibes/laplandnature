@@ -16,7 +16,7 @@ export const SV_OVERRIDES: DeepPartial<SectionCopy> = {
     others: 'Boende i de andra ingångsbyarna',
     read: 'Finlands meteorologiska institut och NOAA, hämtat kl. {d}',
     photo: 'Foto',
-    disclosure: 'Det här är en partnerlänk. Vi får en liten provision när du bokar, och du betalar samma pris.',
+    disclosure: 'Annonslänk',
     noWeather: 'Inga väderuppgifter för parken just nu.',
   },
   nav: {
@@ -64,10 +64,10 @@ export const SV_OVERRIDES: DeepPartial<SectionCopy> = {
     privacy: 'Integritetspolicy',
   },
   affiliateDisclosure: {
-    body: 'Vissa länkar på den här sidan är annonslänkar och ger oss en liten provision om du bokar, utan extra kostnad för dig. Det avgör aldrig vad vi rekommenderar.',
+    body: 'Sidan innehåller annonslänkar.',
   },
   footerCookie: {
-    affiliateNote: "Webbplatsen drivs av LaPeso Oy, Finland. · Vi kontrollerar fakta mot källorna. · Vi får provision på en del bokningar, och betalda partnerplatser är märkta. Inget av det påverkar vad guiderna säger.",
+    affiliateNote: "Webbplatsen drivs av LaPeso Oy, Finland. · Vi kontrollerar fakta mot källorna.",
   },
   map: {
     kicker: 'Kartan',
@@ -100,7 +100,7 @@ export const SV_OVERRIDES: DeepPartial<SectionCopy> = {
   },
   home: {
     kuukausi: {"label": "När kommer du?", "day": "Dagens längd", "temp": "Temperatur", "aurora": "Norrsken", "rule": "Kom ihåg", "dayValue": "cirka {h} h", "dayAll": "Solen går inte ner", "tempValue": "{max} °C på dagen, {min} °C på natten", "source": "Dagens längd är beräknad för Rovaniemi i mitten av månaden. Temperaturen är medelvärdet i Sodankylä 1991–2020 enligt Meteorologiska institutet.", "cta": "Läs om den här årstiden", "months": [{"see": "I norr slutar polarnatten i mitten av månaden. I Sodankylä ligger cirka 53 cm snö.", "aurora": "Mycket mörker, men ofta molnigt", "rule": "Sommarleden från Hetta till Pallas är inte säker på vintern. Åk på spåret som går lägre ner."}, {"see": "Solen är tillbaka och det är en bra tid att åka skidor. I Sodankylä ligger cirka 68 cm snö.", "aurora": "Syns mörka och klara nätter", "rule": "Begränsningsområdena Pahakuru, Hannukuru och Suaskuru får inte beträdas alls."}, {"see": "Vinterns djupaste snö, och dagarna är redan långa.", "aurora": "En bra tid, ofta mycket norrsken", "rule": "En ödestuga är gratis och kan inte bokas. Reservationsstugor bokar du på eraluvat.fi."}, {"see": "Mycket snö i början av månaden. I slutet smälter den snabbt.", "aurora": "Säsongen slutar i början av månaden", "rule": "Isen försvagas i slutet av månaden. Gå inte ut på den utan lokala råd."}, {"see": "Snön försvinner och björnskådningen börjar i Kuusamo. I Utsjoki går solen inte ner från den 18 maj.", "aurora": "Syns inte, nätterna är ljusa", "rule": "I Bottenvikens nationalpark får du inte gå i land på en del öar 1.5–31.7, eftersom fåglarna häckar."}, {"see": "I Rovaniemi går solen inte ner 6 juni–7 juli. Vandringssäsongen börjar i mitten av månaden.", "aurora": "Syns inte, nätterna är ljusa", "rule": "Öppen eld är förbjuden vid varning för skogsbrand, även på märkta platser."}, {"see": "Årets varmaste månad med ljus dygnet runt. Det finns gott om mygg.", "aurora": "Syns inte, nätterna är ljusa", "rule": "Gör upp eld bara på märkta platser och använd veden som finns där."}, {"see": "Nätterna mörknar. Höstfärgerna börjar i Utsjoki och Kilpisjärvi i slutet av månaden.", "aurora": "Säsongen börjar i slutet av månaden", "rule": "Stugorna kan vara fulla, så ta med tält."}, {"see": "Höstfärgerna går från norr till söder. Myggen är få, och du kan vandra hela månaden.", "aurora": "En bra tid, ofta mycket norrsken", "rule": "Tälta i en nationalpark bara där det är tillåtet. Det kan bli minusgrader på natten."}, {"see": "Den första snön kommer oftast nu, men den smälter ofta bort.", "aurora": "Syns mörka och klara nätter", "rule": "Gå inte ut på isen om du inte vet att den håller."}, {"see": "I Sodankylä ligger cirka 13 cm snö i mitten av månaden, men åren skiljer sig mycket.", "aurora": "Syns mörka och klara nätter", "rule": "Berätta för någon vart du går och när du kommer tillbaka. Ladda ner appen 112 Suomi."}, {"see": "I Utsjoki går solen inte upp. I Rovaniemi går den upp en kort stund varje dag. I Sodankylä ligger cirka 33 cm snö.", "aurora": "Mycket mörker, men ofta molnigt", "rule": "Kör sakta, för det är ofta renar på vägen."}]},
-    retket: {"h2": "Ut i naturen med guide", "lead": "Du bokar på GetYourGuide. Vi läste priserna där {d}.", "leadIlman": "Du bokar på GetYourGuide. Pris och lediga datum ser du på bokningssidan.", "alkaen": "från {p}", "cta": "Se lediga datum", "ehto": "Annonslänkar. Vi får provision om du bokar. Ditt pris ändras inte.", "revontuli": "Fototur till norrskenet", "lumikenka": "Snöskotur i nationalparken", "poro": "Tur i rensläde och berättelser", "husky": "Huskytur, 5 kilometer"},
+    retket: {"h2": "Ut i naturen med guide", "lead": "Du bokar på GetYourGuide. Vi läste priserna där {d}.", "leadIlman": "Du bokar på GetYourGuide. Pris och lediga datum ser du på bokningssidan.", "alkaen": "från {p}", "cta": "Se lediga datum", "ehto": "Annonslänkar.", "revontuli": "Fototur till norrskenet", "lumikenka": "Snöskotur i nationalparken", "poro": "Tur i rensläde och berättelser", "husky": "Huskytur, 5 kilometer"},
     metaTitle: "Lapplands natur, nationalparker, djur och norrsken",
     metaDescription: "Finska Lapplands arktiska vildmark. Sju nationalparker, norrsken från slutet av augusti till början av april, polarnatten kaamos och leder upp till 81 km.",
     hero: {
@@ -524,13 +524,12 @@ export const SV_OVERRIDES: DeepPartial<SectionCopy> = {
   },
   editorial: {
     metaTitle: "Redaktionell policy",
-    metaDescription: "Hur LaplandNature researchar, skriver och verifierar sina naturguider om Lappland. Oberoendepolicy och hur vi hanterar affiliateintäkter.",
+    metaDescription: "Hur LaplandNature researchar, skriver och verifierar sina naturguider om Lappland. Oberoendepolicy och hur vi märker annonser.",
     h1: 'Redaktionell policy',
     lastUpdated: 'Uppdaterad i december 2026',
     sections: [
       { h2: 'Vem skriver den här sidan', body: 'LaplandNature hör till nätverket LaplandVibes, som drivs av ett litet finländskt team. Vi kontrollerar uppgifterna hos till exempel Metsähallitus, Meteorologiska institutet och Luke.' },
       { h2: 'Hur rekommendationer väljs', body: 'Vi väljer platser efter vad du kan göra där och hur du tar dig dit. Om ett företag har betalat för att synas står det på sidan.' },
-      { h2: 'Affiliateintäkter', body: 'En del av länkarna är partnerlänkar. Vi får en liten provision när du bokar, och du betalar samma pris. Provisionen påverkar inte vad vi rekommenderar.' },
       { h2: 'Rättelser', body: 'Om du hittar ett fel, skriv till info@laplandvibes.com. Vi rättar det.' },
     ],
   },

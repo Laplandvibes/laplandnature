@@ -71,8 +71,8 @@ interface TermsCopy {
 const COPY: Record<Lang, Omit<TermsCopy, 's2Body' | 's3P2'>> = {
   en: {
     kicker: 'Legal',
-    h1: 'Terms of use',
-    lastUpdated: 'Last updated: October 2026 · Operated by LaPeso Oy',
+    h1: 'Terms of Use',
+    lastUpdated: 'Last updated: January 2027 · Operated by LaPeso Oy',
     s1Title: '1. About This Site',
     s1P1: (siteName, siteUrl) => (
       <>
@@ -83,8 +83,8 @@ const COPY: Record<Lang, Omit<TermsCopy, 's2Body' | 's3P2'>> = {
     ),
     s1P2: 'By accessing or using this website, you agree to these terms. If you do not agree, please stop using the site.',
     s2Title: '2. Information Accuracy',
-    s3Title: '3. Affiliate Links & Partnerships',
-    s3P1: (siteName) => `Some links on ${siteName} are affiliate links. When you click these links and make a booking or purchase, we may receive a small commission at no additional cost to you. Affiliate relationships do not influence our editorial recommendations. We only link to services we believe provide genuine value.`,
+    s3Title: '3. Advertising Links & Partnerships',
+    s3P1: (siteName) => `Some links on ${siteName} are advertising links. When you click these links and make a booking or purchase, we may receive a small commission at no additional cost to you. Affiliate relationships do not influence our editorial recommendations. We only link to services we believe provide genuine value.`,
     s4Title: '4. Ads and Partner Placements',
     s4Body: (siteName) => (
       <>
@@ -142,7 +142,7 @@ const COPY: Record<Lang, Omit<TermsCopy, 's2Body' | 's3P2'>> = {
   fi: {
     kicker: 'Lakitiedot',
     h1: 'Käyttöehdot',
-    lastUpdated: 'Viimeksi päivitetty: lokakuu 2026 · Ylläpitäjä LaPeso Oy',
+    lastUpdated: 'Viimeksi päivitetty: tammikuu 2027 · Ylläpitäjä LaPeso Oy',
     s1Title: '1. Tietoa sivustosta',
     s1P1: (siteName, siteUrl) => (
       <>
@@ -153,8 +153,8 @@ const COPY: Record<Lang, Omit<TermsCopy, 's2Body' | 's3P2'>> = {
     ),
     s1P2: 'Käyttämällä tätä sivustoa hyväksyt nämä käyttöehdot. Jos et hyväksy niitä, lopeta sivuston käyttö.',
     s2Title: '2. Tietojen ajantasaisuus',
-    s3Title: '3. Kumppanilinkit ja yhteistyökumppanit',
-    s3P1: (siteName) => `Osa ${siteName}-sivuston linkeistä on kumppanilinkkejä. Kun klikkaat näitä linkkejä ja teet varauksen tai ostoksen, saatamme saada pienen komission ilman lisäkustannuksia sinulle. Kumppanuussuhteet eivät vaikuta toimituksellisiin suosituksiimme. Linkitämme vain palveluihin, joiden uskomme tuottavan aitoa arvoa.`,
+    s3Title: '3. Mainoslinkit ja yhteistyökumppanit',
+    s3P1: (siteName) => `Osa ${siteName}-sivuston linkeistä on mainoslinkkejä. Kun klikkaat näitä linkkejä ja teet varauksen tai ostoksen, saatamme saada pienen komission ilman lisäkustannuksia sinulle. Kumppanuussuhteet eivät vaikuta toimituksellisiin suosituksiimme. Linkitämme vain palveluihin, joiden uskomme tuottavan aitoa arvoa.`,
     s4Title: '4. Mainokset ja kumppanipaikat',
     s4Body: (siteName) => (
       <>
@@ -210,7 +210,7 @@ const COPY: Record<Lang, Omit<TermsCopy, 's2Body' | 's3P2'>> = {
   de: {
     kicker: 'Rechtliches',
     h1: 'Nutzungsbedingungen',
-    lastUpdated: 'Zuletzt aktualisiert: Oktober 2026 · Betrieben von LaPeso Oy',
+    lastUpdated: 'Zuletzt aktualisiert: Januar 2027 · Betrieben von LaPeso Oy',
     s1Title: '1. Über diese Website',
     s1P1: (siteName, siteUrl) => (
       <>
@@ -221,8 +221,8 @@ const COPY: Record<Lang, Omit<TermsCopy, 's2Body' | 's3P2'>> = {
     ),
     s1P2: 'Mit dem Zugriff auf bzw. der Nutzung dieser Website erklären Sie sich mit diesen Bedingungen einverstanden. Sind Sie damit nicht einverstanden, stellen Sie die Nutzung bitte ein.',
     s2Title: '2. Richtigkeit der Informationen',
-    s3Title: '3. Partnerlinks und Kooperationen',
-    s3P1: (siteName) => `Einige Links auf ${siteName} sind Partnerlinks. Wenn Sie über diese Links eine Buchung oder einen Kauf tätigen, erhalten wir ggf. eine kleine Provision, für Sie ohne zusätzliche Kosten. Partnerschaften beeinflussen unsere redaktionellen Empfehlungen nicht. Wir verlinken ausschließlich Dienste, die wir für sinnvoll halten.`,
+    s3Title: '3. Werbelinks und Kooperationen',
+    s3P1: (siteName) => `Einige Links auf ${siteName} sind Werbelinks. Wenn Sie über diese Links eine Buchung oder einen Kauf tätigen, erhalten wir ggf. eine kleine Provision, für Sie ohne zusätzliche Kosten. Partnerschaften beeinflussen unsere redaktionellen Empfehlungen nicht. Wir verlinken ausschließlich Dienste, die wir für sinnvoll halten.`,
     s4Title: '4. Anzeigen und Partnerplatzierungen',
     s4Body: (siteName) => (
       <>
@@ -277,7 +277,7 @@ const COPY: Record<Lang, Omit<TermsCopy, 's2Body' | 's3P2'>> = {
   ja: {
     kicker: '法的情報',
     h1: '利用規約',
-    lastUpdated: '最終更新：2026年10月 · 運営：LaPeso Oy',
+    lastUpdated: '最終更新：2027年1月 · 運営：LaPeso Oy',
     s1Title: '1. 本サイトについて',
     s1P1: (siteName, siteUrl) => (
       <>
@@ -287,8 +287,8 @@ const COPY: Record<Lang, Omit<TermsCopy, 's2Body' | 's3P2'>> = {
     ),
     s1P2: '本ウェブサイトをご利用いただくには、本規約に同意していただく必要があります。同意いただけない場合は、ご利用をお控えください。',
     s2Title: '2. 情報の正確性',
-    s3Title: '3. アフィリエイトリンクとパートナーシップ',
-    s3P1: (siteName) => `${siteName} のリンクの一部はアフィリエイトリンクです。これらのリンクからご予約・ご購入された場合、お客様には追加費用なく、当サイトが少額の紹介料を受け取ることがあります。アフィリエイト関係は編集上の推奨に影響しません。本当に価値があると判断したサービスのみご紹介しています。`,
+    s3Title: '3. 広告リンクとパートナーシップ',
+    s3P1: (siteName) => `${siteName} のリンクの一部は広告リンクです。これらのリンクからご予約・ご購入された場合、お客様には追加費用なく、当サイトが少額の紹介料を受け取ることがあります。アフィリエイト関係は編集上の推奨に影響しません。本当に価値があると判断したサービスのみご紹介しています。`,
     s4Title: '4. 広告とパートナー掲載',
     s4Body: (siteName) => (
       <>
@@ -337,8 +337,8 @@ const COPY: Record<Lang, Omit<TermsCopy, 's2Body' | 's3P2'>> = {
   },
   es: {
     kicker: 'Legal',
-    h1: 'Condiciones de uso',
-    lastUpdated: 'Última actualización: octubre de 2026 · Operado por LaPeso Oy',
+    h1: 'Términos de Uso',
+    lastUpdated: 'Última actualización: enero de 2027 · Operado por LaPeso Oy',
     s1Title: '1. Sobre este sitio',
     s1P1: (siteName, siteUrl) => (
       <>
@@ -349,8 +349,8 @@ const COPY: Record<Lang, Omit<TermsCopy, 's2Body' | 's3P2'>> = {
     ),
     s1P2: 'Al acceder o utilizar este sitio web, usted acepta estos términos. Si no está de acuerdo, deje de utilizar el sitio.',
     s2Title: '2. Exactitud de la información',
-    s3Title: '3. Enlaces de afiliados y colaboraciones',
-    s3P1: (siteName) => `Algunos enlaces de ${siteName} son enlaces de afiliados. Cuando hace clic en estos enlaces y realiza una reserva o compra, podemos recibir una pequeña comisión sin costo adicional para usted. Las relaciones de afiliación no influyen en nuestras recomendaciones editoriales. Solo enlazamos a servicios que consideramos que aportan valor real.`,
+    s3Title: '3. Enlaces publicitarios y colaboraciones',
+    s3P1: (siteName) => `Algunos enlaces de ${siteName} son enlaces publicitarios. Cuando hace clic en estos enlaces y realiza una reserva o compra, podemos recibir una pequeña comisión sin costo adicional para usted. Las relaciones de afiliación no influyen en nuestras recomendaciones editoriales. Solo enlazamos a servicios que consideramos que aportan valor real.`,
     s4Title: '4. Anuncios y espacios de colaboradores',
     s4Body: (siteName) => (
       <>
@@ -407,8 +407,8 @@ const COPY: Record<Lang, Omit<TermsCopy, 's2Body' | 's3P2'>> = {
   },
   'pt-BR': {
     kicker: 'Aspectos legais',
-    h1: 'Termos de uso',
-    lastUpdated: 'Última atualização: outubro de 2026 · Operado pela LaPeso Oy',
+    h1: 'Termos de Uso',
+    lastUpdated: 'Última atualização: janeiro de 2027 · Operado pela LaPeso Oy',
     s1Title: '1. Sobre este site',
     s1P1: (siteName, siteUrl) => (
       <>
@@ -419,8 +419,8 @@ const COPY: Record<Lang, Omit<TermsCopy, 's2Body' | 's3P2'>> = {
     ),
     s1P2: 'Ao acessar ou usar este site, você concorda com estes termos. Se não concordar, interrompa o uso do site.',
     s2Title: '2. Precisão das informações',
-    s3Title: '3. Links de afiliados e parcerias',
-    s3P1: (siteName) => `Alguns links em ${siteName} são links de afiliados. Quando você clica nesses links e faz uma reserva ou compra, podemos receber uma pequena comissão, sem custo adicional para você. As relações de afiliação não influenciam nossas recomendações editoriais. Só indicamos serviços que acreditamos oferecer valor genuíno.`,
+    s3Title: '3. Links publicitários e parcerias',
+    s3P1: (siteName) => `Alguns links em ${siteName} são links publicitários. Quando você clica nesses links e faz uma reserva ou compra, podemos receber uma pequena comissão, sem custo adicional para você. As relações de afiliação não influenciam nossas recomendações editoriais. Só indicamos serviços que acreditamos oferecer valor genuíno.`,
     s4Title: '4. Anúncios e espaços de parceiros',
     s4Body: (siteName) => (
       <>
@@ -477,8 +477,8 @@ const COPY: Record<Lang, Omit<TermsCopy, 's2Body' | 's3P2'>> = {
   },
   'zh-CN': {
     kicker: '法律信息',
-    h1: '使用条款',
-    lastUpdated: '最后更新：2026年10月 · 运营方：LaPeso Oy',
+    h1: '服务条款',
+    lastUpdated: '最后更新：2027年1月 · 运营方：LaPeso Oy',
     s1Title: '1. 关于本网站',
     s1P1: (siteName, siteUrl) => (
       <>
@@ -488,8 +488,8 @@ const COPY: Record<Lang, Omit<TermsCopy, 's2Body' | 's3P2'>> = {
     ),
     s1P2: '访问或使用本网站，即表示您同意本条款。如果您不同意，请停止使用本网站。',
     s2Title: '2. 信息准确性',
-    s3Title: '3. 联盟链接与合作',
-    s3P1: (siteName) => `${siteName} 上的某些链接是联盟链接。当您点击这些链接并完成预订或购买时，我们可能会获得一笔少量佣金，而您无需承担额外费用。联盟合作不会影响我们的编辑推荐。我们只链接我们认为真正具有价值的服务。`,
+    s3Title: '3. 广告链接与合作',
+    s3P1: (siteName) => `${siteName} 上的某些链接是广告链接。当您点击这些链接并完成预订或购买时，我们可能会获得一笔少量佣金，而您无需承担额外费用。联盟合作不会影响我们的编辑推荐。我们只链接我们认为真正具有价值的服务。`,
     s4Title: '4. 广告与合作伙伴展示位',
     s4Body: (siteName) => (
       <>
@@ -538,8 +538,8 @@ const COPY: Record<Lang, Omit<TermsCopy, 's2Body' | 's3P2'>> = {
   },
   ko: {
     kicker: '법적 고지',
-    h1: '이용 약관',
-    lastUpdated: '최종 업데이트: 2026년 10월 · LaPeso Oy 운영',
+    h1: '이용약관',
+    lastUpdated: '최종 업데이트: 2027년 1월 · LaPeso Oy 운영',
     s1Title: '1. 본 사이트 소개',
     s1P1: (siteName, siteUrl) => (
       <>
@@ -550,8 +550,8 @@ const COPY: Record<Lang, Omit<TermsCopy, 's2Body' | 's3P2'>> = {
     ),
     s1P2: '본 웹사이트에 접속하거나 이용하시는 것은 본 약관에 동의하시는 것입니다. 동의하지 않으시면 사이트 이용을 중단해 주십시오.',
     s2Title: '2. 정보의 정확성',
-    s3Title: '3. 제휴 링크 및 파트너십',
-    s3P1: (siteName) => `${siteName}의 일부 링크는 제휴 링크입니다. 이러한 링크를 클릭하시고 예약 또는 구매를 하시면 귀하께 추가 비용 없이 당사가 소액의 수수료를 받을 수 있습니다. 제휴 관계는 당사의 편집 추천에 영향을 미치지 않습니다. 당사는 진정한 가치를 제공한다고 믿는 서비스에만 링크합니다.`,
+    s3Title: '3. 광고 링크 및 파트너십',
+    s3P1: (siteName) => `${siteName}의 일부 링크는 광고 링크입니다. 이러한 링크를 클릭하시고 예약 또는 구매를 하시면 귀하께 추가 비용 없이 당사가 소액의 수수료를 받을 수 있습니다. 제휴 관계는 당사의 편집 추천에 영향을 미치지 않습니다. 당사는 진정한 가치를 제공한다고 믿는 서비스에만 링크합니다.`,
     s4Title: '4. 광고 및 파트너 게재',
     s4Body: (siteName) => (
       <>
@@ -607,8 +607,8 @@ const COPY: Record<Lang, Omit<TermsCopy, 's2Body' | 's3P2'>> = {
   },
   fr: {
     kicker: 'Mentions légales',
-    h1: "Conditions d'utilisation",
-    lastUpdated: 'Dernière mise à jour : octobre 2026 · Exploité par LaPeso Oy',
+    h1: 'Conditions d\'Utilisation',
+    lastUpdated: 'Dernière mise à jour : janvier 2027 · Exploité par LaPeso Oy',
     s1Title: '1. À propos de ce site',
     s1P1: (siteName, siteUrl) => (
       <>
@@ -620,8 +620,8 @@ const COPY: Record<Lang, Omit<TermsCopy, 's2Body' | 's3P2'>> = {
     ),
     s1P2: 'En accédant à ce site ou en l\'utilisant, vous acceptez ces conditions. Si vous n\'acceptez pas, veuillez cesser d\'utiliser le site.',
     s2Title: '2. Exactitude des informations',
-    s3Title: '3. Liens d\'affiliation et partenariats',
-    s3P1: (siteName) => `Certains liens sur ${siteName} sont des liens d'affiliation. Lorsque vous cliquez sur ces liens et effectuez une réservation ou un achat, nous pouvons percevoir une petite commission sans coût supplémentaire pour vous. Les relations d'affiliation n'influencent pas nos recommandations éditoriales. Nous ne créons des liens que vers des services dont nous estimons qu'ils apportent une réelle valeur.`,
+    s3Title: '3. Liens publicitaires et partenariats',
+    s3P1: (siteName) => `Certains liens sur ${siteName} sont des liens publicitaires. Lorsque vous cliquez sur ces liens et effectuez une réservation ou un achat, nous pouvons percevoir une petite commission sans coût supplémentaire pour vous. Les relations d'affiliation n'influencent pas nos recommandations éditoriales. Nous ne créons des liens que vers des services dont nous estimons qu'ils apportent une réelle valeur.`,
     s4Title: '4. Publicités et emplacements partenaires',
     s4Body: (siteName) => (
       <>
@@ -678,8 +678,8 @@ const COPY: Record<Lang, Omit<TermsCopy, 's2Body' | 's3P2'>> = {
   },
   it: {
     kicker: 'Note legali',
-    h1: 'Termini di utilizzo',
-    lastUpdated: 'Ultimo aggiornamento: ottobre 2026 · Gestito da LaPeso Oy',
+    h1: 'Termini di Utilizzo',
+    lastUpdated: 'Ultimo aggiornamento: gennaio 2027 · Gestito da LaPeso Oy',
     s1Title: '1. Informazioni su questo sito',
     s1P1: (siteName, siteUrl) => (
       <>
@@ -690,8 +690,8 @@ const COPY: Record<Lang, Omit<TermsCopy, 's2Body' | 's3P2'>> = {
     ),
     s1P2: 'Accedendo o utilizzando il presente sito web, Lei accetta i presenti termini. Se non accetta, La preghiamo di interrompere l\'uso del sito.',
     s2Title: '2. Accuratezza delle informazioni',
-    s3Title: '3. Link di affiliazione e partnership',
-    s3P1: (siteName) => `Alcuni link su ${siteName} sono link di affiliazione. Quando Lei clicca su questi link ed effettua una prenotazione o un acquisto, potremmo ricevere una piccola commissione senza costi aggiuntivi. I rapporti di affiliazione non influenzano le nostre raccomandazioni editoriali. Inseriamo link solo verso servizi che riteniamo offrano un valore reale.`,
+    s3Title: '3. Link pubblicitari e partnership',
+    s3P1: (siteName) => `Alcuni link su ${siteName} sono link pubblicitari. Quando Lei clicca su questi link ed effettua una prenotazione o un acquisto, potremmo ricevere una piccola commissione senza costi aggiuntivi. I rapporti di affiliazione non influenzano le nostre raccomandazioni editoriali. Inseriamo link solo verso servizi che riteniamo offrano un valore reale.`,
     s4Title: '4. Annunci e spazi dei partner',
     s4Body: (siteName) => (
       <>
@@ -749,7 +749,7 @@ const COPY: Record<Lang, Omit<TermsCopy, 's2Body' | 's3P2'>> = {
   nl: {
     kicker: 'Juridisch',
     h1: 'Gebruiksvoorwaarden',
-    lastUpdated: 'Laatst bijgewerkt: oktober 2026 · Beheerd door LaPeso Oy',
+    lastUpdated: 'Laatst bijgewerkt: januari 2027 · Beheerd door LaPeso Oy',
     s1Title: '1. Over deze site',
     s1P1: (siteName, siteUrl) => (
       <>
@@ -760,8 +760,8 @@ const COPY: Record<Lang, Omit<TermsCopy, 's2Body' | 's3P2'>> = {
     ),
     s1P2: 'Door deze website te bezoeken of te gebruiken, gaat u akkoord met deze voorwaarden. Als u niet akkoord gaat, dient u het gebruik van de site te staken.',
     s2Title: '2. Juistheid van informatie',
-    s3Title: '3. Affiliatelinks en partnerschappen',
-    s3P1: (siteName) => `Sommige links op ${siteName} zijn affiliatelinks. Wanneer u op deze links klikt en een boeking of aankoop doet, kunnen wij een kleine commissie ontvangen zonder extra kosten voor u. Affiliaterelaties beïnvloeden onze redactionele aanbevelingen niet. Wij linken alleen naar diensten waarvan wij denken dat zij echte waarde bieden.`,
+    s3Title: '3. Advertentielinks en partnerschappen',
+    s3P1: (siteName) => `Sommige links op ${siteName} zijn advertentielinks. Wanneer u op deze links klikt en een boeking of aankoop doet, kunnen wij een kleine commissie ontvangen zonder extra kosten voor u. Affiliaterelaties beïnvloeden onze redactionele aanbevelingen niet. Wij linken alleen naar diensten waarvan wij denken dat zij echte waarde bieden.`,
     s4Title: '4. Advertenties en partnerplaatsingen',
     s4Body: (siteName) => (
       <>
@@ -819,7 +819,7 @@ const COPY: Record<Lang, Omit<TermsCopy, 's2Body' | 's3P2'>> = {
   sv: {
     kicker: 'Juridik',
     h1: 'Användarvillkor',
-    lastUpdated: 'Senast uppdaterad: oktober 2026 · Drivs av LaPeso Oy',
+    lastUpdated: 'Senast uppdaterad: januari 2027 · Drivs av LaPeso Oy',
     s1Title: '1. Om denna webbplats',
     s1P1: (siteName, siteUrl) => (
       <>
@@ -830,8 +830,8 @@ const COPY: Record<Lang, Omit<TermsCopy, 's2Body' | 's3P2'>> = {
     ),
     s1P2: 'Genom att öppna eller använda denna webbplats godkänner du dessa villkor. Om du inte godkänner dem, vänligen sluta använda webbplatsen.',
     s2Title: '2. Informationens korrekthet',
-    s3Title: '3. Affiliatelänkar och samarbeten',
-    s3P1: (siteName) => `Vissa länkar på ${siteName} är affiliatelänkar. När du klickar på dessa länkar och gör en bokning eller ett köp kan vi få en liten provision utan extra kostnad för dig. Affiliaterelationer påverkar inte våra redaktionella rekommendationer. Vi länkar endast till tjänster vi tror ger genuint värde.`,
+    s3Title: '3. Annonslänkar och samarbeten',
+    s3P1: (siteName) => `Vissa länkar på ${siteName} är annonslänkar. När du klickar på dessa länkar och gör en bokning eller ett köp kan vi få en liten provision utan extra kostnad för dig. Affiliaterelationer påverkar inte våra redaktionella rekommendationer. Vi länkar endast till tjänster vi tror ger genuint värde.`,
     s4Title: '4. Annonser och partnerplaceringar',
     s4Body: (siteName) => (
       <>
@@ -1334,7 +1334,7 @@ const JOBS_OVERRIDES: Record<Lang, Partial<TermsCopy>> = {
     s2Body: "Job listings are written by employers or collected from public sources, and candidate profiles are written by the job seekers themselves. We check listings before publication and remove content that breaks the law or these terms, but we do not verify every statement. Confirm the details with the employer or the candidate before you act on them.",
     s3Title: "3. External links and partners",
     s3P1: (siteName) => `${siteName} links to employers' own sites, to Työmarkkinatori, EURES and other services we do not control, and applications are often completed there. We are not responsible for the content, availability or terms of those sites.`,
-    s3P2: "Some links on the guide pages (moving, working conditions, transport) are affiliate links and are marked as such; a job listing or a candidate profile never is. A commission never changes what we recommend.",
+    s3P2: "Some links on the guide pages (moving, working conditions, transport) are advertising links and are marked as such. A job listing or a candidate profile is never an advertising link. If you book or buy through an advertising link, we may receive a commission, and your price stays the same. A commission never changes what we recommend.",
     s4Title: "4. Paid services",
     s4Body: (siteName) => `Employers can buy listing tiers and packs of contact reveals. Prices, what each purchase includes, refunds and the moderation timetable are set out in the addendum below (A1–A5 and A10). Job seekers never pay ${siteName} anything.`,
     s5Title: "5. Not an employment agency, not a party",
@@ -1347,7 +1347,7 @@ const JOBS_OVERRIDES: Record<Lang, Partial<TermsCopy>> = {
     s2Body: "Työpaikkailmoitukset kirjoittavat työnantajat tai ne on koottu julkisista lähteistä, ja hakijaprofiilit kirjoittavat työnhakijat itse. Tarkistamme ilmoitukset ennen julkaisua ja poistamme lakia tai näitä ehtoja rikkovan sisällön, mutta emme tarkista jokaista väitettä. Varmista tiedot työnantajalta tai hakijalta ennen kuin toimit niiden perusteella.",
     s3Title: "3. Ulkoiset linkit ja kumppanit",
     s3P1: (siteName) => `${siteName} linkittää työnantajien omille sivuille, Työmarkkinatoriin, EURESiin ja muihin palveluihin, joita emme hallitse, ja hakemus tehdään usein siellä. Emme vastaa näiden sivustojen sisällöstä, saatavuudesta tai ehdoista.`,
-    s3P2: "Osa opassivujen (muutto, työehdot, liikkuminen) linkeistä on kumppanilinkkejä, ja ne on merkitty; työpaikkailmoitus tai hakijaprofiili ei koskaan ole. Komissio ei vaikuta siihen, mitä suosittelemme.",
+    s3P2: "Osa opassivujen (muutto, työehdot, liikkuminen) linkeistä on mainoslinkkejä, ja ne on merkitty. Työpaikkailmoitus tai hakijaprofiili ei ole koskaan mainoslinkki. Jos varaat tai ostat mainoslinkin kautta, voimme saada palkkion, eikä sinun hintasi muutu. Palkkio ei vaikuta siihen, mitä suosittelemme.",
     s4Title: "4. Maksulliset palvelut",
     s4Body: (siteName) => `Työnantajat voivat ostaa ilmoitustasoja ja yhteystietojen avauspaketteja. Hinnat, ostoksen sisältö, palautukset ja moderoinnin aikataulu on kirjattu alla olevaan lisäosaan (A1–A5 ja A10). Työnhakija ei maksa ${siteName}-palvelulle koskaan mitään.`,
     s5Title: "5. Emme ole työnvälittäjä emmekä osapuoli",
@@ -1360,7 +1360,7 @@ const JOBS_OVERRIDES: Record<Lang, Partial<TermsCopy>> = {
     s2Body: "Stellenanzeigen werden von Arbeitgebern verfasst oder aus öffentlichen Quellen gesammelt, Kandidatenprofile von den Arbeitsuchenden selbst. Wir prüfen Anzeigen vor der Veröffentlichung und entfernen Inhalte, die gegen das Gesetz oder diese Bedingungen verstoßen, überprüfen aber nicht jede Angabe. Bestätigen Sie die Details beim Arbeitgeber oder Kandidaten, bevor Sie darauf vertrauen.",
     s3Title: "3. Externe Links und Partner",
     s3P1: (siteName) => `${siteName} verlinkt auf eigene Seiten der Arbeitgeber, auf Työmarkkinatori, EURES und andere Dienste, die wir nicht kontrollieren; Bewerbungen werden oft dort abgeschlossen. Für Inhalt, Verfügbarkeit oder Bedingungen dieser Seiten sind wir nicht verantwortlich.`,
-    s3P2: "Einige Links auf den Ratgeberseiten (Umzug, Arbeitsbedingungen, Verkehr) sind Affiliate-Links und als solche gekennzeichnet; eine Stellenanzeige oder ein Kandidatenprofil nie. Eine Provision ändert nie, was wir empfehlen.",
+    s3P2: "Einige Links auf den Ratgeberseiten (Umzug, Arbeitsbedingungen, Verkehr) sind Werbelinks und als solche gekennzeichnet. Eine Stellenanzeige oder ein Kandidatenprofil ist nie ein Werbelink. Wenn Sie über einen Werbelink buchen oder kaufen, erhalten wir möglicherweise eine Provision. Ihr Preis ändert sich dadurch nicht. Eine Provision ändert nie, was wir empfehlen.",
     s4Title: "4. Kostenpflichtige Leistungen",
     s4Body: (siteName) => `Arbeitgeber können Anzeigenstufen und Pakete mit Kontaktfreischaltungen kaufen. Preise, Leistungsumfang, Erstattungen und der Moderationszeitplan stehen im Zusatz unten (A1–A5 und A10). Arbeitsuchende zahlen ${siteName} nie etwas.`,
     s5Title: "5. Keine Arbeitsvermittlung, keine Vertragspartei",
@@ -1373,7 +1373,7 @@ const JOBS_OVERRIDES: Record<Lang, Partial<TermsCopy>> = {
     s2Body: "求人は雇用主が作成するか公的情報源から集めたもので、候補者プロフィールは求職者自身が作成します。求人は掲載前に確認し、法律や本規約に反する内容は削除しますが、すべての記載を検証するものではありません。行動する前に、雇用主または候補者に詳細を確認してください。",
     s3Title: "3. 外部リンクとパートナー",
     s3P1: (siteName) => `${siteName} は雇用主のサイト、Työmarkkinatori、EURES など当社が管理しないサービスへリンクしており、応募はそこで完結することが多くあります。これらのサイトの内容、可用性、条件について当社は責任を負いません。`,
-    s3P2: "ガイドページ（移住、労働条件、交通）の一部のリンクはアフィリエイトリンクであり、その旨を表示しています。求人や候補者プロフィールがアフィリエイトになることはありません。手数料が当社の推奨を変えることはありません。",
+    s3P2: "ガイドページ（移住、労働条件、交通）の一部のリンクは広告リンクであり、その旨を表示しています。求人情報や候補者プロフィールが広告リンクになることはありません。広告リンクからご予約・ご購入いただくと、当社が手数料を受け取る場合がありますが、お客様の料金は変わりません。手数料が当社の推奨を変えることはありません。",
     s4Title: "4. 有料サービス",
     s4Body: (siteName) => `雇用主は掲載プランと連絡先開示パックを購入できます。料金、内容、返金、審査の時間は下記の付則（A1〜A5 および A10）に定めます。求職者が ${siteName} に支払うことはありません。`,
     s5Title: "5. 職業紹介事業者でも当事者でもありません",
@@ -1386,7 +1386,7 @@ const JOBS_OVERRIDES: Record<Lang, Partial<TermsCopy>> = {
     s2Body: "Las ofertas de empleo las redactan los empleadores o se recopilan de fuentes públicas, y los perfiles los escriben los propios candidatos. Revisamos las ofertas antes de publicarlas y retiramos el contenido que infrinja la ley o estos términos, pero no verificamos cada afirmación. Confirme los detalles con el empleador o el candidato antes de actuar.",
     s3Title: "3. Enlaces externos y socios",
     s3P1: (siteName) => `${siteName} enlaza a los sitios de los empleadores, a Työmarkkinatori, EURES y otros servicios que no controlamos, y la solicitud suele completarse allí. No respondemos del contenido, la disponibilidad ni las condiciones de esos sitios.`,
-    s3P2: "Algunos enlaces de las guías (mudanza, condiciones laborales, transporte) son enlaces de afiliación y están marcados; una oferta de empleo o un perfil de candidato nunca lo es. Una comisión nunca cambia lo que recomendamos.",
+    s3P2: "Algunos enlaces de las guías (mudanza, condiciones laborales, transporte) son enlaces publicitarios y están marcados; una oferta de empleo o un perfil de candidato nunca lo es. Si reserva o compra a través de ellos, podemos recibir una comisión y su precio no cambia. Una comisión nunca cambia lo que recomendamos.",
     s4Title: "4. Servicios de pago",
     s4Body: (siteName) => `Los empleadores pueden comprar niveles de publicación y packs de desbloqueo de contactos. Los precios, el contenido de cada compra, los reembolsos y los plazos de moderación figuran en el anexo (A1–A5 y A10). Los candidatos nunca pagan nada a ${siteName}.`,
     s5Title: "5. Ni agencia de colocación ni parte",
@@ -1399,7 +1399,7 @@ const JOBS_OVERRIDES: Record<Lang, Partial<TermsCopy>> = {
     s2Body: "As vagas são escritas pelos empregadores ou reunidas de fontes públicas, e os perfis são escritos pelos próprios candidatos. Revisamos as vagas antes da publicação e removemos conteúdo que viole a lei ou estes termos, mas não verificamos cada afirmação. Confirme os detalhes com o empregador ou o candidato antes de agir.",
     s3Title: "3. Links externos e parceiros",
     s3P1: (siteName) => `O ${siteName} tem links para os sites dos empregadores, para o Työmarkkinatori, o EURES e outros serviços que não controlamos, e a candidatura costuma ser concluída neles. Não nos responsabilizamos pelo conteúdo, pela disponibilidade nem pelas condições desses sites.`,
-    s3P2: "Alguns links das páginas de guia (mudança, condições de trabalho, transporte) são links de afiliado e estão identificados; uma vaga ou um perfil de candidato nunca é. Uma comissão nunca muda o que recomendamos.",
+    s3P2: "Alguns links das páginas de guia (mudança, condições de trabalho, transporte) são links publicitários e estão identificados; uma vaga ou um perfil de candidato nunca é. Se você reservar ou comprar por eles, podemos receber uma comissão, e o seu preço não muda. Uma comissão nunca muda o que recomendamos.",
     s4Title: "4. Serviços pagos",
     s4Body: (siteName) => `Empregadores podem comprar níveis de anúncio e pacotes de liberação de contatos. Preços, conteúdo de cada compra, reembolsos e prazos de moderação estão no adendo abaixo (A1–A5 e A10). Candidatos nunca pagam nada ao ${siteName}.`,
     s5Title: "5. Nem agência de recrutamento nem parte",
@@ -1412,7 +1412,7 @@ const JOBS_OVERRIDES: Record<Lang, Partial<TermsCopy>> = {
     s2Body: "招聘信息由雇主撰写或从公开来源汇集，候选人档案由求职者本人撰写。我们在发布前审核招聘信息并删除违法或违反本条款的内容，但不核实每一项陈述。采取行动前，请向雇主或候选人确认详情。",
     s3Title: "3. 外部链接与合作伙伴",
     s3P1: (siteName) => `${siteName} 链接至雇主自有网站、Työmarkkinatori、EURES 及其他我们无法控制的服务，申请通常在那里完成。我们对这些网站的内容、可用性或条款不承担责任。`,
-    s3P2: "指南页面（移居、劳动条件、交通）上的部分链接为联盟链接并已标明；招聘信息或候选人档案绝不会是联盟链接。佣金不会改变我们的推荐。",
+    s3P2: "指南页面（移居、劳动条件、交通）上的部分链接为广告链接并已标明；招聘信息或候选人档案绝不会是广告链接。如果您通过这些链接预订或购买，我们可能会获得佣金，您支付的价格不变。佣金不会改变我们的推荐。",
     s4Title: "4. 付费服务",
     s4Body: (siteName) => `雇主可购买发布档次和联系方式解锁套餐。价格、每项购买包含的内容、退款和审核时限见下方附则（A1–A5 和 A10）。求职者无需向 ${siteName} 支付任何费用。`,
     s5Title: "5. 非职业介绍机构，非任何一方",
@@ -1425,7 +1425,7 @@ const JOBS_OVERRIDES: Record<Lang, Partial<TermsCopy>> = {
     s2Body: "채용 공고는 고용주가 작성하거나 공개 출처에서 수집하며, 후보자 프로필은 구직자 본인이 작성합니다. 공고는 게시 전에 검토하고 법이나 본 약관에 어긋나는 내용은 삭제하지만, 모든 기재 사항을 검증하지는 않습니다. 행동하기 전에 고용주나 후보자에게 세부 사항을 확인하십시오.",
     s3Title: "3. 외부 링크와 파트너",
     s3P1: (siteName) => `${siteName}는 고용주 자체 사이트, Työmarkkinatori, EURES 등 당사가 통제하지 않는 서비스로 연결되며, 지원은 대개 그곳에서 완료됩니다. 해당 사이트의 내용, 이용 가능성, 조건에 대해 당사는 책임지지 않습니다.`,
-    s3P2: "가이드 페이지(이주, 근로 조건, 교통)의 일부 링크는 제휴 링크이며 표시되어 있습니다. 채용 공고나 후보자 프로필은 결코 제휴 링크가 아닙니다. 수수료가 당사의 추천을 바꾸지 않습니다.",
+    s3P2: "가이드 페이지(이주, 근로 조건, 교통)의 일부 링크는 광고 링크이며 표시되어 있습니다. 채용 공고나 후보자 프로필은 결코 광고 링크가 아닙니다. 이 링크를 통해 예약하거나 구매하시면 당사가 수수료를 받을 수 있으며, 고객님이 내시는 가격은 같습니다. 수수료가 당사의 추천을 바꾸지 않습니다.",
     s4Title: "4. 유료 서비스",
     s4Body: (siteName) => `고용주는 공고 등급과 연락처 열람 패키지를 구매할 수 있습니다. 가격, 구매 내용, 환불, 검수 일정은 아래 부칙(A1–A5, A10)에 정해져 있습니다. 구직자는 ${siteName}에 어떤 비용도 지불하지 않습니다.`,
     s5Title: "5. 직업소개 기관도, 당사자도 아닙니다",
@@ -1438,7 +1438,7 @@ const JOBS_OVERRIDES: Record<Lang, Partial<TermsCopy>> = {
     s2Body: "Les offres d'emploi sont rédigées par les employeurs ou collectées auprès de sources publiques, et les profils par les candidats eux-mêmes. Nous vérifions les annonces avant publication et retirons tout contenu contraire à la loi ou aux présentes conditions, sans vérifier chaque affirmation. Confirmez les détails auprès de l'employeur ou du candidat avant d'agir.",
     s3Title: "3. Liens externes et partenaires",
     s3P1: (siteName) => `${siteName} renvoie vers les sites des employeurs, vers Työmarkkinatori, EURES et d'autres services que nous ne contrôlons pas, où la candidature est souvent finalisée. Nous ne répondons ni du contenu, ni de la disponibilité, ni des conditions de ces sites.`,
-    s3P2: "Certains liens des pages guides (installation, conditions de travail, transports) sont des liens d'affiliation et sont signalés comme tels ; une offre d'emploi ou un profil de candidat ne l'est jamais. Une commission ne change jamais ce que nous recommandons.",
+    s3P2: "Certains liens des pages guides (installation, conditions de travail, transports) sont des liens publicitaires et sont signalés comme tels. Une offre d'emploi ou un profil de candidat n'est jamais un lien publicitaire. Si vous réservez ou achetez par un lien publicitaire, nous pouvons percevoir une commission, et votre prix reste le même. Une commission ne change jamais ce que nous recommandons.",
     s4Title: "4. Services payants",
     s4Body: (siteName) => `Les employeurs peuvent acheter des niveaux d'annonce et des packs de déblocage de coordonnées. Les prix, le contenu de chaque achat, les remboursements et les délais de modération figurent dans l'annexe ci-dessous (A1–A5 et A10). Les candidats ne paient jamais rien à ${siteName}.`,
     s5Title: "5. Ni agence de placement, ni partie",
@@ -1451,7 +1451,7 @@ const JOBS_OVERRIDES: Record<Lang, Partial<TermsCopy>> = {
     s2Body: "Gli annunci di lavoro sono scritti dai datori di lavoro o raccolti da fonti pubbliche, i profili dai candidati stessi. Controlliamo gli annunci prima della pubblicazione e rimuoviamo i contenuti contrari alla legge o a queste condizioni, ma non verifichiamo ogni affermazione. Confermi i dettagli con il datore di lavoro o il candidato prima di agire.",
     s3Title: "3. Link esterni e partner",
     s3P1: (siteName) => `${siteName} rimanda ai siti dei datori di lavoro, a Työmarkkinatori, EURES e ad altri servizi che non controlliamo, dove spesso si completa la candidatura. Non rispondiamo del contenuto, della disponibilità o delle condizioni di tali siti.`,
-    s3P2: "Alcuni link delle pagine guida (trasferimento, condizioni di lavoro, trasporti) sono link di affiliazione e sono segnalati; un annuncio di lavoro o un profilo di candidato non lo è mai. Una commissione non cambia mai ciò che consigliamo.",
+    s3P2: "Alcuni link delle pagine guida (trasferimento, condizioni di lavoro, trasporti) sono link pubblicitari e sono segnalati. Un annuncio di lavoro o un profilo di candidato non è mai un link pubblicitario. Se prenota o acquista tramite un link pubblicitario, possiamo ricevere una commissione e il Suo prezzo resta lo stesso. Una commissione non cambia mai ciò che consigliamo.",
     s4Title: "4. Servizi a pagamento",
     s4Body: (siteName) => `I datori di lavoro possono acquistare livelli di annuncio e pacchetti di sblocco dei recapiti. Prezzi, contenuto di ogni acquisto, rimborsi e tempi di moderazione sono indicati nell'appendice sottostante (A1–A5 e A10). I candidati non pagano mai nulla a ${siteName}.`,
     s5Title: "5. Né agenzia per il lavoro né parte",
@@ -1464,7 +1464,7 @@ const JOBS_OVERRIDES: Record<Lang, Partial<TermsCopy>> = {
     s2Body: "Vacatures worden door werkgevers geschreven of uit openbare bronnen verzameld, profielen door de werkzoekenden zelf. Wij controleren vacatures vóór publicatie en verwijderen inhoud die in strijd is met de wet of deze voorwaarden, maar wij verifiëren niet elke bewering. Bevestig de details bij de werkgever of de kandidaat voordat u ernaar handelt.",
     s3Title: "3. Externe links en partners",
     s3P1: (siteName) => `${siteName} linkt naar de eigen sites van werkgevers, naar Työmarkkinatori, EURES en andere diensten die wij niet beheren, en de sollicitatie wordt vaak daar afgerond. Wij zijn niet verantwoordelijk voor de inhoud, beschikbaarheid of voorwaarden van die sites.`,
-    s3P2: "Sommige links op de gidspagina's (verhuizen, arbeidsvoorwaarden, vervoer) zijn affiliatelinks en zijn als zodanig gemarkeerd; een vacature of een kandidaatprofiel nooit. Een commissie verandert nooit wat wij aanbevelen.",
+    s3P2: "Sommige links op de gidspagina's (verhuizen, arbeidsvoorwaarden, vervoer) zijn advertentielinks en zijn als zodanig gemarkeerd. Een vacature of een kandidaatprofiel is nooit een advertentielink. Als u via een advertentielink boekt of koopt, kunnen wij een commissie ontvangen. Uw prijs blijft hetzelfde. Een commissie verandert nooit wat wij aanbevelen.",
     s4Title: "4. Betaalde diensten",
     s4Body: (siteName) => `Werkgevers kunnen vacatureniveaus en pakketten met vrijgaven van contactgegevens kopen. Prijzen, wat elke aankoop omvat, terugbetalingen en de beoordelingstermijn staan in het addendum hieronder (A1–A5 en A10). Werkzoekenden betalen ${siteName} nooit iets.`,
     s5Title: "5. Geen uitzendbureau, geen partij",
@@ -1477,7 +1477,7 @@ const JOBS_OVERRIDES: Record<Lang, Partial<TermsCopy>> = {
     s2Body: "Jobbannonser skrivs av arbetsgivare eller samlas in från offentliga källor, och kandidatprofiler skrivs av de arbetssökande själva. Vi granskar annonser före publicering och tar bort innehåll som bryter mot lagen eller dessa villkor, men vi verifierar inte varje uppgift. Bekräfta detaljerna med arbetsgivaren eller kandidaten innan du agerar.",
     s3Title: "3. Externa länkar och partner",
     s3P1: (siteName) => `${siteName} länkar till arbetsgivarnas egna webbplatser, till Työmarkkinatori, EURES och andra tjänster som vi inte kontrollerar, och ansökan görs ofta där. Vi ansvarar inte för innehållet, tillgängligheten eller villkoren på de webbplatserna.`,
-    s3P2: "Vissa länkar på guidesidorna (flytt, arbetsvillkor, transport) är affiliatelänkar och är markerade; en jobbannons eller en kandidatprofil är det aldrig. En provision ändrar aldrig vad vi rekommenderar.",
+    s3P2: "Vissa länkar på guidesidorna (flytt, arbetsvillkor, transport) är annonslänkar och är markerade. En jobbannons eller en kandidatprofil är aldrig en annonslänk. Om du bokar eller köper via en annonslänk kan vi få provision, och ditt pris ändras inte. En provision ändrar aldrig vad vi rekommenderar.",
     s4Title: "4. Betaltjänster",
     s4Body: (siteName) => `Arbetsgivare kan köpa annonsnivåer och paket med upplåsningar av kontaktuppgifter. Priser, vad varje köp omfattar, återbetalningar och granskningstider anges i tillägget nedan (A1–A5 och A10). Arbetssökande betalar aldrig något till ${siteName}.`,
     s5Title: "5. Ingen arbetsförmedling, ingen part",
@@ -1528,21 +1528,21 @@ export default function TermsContent({
       {lang === 'fi' ? 'tietosuojaselosteemme'
       : lang === 'de' ? 'Datenschutzerklärung'
       : lang === 'ja' ? 'プライバシーポリシー'
-      : lang === 'es' ? 'Política de privacidad'
-      : lang === 'pt-BR' ? 'Política de privacidade'
+      : lang === 'es' ? 'Política de Privacidad'
+      : lang === 'pt-BR' ? 'Política de Privacidade'
       : lang === 'zh-CN' ? '隐私政策'
-      : lang === 'ko' ? '개인정보처리방침'
-      : lang === 'fr' ? 'Politique de confidentialité'
-      : lang === 'it' ? 'Informativa sulla privacy'
+      : lang === 'ko' ? '개인정보 처리방침'
+      : lang === 'fr' ? 'Politique de Confidentialité'
+      : lang === 'it' ? 'Informativa sulla Privacy'
       : lang === 'nl' ? 'Privacybeleid'
       : lang === 'sv' ? 'integritetspolicy'
-      : 'Privacy policy'}
+      : 'Privacy Policy'}
     </a>
   );
 
   return (
-    <main className="pt-16 bg-deep-night min-h-screen">
-      <div className="max-w-3xl mx-auto px-4 py-20 sm:py-28">
+    <main className="min-h-screen bg-deep-night pt-24 pb-20">
+      <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
         <p className="text-vibe-pink text-sm font-semibold tracking-[0.2em] uppercase mb-4">{t.kicker}</p>
         <h1 className="font-heading font-semibold text-4xl sm:text-5xl text-snow tracking-wide leading-tight mb-6">{t.h1}</h1>
         <Erotinrivi className="text-snow/75 text-sm mb-12" osat={erotinOsat(lastUpdatedOverride ?? t.lastUpdated)} />

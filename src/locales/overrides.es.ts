@@ -16,7 +16,7 @@ export const ES_OVERRIDES: DeepPartial<SectionCopy> = {
     others: 'Alojamiento en otros pueblos de acceso',
     read: 'Instituto Meteorológico de Finlandia y NOAA, datos de las {d}',
     photo: 'Foto',
-    disclosure: 'Este es un enlace de afiliado. Recibimos una pequeña comisión por la reserva y usted paga el mismo precio.',
+    disclosure: 'Enlace publicitario',
     noWeather: 'Ahora no hay datos del tiempo de este parque.',
   },
   nav: {
@@ -64,10 +64,10 @@ export const ES_OVERRIDES: DeepPartial<SectionCopy> = {
     privacy: 'Cancele con un clic.',
   },
   affiliateDisclosure: {
-    body: 'Esta página contiene enlaces de afiliados. Si reserva a través de ellos, LaplandVibes puede recibir una comisión sin coste adicional para usted.',
+    body: 'Esta página contiene enlaces publicitarios.',
   },
   footerCookie: {
-    affiliateNote: "Este sitio lo gestiona LaPeso Oy, Finlandia. · Comprobamos los datos con las fuentes. · Recibimos una comisión por algunas reservas, y los espacios pagados por socios están señalados. Nada de esto cambia lo que dicen las guías.",
+    affiliateNote: "Este sitio lo gestiona LaPeso Oy, Finlandia. · Comprobamos los datos con las fuentes.",
   },
   map: {
     kicker: 'El mapa',
@@ -100,7 +100,7 @@ export const ES_OVERRIDES: DeepPartial<SectionCopy> = {
   },
   home: {
     kuukausi: {"label": "¿Cuándo viene?", "day": "Horas de luz", "temp": "Temperatura", "aurora": "Auroras boreales", "rule": "Recuerde", "dayValue": "unas {h} h", "dayAll": "El sol no se pone", "tempValue": "{max} °C de día, {min} °C de noche", "source": "Las horas de luz están calculadas para Rovaniemi a mediados de mes. La temperatura es la media de Sodankylä entre 1991 y 2020, según el Instituto Meteorológico de Finlandia.", "cta": "Leer sobre esta estación", "months": [{"see": "En el norte, la noche polar termina a mediados de mes. En Sodankylä hay unos 53 cm de nieve.", "aurora": "Mucha oscuridad, pero a menudo nublado", "rule": "El sendero de verano de Hetta a Pallas no es seguro en invierno. Esquíe por la pista que va más abajo."}, {"see": "El sol ha vuelto y se esquía bien. En Sodankylä hay unos 68 cm de nieve.", "aurora": "Se ven en noches oscuras y despejadas", "rule": "En las zonas restringidas de Pahakuru, Hannukuru y Suaskuru no se puede entrar nunca."}, {"see": "La nieve más profunda del invierno, y los días ya son largos.", "aurora": "Buena época, suele haber mucha actividad", "rule": "Un refugio libre es gratuito y no se reserva. Los refugios con reserva están en eraluvat.fi."}, {"see": "Hay mucha nieve a principios de mes. Al final se derrite rápido.", "aurora": "La temporada termina a principios de mes", "rule": "El hielo se debilita a finales de mes. No lo pise sin consejo local."}, {"see": "La nieve se va y empieza la observación de osos en Kuusamo. En Utsjoki el sol no se pone desde el 18 de mayo.", "aurora": "No se ven, las noches son claras", "rule": "En el Parque Nacional de la Bahía de Botnia no se puede desembarcar en algunas islas del 1 de mayo al 31 de julio, porque anidan aves."}, {"see": "En Rovaniemi el sol no se pone del 6 de junio al 7 de julio. La temporada de senderismo empieza a mediados de mes.", "aurora": "No se ven, las noches son claras", "rule": "El fuego está prohibido durante un aviso de incendio forestal, también en los lugares señalados."}, {"see": "El mes más cálido del año, con luz día y noche. Hay muchos mosquitos.", "aurora": "No se ven, las noches son claras", "rule": "Haga fuego solo en lugares señalados y use la leña que hay allí."}, {"see": "Las noches se oscurecen. Los colores de otoño empiezan en Utsjoki y Kilpisjärvi a finales de mes.", "aurora": "La temporada empieza a finales de mes", "rule": "Los refugios pueden estar llenos, así que lleve una tienda."}, {"see": "Los colores de otoño avanzan de norte a sur. Hay pocos mosquitos y se puede caminar todo el mes.", "aurora": "Buena época, suele haber mucha actividad", "rule": "En un parque nacional, acampe solo donde esté permitido. Por la noche puede helar."}, {"see": "La primera nieve suele llegar ahora, pero a menudo se derrite.", "aurora": "Se ven en noches oscuras y despejadas", "rule": "No camine sobre el hielo si no sabe que aguanta."}, {"see": "A mediados de mes hay unos 13 cm de nieve en Sodankylä, pero cada año es distinto.", "aurora": "Se ven en noches oscuras y despejadas", "rule": "Diga a alguien adónde va y cuándo vuelve. Descargue la aplicación 112 Suomi."}, {"see": "En Utsjoki el sol no sale. En Rovaniemi sale un rato cada día. En Sodankylä hay unos 33 cm de nieve.", "aurora": "Mucha oscuridad, pero a menudo nublado", "rule": "Conduzca despacio, porque a menudo hay renos en la carretera."}]},
-    retket: {"h2": "Salga a la naturaleza con guía", "lead": "La reserva se hace en GetYourGuide. Leímos los precios allí el {d}.", "leadIlman": "La reserva se hace en GetYourGuide. El precio y las fechas disponibles aparecen en la página de reserva.", "alkaen": "desde {p}", "cta": "Ver las fechas disponibles", "ehto": "Enlaces publicitarios. Recibimos una comisión si reserva. Su precio no cambia.", "revontuli": "Salida fotográfica de auroras boreales", "lumikenka": "Ruta con raquetas en el parque nacional", "poro": "Paseo en trineo de renos e historias", "husky": "Paseo en trineo de huskies, 5 kilómetros"},
+    retket: {"h2": "Salga a la naturaleza con guía", "lead": "La reserva se hace en GetYourGuide. Leímos los precios allí el {d}.", "leadIlman": "La reserva se hace en GetYourGuide. El precio y las fechas disponibles aparecen en la página de reserva.", "alkaen": "desde {p}", "cta": "Ver las fechas disponibles", "ehto": "Enlaces publicitarios.", "revontuli": "Salida fotográfica de auroras boreales", "lumikenka": "Ruta con raquetas en el parque nacional", "poro": "Paseo en trineo de renos e historias", "husky": "Paseo en trineo de huskies, 5 kilómetros"},
     metaTitle: "Naturaleza de Laponia, parques nacionales, fauna y auroras",
     metaDescription: "La naturaleza ártica de la Laponia finlandesa. Siete parques nacionales, auroras de finales de agosto a principios de abril, kaamos y senderos de hasta 81 km.",
     hero: {
@@ -655,7 +655,6 @@ export const ES_OVERRIDES: DeepPartial<SectionCopy> = {
     sections: [
       { h2: 'Quién escribe este sitio', body: 'LaplandNature forma parte de la red LaplandVibes, obra de un pequeño equipo finlandés. Comprobamos los datos, por ejemplo, con Metsähallitus, el Instituto Meteorológico de Finlandia y Luke.' },
       { h2: 'Cómo se eligen las recomendaciones', body: 'Elegimos los lugares según lo que se puede hacer allí y cómo se llega. Si una empresa ha pagado por aparecer, se indica en la página.' },
-      { h2: 'Ingresos de afiliación', body: 'Algunos enlaces son de afiliado. Recibimos una pequeña comisión por la reserva y usted paga el mismo precio. La comisión no influye en lo que recomendamos.' },
       { h2: 'Correcciones', body: 'Si ve un error, escriba a info@laplandvibes.com. Lo corregiremos.' },
     ],
   },

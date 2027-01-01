@@ -16,7 +16,7 @@ export const NL_OVERRIDES: DeepPartial<SectionCopy> = {
     others: 'Overnachten in de andere uitvalsbases',
     read: 'Fins Meteorologisch Instituut en NOAA, opgehaald om {d}',
     photo: 'Foto',
-    disclosure: 'Dit is een partnerlink. We krijgen een kleine commissie op uw boeking en u betaalt dezelfde prijs.',
+    disclosure: 'Advertentielink',
     noWeather: 'Het weer voor dit park is nu niet beschikbaar.',
   },
   nav: {
@@ -76,10 +76,10 @@ export const NL_OVERRIDES: DeepPartial<SectionCopy> = {
     privacy: 'Uitschrijven met één klik.',
   },
   affiliateDisclosure: {
-    body: 'Deze pagina bevat affiliate-links. Als u via deze links boekt, kan LaplandVibes een commissie ontvangen zonder dat u extra betaalt.',
+    body: 'Deze pagina bevat advertentielinks.',
   },
   footerCookie: {
-    affiliateNote: "Deze site wordt beheerd door LaPeso Oy, Finland. · We controleren de feiten bij de bronnen. · We krijgen commissie op sommige boekingen, en betaalde partnerplekken zijn gemarkeerd. Geen van beide verandert wat de gidsen zeggen.",
+    affiliateNote: "Deze site wordt beheerd door LaPeso Oy, Finland. · We controleren de feiten bij de bronnen.",
   },
   map: {
     kicker: 'De kaart',
@@ -112,7 +112,7 @@ export const NL_OVERRIDES: DeepPartial<SectionCopy> = {
   },
   home: {
     kuukausi: {"label": "Wanneer komt u?", "day": "Daglengte", "temp": "Temperatuur", "aurora": "Noorderlicht", "rule": "Let op", "dayValue": "ongeveer {h} uur", "dayAll": "De zon gaat niet onder", "tempValue": "overdag {max} °C, ’s nachts {min} °C", "source": "De daglengte is berekend voor Rovaniemi halverwege de maand. De temperatuur is het gemiddelde in Sodankylä over 1991–2020, bron Fins Meteorologisch Instituut.", "cta": "Lees over dit seizoen", "months": [{"see": "In het noorden eindigt de poolnacht halverwege de maand. In Sodankylä ligt ongeveer 53 cm sneeuw.", "aurora": "Veel duisternis, maar vaak bewolkt", "rule": "Het zomerpad van Hetta naar Pallas is in de winter niet veilig. Neem de loipe die lager loopt."}, {"see": "De zon is terug en u kunt goed langlaufen. In Sodankylä ligt ongeveer 68 cm sneeuw.", "aurora": "Te zien in donkere, heldere nachten", "rule": "In de beperkingsgebieden Pahakuru, Hannukuru en Suaskuru mag u nooit komen."}, {"see": "De dikste sneeuw van de winter, en de dagen zijn al lang.", "aurora": "Goede tijd, vaak veel activiteit", "rule": "Een open hut is gratis en niet te reserveren. Een reserveerbare hut boekt u op eraluvat.fi."}, {"see": "Begin van de maand ligt er veel sneeuw. Aan het eind smelt die snel.", "aurora": "Het seizoen eindigt aan het begin van de maand", "rule": "Het ijs wordt eind van de maand zwakker. Ga er niet op zonder advies van een plaatselijke bewoner."}, {"see": "De sneeuw verdwijnt en in Kuusamo begint het berenkijken. In Utsjoki gaat de zon vanaf 18 mei niet onder.", "aurora": "Niet te zien, de nachten zijn licht", "rule": "In Nationaal park Perämeri mag u van 1 mei tot en met 31 juli op sommige eilanden niet aan land, omdat er vogels broeden."}, {"see": "In Rovaniemi gaat de zon van 6 juni tot 7 juli niet onder. Het wandelseizoen begint halverwege de maand.", "aurora": "Niet te zien, de nachten zijn licht", "rule": "Open vuur is verboden bij een waarschuwing voor bosbrand, ook op gemarkeerde plekken."}, {"see": "De warmste maand van het jaar, dag en nacht licht. Er zijn veel muggen.", "aurora": "Niet te zien, de nachten zijn licht", "rule": "Maak alleen vuur op een gemarkeerde plek en gebruik het hout dat er ligt."}, {"see": "De nachten worden donkerder. De herfstkleuren beginnen eind van de maand in Utsjoki en Kilpisjärvi.", "aurora": "Het seizoen begint aan het eind van de maand", "rule": "De hutten kunnen vol zijn, dus neem een tent mee."}, {"see": "De herfstkleuren trekken van noord naar zuid. Er zijn weinig muggen en u kunt de hele maand wandelen.", "aurora": "Goede tijd, vaak veel activiteit", "rule": "Kampeer in een nationaal park alleen waar het mag. ’s Nachts kan het vriezen."}, {"see": "De eerste sneeuw valt meestal nu, maar smelt vaak weer weg.", "aurora": "Te zien in donkere, heldere nachten", "rule": "Loop niet op het ijs als u niet weet of het houdt."}, {"see": "Halverwege de maand ligt er in Sodankylä ongeveer 13 cm sneeuw, maar elk jaar is anders.", "aurora": "Te zien in donkere, heldere nachten", "rule": "Vertel iemand waar u heen gaat en wanneer u terug bent. Download de app 112 Suomi."}, {"see": "In Utsjoki komt de zon niet op. In Rovaniemi komt ze elke dag kort op. In Sodankylä ligt ongeveer 33 cm sneeuw.", "aurora": "Veel duisternis, maar vaak bewolkt", "rule": "Rijd langzaam, want er lopen vaak rendieren op de weg."}]},
-    retket: {"h2": "Met een gids de natuur in", "lead": "U boekt bij GetYourGuide. We hebben de prijzen daar op {d} gelezen.", "leadIlman": "U boekt bij GetYourGuide. De prijs en de vrije data ziet u op de boekingspagina.", "alkaen": "vanaf {p}", "cta": "Bekijk vrije data", "ehto": "Affiliatelinks. We krijgen een commissie als u boekt. Uw prijs blijft hetzelfde.", "revontuli": "Fototocht naar het noorderlicht", "lumikenka": "Sneeuwschoentocht in het nationaal park", "poro": "Rendierrit en verhalen", "husky": "Huskytocht, 5 kilometer"},
+    retket: {"h2": "Met een gids de natuur in", "lead": "U boekt bij GetYourGuide. We hebben de prijzen daar op {d} gelezen.", "leadIlman": "U boekt bij GetYourGuide. De prijs en de vrije data ziet u op de boekingspagina.", "alkaen": "vanaf {p}", "cta": "Bekijk vrije data", "ehto": "Advertentielinks.", "revontuli": "Fototocht naar het noorderlicht", "lumikenka": "Sneeuwschoentocht in het nationaal park", "poro": "Rendierrit en verhalen", "husky": "Huskytocht, 5 kilometer"},
     metaTitle: "Natuur van Lapland, dieren, nationale parken en noorderlicht",
     metaDescription: "De arctische wildernis van Fins Lapland. Zeven nationale parken, noorderlicht van eind augustus tot begin april, de poolnacht kaamos en wandelpaden tot 81 km.",
     hero: {
@@ -921,7 +921,7 @@ export const NL_OVERRIDES: DeepPartial<SectionCopy> = {
   },
   editorial: {
     metaTitle: "Redactioneel beleid",
-    metaDescription: "Hoe LaplandNature zijn natuurgidsen over Lapland onderzoekt, schrijft en verifieert. Onafhankelijkheidsbeleid en omgang met affiliate-inkomsten.",
+    metaDescription: "Hoe LaplandNature zijn natuurgidsen over Lapland onderzoekt, schrijft en verifieert. Onafhankelijkheidsbeleid en hoe we advertenties markeren.",
     h1: 'Redactioneel beleid',
     lastUpdated: 'Bijgewerkt in december 2026',
     sections: [
@@ -932,10 +932,6 @@ export const NL_OVERRIDES: DeepPartial<SectionCopy> = {
       {
         h2: 'Hoe aanbevelingen worden gekozen',
         body: 'We kiezen plekken op basis van wat u er kunt doen en hoe u er komt. Heeft een bedrijf voor zichtbaarheid betaald, dan staat dat op de pagina.',
-      },
-      {
-        h2: 'Affiliate-inkomsten',
-        body: 'Sommige links zijn partnerlinks. We krijgen een kleine commissie op uw boeking en u betaalt dezelfde prijs. De commissie heeft geen invloed op wat we aanbevelen.',
       },
       {
         h2: 'Correcties',

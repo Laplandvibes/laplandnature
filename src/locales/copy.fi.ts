@@ -68,10 +68,10 @@ const fi: SectionCopy = {
     privacy: 'Tietosuojakäytäntö',
   },
   affiliateDisclosure: {
-    body: 'Osa sivun linkeistä on mainoslinkkejä, ja saamme pienen palkkion, jos varaat. Hinta ei nouse sinulle, eikä palkkio vaikuta suosituksiimme.',
+    body: 'Sivulla on mainoslinkkejä.',
   },
   footerCookie: {
-    affiliateNote: "Sivustoa ylläpitää LaPeso Oy. · Tiedot on tarkistettu lähteistä. · Saamme palkkion osasta varauksista, ja maksetut kumppanipaikat on merkitty. Kumpikaan ei vaikuta siihen, mitä oppaissa kerrotaan.",
+    affiliateNote: "Sivustoa ylläpitää LaPeso Oy. · Tiedot on tarkistettu lähteistä.",
   },
   map: {
     kicker: 'Kartta',
@@ -113,12 +113,12 @@ const fi: SectionCopy = {
     others: 'Majoitus muissa porttikylissä',
     read: 'Ilmatieteen laitos ja NOAA, luettu klo {d}',
     photo: 'Kuva',
-    disclosure: 'Tämä on kumppanilinkki. Saamme varauksesta pienen palkkion, ja sinä maksat saman hinnan.',
+    disclosure: 'Mainoslinkki',
     noWeather: 'Puiston säätä ei saatu juuri nyt.',
   },
   home: {
     kuukausi: {"label": "Milloin tulet?", "day": "Päivän pituus", "temp": "Lämpötila", "aurora": "Revontulet", "rule": "Muista", "dayValue": "noin {h} h", "dayAll": "Aurinko ei laske", "tempValue": "päivällä {max} °C, yöllä {min} °C", "source": "Päivän pituus on laskettu Rovaniemelle kuun puoliväliin. Lämpötila on Sodankylän keskiarvo vuosilta 1991–2020, lähde Ilmatieteen laitos.", "cta": "Lue tästä vuodenajasta", "months": [{"see": "Pohjoisessa kaamos päättyy kuun puolivälissä. Lunta on Sodankylässä noin 53 cm.", "aurora": "Pimeää on paljon, mutta usein on pilvistä", "rule": "Kesäreitti Hetasta Pallakselle ei ole talvella turvallinen. Hiihdä alempana kulkevaa latua."}, {"see": "Aurinko on palannut, ja on hyvä aika hiihtää. Lunta on Sodankylässä noin 68 cm.", "aurora": "Näkyy pimeinä ja selkeinä öinä", "rule": "Pahakurun, Hannukurun ja Suaskurun rajoitusalueille ei saa mennä lainkaan."}, {"see": "Lunta on eniten koko talvena, ja päivät ovat jo pitkiä.", "aurora": "Hyvä aika, revontulia on usein paljon", "rule": "Autiotupa on ilmainen, eikä sitä voi varata. Varaustuvan varaat eraluvat.fi-palvelussa."}, {"see": "Hankia riittää kuun alussa. Lopussa lumi sulaa nopeasti.", "aurora": "Kausi päättyy kuun alussa", "rule": "Jää heikkenee kuun lopulla. Älä mene jäälle ilman paikallisen neuvoa."}, {"see": "Lumi lähtee, ja karhujen katselu alkaa Kuusamossa. Utsjoella aurinko ei laske 18.5. alkaen.", "aurora": "Ei näy, yöt ovat valoisia", "rule": "Perämeren kansallispuistossa osaan saarista ei saa nousta 1.5.–31.7., koska linnut pesivät."}, {"see": "Rovaniemellä aurinko ei laske 6.6.–7.7. Vaelluskausi alkaa kuun puolivälissä.", "aurora": "Ei näy, yöt ovat valoisia", "rule": "Avotuli on kielletty maastopalovaroituksen aikana, myös merkityllä paikalla."}, {"see": "Vuoden lämpimin kuukausi, ja valoa on yötä päivää. Hyttysiä on paljon.", "aurora": "Ei näy, yöt ovat valoisia", "rule": "Tee tuli vain merkitylle paikalle ja käytä siellä olevia puita."}, {"see": "Yöt pimenevät. Ruska alkaa Utsjoelta ja Kilpisjärveltä kuun lopussa.", "aurora": "Kausi alkaa kuun lopussa", "rule": "Tuvat voivat olla täynnä, joten ota teltta mukaan."}, {"see": "Ruska kulkee pohjoisesta etelään. Hyttysiä on vähän, ja vaeltaa voi koko kuun.", "aurora": "Hyvä aika, revontulia on usein paljon", "rule": "Leiriydy kansallispuistossa vain sallitulle paikalle. Yöllä voi olla pakkasta."}, {"see": "Ensimmäinen lumi tulee tavallisesti nyt, mutta se sulaa usein pois.", "aurora": "Näkyy pimeinä ja selkeinä öinä", "rule": "Älä kävele jäälle, jos et tiedä sen kestävän."}, {"see": "Lunta on kuun puolivälissä noin 13 cm Sodankylässä, mutta vuodet vaihtelevat paljon.", "aurora": "Näkyy pimeinä ja selkeinä öinä", "rule": "Kerro jollekin, minne menet ja milloin palaat. Lataa 112 Suomi -sovellus."}, {"see": "Utsjoella aurinko ei nouse. Rovaniemellä se nousee joka päivä hetkeksi. Lunta on Sodankylässä noin 33 cm.", "aurora": "Pimeää on paljon, mutta usein on pilvistä", "rule": "Aja hitaasti, sillä poroja on usein tiellä."}]},
-    retket: {"h2": "Lähde retkelle luontoon", "lead": "Varaat retken GetYourGuidessa. Luimme hinnat sieltä {d}.", "leadIlman": "Varaat retken GetYourGuidessa. Hinnan ja vapaat päivät näet varaussivulta.", "alkaen": "alkaen {p}", "cta": "Katso vapaat päivät", "ehto": "Mainoslinkkejä. Saamme palkkion, jos varaat. Sinun hintasi ei muutu.", "revontuli": "Revontulien kuvausretki", "lumikenka": "Lumikenkäretki kansallispuistossa", "poro": "Poroajelu ja tarinoita", "husky": "Huskyajelu, 5 kilometriä"},
+    retket: {"h2": "Lähde retkelle luontoon", "lead": "Varaat retken GetYourGuidessa. Luimme hinnat sieltä {d}.", "leadIlman": "Varaat retken GetYourGuidessa. Hinnan ja vapaat päivät näet varaussivulta.", "alkaen": "alkaen {p}", "cta": "Katso vapaat päivät", "ehto": "Mainoslinkkejä.", "revontuli": "Revontulien kuvausretki", "lumikenka": "Lumikenkäretki kansallispuistossa", "poro": "Poroajelu ja tarinoita", "husky": "Huskyajelu, 5 kilometriä"},
     metaTitle: "Lapin luonto, eläimet, erämaat ja kansallispuistot",
     metaDescription: "Suomen Lapin erämaat. Seitsemän kansallispuistoa, revontulet elokuun lopulta huhtikuun alkuun, kaamos ja vaellusreitit lyhyistä lenkeistä 81 kilometriin.",
     hero: {
@@ -1067,7 +1067,7 @@ const fi: SectionCopy = {
   },
   editorial: {
     metaTitle: "Toimituslinja",
-    metaDescription: "Miten LaplandNature tekee ja tarkistaa Lapin luonto-oppaansa, miten kumppanit merkitään ja miten affiliate-tuloja käsitellään.",
+    metaDescription: "Miten LaplandNature tekee ja tarkistaa Lapin luonto-oppaansa ja miten mainokset merkitään.",
     h1: 'Toimituslinja',
     lastUpdated: 'Päivitetty joulukuussa 2026',
     sections: [
@@ -1078,10 +1078,6 @@ const fi: SectionCopy = {
       {
         h2: 'Miten kohteet valitaan',
         body: 'Valitsemme paikat sen mukaan, mitä siellä voi tehdä ja miten sinne pääsee. Jos yritys on maksanut näkyvyydestä, se lukee sivulla.',
-      },
-      {
-        h2: 'Affiliate-tulot',
-        body: 'Osa linkeistä on kumppanilinkkejä. Saamme varauksesta pienen palkkion, ja sinä maksat saman hinnan. Palkkio ei vaikuta siihen, mitä suosittelemme.',
       },
       {
         h2: 'Korjaukset',
