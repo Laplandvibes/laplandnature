@@ -1057,7 +1057,7 @@ const de: SectionCopy = {
   },
   editorial: {
     metaTitle: "Redaktionsrichtlinie",
-    metaDescription: "Wie LaplandNature seine Lappland-Naturführer recherchiert, schreibt und prüft. Unabhängigkeitspolitik und Kennzeichnung von Werbung.",
+    metaDescription: "Wie LaplandNature seine Lappland-Naturführer recherchiert, schreibt und prüft. Grundsätze zur Unabhängigkeit und Kennzeichnung von Werbung.",
     h1: 'Redaktionsrichtlinie',
     lastUpdated: 'Aktualisiert im Dezember 2026',
     sections: [

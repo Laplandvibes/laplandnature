@@ -649,7 +649,7 @@ export const ES_OVERRIDES: DeepPartial<SectionCopy> = {
   },
   editorial: {
     metaTitle: "Política editorial y de fuentes",
-    metaDescription: "Cómo LaplandNature investiga, redacta y verifica sus guías de naturaleza de Laponia. Política de independencia y cómo gestionamos los ingresos de afiliación.",
+    metaDescription: "Cómo LaplandNature investiga, redacta y verifica sus guías de naturaleza de Laponia. Política de independencia y cómo señalamos la publicidad.",
     h1: 'Política editorial',
     lastUpdated: 'Actualizado en diciembre de 2026',
     sections: [
