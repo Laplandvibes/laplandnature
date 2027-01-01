@@ -70,13 +70,25 @@ const CHIP: Record<Tone, string> = {
   dark: 'border-white/15 bg-white/[0.05] text-white hover:border-white/50 hover:text-[#BAE6FD]',
   light: 'border-[#0F172A]/15 bg-white text-[#0F172A] hover:border-[#DB2777] hover:text-[#BE185D]',
 };
+/** Jakokohteiden napit palvelujen omilla väreillä (Vesa 1.1.2027: "ei ole värilliset jakopainikkeet"). Värit ovat style-määreessä, jotta sivuston
+ *  omat linkkityylit eivät voita niitä. Tekstin kontrasti pohjaan: WhatsApp 9.0, Facebook 4.8, LinkedIn 5.7, X 21, sähköposti 12.9, linkki 4.6. */
+const COLOR: Record<Net | 'copy', { backgroundColor: string; color: string }> = {
+  whatsapp: { backgroundColor: '#25D366', color: '#0F172A' },
+  facebook: { backgroundColor: '#0866FF', color: '#FFFFFF' },
+  linkedin: { backgroundColor: '#0A66C2', color: '#FFFFFF' },
+  x: { backgroundColor: '#000000', color: '#FFFFFF' },
+  email: { backgroundColor: '#002F6C', color: '#FFFFFF' },
+  copy: { backgroundColor: '#DB2777', color: '#FFFFFF' },
+};
+/** Puhelimella kaksi saman levyistä nappia rinnakkain, leveämmällä rivissä. */
+const TARGET = 'inline-flex min-h-12 w-full cursor-pointer items-center justify-center gap-1.5 rounded-full border-0 px-1.5 text-[15px] font-bold leading-tight no-underline transition hover:no-underline hover:brightness-90 sm:w-auto sm:gap-2 sm:px-5 sm:text-base';
 const BASE = 'inline-flex min-h-11 items-center gap-2 rounded-full border px-4 text-sm font-semibold no-underline transition-colors';
 
 function Targets({ lang, title, surface, tone }: { lang?: string; title: string; surface: string; tone: Tone }) {
   const c = SHARE_COPY[shareLang(lang)];
   const [copied, setCopied] = useState(false);
   const url = pageUrl();
-  const cls = `${BASE} ${CHIP[tone]}`;
+  const cls = `${TARGET} ${tone === 'dark' ? 'ring-1 ring-white/30' : ''}`;
   const copy = async () => {
     try {
       await navigator.clipboard.writeText(url);
@@ -85,7 +97,7 @@ function Targets({ lang, title, surface, tone }: { lang?: string; title: string;
     } catch { /* leikepöytä estetty: osoite on yhä osoiterivillä */ }
   };
   return (
-    <ul className="m-0 flex list-none flex-wrap gap-2 p-0" role="list">
+    <ul className="m-0 grid w-full list-none grid-cols-2 gap-2.5 p-0 sm:flex sm:flex-wrap" role="list">
       {(['whatsapp', 'facebook', 'linkedin', 'x', 'email'] as const).map((net) => {
         const Icon = ICON[net];
         return (
@@ -95,6 +107,7 @@ function Targets({ lang, title, surface, tone }: { lang?: string; title: string;
               target={net === 'email' ? undefined : '_blank'}
               rel={net === 'email' ? undefined : 'noopener'}
               className={cls}
+              style={COLOR[net]}
               data-umami-event="share"
               data-umami-event-network={net}
               data-umami-event-surface={surface}
@@ -110,6 +123,7 @@ function Targets({ lang, title, surface, tone }: { lang?: string; title: string;
           type="button"
           onClick={copy}
           className={cls}
+          style={COLOR.copy}
           data-umami-event="share"
           data-umami-event-network="copy"
           data-umami-event-surface={surface}
@@ -170,7 +184,7 @@ export default function ShareBar({ lang, title, tone = 'dark', className = '', h
   const c = SHARE_COPY[shareLang(lang)];
   return (
     <section
-      className={`not-prose mt-12 border-t pt-8 ${tone === 'light' ? 'border-[#0F172A]/12' : 'border-white/12'} ${className}`}
+      className={`not-prose mt-12 w-full border-t pt-8 ${tone === 'light' ? 'border-[#0F172A]/12' : 'border-white/12'} ${className}`}
     >
       <h2 className={`mb-4 ${tone === 'light' ? 'text-[#0F172A]' : 'text-white'} ${headingClassName}`}>{c.heading}</h2>
       <Targets lang={lang} title={title} surface="end" tone={tone} />
