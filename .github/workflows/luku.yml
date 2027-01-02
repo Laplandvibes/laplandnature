@@ -1,0 +1,26 @@
+name: Sivujen luku (ei julkaise)
+on:
+  push:
+    branches: [luku-h4c-nyt]
+concurrency:
+  group: luku-h4c-nyt
+  cancel-in-progress: true
+jobs:
+  luku:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    permissions:
+      contents: read
+    strategy:
+      fail-fast: false
+      max-parallel: 12
+      matrix:
+        k: [en, fi, sv, de, fr, es, it, nl, br, ja, kr, cn]
+    steps:
+      - uses: actions/checkout@v4
+      - run: mkdir ../k && cp .github/luku/* ../k/ && cd ../k && npm init -y > /dev/null && npm i --no-audit --no-fund playwright-core@1.56 > /dev/null && node lue-sivut.mjs https://hinnat4.laplandtransport.pages.dev ${{ matrix.k }} polut.json "$GITHUB_WORKSPACE/${{ matrix.k }}.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: luku-${{ matrix.k }}
+          path: ${{ matrix.k }}.json
+          retention-days: 3
